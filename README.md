@@ -25,8 +25,9 @@ Le principe s'inspire de krillion.io. Le code, les textes et l'identité visuell
 
 ## Le jeu
 
-- **7 questions par jour**, les mêmes pour tout le monde, renouvelées à minuit (heure de Paris).
-- **25 secondes** par question et une seule réponse. Le chrono est vérifié par le serveur.
+- **7 questions par jour**, les mêmes pour tout le monde, renouvelées à minuit (heure de Paris), tirées dans des thèmes variés (cuisine, nature, géographie, culture, sciences, sport, société…).
+- **3 secondes pour lire**, puis **25 secondes** pour répondre, une seule fois. Le chrono est vérifié par le serveur.
+- **Suggestions pendant la saisie** : dès 3 lettres, le jeu propose les réponses valides proches de ce qui est tapé (fautes de frappe comprises). `Tab` complète, `Entrée` creuse. Les suggestions viennent du serveur, seulement pour la question en cours et seulement quand la réponse est presque tapée : impossible de s'en servir pour lister les réponses.
 - Une réponse valide rapporte des points selon sa rareté et fait descendre de `points × 4` mètres :
 
 | Minerai | Points | Sens |
@@ -38,7 +39,9 @@ Le principe s'inspire de krillion.io. Le code, les textes et l'identité visuell
 | Diamant | 85 | très rare |
 | Béryl rouge | 100 | la pépite du jour, une par question, choisie à la main |
 
-- En fin de partie : la coupe du terrain creusé, la pépite révélée, ce que les autres ont trouvé et un résultat à partager sans spoiler.
+- **La foreuse creuse en direct** : la caméra la suit à travers les couches (argile, calcaire, grès, granite…), elle franchit une à une les lignes de palier avec un son qui monte, puis le minerai est révélé (secousse et éclair pour les gemmes). Des repères réels jalonnent le puits : les catacombes à 20 m, la tour Eiffel à l'envers à 330 m, le Burj Khalifa à 828 m…
+- **Le bilan** : profondeur, classement du jour, la pépite de chaque question, les trouvailles rares des autres, et **la liste complète des réponses valides rangées par minerai**, avec la part des joueurs qui les ont données et un champ de recherche. Résultat à partager sans spoiler.
+- **L'accueil** affiche la série de jours joués, le record et la collection de minerais ; **les archives** permettent de consulter les plongées passées et toutes leurs réponses.
 
 Tous ces réglages sont dans `rockfilon/config.py`.
 
@@ -114,6 +117,8 @@ uv run pytest
    ```
 
    Le rapport donne le nombre de réponses, la répartition par palier, les réponses sans score, les pièges à fautes de frappe et des exemples par palier. Les requêtes Wikidata et Pageviews sont mises en cache dans `content/.cache/`.
+
+   Pour un thème sans source fiable de popularité, `rarete: llm` s'appuie uniquement sur le fichier de scores décrit ci-dessous : c'est ainsi qu'ont été écrites la plupart des questions (fromages, desserts, métiers, oiseaux…).
 
 3. Si la rareté calculée sonne faux, corrige-la dans `content/scores/<id>.csv`. Ce fichier contient une ligne `reponse;score;justification` par réponse, avec un score de 0 à 100, où 100 signifie que tout le monde la cite. Il l'emporte sur la source automatique, et `rarete: llm` l'utilise seul.
 
