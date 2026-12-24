@@ -1,9 +1,9 @@
 # Rapport — Cite un dinosaure
 
 - id : `dinosaures` · rareté : **llm** · généré le 24/12/2026
-- **1167 réponses** valides, 1417 formes acceptées, 315 en correspondance exacte
+- **1181 réponses** valides, 1438 formes acceptées, 316 en correspondance exacte
 - pépite (béryl rouge) : **therizinosaure**
-- scores relus (CSV) appliqués : 1167
+- scores relus (CSV) appliqués : 1181
 
 ## Répartition par palier
 
@@ -13,7 +13,7 @@
 | 2 | Fer | 11 | 1% |
 | 3 | Or | 24 | 2% |
 | 4 | Émeraude | 34 | 3% |
-| 5 | Diamant | 1090 | 93% |
+| 5 | Diamant | 1104 | 93% |
 | 6 | Béryl rouge | 1 | 0% |
 
 ## Sans score (palier par défaut : milieu de tableau) (0)
@@ -21,7 +21,7 @@
 Rien à signaler.
 
 
-## Pièges à fautes de frappe → correspondance exacte exigée (406)
+## Pièges à fautes de frappe → correspondance exacte exigée (407)
 
 - abelisauru ↔ aepisauru
 - abelisauru ↔ agilisauru
@@ -223,7 +223,7 @@ Rien à signaler.
 - daxiatitan ↔ duriatitan
 - diceratop ↔ triceratop
 - dryosaure ↔ dryptosaure
-- … et 206 autres
+- … et 207 autres
 
 
 ## Réponses absorbées par un alias de confiance (0)
@@ -233,73 +233,73 @@ Rien à signaler.
 
 ## Doublons fusionnés (même forme canonique) (165)
 
-- Einiosaurus (Q131601) = Einiosaurus
 - Huayangosaurus (Q131648) = Huayangosaurus
-- Baryonyx (Q131006) = baryonyx
-- Acrocanthosaurus (Q131021) = acrocanthosaure
-- Mamenchisaurus (Q131038) = mamenchisaure
-- Rugops (Q133025) = Rugops
-- Euoplocephalus (Q130885) = euoplocéphale
-- Homalocephale (Q134134) = Homalocephale
-- Turiasaurus (Q133837) = Turiasaurus
-- Ichthyornis (Q132820) = Ichthyornis
-- Camptosaurus (Q133203) = camptosaure
-- Leaellynasaura (Q131179) = Leaellynasaura
-- Mapusaurus (Q131176) = mapusaure
-- Supersaurus (Q131177) = Supersaurus
-- Ceratosaurus (Q130902) = cératosaure
-- Abelisaurus (Q130921) = abélisaure
-- Spinosaurus (Q130966) = spinosaure
-- Ampelosaurus (Q132588) = Ampelosaurus
+- Archaeopteryx (Q100196) = archéoptéryx
+- Argentinosaurus (Q130859) = argentinosaure
+- Einiosaurus (Q131601) = Einiosaurus
 - Iguanodon (Q130980) = iguanodon
-- Bambiraptor (Q134207) = Bambiraptor
-- Psittacosaurus (Q132672) = psittacosaure
-- Hypacrosaurus (Q311563) = Hypacrosaurus
-- Maiasaura (Q132414) = maiasaura
 - Platéosaure (Q131046) = plateosaure
 - Megalosaurus (Q131056) = mégalosaure
-- Heterodontosaurus (Q131188) = hétérodontosaure
-- Suchomimus (Q131202) = suchomimus
-- Oviraptor (Q131070) = oviraptor
-- Corythosaurus (Q131078) = corythosaure
-- Pachyrhinosaurus (Q131568) = pachyrhinosaure
-- Kentrosaurus (Q131094) = kentrosaure
-- Tuojiangosaurus (Q131098) = Tuojiangosaurus
-- Massospondylus (Q191339) = Massospondylus
-- Alamosaurus (Q131583) = Alamosaurus
-- Centrosaurus (Q131589) = centrosaure
-- Archaeopteryx (Q100196) = archéoptéryx
-- Dilophosaurus (Q271710) = dilophosaure
-- Edmontosaurus (Q309466) = edmontosaure
-- Microraptor (Q310537) = microraptor
-- Barosaurus (Q309390) = barosaure
-- Cœlophysis (Q309392) = cœlophysis
-- Pentaceratops (Q131253) = pentacératops
-- Variraptor (Q1193954) = Variraptor
-- Torvosaurus (Q131537) = torvosaure
-- Jobaria (Q131398) = Jobaria
-- Argentinosaurus (Q130859) = argentinosaure
-- Tarascosaurus (Q132528) = Tarascosaurus
+- Euoplocephalus (Q130885) = euoplocéphale
 - Dromæosaure (Q131082) = dromaeosaure
 - Dryosaurus (Q131085) = Dryosaurus
 - Amphicoelias (Q131091) = Amphicoelias
-- Dasplétosaure (Q18511071) = daspletosaure
-- Brachylophosaurus (Q29057493) = Brachylophosaurus
+- Oviraptor (Q131070) = oviraptor
+- Corythosaurus (Q131078) = corythosaure
+- Baryonyx (Q131006) = baryonyx
+- Acrocanthosaurus (Q131021) = acrocanthosaure
+- Mamenchisaurus (Q131038) = mamenchisaure
+- Barosaurus (Q309390) = barosaure
+- Cœlophysis (Q309392) = cœlophysis
+- Edmontosaurus (Q309466) = edmontosaure
+- Rugops (Q133025) = Rugops
+- Heterodontosaurus (Q131188) = hétérodontosaure
+- Suchomimus (Q131202) = suchomimus
+- Ichthyornis (Q132820) = Ichthyornis
+- Leaellynasaura (Q131179) = Leaellynasaura
+- Mapusaurus (Q131176) = mapusaure
+- Supersaurus (Q131177) = Supersaurus
+- Maiasaura (Q132414) = maiasaura
+- Homalocephale (Q134134) = Homalocephale
+- Polacanthus (Q134162) = Polacanthus
+- Stegoceras (Q134191) = stégocéras
+- Kentrosaurus (Q131094) = kentrosaure
+- Tuojiangosaurus (Q131098) = Tuojiangosaurus
+- Alamosaurus (Q131583) = Alamosaurus
+- Centrosaurus (Q131589) = centrosaure
+- Camptosaurus (Q133203) = camptosaure
+- Hypacrosaurus (Q311563) = Hypacrosaurus
+- Turiasaurus (Q133837) = Turiasaurus
+- Massospondylus (Q191339) = Massospondylus
+- Variraptor (Q1193954) = Variraptor
+- Bambiraptor (Q134207) = Bambiraptor
+- Pentaceratops (Q131253) = pentacératops
+- Ampelosaurus (Q132588) = Ampelosaurus
+- Dilophosaurus (Q271710) = dilophosaure
+- Pachyrhinosaurus (Q131568) = pachyrhinosaure
+- Ceratosaurus (Q130902) = cératosaure
+- Abelisaurus (Q130921) = abélisaure
+- Spinosaurus (Q130966) = spinosaure
+- Tarascosaurus (Q132528) = Tarascosaurus
+- Pachycephalosaurus (Q14455) = pachycéphalosaure
+- Scelidosaurus (Q18862) = Scelidosaurus
+- Jobaria (Q131398) = Jobaria
+- Microraptor (Q310537) = microraptor
+- Torvosaurus (Q131537) = torvosaure
 - Tenontosaurus (Q131103) = tenontosaure
+- Albertosaurus (Q40751) = albertosaure
 - Thescelosaurus (Q131150) = Thescelosaurus
 - Shantungosaurus (Q131158) = Shantungosaurus
 - Pachycephalosaurus spinifer (Q131161) = stygimoloch
-- Stegosaurus (Q14388) = stégosaure
-- Brachiosaurus (Q14397) = brachiosaure
-- Polacanthus (Q134162) = Polacanthus
-- Stegoceras (Q134191) = stégocéras
+- Dasplétosaure (Q18511071) = daspletosaure
+- Psittacosaurus (Q132672) = psittacosaure
+- Brachylophosaurus (Q29057493) = Brachylophosaurus
 - Apatosaurus (Q14326) = apatosaure
 - Tyrannosaurus (Q14332) = tyrannosaure
+- Stegosaurus (Q14388) = stégosaure
+- Brachiosaurus (Q14397) = brachiosaure
 - Allosaurus (Q14400) = allosaure
 - Carcharodontosaurus (Q14431) = carcharodontosaure
-- Pachycephalosaurus (Q14455) = pachycéphalosaure
-- Scelidosaurus (Q18862) = Scelidosaurus
-- Albertosaurus (Q40751) = albertosaure
 - Compsognathus (Q130880) = compsognathus
 - Eoraptor (Q130988) = eoraptor
 - Ornithomimus (Q131067) = ornithomimus
@@ -356,9 +356,6 @@ Rien à signaler.
 - Gastonia (Q134170) = Gastonia
 - Dracorex (Q134203) = Dracorex
 - Nodosaurus (Q134209) = nodosaure
-- Confuciusornis (Q644544) = Confuciusornis
-- Hesperornis (Q733644) = Hesperornis
-- Kosmoceratops (Q937710) = Kosmoceratops
 - Struthiosaurus (Q136920) = Struthiosaurus
 - Parasaurolophus (Q203583) = parasaurolophus
 - Edmontonia (Q245262) = Edmontonia
@@ -368,6 +365,9 @@ Rien à signaler.
 - Sinraptor (Q311284) = Sinraptor
 - Gryposaurus monumentensis (Q385949) = Gryposaurus
 - Rhabdodon (Q428508) = Rhabdodon
+- Confuciusornis (Q644544) = Confuciusornis
+- Hesperornis (Q733644) = Hesperornis
+- Kosmoceratops (Q937710) = Kosmoceratops
 - Teratophoneus (Q1705998) = Teratophoneus
 - Ichthyovenator (Q2154884) = Ichthyovenator
 - Brontosaurus (Q3222766) = brontosaure
@@ -402,8 +402,8 @@ Rien à signaler.
 
 ## Alias Wikidata ignorés (déjà pris) (4)
 
-- « anodontosauru » (euoplocéphale) déjà pris par Anodontosaurus
 - « pleurocoelu » (Astrodon) déjà pris par Pleurocoelus
+- « anodontosauru » (euoplocéphale) déjà pris par Anodontosaurus
 - « hoplitosauru » (Polacanthus) déjà pris par Hoplitosaurus
 - « brontosaure » (apatosaure) déjà pris par brontosaure
 
@@ -418,7 +418,7 @@ Rien à signaler.
 Rien à signaler.
 
 
-## Exclues (45)
+## Exclues (46)
 
 - Allgoviachen
 - Altispinax dunkeri
@@ -435,6 +435,7 @@ Rien à signaler.
 - Devincenzia pozzi
 - Diatryma
 - Dinornis
+- Dromaeosauriformipes rarus
 - Dromornis
 - Eleutherornis
 - Garganornis
@@ -477,6 +478,6 @@ Rien à signaler.
 
 **4. Émeraude** — albertosaure (0.72), maiasaura (0.72), microraptor (0.72), carcharodontosaure (0.70), cératosaure (0.70), troodon (0.70), ornithomimus (0.65), corythosaure (0.62), stygimoloch (0.62), acrocanthosaure (0.60), camarasaure (0.60), cœlophysis (0.60), kentrosaure (0.60), mamenchisaure (0.60), utahraptor (0.60), barosaure (0.55), dromaeosaure (0.55), eoraptor (0.55), herrerasaure (0.55), hypsilophodon (0.55), lambéosaure (0.55), psittacosaure (0.55), suchomimus (0.55), amargasaure (0.50), centrosaure (0.50), deinocheirus (0.50), Dracorex (0.50), euoplocéphale (0.50), gorgosaure (0.50), pachyrhinosaure (0.50)
 
-**5. Diamant** — abélisaure (0.45), Alioramus (0.35), Einiosaurus (0.30), Skorpiovenator (0.30), Albalophosaurus (0.25), Anodontosaurus (0.25), Atrociraptor (0.25), Betasuchus (0.25), Camposaurus (0.25), Chungkingosaurus (0.25), Delapparentia (0.25), Ekrixinatosaurus (0.25), Ferganasaurus (0.25), Gobisaurus (0.25), Hongshanosaurus (0.25), Iyuku (0.25), Kol (0.25), Liassaurus (0.25), Malarguesaurus (0.25), Morrosaurus (0.25), Notohypsilophodon (0.25), Paralitherizinosaurus (0.25), Podokesaurus (0.25), Rahonavis (0.25), Sauroplites (0.25), Sinocoelurus (0.25), Tanycolagreus (0.25), Tonganosaurus (0.25), Venenosaurus (0.25), Yantaloong (0.25)
+**5. Diamant** — abélisaure (0.45), Alioramus (0.35), Europasaurus (0.30), Staurikosaurus (0.30), Albalophosaurus (0.25), Anomalipes (0.25), Atlascopcosaurus (0.25), Betasuchus (0.25), Campylodoniscus (0.25), Chungkingosaurus (0.25), Deltadromeus (0.25), Ekrixinatosaurus (0.25), Ferenceratops (0.25), Gobisaurus (0.25), Hoplitosaurus (0.25), Iyuku (0.25), Kinnareemimus (0.25), Liaoningvenator (0.25), Maip (0.25), Morrosaurus (0.25), Notohypsilophodon (0.25), Pantydraco (0.25), Podokesaurus (0.25), Rajasaurus (0.25), Saurornithoides (0.25), Sinornithoides (0.25), Taohelong (0.25), Tongtianlong (0.25), Veterupristisaurus (0.25), Yantaloong (0.25)
 
 **6. Béryl rouge** — therizinosaure (0.30)

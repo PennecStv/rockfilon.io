@@ -2,7 +2,7 @@
  "id": "dinosaures",
  "prompt": "Cite un dinosaure",
  "categorie": "nature",
- "built_at": "2026-12-24T21:27:06+00:00",
+ "built_at": "2026-12-24T21:29:00+00:00",
  "answers": [
   {
    "display": "Aardonyx",
@@ -142,6 +142,15 @@
    ]
   },
   {
+   "display": "Adelolophus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adelolophu"
+   ],
+   "exact": []
+  },
+  {
    "display": "Adeopapposaurus",
    "tier": 5,
    "score": 0.25,
@@ -165,6 +174,16 @@
    "score": 0.25,
    "forms": [
     "adynomosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aegyptosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aegyptosauru",
+    "aegyptosauru baharijensi"
    ],
    "exact": []
   },
@@ -662,7 +681,9 @@
    "forms": [
     "12950",
     "anasazisauru",
-    "byu 12950"
+    "anasazisauru horneri",
+    "byu 12950",
+    "kritosauru horneri"
    ],
    "exact": []
   },
@@ -803,7 +824,8 @@
    "tier": 5,
    "score": 0.25,
    "forms": [
-    "anserimimu"
+    "anserimimu",
+    "anserimimu planinychu"
    ],
    "exact": []
   },
@@ -1062,6 +1084,15 @@
    "score": 0.25,
    "forms": [
     "arstanosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asfaltovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "asfaltovenator"
    ],
    "exact": []
   },
@@ -2130,6 +2161,15 @@
    "score": 0.25,
    "forms": [
     "cerasinop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ceratocaudia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ceratocaudia"
    ],
    "exact": []
   },
@@ -3315,6 +3355,15 @@
    "exact": []
   },
   {
+   "display": "Dzharaonyx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dzharaonyx"
+   ],
+   "exact": []
+  },
+  {
    "display": "Dzharatitanis",
    "tier": 5,
    "score": 0.25,
@@ -3787,6 +3836,15 @@
    "exact": []
   },
   {
+   "display": "Ferenceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ferenceratop"
+   ],
+   "exact": []
+  },
+  {
    "display": "Ferganasaurus",
    "tier": 5,
    "score": 0.25,
@@ -4180,7 +4238,8 @@
    "tier": 5,
    "score": 0.25,
    "forms": [
-    "gobiceratop"
+    "gobiceratop",
+    "juvenile bagaceratop"
    ],
    "exact": [
     "gobiceratop"
@@ -4713,6 +4772,15 @@
    ]
   },
   {
+   "display": "Huayracursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huayracursor"
+   ],
+   "exact": []
+  },
+  {
    "display": "Huehuecanauhtlus",
    "tier": 5,
    "score": 0.25,
@@ -5215,6 +5283,15 @@
    ]
   },
   {
+   "display": "Joaquinraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "joaquinraptor"
+   ],
+   "exact": []
+  },
+  {
    "display": "Jobaria",
    "tier": 5,
    "score": 0.3,
@@ -5277,6 +5354,15 @@
    "score": 0.25,
    "forms": [
     "kangnasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kank",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kank"
    ],
    "exact": []
   },
@@ -6746,6 +6832,15 @@
    "exact": []
   },
   {
+   "display": "Musango",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "musango"
+   ],
+   "exact": []
+  },
+  {
    "display": "Musankwa",
    "tier": 5,
    "score": 0.25,
@@ -7915,11 +8010,14 @@
    "score": 0.62,
    "forms": [
     "dimodosauru",
+    "plataeosauru",
     "plateosaure",
     "plateosauru",
+    "platysauru",
     "sellosauru"
    ],
    "exact": [
+    "plataeosauru",
     "plateosauru",
     "sellosauru"
    ]
@@ -9343,6 +9441,15 @@
    "score": 0.25,
    "forms": [
     "sonorasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Soroavisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "soroavisauru"
    ],
    "exact": []
   },
@@ -10784,6 +10891,15 @@
    "exact": []
   },
   {
+   "display": "Wudingloong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wudingloong"
+   ],
+   "exact": []
+  },
+  {
    "display": "Wuerhosaurus",
    "tier": 5,
    "score": 0.25,
@@ -10798,6 +10914,15 @@
    "score": 0.25,
    "forms": [
     "wulagasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wulong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wulong"
    ],
    "exact": []
   },
@@ -10827,6 +10952,15 @@
    "score": 0.25,
    "forms": [
     "xenotarsosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xiangyunloong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xiangyunloong"
    ],
    "exact": []
   },
