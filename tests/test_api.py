@@ -53,7 +53,7 @@ def play(c, idx, text):
     return c.post("/api/answer", json={"idx": idx, "text": text})
 
 
-def test_full_game_then_results_and_stats():
+def test_full_game_then_results_and_stats(clock):
     c = player()
     daily = c.get("/api/daily").json()
     assert daily["number"] == (T0.date() - config.LAUNCH_DATE).days + 1 and daily["questions"] == 7
@@ -68,14 +68,19 @@ def test_full_game_then_results_and_stats():
     assert res["questions"][0]["pepite"]["display"] == "os hyoïde"
     assert res["questions"][3]["mine"]["raw"] == "radius"
     assert res["questions"][0]["rare_finds"] == []  # seul joueur : personne d'autre n'a rien trouvé
-    assert res["divers"] == 1 and res["deeper_than"] is None  # personne à qui se comparer
+    assert res["finished"] and res["others"] == 0 and res["deeper_than"] is None  # personne à qui se comparer
     other = player()
     for i in range(7):
         play(other, i, "zzz")
     assert c.get("/api/daily/results").json()["deeper_than"] == 100
     assert other.get("/api/daily/results").json()["deeper_than"] == 0
+    late = player()
+    play(late, 0, "zzz")  # plongée inachevée : pas de classement, mais les autres comptent
     me = c.get("/api/me").json()
     assert me["streak"] == 1 and me["best_meters"] == res["meters"] and me["collection"]["6"] == 1
+    clock["t"] += dt.timedelta(days=1)
+    unfinished = late.get(f"/api/archive/{T0.date()}").json()
+    assert not unfinished["finished"] and unfinished["others"] == 2 and unfinished["deeper_than"] is None
 
 
 def test_answers_never_leak_before_the_end():

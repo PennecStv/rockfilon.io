@@ -175,7 +175,7 @@ def start_question(idx: int, pid: uuid.UUID = Depends(player), s=Depends(db)):
 
 
 # shortcut: compteur en mémoire, propre à chaque processus ; à passer en base si l'API tourne sur plusieurs workers
-_suggest_calls: dict[tuple, int] = {}
+_suggest = {"day": None, "calls": {}}  # remplacé en bloc chaque jour : aucun parcours, rien à verrouiller
 
 
 @app.get("/api/daily/question/{idx}/suggest")
@@ -185,11 +185,11 @@ def suggest_answers(idx: int, q: str = Query(max_length=100), pid: uuid.UUID = D
     a = s.get(Attempt, (pid, d, idx))
     if a is None or a.answered_at is not None or now() > a.started_at + TIME_LIMIT:
         return []
-    if any(k[1] != d for k in _suggest_calls):  # on oublie les jours passés
-        _suggest_calls.clear()
-    key = (pid, d, idx)
-    _suggest_calls[key] = _suggest_calls.get(key, 0) + 1
-    if _suggest_calls[key] > config.SUGGEST_MAX_CALLS:
+    if _suggest["day"] != d:
+        _suggest["day"], _suggest["calls"] = d, {}
+    calls = _suggest["calls"]
+    calls[(pid, idx)] = calls.get((pid, idx), 0) + 1
+    if calls[(pid, idx)] > config.SUGGEST_MAX_CALLS:
         return []
     forms, by_id = answers_of(s, s.get(Daily, d).question_ids[idx])
     return [by_id[aid][0] for aid in suggest(q, forms)]
@@ -292,13 +292,15 @@ def day_summary(s, pid: uuid.UUID, d: dt.date, require_finished: bool) -> dict:
         .having(func.count() == len(daily.question_ids))
     ).all()
     others = [t for p, t in totals if p != pid]
+    finished = len(others) < len(totals)  # une plongée inachevée ne se classe pas
     return {
         "number": number(d),
         "date": d,
         "points": points,
         "meters": points * config.METERS_PER_POINT,
-        "divers": len(totals),
-        "deeper_than": round(100 * sum(1 for t in others if t < points) / len(others)) if others else None,
+        "finished": finished,
+        "others": len(others),
+        "deeper_than": round(100 * sum(1 for t in others if t < points) / len(others)) if finished and others else None,
         "questions": questions,
     }
 

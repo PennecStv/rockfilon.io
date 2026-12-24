@@ -41,7 +41,8 @@ export type Results = {
   date: string;
   points: number;
   meters: number;
-  divers: number;
+  finished: boolean;
+  others: number;
   deeper_than: number | null;
   questions: QuestionResult[];
 };

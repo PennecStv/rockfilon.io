@@ -29,7 +29,8 @@ export default function App() {
 
   useEffect(() => {
     load();
-    const on = () => setPath(route());
+    // l'écran ne change qu'une fois la progression relue : « retour » puis « reprendre » repart du bon endroit
+    const on = () => load().then(() => setPath(route()));
     window.addEventListener("hashchange", on);
     return () => window.removeEventListener("hashchange", on);
   }, []);

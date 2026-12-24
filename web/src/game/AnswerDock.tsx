@@ -98,8 +98,7 @@ export function AnswerDock({ idx, enabled, busy, remaining, seconds, onSubmit }:
                     tabIndex={-1}
                     onMouseDown={(e) => e.preventDefault()}
                     onClick={() => send(s)}
-                    onMouseEnter={() => setActive(i)}
-                    className={`flex w-full items-center gap-3 px-4 py-1 text-left text-[30px] leading-[1.1] ${i === active ? "bg-primary text-primary-foreground" : ""}`}
+                    className={`flex w-full items-center gap-3 px-4 py-1 text-left text-[30px] leading-[1.1] ${i === active ? "bg-primary text-primary-foreground" : "hover:bg-foreground/10"}`}
                   >
                     <Sprite def={PICKAXE} px={2} className={i === active ? "" : "opacity-40"} />
                     <span>
@@ -128,7 +127,10 @@ export function AnswerDock({ idx, enabled, busy, remaining, seconds, onSubmit }:
           ref={input}
           id="answer"
           value={text}
-          onChange={(e) => setText(e.target.value)}
+          onChange={(e) => {
+            setText(e.target.value);
+            setActive(-1); // Entrée doit envoyer ce qui est tapé, pas une suggestion d'avant
+          }}
           onKeyDown={(e) => {
             if (!shown.length) return;
             if (e.key === "ArrowDown" || e.key === "ArrowUp") {

@@ -57,7 +57,7 @@ def distance(a: str, b: str, limit: int = 2) -> int:
 def suggest(text: str, forms: dict[str, tuple[int, bool]], limit: int = 4) -> list[int]:
     """Réponses que la saisie désigne déjà presque entièrement : faute de frappe ou début couvrant 60 % de la forme.
 
-    On ne complète jamais à partir de deux ou trois lettres au hasard : la liste ne doit pas se lire en tâtonnant.
+    On ne complète jamais à partir de trois lettres ou moins : la liste ne doit pas se lire en tâtonnant.
     """
     q = normalize(text)
     if len(q) < 3:
@@ -66,7 +66,7 @@ def suggest(text: str, forms: dict[str, tuple[int, bool]], limit: int = 4) -> li
     for form, (answer_id, exact_only) in forms.items():
         if form == q:
             key = (0, 0)
-        elif form.startswith(q) and len(q) >= 0.6 * len(form):
+        elif form.startswith(q) and len(q) >= 4 and len(q) >= 0.6 * len(form):
             key = (1, len(form) - len(q))
         else:
             tol = tolerance(len(form))

@@ -28,6 +28,7 @@ Le principe s'inspire de krillion.io. Le code, les textes et l'identité visuell
 - **7 questions par jour**, les mêmes pour tout le monde, renouvelées à minuit (heure de Paris), tirées dans des thèmes variés (cuisine, nature, géographie, culture, sciences, sport, société…).
 - **3 secondes pour lire**, puis **25 secondes** pour répondre, une seule fois. Le chrono est vérifié par le serveur.
 - **Suggestions pendant la saisie** : dès 3 lettres, le jeu propose les réponses valides proches de ce qui est tapé (fautes de frappe comprises). `Tab` complète, `Entrée` creuse. Les suggestions viennent du serveur, seulement pour la question en cours et seulement quand la réponse est presque tapée : impossible de s'en servir pour lister les réponses.
+- **Pas de comptes** : un joueur est reconnu par un identifiant gardé dans son navigateur. Rien n'empêche donc un tricheur de finir la plongée dans une fenêtre privée pour voir les réponses du jour avant de jouer pour de vrai. Le jeu ne cherche pas à l'empêcher : il faudrait des comptes.
 - Une réponse valide rapporte des points selon sa rareté et fait descendre de `points × 4` mètres :
 
 | Minerai | Points | Sens |
