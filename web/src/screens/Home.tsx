@@ -67,6 +67,14 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
             {cap(date)}
           </p>
         </div>
+        <p className="mt-6 flex flex-wrap items-center gap-2 text-xl text-foreground/80">
+          Au menu aujourd'hui :
+          {[...new Set(daily.categories)].map((c) => (
+            <span key={c} className="pixel-frame bg-face/85 px-2 leading-7">
+              {c}
+            </span>
+          ))}
+        </p>
         {me && me.days_played > 0 && (
           <div className="pixel-frame mt-8 inline-flex flex-wrap items-center gap-x-6 gap-y-2 bg-face/85 px-5 py-3 text-xl">
             <span>

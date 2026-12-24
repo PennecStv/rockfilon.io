@@ -117,6 +117,13 @@ export function End({ daily, date, onHome }: Props) {
             {played ? `${res.points} points, ${finds.length} minerai${finds.length > 1 ? "s" : ""} sur ${res.questions.length}.` : "Tu n'as pas joué cette plongée."}
             {!archive && ` Prochaine plongée dans ${next}.`}
           </p>
+          {played && (
+            <p className="mt-1 text-xl text-primary">
+              {res.deeper_than === null
+                ? "Tu es le premier mineur remonté aujourd'hui : reviens voir ton classement plus tard."
+                : `Plus profond que ${res.deeper_than} % des ${res.divers - 1} autres mineurs du jour.`}
+            </p>
+          )}
           <div className="mt-5 flex flex-wrap items-center gap-5">
             <Slots slots={slots} size={3} />
             {!archive && (

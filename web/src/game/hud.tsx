@@ -142,7 +142,7 @@ export function TopHud({ depth, points, slots, current, extra }: { depth: number
     <header className="pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start justify-between gap-4 px-5 pt-4 md:px-8">
       <div className="pointer-events-auto flex items-start gap-3">
         <Panel label="Profondeur">
-          <Ticker value={depth} />
+          <span className="tabular-nums">{meters(depth)}</span>
           <span className="ml-1 text-[30px] text-muted-foreground">m</span>
         </Panel>
       </div>

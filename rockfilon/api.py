@@ -137,6 +137,7 @@ def get_daily(pid: uuid.UUID = Depends(player), s=Depends(db)):
         "meters_per_point": config.METERS_PER_POINT,
         "tiers": [{"tier": t, "name": n, "points": p, "emoji": e} for t, (n, p, e) in config.TIERS.items()],
         "miss_emoji": config.MISS_EMOJI,
+        "categories": [s.scalar(select(Question.categorie).where(Question.id == q)) for q in daily.question_ids],
         "progress": [progress(atts.get(i), answers_of(s, q)[1]) for i, q in enumerate(daily.question_ids)],
     }
 
@@ -283,7 +284,23 @@ def day_summary(s, pid: uuid.UUID, d: dt.date, require_finished: bool) -> dict:
             }
         )
     points = sum(a.points for a in atts.values())
-    return {"number": number(d), "date": d, "points": points, "meters": points * config.METERS_PER_POINT, "questions": questions}
+    # classement parmi ceux qui ont fini la plongée : la part des autres mineurs restés moins profond
+    totals = s.execute(
+        select(Attempt.player_id, func.sum(Attempt.points))
+        .where(Attempt.date == d, Attempt.answered_at.is_not(None))
+        .group_by(Attempt.player_id)
+        .having(func.count() == len(daily.question_ids))
+    ).all()
+    others = [t for p, t in totals if p != pid]
+    return {
+        "number": number(d),
+        "date": d,
+        "points": points,
+        "meters": points * config.METERS_PER_POINT,
+        "divers": len(totals),
+        "deeper_than": round(100 * sum(1 for t in others if t < points) / len(others)) if others else None,
+        "questions": questions,
+    }
 
 
 @app.get("/api/daily/results")

@@ -13,6 +13,7 @@ export type Daily = {
   meters_per_point: number;
   tiers: TierInfo[];
   miss_emoji: string;
+  categories: string[];
   progress: Progress[];
 };
 export type Started = { idx: number; prompt: string; categorie: string; clock: string; deadline: string; now: string };
@@ -35,7 +36,15 @@ export type QuestionResult = {
   rare_finds: Find[];
   pepite: { display: string; share: number } | null;
 };
-export type Results = { number: number; date: string; points: number; meters: number; questions: QuestionResult[] };
+export type Results = {
+  number: number;
+  date: string;
+  points: number;
+  meters: number;
+  divers: number;
+  deeper_than: number | null;
+  questions: QuestionResult[];
+};
 export type AnswerList = { players: number; answers: Find[] };
 export type ArchiveDay = { number: number; date: string; prompts: (string | null)[]; meters: number | null };
 export type Me = { days_played: number; streak: number; best_meters: number; collection: Record<string, number> };

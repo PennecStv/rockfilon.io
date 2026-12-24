@@ -68,6 +68,12 @@ def test_full_game_then_results_and_stats():
     assert res["questions"][0]["pepite"]["display"] == "os hyoïde"
     assert res["questions"][3]["mine"]["raw"] == "radius"
     assert res["questions"][0]["rare_finds"] == []  # seul joueur : personne d'autre n'a rien trouvé
+    assert res["divers"] == 1 and res["deeper_than"] is None  # personne à qui se comparer
+    other = player()
+    for i in range(7):
+        play(other, i, "zzz")
+    assert c.get("/api/daily/results").json()["deeper_than"] == 100
+    assert other.get("/api/daily/results").json()["deeper_than"] == 0
     me = c.get("/api/me").json()
     assert me["streak"] == 1 and me["best_meters"] == res["meters"] and me["collection"]["6"] == 1
 
