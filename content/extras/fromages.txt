@@ -1,0 +1,454 @@
+# Fromages : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Choix : les appellations et noms de fromages ; les marques qui désignent un fromage précis (Kiri, Babybel,
+# Boursin…) sont acceptées, pas les marques de laiterie (Président, Société, Lactel…). Les grandes familles
+# qu'on cite spontanément (chèvre, bleu, tomme, fromage blanc…) sont acceptées mais restent bon marché.
+# Les variantes d'un même fromage (cantal entre-deux, mozzarella di bufala, camembert de Normandie…) sont des alias.
+
+# Familles citées spontanément
+chèvre | fromage de chèvre | chèvre frais | bûche de chèvre | bûchette de chèvre | chèvre cendré
+bleu | fromage bleu | fromage persillé | pâte persillée | fromage à pâte persillée | persillé | bleu de vache
+tomme | tome | tomme de vache | tomme de chèvre | tomme de brebis
+fromage de brebis | brebis | pur brebis
+fromage blanc | fromage frais | fromage blanc battu | quark | maquée | caillebotte | jonchée
+faisselle | fromage en faisselle
+fromage fondu | fromage à tartiner | crème de gruyère
+petit-suisse | petit suisse | suisse
+cancoillotte | cancoillote | fromagère
+cervelle de canut | claqueret | claqueret lyonnais
+
+# Normandie
+Camembert | camembert de Normandie | camembert au lait cru
+Pont-l'Évêque | angelot
+Livarot | colonel
+Neufchâtel | cœur de Bray | cœur de Neufchâtel | neufchâtel en cœur | coeur de neufchâtel
+Brillat-Savarin | brillat savarin | brillat
+Pavé d'Auge | pavé du plessis
+Trappiste de Bricquebec | bricquebec
+Gournay | malakoff
+Bondard | bondon de neufchâtel | bondon
+Boursault | délice de Saint-Cyr
+
+# Île-de-France et Champagne
+Brie | brie fermier | brie noir
+Brie de Meaux
+Brie de Melun
+Brie de Nangis
+Brie de Montereau
+Coulommiers | brie de Coulommiers
+Chaource
+Langres
+Cendré de Champagne | cendré des Riceys | cendré d'Argonne
+Explorateur | l'explorateur
+Gratte-Paille
+Pierre-Robert | pierre robert
+Fougerus | fougeru
+Feuille de Dreux | dreux à la feuille
+Olivet cendré | olivet | olivet au foin
+
+# Bourgogne
+Époisses | époisse | époisses de Bourgogne
+Ami du Chambertin | l'ami du chambertin
+Soumaintrain
+Saint-Florentin
+Délice de Bourgogne
+Cîteaux | abbaye de Cîteaux | trappiste de Cîteaux
+Mâconnais | chevreton de Mâcon | mâconnais chèvre
+Charolais | charolais chèvre
+Aisy cendré
+Trou du Cru | trou du cru
+Bouton de culotte
+Claquebitou
+Affidélice
+Délice de Pommard
+
+# Nord et Picardie
+Maroilles | marolles | maroille
+Mimolette | boule de Lille | vieille mimolette | mimolette vieille | mimolette extra-vieille
+Boulette d'Avesnes | boulette d'avesne
+Vieux-Lille | gris de Lille | puant de Lille | puant macéré | vieux lille
+Vieux-Boulogne | vieux boulogne
+Mont des Cats | mont-des-cats | abbaye du Mont des Cats
+Bergues | fromage de Bergues
+Rollot
+Dauphin | dauphin de Thiérache
+Cœur d'Arras | coeur d'arras
+Baguette laonnaise | baguette de Thiérache
+Belval | trappiste de Belval
+Cœur d'Avesnes | rouge du Nord
+
+# Lorraine, Alsace, Franche-Comté
+Munster | Munster-Géromé | munster géromé | Géromé | muenster
+Carré de l'Est | carré de l'est
+Comté | gruyère de Comté | comté jeune | vieux comté | comté fruité
+Morbier
+Mont d'Or | Vacherin Mont-d'Or | Vacherin du Haut-Doubs | vacherin | boîte chaude | mont-d'or
+Bleu de Gex | bleu du Haut-Jura | bleu de Septmoncel | bleu de gex haut-jura
+Edel de Cléron
+Brouère
+Tomme du Jura
+Bargkass | barikass
+Fromage de Troyes | barberey
+Brique du Forez | brique | brique d'Ardèche | brique du Livradois
+
+# Savoie, Dauphiné, Alpes
+Raclette | Raclette de Savoie | Raclette du Valais | fromage à raclette
+Reblochon | reblochon de Savoie | reblochon fermier
+Beaufort | beaufort d'été | beaufort chalet d'alpage
+Abondance
+Tomme de Savoie
+Tome des Bauges | tomme des Bauges
+Chevrotin | chevrotin des Aravis
+Tamié | abbaye de Tamié | trappiste de Tamié
+Emmental de Savoie
+Bleu de Termignon | termignon
+Bleu de Bonneval
+Persillé des Aravis | persillé de Thônes | persillé de Savoie
+Sérac | séré | serré
+Grataron | grataron d'Arêches
+Vacherin des Bauges
+Tomme crayeuse
+Tomme au marc
+Saint-Marcellin | saint marcellin
+Saint-Félicien | saint félicien
+Bleu du Vercors-Sassenage | bleu du Vercors | bleu de Sassenage
+Bleu du Queyras
+
+# Massif central
+Cantal | cantal jeune | cantal entre-deux | cantal vieux | fourme de Cantal
+Saint-Nectaire | saint nectaire | saint-nectaire fermier
+Bleu d'Auvergne
+Fourme d'Ambert | fourme
+Salers | salers tradition
+Laguiole | tome de Laguiole
+Fourme de Montbrison
+Gaperon | gapron
+Murol | murolait
+Fourme de Rochefort
+Bleu de Laqueuille | laqueuille
+Tomme fraîche | tomme d'Aligot | tome fraîche
+Roquefort | roquefort Société
+Bleu des Causses
+Pérail
+Rocamadour | cabécou de Rocamadour
+Cabécou
+Bleu de Séverac
+Le Moulis | moulis
+Bethmale | tomme de Bethmale
+Fédou
+
+# Centre, Poitou, Loire
+Crottin de Chavignol | crottin | crottin de chèvre
+Sainte-Maure de Touraine | sainte-maure | sainte maure
+Selles-sur-Cher | selles sur cher
+Valençay
+Pouligny-Saint-Pierre | pouligny | pyramide
+Chabichou du Poitou | chabichou
+Mothais sur feuille | mothais | mothais-sur-feuille
+Couhé-Vérac
+Taupinière | taupinette
+Curé nantais | curé | petit curé
+Saint-Paulin
+Port-Salut | port salut | port-du-salut | entrammes
+Trappe d'Échourgnac | échourgnac
+Mamirolle
+Brousse | brousse de brebis | brousse de chèvre
+Brousse du Rove
+
+# Sud-Ouest et Pyrénées
+Ossau-Iraty | ossau iraty
+Tomme des Pyrénées | tomme pyrénéenne
+Etorki
+Abbaye de Belloc | belloc
+Istara
+Bleu des Basques
+Tomme d'Aspe
+Brin d'amour | fleur du maquis
+Lou Pérac
+Cathare
+
+# Provence, Méditerranée, Corse
+Banon | banon à la feuille
+Picodon | picodon de la Drôme | picodon de l'Ardèche
+Pélardon | pélardon des Cévennes | pélardon d'Anduze
+Rigotte de Condrieu | rigotte
+Brocciu | brocciu corse | broccio | bruccio | brousse corse
+Bleu de Corse
+A Filetta
+Niolo
+Venachese
+Calinzana
+Sartenais
+Fium'orbu
+Bastelicaccia
+
+# Grandes marques et fromages industriels
+La Vache qui rit | vache qui rit
+Babybel | mini Babybel
+Kiri
+Boursin
+Saint Agur | saint-agur
+Saint Môret | saint moret | st môret
+Caprice des Dieux
+Chaumes | les Chaumes
+Saint Albray | saint-albray
+Apéricube
+Tartare
+Carré frais
+Leerdammer
+Fol Épi | fol epi
+Pavé d'Affinois | fromage d'affinois | affinois
+Rouy
+Bresse Bleu | bleu de Bresse
+Cantadou
+Chavroux
+Petit Billy
+Belle des Champs
+Rondelé
+Bonbel
+Ptit Louis | p'tit Louis
+Samos
+
+# Suisse
+Gruyère | gruyère suisse | gruyère français | gruyère AOP | gruyère IGP
+Emmental | emmenthal | emmental suisse | emmental français
+Tête de Moine | tête de moine
+Appenzeller | appenzell
+Vacherin fribourgeois
+Sbrinz
+Tilsit | tilsiter
+Schabziger | sapsago
+L'Etivaz | etivaz
+Bleuchâtel
+Formaggini
+Tomme vaudoise
+
+# Italie
+Mozzarella | bocconcini | mozzarella di bufala | mozzarella de bufflonne | mozzarella di bufala campana | mozza | fior di latte | mozzarelle
+Parmesan | Parmigiano Reggiano | parmigiano | parmesan reggiano
+Mascarpone
+Gorgonzola
+Ricotta | ricotta salata | ricotte
+Burrata
+Stracciatella | stracciatella di bufala
+Pecorino | pecorino romano | pecorino sardo | pecorino toscano | pecorino siciliano
+Grana Padano | grana
+Taleggio
+Provolone | provola
+Scamorza | scamorza fumée
+Fontina | fontina d'Aoste
+Asiago
+Caciocavallo
+Bel Paese
+Robiola
+Stracchino | crescenza
+Castelmagno
+Montasio
+Bra
+Bitto
+Raschera
+Quartirolo | quartirolo lombardo
+Toma piemontese | toma
+Squacquerone
+Fiore sardo
+Ragusano
+Puzzone di Moena
+Formaggio di fossa
+Caciotta
+Piave
+Primo sale
+Casu marzu | casu martzu | casu modde | casgiu merzu | fromage aux vers | fromage aux asticots
+
+# Pays-Bas, Belgique, Allemagne, Autriche
+Gouda | vieux Hollande | gouda vieux | gouda au cumin
+Edam | edam de Hollande
+Maasdam
+Leyde | leidse kaas | leyden | fromage de Leyde
+Boerenkaas
+Old Amsterdam
+Vieux Pané
+Herve | fromage de Herve | remoudou
+Limbourg | Limburger | limbourger
+Chimay | abbaye de Chimay
+Maredsous
+Passendale
+Orval
+Fromage de Bruxelles | brusselse kaas
+Plateau de Herve
+Cambozola
+Butterkäse
+Bergkäse
+Harzer | harzer käse
+Handkäse
+Obatzda | obatzter
+Allgäuer Emmentaler
+Romadur
+Weisslacker
+Milbenkäse
+
+# Royaume-Uni et Irlande
+Cheddar | cheddar anglais | cheddar affiné
+Stilton | blue stilton
+Cheshire | chester
+Wensleydale
+Red Leicester | leicester | leicester rouge
+Double Gloucester | gloucester
+Lancashire
+Caerphilly
+Shropshire Blue | shropshire
+Stinking Bishop
+Cornish Yarg | yarg
+Sage Derby | derby
+Dubliner
+
+# Espagne et Portugal
+Manchego | queso manchego
+Cabrales
+Idiazabal
+Torta del Casar
+Tetilla
+Mahón | maó
+Roncal | fromage de Roncal
+Zamorano
+Majorero
+Afuega'l pitu
+Valdeón | bleu de Valdeón
+San Simón da Costa | san simon
+Garrotxa
+Torta de la Serena
+Queijo da Serra da Estrela | serra da estrela | queijo serra da estrela | queijo da serra
+Queijo São Jorge | são jorge
+Azeitão | queijo de azeitão
+
+# Grèce, Chypre, Balkans, Europe de l'Est
+Feta
+Halloumi | haloumi | hellim | halloumi grillé
+Kefalotyri | kefalotýri | kefalotiri
+Kasseri
+Graviera | graviera de Crète
+Mizithra | myzithra | mizíthra
+Manouri | manoúri
+Anthotyros
+Kefalograviera
+Kashkaval | kachkaval | cașcaval | caskaval
+Sirene | sirene bulgare
+Bryndza | brynza | brânză
+Oscypek | oszczypek
+Telemea
+Suluguni | sulguni
+Chechil
+Tvorog | twaróg
+Olomoucké tvarůžky | tvarůžky
+Paški sir | paški | fromage de Pag
+Liptauer | liptói
+Bundz
+
+# Scandinavie
+Brunost | gjetost | fromage brun | mysost | geitost
+Jarlsberg
+Gammelost
+Danablu | bleu danois
+Havarti
+Esrom
+Samsø | samso
+Västerbottensost
+Prästost
+Herrgårdsost | herrgard
+Leipäjuusto | juustoleipä | pain-fromage | fromage qui couine
+Svecia
+
+# Amériques
+Cream cheese | Philadelphia | fromage à la crème | philadelphia cream cheese | fromage frais à tartiner
+Cottage cheese | cottage
+Monterey Jack | monterey
+Colby
+Pepper Jack
+Queso fresco
+Oaxaca | quesillo
+Cotija | queso cotija
+Queijo coalho | coalho
+Requeijão
+Queijo minas | minas | fromage Minas
+Fromage en grains | fromage en crottes | squeaky cheese
+Oka
+Pied-de-Vent
+American cheese | fromage américain
+
+# Moyen-Orient, Asie, Afrique
+Paneer | panir | panîr
+Labneh | labné | labneh
+Akkawi | akawi
+Nabulsi | jibneh nabulsieh
+Shanklish | chankliche | chenklich
+Beyaz peynir
+Tulum
+Chhena | chena
+Chhurpi | churpi
+Rubing
+Wagasi
+Jameed
+Byaslag
+Qurut | kurut
+
+# Longue traîne française (fromages fermiers et régionaux peu diffusés)
+Fromage fort | fromage fort de la Croix-Rousse | fort de Béthune | fromage fort lyonnais
+Metton
+Rochebaron
+Arôme de Lyon | arôme au vin blanc | arôme à la gêne
+Mottin charentais
+Pavin
+Saint-André
+Fontainebleau
+Autun
+Carré d'Aurillac
+Thollon
+P'tit Basque | petit basque
+Pierre-qui-Vire | abbaye de la Pierre-qui-Vire
+Sarasson
+Boulette de Cambrai
+Rogeret des Cévennes | rogeret
+Pavé blésois
+Barousse
+Recuite
+Amou
+Tricorne de Marans
+Comtesse de Vichy
+Ardi-Gasna | ardi gasna
+Beaumont
+Coutances
+Bleu de Sainte-Foy
+Bougon
+Frinault
+Rocroi
+Chaussée aux Moines
+Boulet de Cassel
+Cachat
+Foudjou
+Pétafine
+Bonde de Gâtine
+Esbareich
+Tomme d'Arles
+Void
+Trappe de Timadeuc | timadeuc
+Madrigal
+Vignotte
+Saingorlon
+Vacherin d'Abondance
+Tomme blanche
+Cabécou de Livernon | livernon
+Bleu du Quercy
+
+# Ailleurs, encore
+Mató
+Castello
+Cashel Blue
+Valtellina Casera
+Grevé
+Dunlop
+Murazzano
+Provoleta
+Velveeta
+Ficello
+Ġbejna | gbejna
+Urdă | urda
+Pule | fromage d'ânesse
+Bleu bénédictin

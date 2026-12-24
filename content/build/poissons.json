@@ -1,0 +1,2372 @@
+{
+ "id": "poissons",
+ "prompt": "Cite un poisson",
+ "categorie": "animaux",
+ "built_at": "2026-12-24T21:21:17+00:00",
+ "answers": [
+  {
+   "display": "ablette",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ablette"
+   ],
+   "exact": [
+    "ablette"
+   ]
+  },
+  {
+   "display": "aiguillat",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aiguillat",
+    "aiguillat commun",
+    "chien de mer"
+   ],
+   "exact": [
+    "aiguillat"
+   ]
+  },
+  {
+   "display": "alose",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "alose",
+    "alose feinte",
+    "alose vraie",
+    "gatte"
+   ],
+   "exact": [
+    "alose",
+    "gatte"
+   ]
+  },
+  {
+   "display": "anchois",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "anchoi",
+    "anchoi commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ancistrus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ancistru",
+    "hypostomu",
+    "pleco",
+    "plecostome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ange de mer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ange de mer",
+    "ange de mer commun",
+    "angelot",
+    "squatina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anguille",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "anguille",
+    "anguille argentee",
+    "anguille europeenne",
+    "civelle",
+    "pibale"
+   ],
+   "exact": [
+    "anguille"
+   ]
+  },
+  {
+   "display": "apron",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "apron",
+    "apron du rhone"
+   ],
+   "exact": [
+    "apron"
+   ]
+  },
+  {
+   "display": "arapaïma",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "arapaima",
+    "pirarucu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arowana",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "arawana",
+    "arowana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aspe",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aspe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baliste",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "balaliste",
+    "baliste",
+    "poisson baliste",
+    "poisson gachette"
+   ],
+   "exact": [
+    "balaliste",
+    "baliste",
+    "poisson gachette"
+   ]
+  },
+  {
+   "display": "bar",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "bar",
+    "bar commun",
+    "bar de ligne",
+    "bar mouchete",
+    "loubine",
+    "loup",
+    "loup de mer"
+   ],
+   "exact": [
+    "bar commun"
+   ]
+  },
+  {
+   "display": "barbeau",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "barbeau",
+    "barbeau commun",
+    "barbeau fluviatile"
+   ],
+   "exact": [
+    "barbeau"
+   ]
+  },
+  {
+   "display": "barbus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "barbu",
+    "barbu de sumatra"
+   ],
+   "exact": [
+    "barbu"
+   ]
+  },
+  {
+   "display": "barbue",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "barbue"
+   ],
+   "exact": [
+    "barbue"
+   ]
+  },
+  {
+   "display": "barracuda",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "barracuda",
+    "becune",
+    "brochet de mer"
+   ],
+   "exact": [
+    "becune"
+   ]
+  },
+  {
+   "display": "bichir",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bichir",
+    "polyptere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "black-bass",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "achigan",
+    "achigan a grande bouche",
+    "black bas",
+    "perche truitee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "blageon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "blageon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "blennie",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "baveuse",
+    "blennie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bogue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bogue"
+   ],
+   "exact": [
+    "bogue"
+   ]
+  },
+  {
+   "display": "bonite",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "bonite",
+    "bonite a dos raye",
+    "bonite a ventre raye",
+    "pelamide"
+   ],
+   "exact": [
+    "bonite"
+   ]
+  },
+  {
+   "display": "bouvière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bouviere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brème",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "breme",
+    "breme bordeliere",
+    "breme commune",
+    "breme de mer"
+   ],
+   "exact": [
+    "breme"
+   ]
+  },
+  {
+   "display": "brochet",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "brochet",
+    "brocheton"
+   ],
+   "exact": [
+    "brochet",
+    "brocheton"
+   ]
+  },
+  {
+   "display": "brosme",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "brosme"
+   ],
+   "exact": [
+    "brosme"
+   ]
+  },
+  {
+   "display": "cabillaud",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "cabillaud",
+    "dorsch",
+    "morue",
+    "morue de l atlantique",
+    "morue fraiche",
+    "morue salee",
+    "skrei",
+    "stockfisch"
+   ],
+   "exact": [
+    "morue"
+   ]
+  },
+  {
+   "display": "capelan",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "capelan",
+    "capelan de mediterranee",
+    "oeuf de capelan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carangue",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "carangue",
+    "carangue bleue",
+    "carangue grosse tete",
+    "carangue noire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carassin",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "carassin",
+    "carassin argente",
+    "carassin commun",
+    "gibele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cardine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cardine",
+    "cardine franche"
+   ],
+   "exact": [
+    "cardine"
+   ]
+  },
+  {
+   "display": "carpe",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "amour blanc",
+    "carpe",
+    "carpe amour",
+    "carpe argentee",
+    "carpe chinoise",
+    "carpe commune",
+    "carpe cuir",
+    "carpe koi",
+    "carpe miroir",
+    "koi"
+   ],
+   "exact": [
+    "carpe"
+   ]
+  },
+  {
+   "display": "carrelet",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "carrelet",
+    "plie",
+    "plie commune",
+    "plie franche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chabot",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "chabot",
+    "chabot commun",
+    "chabot de riviere"
+   ],
+   "exact": [
+    "chabot"
+   ]
+  },
+  {
+   "display": "chevesne",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "chevaine",
+    "chevenne",
+    "chevesne",
+    "meunier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chimère",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chimere",
+    "chimere commune",
+    "rat de mer"
+   ],
+   "exact": [
+    "rat de mer"
+   ]
+  },
+  {
+   "display": "chinchard",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "chinchard",
+    "chinchard commun",
+    "saurel"
+   ],
+   "exact": [
+    "saurel"
+   ]
+  },
+  {
+   "display": "cichlidé",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cichlide",
+    "ciclide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cœlacanthe",
+   "tier": 6,
+   "score": 0.3,
+   "forms": [
+    "coelacanthe",
+    "latimeria",
+    "latimerie"
+   ],
+   "exact": [
+    "coelacanthe"
+   ]
+  },
+  {
+   "display": "combattant",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "betta",
+    "betta splenden",
+    "combattant",
+    "combattant du siam",
+    "poisson combattant"
+   ],
+   "exact": [
+    "betta",
+    "combattant"
+   ]
+  },
+  {
+   "display": "congre",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "anguille de mer",
+    "congre",
+    "congre commun"
+   ],
+   "exact": [
+    "anguille de mer",
+    "congre"
+   ]
+  },
+  {
+   "display": "corb",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corb",
+    "corbeau de mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "corégone",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bondelle",
+    "coregone",
+    "coregone lavaret",
+    "fera",
+    "lavaret",
+    "palee"
+   ],
+   "exact": [
+    "bondelle",
+    "palee"
+   ]
+  },
+  {
+   "display": "corydoras",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "corydora",
+    "poisson chat nain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coryphène",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "coryphene",
+    "dorade coryphene",
+    "dorado",
+    "mahi mahi"
+   ],
+   "exact": [
+    "dorado"
+   ]
+  },
+  {
+   "display": "cotte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chaboisseau",
+    "cotte",
+    "scorpion de mer"
+   ],
+   "exact": [
+    "cotte"
+   ]
+  },
+  {
+   "display": "denté",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dente",
+    "dente commun"
+   ],
+   "exact": [
+    "dente"
+   ]
+  },
+  {
+   "display": "dipneuste",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dipneuste",
+    "poisson a poumon",
+    "protoptere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "discus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "discu",
+    "poisson disque",
+    "symphysodon"
+   ],
+   "exact": [
+    "discu"
+   ]
+  },
+  {
+   "display": "dorade",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "daurade",
+    "daurade grise",
+    "daurade rose",
+    "daurade royale",
+    "dorade",
+    "dorade grise",
+    "dorade rose",
+    "dorade royale",
+    "dorade sebaste",
+    "griset"
+   ],
+   "exact": [
+    "dorade",
+    "griset"
+   ]
+  },
+  {
+   "display": "églefin",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "aiglefin",
+    "anon",
+    "eglefin",
+    "haddock"
+   ],
+   "exact": [
+    "haddock"
+   ]
+  },
+  {
+   "display": "émissole",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "emissole",
+    "emissole lisse",
+    "emissole tachetee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "empereur",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "empereur",
+    "hoplostete",
+    "hoplostete orange",
+    "poisson empereur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éperlan",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "eperlan",
+    "eperlan d europe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "épinoche",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "epinoche",
+    "epinoche a troi epine",
+    "epinochette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "espadon",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "espadon",
+    "poisson epee",
+    "xiphia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "esturgeon",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "beluga",
+    "esturgeon",
+    "esturgeon blanc",
+    "esturgeon d europe",
+    "esturgeon siberien",
+    "sterlet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flet",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "flet",
+    "flet commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flétan",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "elbot",
+    "fletan",
+    "fletan de l atlantique",
+    "fletan du groenland",
+    "fletan noir",
+    "halibut"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gardon",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "gardon",
+    "gardon commun",
+    "roche"
+   ],
+   "exact": [
+    "gardon",
+    "roche"
+   ]
+  },
+  {
+   "display": "germon",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "germon",
+    "thon germon"
+   ],
+   "exact": [
+    "germon"
+   ]
+  },
+  {
+   "display": "girelle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "girelle",
+    "girelle commune",
+    "girelle paon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gobie",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gobie",
+    "gobie a tache noire",
+    "gobie noir",
+    "gobie paganel"
+   ],
+   "exact": [
+    "gobie"
+   ]
+  },
+  {
+   "display": "goujon",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "goujon",
+    "goujon de riviere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gourami",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gourami",
+    "gourami nain",
+    "gourami perle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grémille",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gremille",
+    "perche goujonniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grenadier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "grenadier",
+    "grenadier de roche"
+   ],
+   "exact": [
+    "grenadier"
+   ]
+  },
+  {
+   "display": "grondin",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "grondin",
+    "grondin gri",
+    "grondin perlon",
+    "grondin rouge",
+    "perlon",
+    "rouget grondin",
+    "trigle"
+   ],
+   "exact": [
+    "grondin",
+    "perlon",
+    "trigle"
+   ]
+  },
+  {
+   "display": "guppy",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gupi",
+    "guppy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gymnote",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "anguille electrique",
+    "anguille electrique d amazonie",
+    "gymnote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hareng",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bouffi",
+    "hareng",
+    "hareng fume",
+    "hareng saur",
+    "kipper",
+    "rollmop"
+   ],
+   "exact": [
+    "bouffi"
+   ]
+  },
+  {
+   "display": "hippocampe",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "cheval de mer",
+    "cheval marin",
+    "hippocampe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hoki",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "grenadier bleu",
+    "hoki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hotu",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hotu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "huchon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "huchon",
+    "saumon du danube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ide",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ide",
+    "ide melanote",
+    "orfe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "labéo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "labeo",
+    "labeo a queue rouge"
+   ],
+   "exact": [
+    "labeo"
+   ]
+  },
+  {
+   "display": "labre",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "labre",
+    "labre mele",
+    "labre vert",
+    "vieille"
+   ],
+   "exact": [
+    "labre",
+    "vieille"
+   ]
+  },
+  {
+   "display": "lamproie",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "lamproie",
+    "lamproie de planer",
+    "lamproie de riviere",
+    "lamproie fluviatile",
+    "lamproie marine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lançon",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "equille",
+    "lancon",
+    "lancon commun"
+   ],
+   "exact": [
+    "equille",
+    "lancon"
+   ]
+  },
+  {
+   "display": "lieu",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "colin d alaska",
+    "colin jaune",
+    "colin noir",
+    "goberge",
+    "lieu",
+    "lieu d alaska",
+    "lieu de l alaska",
+    "lieu jaune",
+    "lieu noir"
+   ],
+   "exact": [
+    "lieu noir"
+   ]
+  },
+  {
+   "display": "limande",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "limande",
+    "limande commune",
+    "limande sole",
+    "sole limande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lingue",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "julienne",
+    "lingue",
+    "lingue bleue",
+    "lingue franche"
+   ],
+   "exact": [
+    "lingue"
+   ]
+  },
+  {
+   "display": "loche",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "loche",
+    "loche d etang",
+    "loche franche"
+   ],
+   "exact": [
+    "loche"
+   ]
+  },
+  {
+   "display": "lompe",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "grosse poule de mer",
+    "lompe",
+    "lump",
+    "oeuf de lump",
+    "poule de mer"
+   ],
+   "exact": [
+    "lompe"
+   ]
+  },
+  {
+   "display": "lotte",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "baudroie",
+    "baudroie abyssale",
+    "crapaud de mer",
+    "diable de mer",
+    "lotte",
+    "lotte de mer"
+   ],
+   "exact": [
+    "lotte",
+    "lotte de mer"
+   ]
+  },
+  {
+   "display": "maigre",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "courbine",
+    "maigre",
+    "ombrine"
+   ],
+   "exact": [
+    "courbine",
+    "maigre"
+   ]
+  },
+  {
+   "display": "maquereau",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "lisette",
+    "maquereau",
+    "maquereau espagnol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marbré",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marbre",
+    "marbre commun",
+    "morme"
+   ],
+   "exact": [
+    "marbre",
+    "morme"
+   ]
+  },
+  {
+   "display": "marlin",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "makaire",
+    "marlin",
+    "marlin bleu",
+    "marlin noir"
+   ],
+   "exact": [
+    "marlin",
+    "marlin bleu"
+   ]
+  },
+  {
+   "display": "mendole",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mendole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "merlan",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "merlan",
+    "merlan bleu",
+    "poutassou"
+   ],
+   "exact": [
+    "merlan bleu"
+   ]
+  },
+  {
+   "display": "merlu",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "colin",
+    "colin blanc",
+    "merlu",
+    "merlu argente",
+    "merlu blanc",
+    "merlu commun",
+    "merlu du cap",
+    "merluchon"
+   ],
+   "exact": [
+    "colin",
+    "merlu",
+    "merlu blanc"
+   ]
+  },
+  {
+   "display": "mérou",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "merou",
+    "merou brun",
+    "merou de mediterranee",
+    "merou geant",
+    "merou noir"
+   ],
+   "exact": [
+    "merou"
+   ]
+  },
+  {
+   "display": "molly",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "molly"
+   ],
+   "exact": [
+    "molly"
+   ]
+  },
+  {
+   "display": "mostelle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mostelle"
+   ],
+   "exact": [
+    "mostelle"
+   ]
+  },
+  {
+   "display": "motelle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "loche de mer",
+    "motelle",
+    "mustele"
+   ],
+   "exact": [
+    "loche de mer",
+    "motelle"
+   ]
+  },
+  {
+   "display": "mulet",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "muge",
+    "mulet",
+    "mulet dore",
+    "mulet lippu",
+    "mulet porc",
+    "poutargue"
+   ],
+   "exact": [
+    "mulet"
+   ]
+  },
+  {
+   "display": "murène",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "murene",
+    "murene de mediterranee",
+    "murene geante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "napoléon",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "labre napoleon",
+    "napoleon",
+    "poisson napoleon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "néon",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "neon",
+    "neon bleu",
+    "neon cardinal",
+    "tetra neon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oblade",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "oblade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "omble",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "cristivomer",
+    "omble",
+    "omble chevalier",
+    "omble de fontaine",
+    "omble du canada",
+    "ombre chevalier",
+    "saumon de fontaine"
+   ],
+   "exact": [
+    "omble"
+   ]
+  },
+  {
+   "display": "ombre",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ombre",
+    "ombre commun"
+   ],
+   "exact": [
+    "ombre"
+   ]
+  },
+  {
+   "display": "opah",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lampri",
+    "opah",
+    "poisson lune royal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "orphie",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "aiguille de mer",
+    "aiguillette",
+    "becassine de mer",
+    "orphie"
+   ],
+   "exact": [
+    "aiguille de mer"
+   ]
+  },
+  {
+   "display": "oscar",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "astronotu",
+    "oscar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pageot",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pageot",
+    "pageot acarne",
+    "pageot commun",
+    "pageot rouge"
+   ],
+   "exact": [
+    "pageot"
+   ]
+  },
+  {
+   "display": "pagre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pagre",
+    "pagre commun"
+   ],
+   "exact": [
+    "pagre"
+   ]
+  },
+  {
+   "display": "pangasius",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "panga",
+    "pangasiu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pastenague",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "pastenague",
+    "pastenague commune",
+    "raie pastenague"
+   ],
+   "exact": []
+  },
+  {
+   "display": "perche",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "perche",
+    "perche arc en ciel",
+    "perche commune",
+    "perche soleil",
+    "perchette"
+   ],
+   "exact": [
+    "perche",
+    "perchette"
+   ]
+  },
+  {
+   "display": "perche du Nil",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "capitaine",
+    "late",
+    "perche du nil"
+   ],
+   "exact": [
+    "capitaine"
+   ]
+  },
+  {
+   "display": "périophtalme",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gobie des vase",
+    "periophtalme",
+    "poisson marcheur"
+   ],
+   "exact": [
+    "poisson marcheur"
+   ]
+  },
+  {
+   "display": "picarel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "picarel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "piranha",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "piranha",
+    "piranha rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "platy",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "platy"
+   ],
+   "exact": [
+    "platy"
+   ]
+  },
+  {
+   "display": "poisson-ange",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "holacanthe",
+    "poisson ange",
+    "poisson ange empereur"
+   ],
+   "exact": [
+    "holacanthe"
+   ]
+  },
+  {
+   "display": "poisson-archer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poisson archer",
+    "toxote"
+   ],
+   "exact": [
+    "poisson archer"
+   ]
+  },
+  {
+   "display": "poisson-chat",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "barbotte",
+    "ictaluru",
+    "poisson chat",
+    "poisson chat americain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-chirurgien",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "chirurgien",
+    "chirurgien bleu",
+    "dory",
+    "poisson chirurgien"
+   ],
+   "exact": [
+    "chirurgien"
+   ]
+  },
+  {
+   "display": "poisson-clown",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "nemo",
+    "poisson clown"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-coffre",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ostracion",
+    "poisson coffre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-crapaud",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "batrachoide",
+    "poisson crapaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-globe",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "fugu",
+    "poisson ballon",
+    "poisson globe",
+    "tetraodon",
+    "tetrodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-grenouille",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "antennaire",
+    "poisson grenouille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-hachette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "poisson hachette"
+   ],
+   "exact": [
+    "poisson hachette"
+   ]
+  },
+  {
+   "display": "poisson-hérisson",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diodon",
+    "poisson herisson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-lanterne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "myctophe",
+    "poisson lanterne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-lion",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "poisson lion",
+    "pteroi",
+    "rascasse volante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-loup",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anarhique",
+    "loup tachete",
+    "poisson loup"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-lune",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "mole",
+    "mole commun",
+    "poisson lune"
+   ],
+   "exact": [
+    "mole commun"
+   ]
+  },
+  {
+   "display": "poisson-papillon",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "chetodon",
+    "poisson papillon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-perroquet",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "perroquet de mer",
+    "poisson perroquet",
+    "scare"
+   ],
+   "exact": [
+    "scare"
+   ]
+  },
+  {
+   "display": "poisson-pierre",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "poisson pierre",
+    "synancee",
+    "synancee verruqueuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-pilote",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "poisson pilote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson rouge",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "carassin dore",
+    "cyprin dore",
+    "poisson rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-scie",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "poisson scie",
+    "pristi",
+    "requin scie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-trompette",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aulostome",
+    "poisson trompette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-vipère",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chauliode",
+    "poisson vipere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson volant",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "exocet",
+    "poisson volant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson-zèbre",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "danio",
+    "danio zebre",
+    "poisson zebre",
+    "zebrafish"
+   ],
+   "exact": [
+    "danio",
+    "poisson zebre"
+   ]
+  },
+  {
+   "display": "raie",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "manta",
+    "raie",
+    "raie bouclee",
+    "raie lisse",
+    "raie manta"
+   ],
+   "exact": [
+    "manta"
+   ]
+  },
+  {
+   "display": "rasbora",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rasbora"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rascasse",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "chapon",
+    "rascasse",
+    "rascasse brune",
+    "rascasse noire",
+    "rascasse rouge",
+    "scorpene"
+   ],
+   "exact": [
+    "chapon"
+   ]
+  },
+  {
+   "display": "régalec",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "poisson ruban",
+    "regalec",
+    "roi des hareng"
+   ],
+   "exact": [
+    "regalec"
+   ]
+  },
+  {
+   "display": "rémora",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "poisson ventouse",
+    "remora"
+   ],
+   "exact": [
+    "remora"
+   ]
+  },
+  {
+   "display": "requin",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "grand requin",
+    "grand requin blanc",
+    "mako",
+    "peau bleue",
+    "requin",
+    "requin a pointe noire",
+    "requin baleine",
+    "requin blanc",
+    "requin bleu",
+    "requin bouledogue",
+    "requin citron",
+    "requin du groenland",
+    "requin lezard",
+    "requin lutin",
+    "requin mako",
+    "requin marteau",
+    "requin nourrice",
+    "requin pelerin",
+    "requin tapi",
+    "requin taupe",
+    "requin tigre",
+    "squale"
+   ],
+   "exact": [
+    "requin",
+    "squale"
+   ]
+  },
+  {
+   "display": "rotengle",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "rotengle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rouget",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "barbarin",
+    "rouget",
+    "rouget barbet",
+    "rouget de roche",
+    "rouget de vase",
+    "surmulet"
+   ],
+   "exact": [
+    "barbarin",
+    "rouget"
+   ]
+  },
+  {
+   "display": "roussette",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "chat de mer",
+    "grande roussette",
+    "petite roussette",
+    "roussette",
+    "saumonette"
+   ],
+   "exact": [
+    "chat de mer",
+    "roussette"
+   ]
+  },
+  {
+   "display": "sabre",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "coutela",
+    "poisson sabre",
+    "sabre",
+    "sabre argente",
+    "sabre noir"
+   ],
+   "exact": [
+    "coutela",
+    "poisson sabre",
+    "sabre"
+   ]
+  },
+  {
+   "display": "saint-pierre",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "doree",
+    "poisson saint pierre",
+    "saint pierre",
+    "saint pierre dore",
+    "zee"
+   ],
+   "exact": [
+    "doree"
+   ]
+  },
+  {
+   "display": "sandre",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "dore",
+    "dore jaune",
+    "sandre"
+   ],
+   "exact": [
+    "dore"
+   ]
+  },
+  {
+   "display": "sar",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sar",
+    "sar a museau pointu",
+    "sar commun",
+    "sargue"
+   ],
+   "exact": [
+    "sar commun",
+    "sargue"
+   ]
+  },
+  {
+   "display": "sardine",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "pilchard",
+    "sardine",
+    "sardine a l huile",
+    "sardine commune",
+    "sardinelle"
+   ],
+   "exact": [
+    "sardine"
+   ]
+  },
+  {
+   "display": "saumon",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "chinook",
+    "coho",
+    "keta",
+    "saumon",
+    "saumon argente",
+    "saumon atlantique",
+    "saumon chinook",
+    "saumon coho",
+    "saumon d elevage",
+    "saumon de l adour",
+    "saumon de l atlantique",
+    "saumon du pacifique",
+    "saumon fume",
+    "saumon keta",
+    "saumon rose",
+    "saumon rouge",
+    "saumon royal",
+    "saumon sauvage",
+    "saumon sockeye",
+    "sockeye"
+   ],
+   "exact": [
+    "saumon"
+   ]
+  },
+  {
+   "display": "saupe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "saupe"
+   ],
+   "exact": [
+    "saupe"
+   ]
+  },
+  {
+   "display": "scalaire",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "poisson ange d eau douce",
+    "pterophyllum",
+    "scalaire"
+   ],
+   "exact": [
+    "scalaire"
+   ]
+  },
+  {
+   "display": "sébaste",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "poisson rouge du nord",
+    "rascasse du nord",
+    "sebaste",
+    "sebaste du nord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sériole",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "liche",
+    "seriole",
+    "seriole couronnee"
+   ],
+   "exact": [
+    "liche"
+   ]
+  },
+  {
+   "display": "serran",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "perche de mer",
+    "serran",
+    "serran ecriture"
+   ],
+   "exact": [
+    "serran"
+   ]
+  },
+  {
+   "display": "silure",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "glane",
+    "silure",
+    "silure glane"
+   ],
+   "exact": [
+    "glane"
+   ]
+  },
+  {
+   "display": "sole",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "ceteau",
+    "sole",
+    "sole commune",
+    "sole de douvre",
+    "sole perdrix",
+    "sole tropicale"
+   ],
+   "exact": [
+    "ceteau",
+    "sole commune"
+   ]
+  },
+  {
+   "display": "spirlin",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spirlin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sprat",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "esprot",
+    "sprat",
+    "sprat fume"
+   ],
+   "exact": [
+    "esprot",
+    "sprat"
+   ]
+  },
+  {
+   "display": "syngnathe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "syngnathe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tacaud",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "petit tacaud",
+    "tacaud",
+    "tacaud commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tambour",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ombrine tambour",
+    "tambour",
+    "tambour rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tanche",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "tanche"
+   ],
+   "exact": [
+    "tanche"
+   ]
+  },
+  {
+   "display": "tarpon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tarpon",
+    "tarpon de l atlantique"
+   ],
+   "exact": [
+    "tarpon"
+   ]
+  },
+  {
+   "display": "tassergal",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "tassergal",
+    "tassergal commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tétra",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tetra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "thazard",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thazard",
+    "thazard batard",
+    "wahoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "thiof",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "merou blanc",
+    "thiof"
+   ],
+   "exact": [
+    "merou blanc"
+   ]
+  },
+  {
+   "display": "thon",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "albacore",
+    "listao",
+    "thon",
+    "thon a nageoire jaune",
+    "thon albacore",
+    "thon blanc",
+    "thon de l atlantique",
+    "thon jaune",
+    "thon listao",
+    "thon obese",
+    "thon rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tilapia",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "tilapia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "torpille",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "raie electrique",
+    "raie torpille",
+    "torpille",
+    "torpille marbree"
+   ],
+   "exact": [
+    "torpille"
+   ]
+  },
+  {
+   "display": "truite",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "truite",
+    "truite arc en ciel",
+    "truite brune",
+    "truite commune",
+    "truite de lac",
+    "truite de mer",
+    "truite de riviere",
+    "truite fario",
+    "truite saumonee"
+   ],
+   "exact": [
+    "truite"
+   ]
+  },
+  {
+   "display": "turbot",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "turbot",
+    "turbotin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vairon",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "vairon"
+   ],
+   "exact": [
+    "vairon"
+   ]
+  },
+  {
+   "display": "vandoise",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dard",
+    "vandoise",
+    "vandoise commune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vivaneau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lutjan",
+    "snapper",
+    "vivaneau",
+    "vivaneau rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vive",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "grande vive",
+    "petite vive",
+    "vive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "voilier",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "espadon voilier",
+    "poisson voilier",
+    "voilier"
+   ],
+   "exact": [
+    "voilier"
+   ]
+  },
+  {
+   "display": "xipho",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "porte epee",
+    "porte glaive",
+    "xipho",
+    "xiphophore"
+   ],
+   "exact": []
+  }
+ ]
+}

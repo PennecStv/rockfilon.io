@@ -1,0 +1,503 @@
+reponse;score;justification
+médecin;98;réflexe, cité par tout le monde
+boulanger;98;réflexe, cité par tout le monde
+professeur;98;réflexe, cité par tout le monde
+policier;98;réflexe, cité par tout le monde
+pompier;98;réflexe, cité par tout le monde
+infirmier;98;réflexe, cité par tout le monde
+avocat;98;réflexe, cité par tout le monde
+plombier;98;réflexe, cité par tout le monde
+boucher;93;très courant
+cuisinier;93;très courant
+électricien;93;très courant
+maçon;93;très courant
+menuisier;93;très courant
+agriculteur;93;très courant
+coiffeur;93;très courant
+dentiste;93;très courant
+vétérinaire;93;très courant
+pharmacien;93;très courant
+architecte;93;très courant
+ingénieur;93;très courant
+journaliste;93;très courant
+facteur;93;très courant
+pilote;93;très courant
+mécanicien;93;très courant
+caissier;93;très courant
+serveur;93;très courant
+vendeur;93;très courant
+secrétaire;93;très courant
+comptable;93;très courant
+juge;93;très courant
+instituteur;93;très courant
+gendarme;93;très courant
+militaire;93;très courant
+chirurgien;93;très courant
+pâtissier;93;très courant
+jardinier;93;très courant
+astronaute;93;très courant
+acteur;93;très courant
+chanteur;93;très courant
+informaticien;93;très courant
+musicien;84;connu de tous, moins réflexe
+peintre;84;connu de tous, moins réflexe
+fleuriste;84;connu de tous, moins réflexe
+banquier;84;connu de tous, moins réflexe
+notaire;84;connu de tous, moins réflexe
+chauffeur de taxi;84;connu de tous, moins réflexe
+chauffeur routier;84;connu de tous, moins réflexe
+chauffeur;84;connu de tous, moins réflexe
+charcutier;84;connu de tous, moins réflexe
+poissonnier;84;connu de tous, moins réflexe
+libraire;84;connu de tous, moins réflexe
+bibliothécaire;84;connu de tous, moins réflexe
+kinésithérapeute;84;connu de tous, moins réflexe
+sage-femme;84;connu de tous, moins réflexe
+aide-soignant;84;connu de tous, moins réflexe
+ambulancier;84;connu de tous, moins réflexe
+psychologue;84;connu de tous, moins réflexe
+psychiatre;84;connu de tous, moins réflexe
+ophtalmologue;84;connu de tous, moins réflexe
+opticien;84;connu de tous, moins réflexe
+pédiatre;84;connu de tous, moins réflexe
+chercheur;84;connu de tous, moins réflexe
+archéologue;84;connu de tous, moins réflexe
+moniteur;84;connu de tous, moins réflexe
+maître-nageur;84;connu de tous, moins réflexe
+entraîneur;84;connu de tous, moins réflexe
+animateur;84;connu de tous, moins réflexe
+traducteur;84;connu de tous, moins réflexe
+détective;84;connu de tous, moins réflexe
+douanier;84;connu de tous, moins réflexe
+marin;84;connu de tous, moins réflexe
+agent de sécurité;84;connu de tous, moins réflexe
+garde du corps;84;connu de tous, moins réflexe
+politicien;84;connu de tous, moins réflexe
+agent immobilier;84;connu de tous, moins réflexe
+éboueur;84;connu de tous, moins réflexe
+conducteur de train;84;connu de tous, moins réflexe
+hôtesse de l'air;84;connu de tous, moins réflexe
+barman;84;connu de tous, moins réflexe
+réceptionniste;84;connu de tous, moins réflexe
+concierge;84;connu de tous, moins réflexe
+femme de ménage;84;connu de tous, moins réflexe
+nounou;84;connu de tous, moins réflexe
+esthéticienne;84;connu de tous, moins réflexe
+tatoueur;84;connu de tous, moins réflexe
+livreur;84;connu de tous, moins réflexe
+déménageur;84;connu de tous, moins réflexe
+cordonnier;84;connu de tous, moins réflexe
+horloger;84;connu de tous, moins réflexe
+bijoutier;84;connu de tous, moins réflexe
+serrurier;84;connu de tous, moins réflexe
+couturier;84;connu de tous, moins réflexe
+mannequin;84;connu de tous, moins réflexe
+photographe;84;connu de tous, moins réflexe
+charpentier;84;connu de tous, moins réflexe
+sculpteur;84;connu de tous, moins réflexe
+forgeron;84;connu de tous, moins réflexe
+bûcheron;84;connu de tous, moins réflexe
+ramoneur;84;connu de tous, moins réflexe
+éleveur;84;connu de tous, moins réflexe
+berger;84;connu de tous, moins réflexe
+vigneron;84;connu de tous, moins réflexe
+pêcheur;84;connu de tous, moins réflexe
+mineur;84;connu de tous, moins réflexe
+ouvrier;84;connu de tous, moins réflexe
+développeur;84;connu de tous, moins réflexe
+youtubeur;84;connu de tous, moins réflexe
+influenceur;84;connu de tous, moins réflexe
+commercial;84;connu de tous, moins réflexe
+chef d'entreprise;84;connu de tous, moins réflexe
+écrivain;84;connu de tous, moins réflexe
+dessinateur;84;connu de tous, moins réflexe
+réalisateur;84;connu de tous, moins réflexe
+danseur;84;connu de tous, moins réflexe
+clown;84;connu de tous, moins réflexe
+magicien;84;connu de tous, moins réflexe
+humoriste;84;connu de tous, moins réflexe
+présentateur;84;connu de tous, moins réflexe
+footballeur;84;connu de tous, moins réflexe
+sportif;84;connu de tous, moins réflexe
+arbitre;84;connu de tous, moins réflexe
+prêtre;84;connu de tous, moins réflexe
+pizzaiolo;84;connu de tous, moins réflexe
+fonctionnaire;84;connu de tous, moins réflexe
+surveillant;84;connu de tous, moins réflexe
+assistant social;84;connu de tous, moins réflexe
+hôtesse d'accueil;84;connu de tous, moins réflexe
+orthophoniste;62;connu, cité surtout par les curieux
+ostéopathe;62;connu, cité surtout par les curieux
+gynécologue;62;connu, cité surtout par les curieux
+cardiologue;62;connu, cité surtout par les curieux
+dermatologue;62;connu, cité surtout par les curieux
+radiologue;62;connu, cité surtout par les curieux
+anesthésiste;62;connu, cité surtout par les curieux
+orthodontiste;62;connu, cité surtout par les curieux
+podologue;62;connu, cité surtout par les curieux
+diététicien;62;connu, cité surtout par les curieux
+neurologue;62;connu, cité surtout par les curieux
+urgentiste;62;connu, cité surtout par les curieux
+médecin légiste;62;connu, cité surtout par les curieux
+brancardier;62;connu, cité surtout par les curieux
+auxiliaire de vie;62;connu, cité surtout par les curieux
+puéricultrice;62;connu, cité surtout par les curieux
+biologiste;62;connu, cité surtout par les curieux
+physicien;62;connu, cité surtout par les curieux
+chimiste;62;connu, cité surtout par les curieux
+mathématicien;62;connu, cité surtout par les curieux
+paléontologue;62;connu, cité surtout par les curieux
+historien;62;connu, cité surtout par les curieux
+géologue;62;connu, cité surtout par les curieux
+philosophe;62;connu, cité surtout par les curieux
+économiste;62;connu, cité surtout par les curieux
+volcanologue;62;connu, cité surtout par les curieux
+météorologue;62;connu, cité surtout par les curieux
+éducateur;62;connu, cité surtout par les curieux
+ATSEM;62;connu, cité surtout par les curieux
+égoutier;62;connu, cité surtout par les curieux
+cantonnier;62;connu, cité surtout par les curieux
+femme de chambre;62;connu, cité surtout par les curieux
+agent de surveillance de la voie publique;62;connu, cité surtout par les curieux
+guide;62;connu, cité surtout par les curieux
+interprète;62;connu, cité surtout par les curieux
+huissier;62;connu, cité surtout par les curieux
+magistrat;62;connu, cité surtout par les curieux
+procureur;62;connu, cité surtout par les curieux
+commissaire;62;connu, cité surtout par les curieux
+inspecteur;62;connu, cité surtout par les curieux
+espion;62;connu, cité surtout par les curieux
+démineur;62;connu, cité surtout par les curieux
+garde champêtre;62;connu, cité surtout par les curieux
+diplomate;62;connu, cité surtout par les curieux
+contrôleur;62;connu, cité surtout par les curieux
+contrôleur aérien;62;connu, cité surtout par les curieux
+cheminot;62;connu, cité surtout par les curieux
+docker;62;connu, cité surtout par les curieux
+grutier;62;connu, cité surtout par les curieux
+magasinier;62;connu, cité surtout par les curieux
+pompiste;62;connu, cité surtout par les curieux
+commerçant;62;connu, cité surtout par les curieux
+épicier;62;connu, cité surtout par les curieux
+fromager;62;connu, cité surtout par les curieux
+sommelier;62;connu, cité surtout par les curieux
+glacier;62;connu, cité surtout par les curieux
+plongeur;62;connu, cité surtout par les curieux
+restaurateur;62;connu, cité surtout par les curieux
+baby-sitter;62;connu, cité surtout par les curieux
+barbier;62;connu, cité surtout par les curieux
+maquilleur;62;connu, cité surtout par les curieux
+masseur;62;connu, cité surtout par les curieux
+croupier;62;connu, cité surtout par les curieux
+assureur;62;connu, cité surtout par les curieux
+trader;62;connu, cité surtout par les curieux
+manager;62;connu, cité surtout par les curieux
+technicien;62;connu, cité surtout par les curieux
+testeur de jeux vidéo;62;connu, cité surtout par les curieux
+scénariste;62;connu, cité surtout par les curieux
+metteur en scène;62;connu, cité surtout par les curieux
+producteur;62;connu, cité surtout par les curieux
+caméraman;62;connu, cité surtout par les curieux
+cascadeur;62;connu, cité surtout par les curieux
+acrobate;62;connu, cité surtout par les curieux
+jongleur;62;connu, cité surtout par les curieux
+trapéziste;62;connu, cité surtout par les curieux
+dompteur;62;connu, cité surtout par les curieux
+DJ;62;connu, cité surtout par les curieux
+chef d'orchestre;62;connu, cité surtout par les curieux
+poète;62;connu, cité surtout par les curieux
+plâtrier;62;connu, cité surtout par les curieux
+chauffagiste;62;connu, cité surtout par les curieux
+soudeur;62;connu, cité surtout par les curieux
+carrossier;62;connu, cité surtout par les curieux
+tailleur de pierre;62;connu, cité surtout par les curieux
+vitrier;62;connu, cité surtout par les curieux
+géomètre;62;connu, cité surtout par les curieux
+paysagiste;62;connu, cité surtout par les curieux
+potier;62;connu, cité surtout par les curieux
+luthier;62;connu, cité surtout par les curieux
+antiquaire;62;connu, cité surtout par les curieux
+brocanteur;62;connu, cité surtout par les curieux
+maraîcher;62;connu, cité surtout par les curieux
+apiculteur;62;connu, cité surtout par les curieux
+ostréiculteur;62;connu, cité surtout par les curieux
+meunier;62;connu, cité surtout par les curieux
+jockey;62;connu, cité surtout par les curieux
+dresseur;62;connu, cité surtout par les curieux
+toiletteur;62;connu, cité surtout par les curieux
+maréchal-ferrant;62;connu, cité surtout par les curieux
+gardien de phare;62;connu, cité surtout par les curieux
+moine;62;connu, cité surtout par les curieux
+religieuse;62;connu, cité surtout par les curieux
+pasteur;62;connu, cité surtout par les curieux
+rabbin;62;connu, cité surtout par les curieux
+imam;62;connu, cité surtout par les curieux
+croque-mort;62;connu, cité surtout par les curieux
+parfumeur;62;connu, cité surtout par les curieux
+œnologue;62;connu, cité surtout par les curieux
+astronome;62;connu, cité surtout par les curieux
+capitaine;62;connu, cité surtout par les curieux
+styliste;62;connu, cité surtout par les curieux
+couvreur;62;connu, cité surtout par les curieux
+carreleur;62;connu, cité surtout par les curieux
+ébéniste;62;connu, cité surtout par les curieux
+graphiste;62;connu, cité surtout par les curieux
+chocolatier;62;connu, cité surtout par les curieux
+garde forestier;62;connu, cité surtout par les curieux
+gardien de prison;62;connu, cité surtout par les curieux
+explorateur;62;connu, cité surtout par les curieux
+dépanneur;62;connu, cité surtout par les curieux
+directeur d'école;62;connu, cité surtout par les curieux
+standardiste;62;connu, cité surtout par les curieux
+facteur d'orgues;35;rare, spécialisé ou disparu
+accordeur de piano;35;rare, spécialisé ou disparu
+orfèvre;35;rare, spécialisé ou disparu
+joaillier;35;rare, spécialisé ou disparu
+graveur;35;rare, spécialisé ou disparu
+relieur;35;rare, spécialisé ou disparu
+typographe;35;rare, spécialisé ou disparu
+tonnelier;35;rare, spécialisé ou disparu
+vannier;35;rare, spécialisé ou disparu
+sabotier;35;rare, spécialisé ou disparu
+tanneur;35;rare, spécialisé ou disparu
+cordier;35;rare, spécialisé ou disparu
+tisserand;35;rare, spécialisé ou disparu
+rémouleur;35;rare, spécialisé ou disparu
+rempailleur;35;rare, spécialisé ou disparu
+chiffonnier;35;rare, spécialisé ou disparu
+colporteur;35;rare, spécialisé ou disparu
+lavandière;35;rare, spécialisé ou disparu
+porteur d'eau;35;rare, spécialisé ou disparu
+crieur public;35;rare, spécialisé ou disparu
+allumeur de réverbères;35;rare, spécialisé ou disparu
+poinçonneur;35;rare, spécialisé ou disparu
+garde-barrière;35;rare, spécialisé ou disparu
+télégraphiste;35;rare, spécialisé ou disparu
+dactylo;35;rare, spécialisé ou disparu
+charron;35;rare, spécialisé ou disparu
+cocher;35;rare, spécialisé ou disparu
+sonneur de cloches;35;rare, spécialisé ou disparu
+bedeau;35;rare, spécialisé ou disparu
+sacristain;35;rare, spécialisé ou disparu
+écrivain public;35;rare, spécialisé ou disparu
+scribe;35;rare, spécialisé ou disparu
+copiste;35;rare, spécialisé ou disparu
+enlumineur;35;rare, spécialisé ou disparu
+apothicaire;35;rare, spécialisé ou disparu
+alchimiste;35;rare, spécialisé ou disparu
+bourreau;35;rare, spécialisé ou disparu
+troubadour;35;rare, spécialisé ou disparu
+bouffon;35;rare, spécialisé ou disparu
+écuyer;35;rare, spécialisé ou disparu
+charbonnier;35;rare, spécialisé ou disparu
+bourrelier;35;rare, spécialisé ou disparu
+ferblantier;35;rare, spécialisé ou disparu
+chaudronnier;35;rare, spécialisé ou disparu
+fondeur;35;rare, spécialisé ou disparu
+tourneur;35;rare, spécialisé ou disparu
+ajusteur;35;rare, spécialisé ou disparu
+mécanicien aéronautique;35;rare, spécialisé ou disparu
+frigoriste;35;rare, spécialisé ou disparu
+terrassier;35;rare, spécialisé ou disparu
+conducteur d'engins;35;rare, spécialisé ou disparu
+zingueur;35;rare, spécialisé ou disparu
+parqueteur;35;rare, spécialisé ou disparu
+staffeur;35;rare, spécialisé ou disparu
+étancheur;35;rare, spécialisé ou disparu
+façadier;35;rare, spécialisé ou disparu
+sushiman;35;rare, spécialisé ou disparu
+tripier;35;rare, spécialisé ou disparu
+volailler;35;rare, spécialisé ou disparu
+écailler;35;rare, spécialisé ou disparu
+confiseur;35;rare, spécialisé ou disparu
+distillateur;35;rare, spécialisé ou disparu
+paludier;35;rare, spécialisé ou disparu
+goémonier;35;rare, spécialisé ou disparu
+mytiliculteur;35;rare, spécialisé ou disparu
+pisciculteur;35;rare, spécialisé ou disparu
+trufficulteur;35;rare, spécialisé ou disparu
+AESH;35;rare, spécialisé ou disparu
+doreur;35;rare, spécialisé ou disparu
+vitrailliste;35;rare, spécialisé ou disparu
+mosaïste;35;rare, spécialisé ou disparu
+restaurateur d'œuvres d'art;35;rare, spécialisé ou disparu
+gladiateur;35;rare, spécialisé ou disparu
+mercenaire;35;rare, spécialisé ou disparu
+geisha;35;rare, spécialisé ou disparu
+sylviculteur;35;rare, spécialisé ou disparu
+vendangeur;35;rare, spécialisé ou disparu
+saisonnier;35;rare, spécialisé ou disparu
+vacher;35;rare, spécialisé ou disparu
+porcher;35;rare, spécialisé ou disparu
+lad;35;rare, spécialisé ou disparu
+garde-pêche;35;rare, spécialisé ou disparu
+scaphandrier;35;rare, spécialisé ou disparu
+mousse;35;rare, spécialisé ou disparu
+passeur;35;rare, spécialisé ou disparu
+sauveteur en mer;35;rare, spécialisé ou disparu
+garde-côte;35;rare, spécialisé ou disparu
+glaciologue;35;rare, spécialisé ou disparu
+sismologue;35;rare, spécialisé ou disparu
+botaniste;35;rare, spécialisé ou disparu
+zoologiste;35;rare, spécialisé ou disparu
+entomologiste;35;rare, spécialisé ou disparu
+ornithologue;35;rare, spécialisé ou disparu
+anthropologue;35;rare, spécialisé ou disparu
+ethnologue;35;rare, spécialisé ou disparu
+linguiste;35;rare, spécialisé ou disparu
+statisticien;35;rare, spécialisé ou disparu
+actuaire;35;rare, spécialisé ou disparu
+analyste;35;rare, spécialisé ou disparu
+contrôleur de gestion;35;rare, spécialisé ou disparu
+logisticien;35;rare, spécialisé ou disparu
+acheteur;35;rare, spécialisé ou disparu
+urologue;35;rare, spécialisé ou disparu
+oto-rhino-laryngologiste;35;rare, spécialisé ou disparu
+pneumologue;35;rare, spécialisé ou disparu
+gastro-entérologue;35;rare, spécialisé ou disparu
+rhumatologue;35;rare, spécialisé ou disparu
+endocrinologue;35;rare, spécialisé ou disparu
+oncologue;35;rare, spécialisé ou disparu
+gériatre;35;rare, spécialisé ou disparu
+anatomopathologiste;35;rare, spécialisé ou disparu
+ergothérapeute;35;rare, spécialisé ou disparu
+psychomotricien;35;rare, spécialisé ou disparu
+orthoptiste;35;rare, spécialisé ou disparu
+audioprothésiste;35;rare, spécialisé ou disparu
+prothésiste dentaire;35;rare, spécialisé ou disparu
+sophrologue;35;rare, spécialisé ou disparu
+acupuncteur;35;rare, spécialisé ou disparu
+naturopathe;35;rare, spécialisé ou disparu
+hypnothérapeute;35;rare, spécialisé ou disparu
+psychanalyste;35;rare, spécialisé ou disparu
+secouriste;35;rare, spécialisé ou disparu
+aumônier;35;rare, spécialisé ou disparu
+évêque;35;rare, spécialisé ou disparu
+astrologue;35;rare, spécialisé ou disparu
+saltimbanque;35;rare, spécialisé ou disparu
+camelot;35;rare, spécialisé ou disparu
+ouvreuse;35;rare, spécialisé ou disparu
+bruiteur;35;rare, spécialisé ou disparu
+perchman;35;rare, spécialisé ou disparu
+souffleur de théâtre;35;rare, spécialisé ou disparu
+crieur de journaux;35;rare, spécialisé ou disparu
+liftier;35;rare, spécialisé ou disparu
+cireur de chaussures;35;rare, spécialisé ou disparu
+nettoyeur de vitres;35;rare, spécialisé ou disparu
+cordiste;35;rare, spécialisé ou disparu
+expert en cybersécurité;35;rare, spécialisé ou disparu
+webmaster;35;rare, spécialisé ou disparu
+hacker éthique;35;rare, spécialisé ou disparu
+gestionnaire de paie;35;rare, spécialisé ou disparu
+agent d'escale;35;rare, spécialisé ou disparu
+navigateur;35;rare, spécialisé ou disparu
+skipper;35;rare, spécialisé ou disparu
+psychothérapeute;35;rare, spécialisé ou disparu
+préparateur en pharmacie;35;rare, spécialisé ou disparu
+laborantin;35;rare, spécialisé ou disparu
+astrophysicien;35;rare, spécialisé ou disparu
+sociologue;35;rare, spécialisé ou disparu
+océanographe;35;rare, spécialisé ou disparu
+généticien;35;rare, spécialisé ou disparu
+proviseur;35;rare, spécialisé ou disparu
+conseiller principal d'éducation;35;rare, spécialisé ou disparu
+domestique;35;rare, spécialisé ou disparu
+formateur;35;rare, spécialisé ou disparu
+documentaliste;35;rare, spécialisé ou disparu
+archiviste;35;rare, spécialisé ou disparu
+conservateur de musée;35;rare, spécialisé ou disparu
+greffier;35;rare, spécialisé ou disparu
+juriste;35;rare, spécialisé ou disparu
+officier;35;rare, spécialisé ou disparu
+légionnaire;35;rare, spécialisé ou disparu
+garde-chasse;35;rare, spécialisé ou disparu
+convoyeur de fonds;35;rare, spécialisé ou disparu
+chef de gare;35;rare, spécialisé ou disparu
+cariste;35;rare, spécialisé ou disparu
+manutentionnaire;35;rare, spécialisé ou disparu
+préparateur de commandes;35;rare, spécialisé ou disparu
+primeur;35;rare, spécialisé ou disparu
+traiteur;35;rare, spécialisé ou disparu
+caviste;35;rare, spécialisé ou disparu
+buraliste;35;rare, spécialisé ou disparu
+crêpier;35;rare, spécialisé ou disparu
+commis de cuisine;35;rare, spécialisé ou disparu
+maître d'hôtel;35;rare, spécialisé ou disparu
+hôtelier;35;rare, spécialisé ou disparu
+cafetier;35;rare, spécialisé ou disparu
+majordome;35;rare, spécialisé ou disparu
+gouvernante;35;rare, spécialisé ou disparu
+jeune fille au pair;35;rare, spécialisé ou disparu
+manucure;35;rare, spécialisé ou disparu
+courtier;35;rare, spécialisé ou disparu
+expert-comptable;35;rare, spécialisé ou disparu
+auditeur;35;rare, spécialisé ou disparu
+consultant;35;rare, spécialisé ou disparu
+téléconseiller;35;rare, spécialisé ou disparu
+recruteur;35;rare, spécialisé ou disparu
+chef de projet;35;rare, spécialisé ou disparu
+publicitaire;35;rare, spécialisé ou disparu
+chargé de communication;35;rare, spécialisé ou disparu
+community manager;35;rare, spécialisé ou disparu
+webdesigner;35;rare, spécialisé ou disparu
+designer;35;rare, spécialisé ou disparu
+data scientist;35;rare, spécialisé ou disparu
+administrateur système;35;rare, spécialisé ou disparu
+électronicien;35;rare, spécialisé ou disparu
+game designer;35;rare, spécialisé ou disparu
+streamer;35;rare, spécialisé ou disparu
+éditeur;35;rare, spécialisé ou disparu
+imprimeur;35;rare, spécialisé ou disparu
+correcteur;35;rare, spécialisé ou disparu
+rédacteur;35;rare, spécialisé ou disparu
+monteur;35;rare, spécialisé ou disparu
+ingénieur du son;35;rare, spécialisé ou disparu
+mime;35;rare, spécialisé ou disparu
+compositeur;35;rare, spécialisé ou disparu
+ferronnier;35;rare, spécialisé ou disparu
+tapissier;35;rare, spécialisé ou disparu
+décorateur;35;rare, spécialisé ou disparu
+architecte d'intérieur;35;rare, spécialisé ou disparu
+urbaniste;35;rare, spécialisé ou disparu
+élagueur;35;rare, spécialisé ou disparu
+souffleur de verre;35;rare, spécialisé ou disparu
+tailleur;35;rare, spécialisé ou disparu
+modiste;35;rare, spécialisé ou disparu
+maroquinier;35;rare, spécialisé ou disparu
+teinturier;35;rare, spécialisé ou disparu
+retoucheur;35;rare, spécialisé ou disparu
+commissaire-priseur;35;rare, spécialisé ou disparu
+encadreur;35;rare, spécialisé ou disparu
+horticulteur;35;rare, spécialisé ou disparu
+pépiniériste;35;rare, spécialisé ou disparu
+arboriculteur;35;rare, spécialisé ou disparu
+laitier;35;rare, spécialisé ou disparu
+soigneur;35;rare, spécialisé ou disparu
+palefrenier;35;rare, spécialisé ou disparu
+éclusier;35;rare, spécialisé ou disparu
+batelier;35;rare, spécialisé ou disparu
+fossoyeur;35;rare, spécialisé ou disparu
+thanatopracteur;35;rare, spécialisé ou disparu
+taxidermiste;35;rare, spécialisé ou disparu
+torréfacteur;35;rare, spécialisé ou disparu
+brasseur;35;rare, spécialisé ou disparu
+cartographe;35;rare, spécialisé ou disparu
+topographe;35;rare, spécialisé ou disparu
+forain;35;rare, spécialisé ou disparu
+figurant;35;rare, spécialisé ou disparu
+doubleur;35;rare, spécialisé ou disparu
+projectionniste;35;rare, spécialisé ou disparu
+régisseur;35;rare, spécialisé ou disparu
+costumier;35;rare, spécialisé ou disparu
+éclairagiste;35;rare, spécialisé ou disparu
+machiniste;35;rare, spécialisé ou disparu
+attaché de presse;35;rare, spécialisé ou disparu
+clerc de notaire;35;rare, spécialisé ou disparu
+agent de voyage;35;rare, spécialisé ou disparu
+voiturier;35;rare, spécialisé ou disparu
+bagagiste;35;rare, spécialisé ou disparu
+portier;35;rare, spécialisé ou disparu
+groom;35;rare, spécialisé ou disparu
+videur;35;rare, spécialisé ou disparu
+gardien de musée;35;rare, spécialisé ou disparu
+guichetier;35;rare, spécialisé ou disparu

@@ -1,0 +1,11345 @@
+{
+ "id": "dinosaures",
+ "prompt": "Cite un dinosaure",
+ "categorie": "nature",
+ "built_at": "2026-12-24T21:27:06+00:00",
+ "answers": [
+  {
+   "display": "Aardonyx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aardonyx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abdarainurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "abdarainuru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abditosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "abditosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "abélisaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "abelisaure",
+    "abelisauru"
+   ],
+   "exact": [
+    "abelisauru"
+   ]
+  },
+  {
+   "display": "Abydosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "abydosauru"
+   ],
+   "exact": [
+    "abydosauru"
+   ]
+  },
+  {
+   "display": "Acanthopholis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "acanthopholi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Achelousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "achelousaure",
+    "achelousauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acheroraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "acheroraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Achillesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "achillesauru"
+   ],
+   "exact": [
+    "achillesauru"
+   ]
+  },
+  {
+   "display": "Achillobator",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "achillobator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acristavus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "acristavu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "acrocanthosaure",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "acrocanthosaure",
+    "acrocanthosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adamantisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adamantisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adasauru"
+   ],
+   "exact": [
+    "adasauru"
+   ]
+  },
+  {
+   "display": "Adeopapposaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adeopapposauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adratiklit",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adratiklit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adynomosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adynomosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aeolosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aeolosauru"
+   ],
+   "exact": [
+    "aeolosauru"
+   ]
+  },
+  {
+   "display": "Aepisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aepisauru"
+   ],
+   "exact": [
+    "aepisauru"
+   ]
+  },
+  {
+   "display": "Aepyornithomimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aepyornithomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aerosteon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aerosteon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aetonyx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aetonyx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Afromimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "afromimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Afrovenator",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "afrovenator"
+   ],
+   "exact": [
+    "afrovenator"
+   ]
+  },
+  {
+   "display": "Agathaumas",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "agathauma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agilisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "agilisauru"
+   ],
+   "exact": [
+    "agilisauru"
+   ]
+  },
+  {
+   "display": "Agnosphitys",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "agnosphity",
+    "agnosphity cromhallensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agujaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "agujaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agustinia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "agustinia",
+    "agustinia ligabuei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ahvaytum",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ahvaytum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alamosaurus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "alamosaure",
+    "alamosauru"
+   ],
+   "exact": [
+    "alamosaure",
+    "alamosauru"
+   ]
+  },
+  {
+   "display": "Alaskacephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alaskacephale",
+    "alaskacephale gangloffi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albalophosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "albalophosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albertaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "albertaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albertadromeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "albertadromeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albertavenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "albertavenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albertonykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "albertonyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "albertosaure",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "albertosaure",
+    "albertosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albinykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "albinyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcmonavis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alcmonavi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcovasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alcovasauru"
+   ],
+   "exact": [
+    "alcovasauru"
+   ]
+  },
+  {
+   "display": "Alectrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alectrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aletopelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aletopelta",
+    "aletopelta coombsi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alexorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Algoasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "algoasauru"
+   ],
+   "exact": [
+    "algoasauru"
+   ]
+  },
+  {
+   "display": "Alioramus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "alioramu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aliwalia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aliwalia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "allosaure",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "allosaure",
+    "allosauru",
+    "allosauru fragili",
+    "allosore",
+    "alosaure",
+    "alosauru"
+   ],
+   "exact": [
+    "allosaure",
+    "allosauru",
+    "alosaure",
+    "alosauru"
+   ]
+  },
+  {
+   "display": "Almas",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alnashetri",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alnashetri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alpkarakush",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alpkarakush"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Altirhinus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "altirhinu"
+   ],
+   "exact": [
+    "altirhinu"
+   ]
+  },
+  {
+   "display": "Altispinax",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "altispinax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alvarezsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alvarezsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alxasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alxasauru"
+   ],
+   "exact": [
+    "alxasauru"
+   ]
+  },
+  {
+   "display": "Amanzia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "amanzia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "amargasaure",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "amargasaure",
+    "amargasauru"
+   ],
+   "exact": [
+    "amargasaure",
+    "amargasauru"
+   ]
+  },
+  {
+   "display": "Amargatitanis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "amargatitani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ammosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ammosauru"
+   ],
+   "exact": [
+    "ammosauru"
+   ]
+  },
+  {
+   "display": "Ampelosaurus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ampelosaure",
+    "ampelosauru",
+    "ampelosauru ataci"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphicoelias",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "amphicoelia",
+    "amphicoelia fragillimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amtocephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "amtocephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amurosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "amurosauru"
+   ],
+   "exact": [
+    "amurosauru"
+   ]
+  },
+  {
+   "display": "Amygdalodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "amygdalodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anabisetia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anabisetia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Analong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "analong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anasazisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "12950",
+    "anasazisauru",
+    "byu 12950"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anatotitan",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "anatotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anchiceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anchiceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anchiornis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anchiorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anchisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anchisauru",
+    "yaleosauru"
+   ],
+   "exact": [
+    "anchisauru",
+    "yaleosauru"
+   ]
+  },
+  {
+   "display": "Andesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "andesauru"
+   ],
+   "exact": [
+    "andesauru"
+   ]
+  },
+  {
+   "display": "Angaturama",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "angaturama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Angolatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "angolatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Angulomastacator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "angulomastacator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Animantarx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "animantarx",
+    "animantarx ramaljonesi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ankylosaure",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "ankylosaure",
+    "ankylosauru",
+    "ankylosauru magniventri"
+   ],
+   "exact": [
+    "ankylosauru"
+   ]
+  },
+  {
+   "display": "Anodontosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anodontosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anomalipes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anomalipe"
+   ],
+   "exact": [
+    "anomalipe"
+   ]
+  },
+  {
+   "display": "Anoplosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anoplosauru"
+   ],
+   "exact": [
+    "anoplosauru"
+   ]
+  },
+  {
+   "display": "Anserimimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anserimimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antarctosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "antarctosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antetonitrus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "antetonitru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antrodemus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "antrodemu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aorun",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aorun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apatoraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "apatoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "apatosaure",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "apatosaure",
+    "apatosauru",
+    "apatosauru ajax",
+    "apatosore"
+   ],
+   "exact": [
+    "apatosaure",
+    "apatosauru"
+   ]
+  },
+  {
+   "display": "Appalachiosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "appalachiosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aquilarhinus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aquilarhinu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aquilops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aquilop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arackar",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arackar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aragosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aragosauru"
+   ],
+   "exact": [
+    "aragosauru"
+   ]
+  },
+  {
+   "display": "Aralosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aralosauru",
+    "aralosauru tuberiferu"
+   ],
+   "exact": [
+    "aralosauru"
+   ]
+  },
+  {
+   "display": "Aratasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aratasauru"
+   ],
+   "exact": [
+    "aratasauru"
+   ]
+  },
+  {
+   "display": "Archaeoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "archaeoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Archaeodontosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "archaeodontosauru"
+   ],
+   "exact": [
+    "archaeodontosauru"
+   ]
+  },
+  {
+   "display": "Archaeornithomimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "archaeornithomimu",
+    "archeornithomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "archéoptéryx",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "archaeopteryx",
+    "archeopterix",
+    "archeopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arcovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arcovenator"
+   ],
+   "exact": [
+    "arcovenator"
+   ]
+  },
+  {
+   "display": "Arcusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arcusauru"
+   ],
+   "exact": [
+    "arcusauru"
+   ]
+  },
+  {
+   "display": "Arenysaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arenysauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "argentinosaure",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "argentinosaure",
+    "argentinosauru",
+    "argentinosauru huinculensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Argyrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "argyrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arkansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arkansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arrhinoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arrhinoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arrudatittan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arrudatittan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arstanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arstanosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asiaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "asiaceratop"
+   ],
+   "exact": [
+    "asiaceratop"
+   ]
+  },
+  {
+   "display": "Asiamericana",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "asiamericana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asiatosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "asiatosauru"
+   ],
+   "exact": [
+    "asiatosauru"
+   ]
+  },
+  {
+   "display": "Asiatyrannus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "asiatyrannu"
+   ],
+   "exact": [
+    "asiatyrannu"
+   ]
+  },
+  {
+   "display": "Astrodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "astrodon",
+    "astrodon johnstoni",
+    "astrodoniu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astrophocaudia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "astrophocaudia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asylosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "asylosauru"
+   ],
+   "exact": [
+    "asylosauru"
+   ]
+  },
+  {
+   "display": "Atacamatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "atacama titan chilensi",
+    "atacamatitan",
+    "atacamatitan chilensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atlantosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "atlantosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atlascopcosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "altascopcosauru",
+    "atlascopcosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atrociraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "atrociraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atsinganosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "atsinganosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aublysodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aublysodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aucasaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aucasauru"
+   ],
+   "exact": [
+    "aucasauru"
+   ]
+  },
+  {
+   "display": "Augustynolophus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "augustynolophu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Auroraceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "auroraceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aurornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aurorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Australodocus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "australodocu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Australotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "australotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Austroposeidon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "austroposeidon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Austroraptor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "austroraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Austrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "austrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Avaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "avaceratop"
+   ],
+   "exact": [
+    "avaceratop"
+   ]
+  },
+  {
+   "display": "Aviatyrannis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aviatyranni"
+   ],
+   "exact": [
+    "aviatyranni"
+   ]
+  },
+  {
+   "display": "Avimimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "avimimidae",
+    "avimimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Avisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "avisauru"
+   ],
+   "exact": [
+    "avisauru"
+   ]
+  },
+  {
+   "display": "Baalsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baalsauru"
+   ],
+   "exact": [
+    "baalsauru"
+   ]
+  },
+  {
+   "display": "Bactrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bactrosaure",
+    "bactrosauru"
+   ],
+   "exact": [
+    "bactrosaure",
+    "bactrosauru"
+   ]
+  },
+  {
+   "display": "Bagaraatan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bagaraatan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bagualia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bagualia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bagualosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bagualosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bahariasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bahariasauru",
+    "bahariasauru ingen"
+   ],
+   "exact": [
+    "bahariasauru"
+   ]
+  },
+  {
+   "display": "Bainoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bainoceratop"
+   ],
+   "exact": [
+    "bainoceratop"
+   ]
+  },
+  {
+   "display": "Bajadasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bajadasauru"
+   ],
+   "exact": [
+    "bajadasauru"
+   ]
+  },
+  {
+   "display": "Balochisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "balochisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bambiraptor",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bambiraptor",
+    "bambiraptor feinbergi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Banji",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "banji"
+   ],
+   "exact": [
+    "banji"
+   ]
+  },
+  {
+   "display": "Bannykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bannyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Baotianmansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baotianmansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Baptornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baptorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Barapasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "barapasaure",
+    "barapasauru"
+   ],
+   "exact": [
+    "barapasauru"
+   ]
+  },
+  {
+   "display": "barosaure",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "barosaure",
+    "barosauru"
+   ],
+   "exact": [
+    "barosaure",
+    "barosauru"
+   ]
+  },
+  {
+   "display": "Barrosasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "barrosasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baryonyx",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "baryonix",
+    "baryonyx",
+    "baryonyx walkeri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bashanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bashanosauru"
+   ],
+   "exact": [
+    "bashanosauru"
+   ]
+  },
+  {
+   "display": "Bashunosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bashunosauru"
+   ],
+   "exact": [
+    "bashunosauru"
+   ]
+  },
+  {
+   "display": "Baurutitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baurutitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bayosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bayosauru"
+   ],
+   "exact": [
+    "bayosauru"
+   ]
+  },
+  {
+   "display": "Beg",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "beg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Beipiaosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "beipiaosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Berberosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "berberosauru"
+   ],
+   "exact": [
+    "berberosauru"
+   ]
+  },
+  {
+   "display": "Berthasaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "berthasaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Betasuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "betasuchu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bicentenaria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bicentenaria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bicharracosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bicharracosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bienosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bienosauru"
+   ],
+   "exact": [
+    "bienosauru"
+   ]
+  },
+  {
+   "display": "Bihariosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bihariosauru"
+   ],
+   "exact": [
+    "bihariosauru"
+   ]
+  },
+  {
+   "display": "Bissektipelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bissektipelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Blasisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "blasisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Blikanasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "blikanasaure",
+    "blikanasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bolong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bolong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bonapartenykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bonapartenyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bonatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bonatitan"
+   ],
+   "exact": [
+    "bonatitan"
+   ]
+  },
+  {
+   "display": "Bonitasaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bonitasaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Borealopelta",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "borealopelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Borealosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "borealosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boreonykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "boreonyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Borogovia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "borogovia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bothriospondylus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bothriospondylu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boutakioutichnium",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "boutakioutichnium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brachiosaure",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "brachiosaure",
+    "brachiosauru",
+    "brachiosauru altithorax",
+    "brachiosore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brachyceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brachyceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brachylophosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "brachylophosaure",
+    "brachylophosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brachytrachelopan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brachytrachelopan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brasilotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brasilotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bravasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bravasauru"
+   ],
+   "exact": [
+    "bravasauru"
+   ]
+  },
+  {
+   "display": "Bravoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bravoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brohisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brohisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brontomerus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brontomeru",
+    "brontomeru mcintoshi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brontosaure",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "brontosaure",
+    "brontosauru",
+    "brontosauru excelsu",
+    "brontosore"
+   ],
+   "exact": [
+    "brontosaure",
+    "brontosauru"
+   ]
+  },
+  {
+   "display": "Bruhathkayosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bruhathkayosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Buitreraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "buitreraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Buriolestes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "burioleste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Byronosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "byronosauru"
+   ],
+   "exact": [
+    "byronosauru"
+   ]
+  },
+  {
+   "display": "Caenagnathasia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caenagnathasia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caenagnathus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caenagnathu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caieiria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caieiria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caihong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caihong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Calamosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "calamosauru"
+   ],
+   "exact": [
+    "calamosauru"
+   ]
+  },
+  {
+   "display": "Caletodraco",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caletodraco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "camarasaure",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "camarasaure",
+    "camarasauru"
+   ],
+   "exact": [
+    "camarasaure",
+    "camarasauru"
+   ]
+  },
+  {
+   "display": "Camarillasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "camarillasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Camelotia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "camelotia"
+   ],
+   "exact": [
+    "camelotia"
+   ]
+  },
+  {
+   "display": "Camposaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "camposauru"
+   ],
+   "exact": [
+    "camposauru"
+   ]
+  },
+  {
+   "display": "camptosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "brachyrophu",
+    "camptosaure",
+    "camptosauru"
+   ],
+   "exact": [
+    "camptosaure",
+    "camptosauru"
+   ]
+  },
+  {
+   "display": "Campylodoniscus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "campylodoniscu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Canardia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "canardia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carcharodontosaure",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "carcharodontosaure",
+    "carcharodontosauru"
+   ],
+   "exact": [
+    "carcharodontosauru"
+   ]
+  },
+  {
+   "display": "carnotaure",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "carnotaure",
+    "carnotauru",
+    "carnotauru sastrei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caseosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caseosauru"
+   ],
+   "exact": [
+    "caseosauru"
+   ]
+  },
+  {
+   "display": "Cathartesaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cathartesaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caudipteryx",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "caudipteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cedarosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cedarosauru"
+   ],
+   "exact": [
+    "cedarosauru"
+   ]
+  },
+  {
+   "display": "Cedarpelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cedarpelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cedrorestes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cedroreste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "centrosaure",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "centrosaure",
+    "centrosauru"
+   ],
+   "exact": [
+    "centrosaure",
+    "centrosauru"
+   ]
+  },
+  {
+   "display": "Cerasinops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cerasinop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ceratonykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ceratonyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ceratop"
+   ],
+   "exact": [
+    "ceratop"
+   ]
+  },
+  {
+   "display": "cératosaure",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ceratosaure",
+    "ceratosauru"
+   ],
+   "exact": [
+    "ceratosauru"
+   ]
+  },
+  {
+   "display": "Ceratosuchops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ceratosuchop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cetiosauriscus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cetiosauriscu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cetiosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cetiosaure",
+    "cetiosauru"
+   ],
+   "exact": [
+    "cetiosaure",
+    "cetiosauru"
+   ]
+  },
+  {
+   "display": "Changchengornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "changchengorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Changchunsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "changchunsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Changyuraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "changyuraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chaoyangsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chaoyangsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charonosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "charonosauru",
+    "charonosauru jiayinensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chasmosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "chasmosaure",
+    "chasmosauru"
+   ],
+   "exact": [
+    "chasmosaure",
+    "chasmosauru"
+   ]
+  },
+  {
+   "display": "Chebsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chebsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chenanisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chenanisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chialingosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chialingosaure",
+    "chialingosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chiayusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chiayusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chilantaisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chilantaisaure",
+    "chilantaisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chilesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chilesauru"
+   ],
+   "exact": [
+    "chilesauru"
+   ]
+  },
+  {
+   "display": "Chindesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chindesauru"
+   ],
+   "exact": [
+    "chindesauru"
+   ]
+  },
+  {
+   "display": "Chingkankousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chingkankousauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chinshakiangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chinshakiangosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chirostenotes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chirostenote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Choconsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "choconsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chondrosteosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chondrosteosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Choyrodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "choyrodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chromogisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chromogisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chuandongocoelurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chuandongocoeluru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chuanjiesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chuanjiesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chuanqilong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chuanqilong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chubutisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chubutisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chucarosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chucarosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chungkingosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chungkingosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chuxiongosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chuxiongosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cionodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cionodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Citipati",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "citipati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Claosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "claosauru"
+   ],
+   "exact": [
+    "claosauru"
+   ]
+  },
+  {
+   "display": "Clasmodosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "clasmodosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coahuilaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coahuilaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coahuilasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coahuilasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cœlophysis",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "celophysi",
+    "coelophysi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coeluroides",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coeluroide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coelurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coeluru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Colepiocephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "colepiocephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coloradisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coloradisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Comahuesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "comahuesauru",
+    "comahuesauru windhauseni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "compsognathus",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "compsognathe",
+    "compsognathu",
+    "compsognatu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Compsosuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "compsosuchu",
+    "compsosuchu solu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Concavenator",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "concavenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Conchoraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "conchoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Condorraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "condorraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Confuciusornis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "confuciusorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "corythosaure",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "corythosaure",
+    "corythosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Craspedodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "craspedodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Craterosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "craterosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crichtonpelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "crichtonpelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crichtonsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "crichtonsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cristatusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cristatusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crittendenceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "crittendenceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cruxicheiros",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cruxicheiro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cryolophosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cryolophosaure",
+    "cryolophosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cumnoria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cumnoria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "daanosauru",
+    "daanosauru zhangi"
+   ],
+   "exact": [
+    "daanosauru"
+   ]
+  },
+  {
+   "display": "Dacentrurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dacentruru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dachongosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dachongosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daemonosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "daemonosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dahalokely",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dahalokely"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dakotadon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dakotadon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dakotaraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dakotaraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daliansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "daliansauru"
+   ],
+   "exact": [
+    "daliansauru"
+   ]
+  },
+  {
+   "display": "Damalasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "damalasauru"
+   ],
+   "exact": [
+    "damalasauru"
+   ]
+  },
+  {
+   "display": "Dandakosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dandakosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dashanpusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dashanpusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "daspletosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "daspletosaure",
+    "daspletosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Datonglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "datonglong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Datousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "datousauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daxiatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "daxiatitan"
+   ],
+   "exact": [
+    "daxiatitan"
+   ]
+  },
+  {
+   "display": "deinocheirus",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "deinocheiru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Deinodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "deinodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "deinonychus",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "deinonychu",
+    "deinonychu antirrhopu",
+    "deinonyque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Delapparentia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "delapparentia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Deltadromeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "deltadromeu",
+    "deltadromeu agili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Demandasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "demandasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Denversaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "denversauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Deuterotetrapous",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "deuterotetrapou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diabloceratops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "diabloceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diamantinasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diamantinasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dicraeosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dicraeosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dilong",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dilong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dilophosaure",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "dilophosaure",
+    "dilophosauru",
+    "dilophosauru wetherilli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diluvicursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diluvicursor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dimétrodon",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "dimetrodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dimorphodon",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "dimorphodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dineobellator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dineobellator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "diplodocus",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "diplodocu",
+    "diplodocu carnegii",
+    "diplodocu hallorum",
+    "seismosaure",
+    "seismosauru",
+    "sismosaure"
+   ],
+   "exact": [
+    "seismosaure",
+    "seismosauru",
+    "sismosaure"
+   ]
+  },
+  {
+   "display": "Diplotomodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diplotomodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diuqin",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diuqin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dolichosuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dolichosuchu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dongbeititan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dongbeititan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dongyangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dongyangosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dornraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dornraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Draconyx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "draconyx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dracopelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dracopelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dracoraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dracoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dracorex",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "dracorex",
+    "dracorex hogwartsia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dracovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dracovenator"
+   ],
+   "exact": [
+    "dracovenator"
+   ]
+  },
+  {
+   "display": "Dravidosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dravidosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dreadnoughtus",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "dreadnoughtu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Drinker",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "drinker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dromaeosaure",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "dromaeosaure",
+    "dromaeosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dromaeosauroides",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dromaeosauroide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dromiceiomimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dromiceiomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dryosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dryosaure",
+    "dryosauru"
+   ],
+   "exact": [
+    "dryosaure",
+    "dryosauru"
+   ]
+  },
+  {
+   "display": "Dryptosauroides",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dryptosauroide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dryptosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dryptosaure",
+    "dryptosauru",
+    "laelap"
+   ],
+   "exact": [
+    "dryptosaure",
+    "dryptosauru"
+   ]
+  },
+  {
+   "display": "Dubreuillosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dubreuillosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Duonychus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "duonychu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Duriatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "duriatitan"
+   ],
+   "exact": [
+    "duriatitan"
+   ]
+  },
+  {
+   "display": "Duriavenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "duriavenator"
+   ],
+   "exact": [
+    "duriavenator"
+   ]
+  },
+  {
+   "display": "Dysalotosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dysalotosauru"
+   ],
+   "exact": [
+    "dysalotosauru"
+   ]
+  },
+  {
+   "display": "Dysganus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dysganu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dyslocosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dyslocosauru"
+   ],
+   "exact": [
+    "dyslocosauru"
+   ]
+  },
+  {
+   "display": "Dystrophaeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dystrophaeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dzharacursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dzharacursor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dzharatitanis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dzharatitani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Echinodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "echinodon"
+   ],
+   "exact": [
+    "echinodon"
+   ]
+  },
+  {
+   "display": "Edmontonia",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "edmontonia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "edmontosaure",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "anatosaure",
+    "anatosauru",
+    "edmontosaure",
+    "edmontosauru",
+    "trachodon"
+   ],
+   "exact": [
+    "anatosaure",
+    "anatosauru",
+    "trachodon"
+   ]
+  },
+  {
+   "display": "Efraasia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "efraasia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Einiosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "einiosaure",
+    "einiosauru"
+   ],
+   "exact": [
+    "einiosaure",
+    "einiosauru"
+   ]
+  },
+  {
+   "display": "Ekrixinatosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ekrixinatosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elaltitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "elaltitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "élasmosaure",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "elasmosaure",
+    "elasmosauru"
+   ],
+   "exact": [
+    "elasmosaure",
+    "elasmosauru"
+   ]
+  },
+  {
+   "display": "Elemgasem",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "elemgasem"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elmisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "elmisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elrhazosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "elrhazosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Emausaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "emausaure",
+    "emausauru"
+   ],
+   "exact": [
+    "emausaure",
+    "emausauru"
+   ]
+  },
+  {
+   "display": "Enigmacursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "enigmacursor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Enigmosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "enigmosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eoabelisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eoabelisauru"
+   ],
+   "exact": [
+    "eoabelisauru"
+   ]
+  },
+  {
+   "display": "Eocarcharia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eocarcharia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eocursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eocursor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eolambia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eolambia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eomamenchisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eomamenchisauru"
+   ],
+   "exact": [
+    "eomamenchisauru"
+   ]
+  },
+  {
+   "display": "Eopengornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eopengorni"
+   ],
+   "exact": [
+    "eopengorni"
+   ]
+  },
+  {
+   "display": "eoraptor",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "eoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eosinopteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eosinopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eotrachodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eotrachodon"
+   ],
+   "exact": [
+    "eotrachodon"
+   ]
+  },
+  {
+   "display": "Eotriceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eotriceratop",
+    "eotriceratop xerinsulari"
+   ],
+   "exact": [
+    "eotriceratop"
+   ]
+  },
+  {
+   "display": "Eotyrannus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eotyrannu"
+   ],
+   "exact": [
+    "eotyrannu"
+   ]
+  },
+  {
+   "display": "Eousdryosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eousdryosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Epachthosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "epachthosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Epanterias",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "epanteria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Epichirostenotes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "epichirostenote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Epidendrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "epidendrosauru",
+    "epidendrosauru ninchengensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Epidexipteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "epidexipteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Equijubus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "equijubu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erectopus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "erectopu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erketu",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "erketu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erliansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "erliansauru"
+   ],
+   "exact": [
+    "erliansauru"
+   ]
+  },
+  {
+   "display": "Erlikosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "erlikosauru"
+   ],
+   "exact": [
+    "erlikosauru"
+   ]
+  },
+  {
+   "display": "Eshanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eshanosauru"
+   ],
+   "exact": [
+    "eshanosauru"
+   ]
+  },
+  {
+   "display": "Eucamerotus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eucamerotu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euhelopus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "euhelopu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "euoplocéphale",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "euoplocephale",
+    "euoplocephalu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euronychodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "euronychodon"
+   ],
+   "exact": [
+    "euronychodon"
+   ]
+  },
+  {
+   "display": "Europasaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "europasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Europatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "europatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Europelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "europelta"
+   ],
+   "exact": [
+    "europelta"
+   ]
+  },
+  {
+   "display": "Eustreptospondylus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eustreptospondylu"
+   ],
+   "exact": [
+    "eustreptospondylu"
+   ]
+  },
+  {
+   "display": "Falcarius",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "falcariu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferganasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ferganasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferganocephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ferganocephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferrisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ferrisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Foraminacephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "foraminacephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fosterovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fosterovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fruitadens",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fruitaden"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fukuiraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fukuiraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fukuisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fukuisauru"
+   ],
+   "exact": [
+    "fukuisauru"
+   ]
+  },
+  {
+   "display": "Fukuititan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fukuititan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fukuivenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fukuivenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Furcatoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "furcatoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fusuisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fusuisauru"
+   ],
+   "exact": [
+    "fusuisauru"
+   ]
+  },
+  {
+   "display": "Futalognkosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "futalognkosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fylax",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fylax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galeamopus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "galeamopu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gallimimus",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "gallimime",
+    "gallimimu",
+    "gallimimu bullatu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galveosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "galveosauru",
+    "galvesauru"
+   ],
+   "exact": [
+    "galveosauru"
+   ]
+  },
+  {
+   "display": "Gannansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gannansauru"
+   ],
+   "exact": [
+    "gannansauru"
+   ]
+  },
+  {
+   "display": "Gansus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gansu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gargantuavis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gargantuavi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gargoyleosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gargoyleosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Garrigatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "garrigatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Garudimimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "garudimimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Garumbatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "garumbatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gasosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gasosaure",
+    "gasosauru"
+   ],
+   "exact": [
+    "gasosaure",
+    "gasosauru"
+   ]
+  },
+  {
+   "display": "Gastonia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gastonia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Geminiraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "geminiraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Genusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "genusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Genyodectes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "genyodecte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Geranosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "geranosauru"
+   ],
+   "exact": [
+    "geranosauru"
+   ]
+  },
+  {
+   "display": "Gideonmantellia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gideonmantellia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "giganotosaure",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "giganotosaure",
+    "giganotosauru",
+    "giganotosauru carolinii",
+    "giganotosore",
+    "giganotosoru",
+    "gigantosaure"
+   ],
+   "exact": [
+    "giganotosaure",
+    "giganotosauru",
+    "gigantosaure"
+   ]
+  },
+  {
+   "display": "Gigantoraptor",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gigantoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gigantosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gigantosauru"
+   ],
+   "exact": [
+    "gigantosauru"
+   ]
+  },
+  {
+   "display": "Gigantspinosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gigantspinosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gilmoreosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gilmoreosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giraffatitan",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "giraffatitan",
+    "giraffatitan brancai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Glacialisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "glacialisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Glyptodontopelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "glyptodontopelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gnathovorax",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gnathovorax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gobiceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gobiceratop"
+   ],
+   "exact": [
+    "gobiceratop"
+   ]
+  },
+  {
+   "display": "Gobisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gobisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gobititan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gobititan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gobivenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gobivenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gojirasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gojirasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gondwanatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gondwanatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gongbusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gongbusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gongpoquansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gongpoquansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gongxianosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gongxianosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gonkoken",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gonkoken"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gorgosaure",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gorgosaure",
+    "gorgosauru"
+   ],
+   "exact": [
+    "gorgosaure",
+    "gorgosauru"
+   ]
+  },
+  {
+   "display": "Goyocephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "goyocephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Graciliceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "graciliceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Graciliraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "graciliraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gravitholus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gravitholu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gremlin",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gremlin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gryposaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gryposauru",
+    "gryposauru monumentensi"
+   ],
+   "exact": [
+    "gryposauru"
+   ]
+  },
+  {
+   "display": "Guaibasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "guaibasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guanlong",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "guanlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guemesia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "guemesia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gyposaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gyposauru"
+   ],
+   "exact": [
+    "gyposauru"
+   ]
+  },
+  {
+   "display": "hadrosaure",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "hadrosaure",
+    "hadrosauru",
+    "hadrosauru foulkii"
+   ],
+   "exact": [
+    "hadrosaure",
+    "hadrosauru"
+   ]
+  },
+  {
+   "display": "Hagryphus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hagryphu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Halszkaraptor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "halszkaraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hamititan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hamititan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hanssuesia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hanssuesia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haplocanthosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "haplocanthosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haplocheirus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "haplocheiru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Harpymimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "harpymimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haya",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "haya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Helioceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "helioceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heptasteornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "heptasteorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "herrerasaure",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "herrerasaure",
+    "herrerasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hesperonychus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hesperonychu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hesperornis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hesperorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hesperornithoides",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hesperornithoide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hesperosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hesperosauru"
+   ],
+   "exact": [
+    "hesperosauru"
+   ]
+  },
+  {
+   "display": "hétérodontosaure",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "heterodontosaure",
+    "heterodontosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hexing",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hexing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hexinlusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hexinlusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heyuannia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "heyuannia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hippodraco",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hippodraco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Histriasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "histriasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hollanda",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hollanda"
+   ],
+   "exact": [
+    "hollanda"
+   ]
+  },
+  {
+   "display": "Homalocephale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "homalocephale",
+    "homalocephalu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hongshanornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hongshanorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hongshanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hongshanosaure",
+    "hongshanosauru"
+   ],
+   "exact": [
+    "hongshanosauru"
+   ]
+  },
+  {
+   "display": "Hoplitosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hoplitosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huabeisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huabeisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huadanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huadanosauru"
+   ],
+   "exact": [
+    "huadanosauru"
+   ]
+  },
+  {
+   "display": "Hualianceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hualianceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huallasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huallasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huanansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huanansauru"
+   ],
+   "exact": [
+    "huanansauru"
+   ]
+  },
+  {
+   "display": "Huanghetitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huanghetitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huaxiagnathus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huaxiagnathu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huayangosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "huayangosaure",
+    "huayangosauru"
+   ],
+   "exact": [
+    "huayangosauru"
+   ]
+  },
+  {
+   "display": "Huehuecanauhtlus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huehuecanauhtlu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Huinculsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huinculsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hulsanpes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hulsanpe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hungarosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hungarosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hylaeosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hylaeosauru",
+    "hyleosaure"
+   ],
+   "exact": [
+    "hylaeosauru"
+   ]
+  },
+  {
+   "display": "Hypacrosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hypacrosaure",
+    "hypacrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypnovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hypnovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypselosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hypselosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypselospinus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hypselospinu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hypsilophodon",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "hypsilophodon",
+    "hypsilophodonte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iberospinus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "iberospinu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ibirania",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ibirania"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ichthyornis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ichthyorni",
+    "ichtyorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ichthyovenator",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ichthyovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ichtyosaure",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "ichthyosaure",
+    "ichthyosauru",
+    "ichtyosaure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Igai",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "igai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ignavusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ignavusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iguanacolossus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "iguanacolossu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "iguanodon",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "hikanodon",
+    "iguanodon",
+    "iguanodon bernissartensi",
+    "iguanodonte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iliosuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "iliosuchu"
+   ],
+   "exact": [
+    "iliosuchu"
+   ]
+  },
+  {
+   "display": "Ilokelesia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ilokelesia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Imperobator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "imperobator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Incisivosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "incisivosaure",
+    "incisivosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Indosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "indosauru",
+    "indosauru matleyi"
+   ],
+   "exact": [
+    "indosauru"
+   ]
+  },
+  {
+   "display": "Indosuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "indosuchu"
+   ],
+   "exact": [
+    "indosuchu"
+   ]
+  },
+  {
+   "display": "Ingenia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ingenia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Inosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "inosauru"
+   ],
+   "exact": [
+    "inosauru"
+   ]
+  },
+  {
+   "display": "Irritator",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "irritator"
+   ],
+   "exact": [
+    "irritator"
+   ]
+  },
+  {
+   "display": "Isaberrysaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "isaberrysaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "isanosauru"
+   ],
+   "exact": [
+    "isanosauru"
+   ]
+  },
+  {
+   "display": "Ischioceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ischioceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ischyrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ischyrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "isisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Issi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "issi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Itemirus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "itemiru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iuticosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "iuticosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iyuku",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "iyuku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jainosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jainosauru"
+   ],
+   "exact": [
+    "jainosauru"
+   ]
+  },
+  {
+   "display": "Jakapil",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jakapil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Janavis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "janavi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Janenschia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "janenschia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jaxartosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jaxartosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jeholornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jeholorni",
+    "shenzhouraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jeyawati",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jeyawati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jiangjunosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jiangjunosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jiangshanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jiangshanosauru"
+   ],
+   "exact": [
+    "jiangshanosauru"
+   ]
+  },
+  {
+   "display": "Jiangxisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jiangxisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jinbeisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jinbeisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jinchuanloong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jinchuanloong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jinfengopteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jinfengopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jintasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jintasauru"
+   ],
+   "exact": [
+    "jintasauru"
+   ]
+  },
+  {
+   "display": "Jiutaisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jiutaisauru"
+   ],
+   "exact": [
+    "jiutaisauru"
+   ]
+  },
+  {
+   "display": "Jobaria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jobaria",
+    "jobaria tiguidensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jurapteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jurapteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Juravenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "juravenator"
+   ],
+   "exact": [
+    "juravenator"
+   ]
+  },
+  {
+   "display": "Kaatedocus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kaatedocu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaijiangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kaijiangosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaijutitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kaijutitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kangnasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kangnasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karongasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "karongasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Katepensaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "katepensauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kazaklambia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kazaklambia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kelmayisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kelmayisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kelumapusaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kelumapusaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kentrosaure",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "kentrosaure",
+    "kentrosauru"
+   ],
+   "exact": [
+    "kentrosaure",
+    "kentrosauru"
+   ]
+  },
+  {
+   "display": "Kerberosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kerberosauru"
+   ],
+   "exact": [
+    "kerberosauru"
+   ]
+  },
+  {
+   "display": "Khaan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "khaan"
+   ],
+   "exact": [
+    "khaan"
+   ]
+  },
+  {
+   "display": "Khankhuuluu",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "khankhuuluu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Khetranisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "khetranisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kholumolumo",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kholumolumo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Khulsanurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "khulsanuru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kileskus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kilesku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kinnareemimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kinnareemimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Klamelisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "klamelisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kol",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Koleken",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "koleken"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Koparion",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "koparion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Koreaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "koreaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Koshisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "koshisauru"
+   ],
+   "exact": [
+    "koshisauru"
+   ]
+  },
+  {
+   "display": "Kosmoceratops",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "kosmoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kotasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kotasauru"
+   ],
+   "exact": [
+    "kotasauru"
+   ]
+  },
+  {
+   "display": "Koutalisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "koutalisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kritosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kritosauru"
+   ],
+   "exact": [
+    "kritosauru"
+   ]
+  },
+  {
+   "display": "kronosaure",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "kronosaure",
+    "kronosauru"
+   ],
+   "exact": [
+    "kronosaure",
+    "kronosauru"
+   ]
+  },
+  {
+   "display": "Kryptops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kryptop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kulceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kulceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kulindadromeus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kulindadromeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kundurosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kundurosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kunmingosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kunmingosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kurupi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kurupi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Labocania",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "labocania"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laevisuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "laevisuchu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lajasvenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lajasvenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lamaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lamaceratop"
+   ],
+   "exact": [
+    "lamaceratop"
+   ]
+  },
+  {
+   "display": "lambéosaure",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "lambeosaure",
+    "lambeosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lametasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lametasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lamplughsaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lamplughsaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lanzhousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lanzhousauru"
+   ],
+   "exact": [
+    "lanzhousauru"
+   ]
+  },
+  {
+   "display": "Laosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "laosauru"
+   ],
+   "exact": [
+    "laosauru"
+   ]
+  },
+  {
+   "display": "Laplatasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "laplatasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lapparentosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lapparentosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laquintasaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "laquintasaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Latenivenatrix",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "latenivenatrix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Latirhinus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "latirhinu"
+   ],
+   "exact": [
+    "latirhinu"
+   ]
+  },
+  {
+   "display": "Leaellynasaura",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "leaellynasaura",
+    "leallynasaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leonerasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "leonerasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leptoceratops",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "leptoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leptorhynchos",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "leptorhyncho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leshansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "leshansauru"
+   ],
+   "exact": [
+    "leshansauru"
+   ]
+  },
+  {
+   "display": "Lesothosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lesothosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lessemsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lessemsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Levnesovia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "levnesovia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lexovisaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lexovisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leyesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "leyesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liaoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liaoceratop"
+   ],
+   "exact": [
+    "liaoceratop"
+   ]
+  },
+  {
+   "display": "Liaoningosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liaoningosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liaoningotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liaoningotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liaoningvenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liaoningvenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liassaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liassauru"
+   ],
+   "exact": [
+    "liassauru"
+   ]
+  },
+  {
+   "display": "Ligabueino",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ligabueino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ligabuesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ligabuesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liliensternus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liliensternu",
+    "liliensternu liliensterni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Limaysaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "limaysauru"
+   ],
+   "exact": [
+    "limaysauru"
+   ]
+  },
+  {
+   "display": "Limusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "limusauru"
+   ],
+   "exact": [
+    "limusauru"
+   ]
+  },
+  {
+   "display": "Lingwulong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lingwulong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Linhenykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "linhenyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Linheraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "linheraptor",
+    "linheraptor exquisitu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Linhevenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "linhevenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "liopleurodon",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "liopleurodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liubangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "liubangosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Llukalkan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "llukalkan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lohuecotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lohuecotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lokiceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lokiceratop"
+   ],
+   "exact": [
+    "lokiceratop"
+   ]
+  },
+  {
+   "display": "Lophostropheus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lophostropheu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Loricatosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "loricatosauru"
+   ],
+   "exact": [
+    "loricatosauru"
+   ]
+  },
+  {
+   "display": "Loricosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "loricosauru"
+   ],
+   "exact": [
+    "loricosauru"
+   ]
+  },
+  {
+   "display": "Losillasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "losillasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luanchuanraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "luanchuanraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lucianovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lucianovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lufengosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lufengosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luoyanggia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "luoyanggia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lurdusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lurdusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lusotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lusotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lusovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lusovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lycorhinus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lycorhinu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lythronax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lythronax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Machairasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "machairasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Machairoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "machairoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Macrogryphosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "macrogryphosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Macrurosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "macrurosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Magnamanus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "magnamanu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Magnapaulia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "magnapaulia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Magnirostris",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "magnirostri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Magnosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "magnosauru"
+   ],
+   "exact": [
+    "magnosauru"
+   ]
+  },
+  {
+   "display": "Magyarosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "magyarosaure",
+    "magyarosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mahakala",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mahakala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mahuidacursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mahuidacursor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maiasaura",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "maiasaura",
+    "maiasaure"
+   ],
+   "exact": [
+    "maiasaure"
+   ]
+  },
+  {
+   "display": "Maip",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "maip"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Majungasaurus",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "majungasaure",
+    "majungasauru",
+    "majungatholu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malarguesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "malarguesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malawisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "malawisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maleevus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "maleevu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malefica",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "malefica"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mamenchisaure",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "mamenchisaure",
+    "mamenchisauru",
+    "mamenchisoru"
+   ],
+   "exact": [
+    "mamenchisauru"
+   ]
+  },
+  {
+   "display": "Mandschurosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mandschurosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manidens",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "maniden"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mansourasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mansourasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mantellisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mantellisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mapusaure",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "mapusaure",
+    "mapusauru"
+   ],
+   "exact": [
+    "mapusaure",
+    "mapusauru"
+   ]
+  },
+  {
+   "display": "Marisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "marisauru"
+   ],
+   "exact": [
+    "marisauru"
+   ]
+  },
+  {
+   "display": "Marshosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "marshosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Martharaptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "martharaptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Masiakasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "masiakasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Massospondylus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "aristosauru",
+    "massospondylu"
+   ],
+   "exact": [
+    "aristosauru"
+   ]
+  },
+  {
+   "display": "Matheronodon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "matheronodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maxakalisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "maxakalisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mbiresaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mbiresauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mégalosaure",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "megalosaure",
+    "megalosauru",
+    "megalosauru bucklandii"
+   ],
+   "exact": [
+    "megalosauru"
+   ]
+  },
+  {
+   "display": "Megapnosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "megapnosauru",
+    "megapnosauru kayentakatae"
+   ],
+   "exact": [
+    "megapnosauru"
+   ]
+  },
+  {
+   "display": "Megaraptor",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "megaraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Melanorosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "melanorosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mendozasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mendozasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Menefeeceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "menefeeceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Menucocelsior",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "menucocelsior"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mercuriceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mercuriceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Meroktenos",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "merokteno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mexidracon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mexidracon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Microceratus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "microceratu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Microcoelus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "microcoelu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Micropachycephalosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "micropachycephalosauru",
+    "mycropachycephalosaure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "microraptor",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "cryptovolan",
+    "microraptor",
+    "microraptor gui",
+    "microraptorien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Microvenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "microvenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Minmi",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "minmi"
+   ],
+   "exact": [
+    "minmi"
+   ]
+  },
+  {
+   "display": "Minotaurasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "minotaurasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Miragaia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "miragaia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mirischia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mirischia",
+    "mirischia asymmetrica"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mnyamawamtuka",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mnyamawamtuka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mochlodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mochlodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mongolosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mongolosauru"
+   ],
+   "exact": [
+    "mongolosauru"
+   ]
+  },
+  {
+   "display": "Monkonosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "monkonosauru"
+   ],
+   "exact": [
+    "monkonosauru"
+   ]
+  },
+  {
+   "display": "Monoclonius",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "monocloniu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monolophosaurus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "monolophosaure",
+    "monolophosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mononykus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mononyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Montanoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "montanoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morelladon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "morelladon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morinosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "morinosauru"
+   ],
+   "exact": [
+    "morinosauru"
+   ]
+  },
+  {
+   "display": "Morrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "morrosauru"
+   ],
+   "exact": [
+    "morrosauru"
+   ]
+  },
+  {
+   "display": "Mosaiceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mosaiceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mosasaure",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "mosasaure",
+    "mosasauru",
+    "mosasore",
+    "mososaure"
+   ],
+   "exact": [
+    "mosasaure",
+    "mosasauru",
+    "mososaure"
+   ]
+  },
+  {
+   "display": "Murusraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "murusraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Musankwa",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "musankwa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mussaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mussauru"
+   ],
+   "exact": [
+    "mussauru"
+   ]
+  },
+  {
+   "display": "Muttaburrasaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "muttaburrasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Muyelensaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "muyelensauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mymoorapelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mymoorapelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nambalia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nambalia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nankangia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nankangia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nanosauru"
+   ],
+   "exact": [
+    "nanosauru"
+   ]
+  },
+  {
+   "display": "Nanotyrannus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "nanotyrannu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nanshiungosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nanshiungosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nanuqsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nanuqsauru"
+   ],
+   "exact": [
+    "nanuqsauru"
+   ]
+  },
+  {
+   "display": "Nanyangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nanyangosauru"
+   ],
+   "exact": [
+    "nanyangosauru"
+   ]
+  },
+  {
+   "display": "Napaisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "napaisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Narambuenatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "narambuenatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nasutoceratops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nasutoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Natovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "natovenator"
+   ],
+   "exact": [
+    "natovenator"
+   ]
+  },
+  {
+   "display": "Navajoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "navajoceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nebulasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nebulasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nedcolbertia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nedcolbertia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nedoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diceratop",
+    "nedoceratop"
+   ],
+   "exact": [
+    "diceratop",
+    "nedoceratop"
+   ]
+  },
+  {
+   "display": "Neimongosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "neimongosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nemegtomaia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nemegtomaia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nemegtosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nemegtosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Neosodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "neosodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Neovenator",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "neovenator"
+   ],
+   "exact": [
+    "neovenator"
+   ]
+  },
+  {
+   "display": "Neuquenraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "neuquenraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Neuquensaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "neuquensauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nigersaurus",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "nigersaure",
+    "nigersauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ningyuansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ningyuansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niobrarasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "niobrarasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nipponosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nipponosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Noasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "noasauru"
+   ],
+   "exact": [
+    "noasauru"
+   ]
+  },
+  {
+   "display": "Nodocephalosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nodocephalosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nodosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "nodosaure",
+    "nodosauru"
+   ],
+   "exact": [
+    "nodosaure",
+    "nodosauru"
+   ]
+  },
+  {
+   "display": "Nomingia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nomingia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nopcsaspondylus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nopcsaspondylu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Normanniasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "normanniasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nothronychus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nothronychu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Notoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "notoceratop"
+   ],
+   "exact": [
+    "notoceratop"
+   ]
+  },
+  {
+   "display": "Notocolossus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "notocolossu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Notohypsilophodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "notohypshilophodon",
+    "notohypsilophodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nullotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nullotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nurosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nurosauru"
+   ],
+   "exact": [
+    "nurosauru"
+   ]
+  },
+  {
+   "display": "Nuthetes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nuthete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nyasasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nyasasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ohmdenosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ohmdenosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ojoraptorsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ojoraptorsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oligosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oligosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Olorotitan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "olorotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Omeisaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "omeisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ondogurvel",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ondogurvel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oohkotokia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oohkotokia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Opisthocoelicaudia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "opisthocoelicaudia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oplosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oplosauru"
+   ],
+   "exact": [
+    "oplosauru"
+   ]
+  },
+  {
+   "display": "Orkoraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "orkoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ornatops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ornatop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ornatotholus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ornatotholu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ornithodesmus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ornithodesmu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ornitholestes",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ornitholeste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ornithomimus",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "ornithomime",
+    "ornithomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ornithopsis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ornithopsi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orodromeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "orodromeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oryctodromeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oryctodromeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Osmakasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "osmakasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ostafrikasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ostafrikasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ostromia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ostromia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Othnielosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "othnielosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ouranosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "ouranosaure",
+    "ouranosauru"
+   ],
+   "exact": [
+    "ouranosaure",
+    "ouranosauru"
+   ]
+  },
+  {
+   "display": "Overosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "overosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oviraptor",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "oviraptor",
+    "oviraptor philoceratop"
+   ],
+   "exact": [
+    "oviraptor"
+   ]
+  },
+  {
+   "display": "Owenodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "owenodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oxalaia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oxalaia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ozraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ozraptor"
+   ],
+   "exact": [
+    "ozraptor"
+   ]
+  },
+  {
+   "display": "pachycéphalosaure",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "pachycephalosaure",
+    "pachycephalosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pachyrhinosaure",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "pachyrhinosaure",
+    "pachyrhinosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pachysuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pachysuchu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pakisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pakisauru"
+   ],
+   "exact": [
+    "pakisauru"
+   ]
+  },
+  {
+   "display": "Paludititan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "paludititan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pampadromaeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pampadromaeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pamparaptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pamparaptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panamericansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "panamericansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panguraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "panguraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panoplosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "panoplosauru",
+    "panoplosauru miru"
+   ],
+   "exact": [
+    "panoplosauru"
+   ]
+  },
+  {
+   "display": "Panphagia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "panphagia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pantydraco",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pantydraco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paralitherizinosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "paralitherizinosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paralititan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "paralititan",
+    "paralititan stromeri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paranthodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "paranthodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pararhabdodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pararhabdodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "parasaurolophus",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "parasaurolophe",
+    "parasaurolophu",
+    "parasaurolophu walkeri"
+   ],
+   "exact": [
+    "parasaurolophu"
+   ]
+  },
+  {
+   "display": "Paraxenisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "paraxenisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Parksosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "parksosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paronychodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "paronychodon"
+   ],
+   "exact": [
+    "paronychodon"
+   ]
+  },
+  {
+   "display": "Parvicursor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "parvicursor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Patagonykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "patagonyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Patagopelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "patagopelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Patagopteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "patagopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Patagosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "patagosauru",
+    "patagosauru fariasi"
+   ],
+   "exact": [
+    "patagosauru"
+   ]
+  },
+  {
+   "display": "Patagotitan",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "patagotitan",
+    "patagotitan mayorum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pawpawsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pawpawsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pectinodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pectinodon"
+   ],
+   "exact": [
+    "pectinodon"
+   ]
+  },
+  {
+   "display": "Pedopenna",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pedopenna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pegomastax",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pegomastax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pelecanimimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pelecanimimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pellegrinisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pellegrinisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pelorosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pelorosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pendraig",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pendraig"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Penelopognathus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "penelopognathu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pengornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pengorni"
+   ],
+   "exact": [
+    "pengorni"
+   ]
+  },
+  {
+   "display": "pentacératops",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "pentaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Petrobrasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "petrobrasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phaedrolosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "phaedrolosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "philovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phuwiangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "phuwiangosauru",
+    "phuwiangosauru sirindhornae"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phuwiangvenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "phuwiangvenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Piatnitzkysaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "piatnitzkysauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pinacosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pinacosauru"
+   ],
+   "exact": [
+    "pinacosauru"
+   ]
+  },
+  {
+   "display": "Pisanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "juan a pisano",
+    "pisanosaure",
+    "pisanosauridae",
+    "pisanosauride",
+    "pisanosauru",
+    "pisanosauru mertii"
+   ],
+   "exact": [
+    "pisanosaure",
+    "pisanosauru"
+   ]
+  },
+  {
+   "display": "Pitekunsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pitekunsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Piveteausaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "piveteausauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plateosauravus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "plateosauravu"
+   ],
+   "exact": [
+    "plateosauravu"
+   ]
+  },
+  {
+   "display": "plateosaure",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dimodosauru",
+    "plateosaure",
+    "plateosauru",
+    "sellosauru"
+   ],
+   "exact": [
+    "plateosauru",
+    "sellosauru"
+   ]
+  },
+  {
+   "display": "Platytholus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "platytholu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plesiohadros",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "plesiohadro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plésiosaure",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "plesiosaure",
+    "plesiosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pleurocoelus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pleurocoelu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Podokesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "podokesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Poekilopleuron",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "poekilopleuron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polacanthus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "polacanthe",
+    "polacanthu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polarornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "polarorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Portellsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "portellsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pradhania",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pradhania"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prenocephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "prenocephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prenoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "prenoceratop"
+   ],
+   "exact": [
+    "prenoceratop"
+   ]
+  },
+  {
+   "display": "Proa",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "proa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Probactrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "probactrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Probrachylophosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "probrachylophosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Proceratosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "proceratosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Procompsognathus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "procompsognathu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Propanoplosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "propanoplosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prosaurolophus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "prosaurolophu"
+   ],
+   "exact": [
+    "prosaurolophu"
+   ]
+  },
+  {
+   "display": "Protarchaeopteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "protarchaeopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Protoavis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "protoavi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "protocératops",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "protoceratop",
+    "protoceratop andrewsi"
+   ],
+   "exact": [
+    "protoceratop"
+   ]
+  },
+  {
+   "display": "Protognathosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "protognathosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "psittacosaure",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "psittacosaure",
+    "psittacosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ptéranodon",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "pteranodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ptérodactyle",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "pterodactyl",
+    "pterodactyle",
+    "pterodactylu",
+    "pterodactylu antiquu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pterospondylus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pterospondylu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Puertasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "puertasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pukyongosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pukyongosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pulanesaura",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pulanesaura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Punatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "punatitan"
+   ],
+   "exact": [
+    "punatitan"
+   ]
+  },
+  {
+   "display": "Pycnonemosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pycnonemosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyroraptor",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pyroraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qantassaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qantassauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qianjiangsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qianjiangsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qianlong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qianlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qianzhousaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pinocchio rex",
+    "qianzhousauru"
+   ],
+   "exact": [
+    "qianzhousauru"
+   ]
+  },
+  {
+   "display": "Qiaowanlong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qiaowanlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qijianglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qijianglong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qingxiusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qingxiusauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qinlingosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qinlingosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qiupalong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qiupalong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qiupanykus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "qiupanyku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quaesitosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "quaesitosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quetecsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "quetecsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quetzalcoatlus",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "quetzalcoatl",
+    "quetzalcoatlu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quilmesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "quilmesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rahiolisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rahiolisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rahonavis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rahonavi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rajasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rajasauru"
+   ],
+   "exact": [
+    "rajasauru"
+   ]
+  },
+  {
+   "display": "Rapator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rapator"
+   ],
+   "exact": [
+    "rapator"
+   ]
+  },
+  {
+   "display": "Rapetosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rapetosauru"
+   ],
+   "exact": [
+    "rapetosauru"
+   ]
+  },
+  {
+   "display": "Raptorex",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "raptorex"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ratchasimasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ratchasimasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rayososaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rayososauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rebbachisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rebbachisaure",
+    "rebbachisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Regaliceratops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "regaliceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Regnosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "regnosauru"
+   ],
+   "exact": [
+    "regnosauru"
+   ]
+  },
+  {
+   "display": "Rhabdodon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rhabdodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhadinosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rhadinosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rhamphorhynchus",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "ramphorhynque",
+    "rhamphorhynchu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhinorex",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rhinorex"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhoetosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rhoetosauru"
+   ],
+   "exact": [
+    "rhoetosauru"
+   ]
+  },
+  {
+   "display": "Rhomaleopakhus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rhomaleopakhu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Richardoestesia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "richardoestesia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rinchenia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rinchenia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rinconsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rinconsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riojasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "riojasauru"
+   ],
+   "exact": [
+    "riojasauru"
+   ]
+  },
+  {
+   "display": "Riojavenatrix",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "riojavenatrix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riparovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "riparovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ruehleia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ruehleia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rugocaudia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rugocaudia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rugops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rugop",
+    "rugop primu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ruixinia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ruixinia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rukwatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rukwatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ruyangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ruyangosauru"
+   ],
+   "exact": [
+    "ruyangosauru"
+   ]
+  },
+  {
+   "display": "Sahaliyania",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sahaliyania"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saichania",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saichania"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saltasaurus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "saltasaure",
+    "saltasauru"
+   ],
+   "exact": [
+    "saltasauru"
+   ]
+  },
+  {
+   "display": "Saltriosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saltriosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sanjuansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sanjuansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sanpasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sanpasauru"
+   ],
+   "exact": [
+    "sanpasauru"
+   ]
+  },
+  {
+   "display": "Santanaraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "santanaraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sanxiasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sanxiasauru"
+   ],
+   "exact": [
+    "sanxiasauru"
+   ]
+  },
+  {
+   "display": "Sarahsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sarahsauru"
+   ],
+   "exact": [
+    "sarahsauru"
+   ]
+  },
+  {
+   "display": "Sarcolestes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sarcoleste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sarcosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sarcosauru"
+   ],
+   "exact": [
+    "sarcosauru"
+   ]
+  },
+  {
+   "display": "Sarmientosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sarmientosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sasayamagnomus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sasayamagnomu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saurolophus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "saurolophe",
+    "saurolophu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sauroniops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sauroniop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sauropelta",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sauropelta"
+   ],
+   "exact": [
+    "sauropelta"
+   ]
+  },
+  {
+   "display": "Saurophaganax",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saurophaganax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sauroplites",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sauroplite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sauroposeidon",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sauroposeidon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saurornithoides",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saurornithoide",
+    "saurornithoide mongoliensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saurornitholestes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saurornitholeste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Savannasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "savannasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scansoriopteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "scansoriopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scelidosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "scelidosaure",
+    "scelidosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Schleitheimia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "schleitheimia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scipionyx",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "scipionyx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sciurumimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sciurumimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scolosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "scolosauru"
+   ],
+   "exact": [
+    "scolosauru"
+   ]
+  },
+  {
+   "display": "Scutellosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "scutellosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Secernosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "secernosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Segisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "segisauru"
+   ],
+   "exact": [
+    "segisauru"
+   ]
+  },
+  {
+   "display": "Segnosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "segnosauru"
+   ],
+   "exact": [
+    "segnosauru"
+   ]
+  },
+  {
+   "display": "Seitaad",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "seitaad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sektensaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sektensauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Serendipaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "serendipaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shamosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shamosauru"
+   ],
+   "exact": [
+    "shamosauru"
+   ]
+  },
+  {
+   "display": "Shanag",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shanag"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shantungosaurus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "shantungosaure",
+    "shantungosauru"
+   ],
+   "exact": [
+    "shantungosauru"
+   ]
+  },
+  {
+   "display": "Shanyangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shanyangosauru"
+   ],
+   "exact": [
+    "shanyangosauru"
+   ]
+  },
+  {
+   "display": "Shaochilong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chilantaisauru maortuensi",
+    "shaochilong",
+    "shaochilong maortuensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shenzhousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shenzhousauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shidaisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shidaisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shingopana",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shingopana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shixinggia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shixinggia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shri",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shuangmiaosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shuangmiaosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shunosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "shunosauru"
+   ],
+   "exact": [
+    "shunosauru"
+   ]
+  },
+  {
+   "display": "Shuvuuia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shuvuuia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Siamodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siamodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Siamosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siamosaure",
+    "siamosauru"
+   ],
+   "exact": [
+    "siamosaure",
+    "siamosauru"
+   ]
+  },
+  {
+   "display": "Siamotyrannus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siamotyrannu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Siats",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sibirotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sibirotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sierraceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sierraceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Siluosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siluosauru"
+   ],
+   "exact": [
+    "siluosauru"
+   ]
+  },
+  {
+   "display": "Silutitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "silutitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Silvisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "silvisauru"
+   ],
+   "exact": [
+    "silvisauru"
+   ]
+  },
+  {
+   "display": "Similicaudipteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "similicaudipteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinocalliopteryx",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinocalliopteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinoceratop"
+   ],
+   "exact": [
+    "sinoceratop"
+   ]
+  },
+  {
+   "display": "Sinocoelurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinocoeluru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinornithoides",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinornithoide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinornithomimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinornithomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinornithosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sinornithosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinosauropteryx",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sinosauropteryx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinosauru"
+   ],
+   "exact": [
+    "sinosauru"
+   ]
+  },
+  {
+   "display": "Sinovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinraptor",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sinraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinusonasus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sinusonasu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sirindhorna",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sirindhorna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Skorpiovenator",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "skorpiovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sonidosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sonidosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sonorasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sonorasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spectrovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spectrovenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sphaerotholus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sphaerotholu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spiclypeus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spiclypeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spicomellus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spicomellu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spinophorosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spinophorosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "spinosaure",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "spinosaure",
+    "spinosauru",
+    "spinosauru aegyptiacu",
+    "spinosore"
+   ],
+   "exact": [
+    "spinosaure",
+    "spinosauru"
+   ]
+  },
+  {
+   "display": "Spinostropheus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spinostropheu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spondylosoma",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "spondylosoma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Staurikosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "staurikosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stégocéras",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "stegocera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stegopelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stegopelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stégosaure",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "stegosaure",
+    "stegosauru",
+    "stegosore"
+   ],
+   "exact": [
+    "stegosauru"
+   ]
+  },
+  {
+   "display": "Stegouros",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stegouro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stellasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stellasauru"
+   ],
+   "exact": [
+    "stellasauru"
+   ]
+  },
+  {
+   "display": "Stenonychosaure",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stenonychosaure",
+    "stenonychosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stenopelix",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stenopelix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stokesosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stokesosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Streptospondylus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "streptospondylu"
+   ],
+   "exact": [
+    "streptospondylu"
+   ]
+  },
+  {
+   "display": "struthiomimus",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "struthiomime",
+    "struthiomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Struthiosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "struthiosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stygimoloch",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pachycephalosauru spinifer",
+    "stygimoloch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "styracosaure",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "styracosaure",
+    "styracosauru"
+   ],
+   "exact": [
+    "styracosaure"
+   ]
+  },
+  {
+   "display": "suchomimus",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "suchiomimu",
+    "suchomime",
+    "suchomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Suchosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "suchosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sulaimanisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sulaimanisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Supersaurus",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "supersaure",
+    "supersauru",
+    "supersauru vivianae"
+   ],
+   "exact": [
+    "supersaure"
+   ]
+  },
+  {
+   "display": "Suuwassea",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "suuwassea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Syngonosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "syngonosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Szechuanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "szechuanosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tachiraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tachiraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taleta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "taleta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Talos",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "talo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tamarro",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tamarro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tambatitanis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tambatitani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tameryraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tameryraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tangvayosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tangvayosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tanius",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "taniu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tanycolagreus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tanycolagreu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taohelong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "taohelong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tapuiasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tapuiasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tarascosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tarascosaure",
+    "tarascosauru",
+    "tarascosauru salluvicu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarbosaure",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "tarbosaure",
+    "tarbosauru"
+   ],
+   "exact": [
+    "tarbosaure",
+    "tarbosauru"
+   ]
+  },
+  {
+   "display": "Tarchia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tarchia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tastavinsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tastavinsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tatankacephalus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tatankacephalu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tatankaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tatankaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tataouinea",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tataouinea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tatisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tatisauru"
+   ],
+   "exact": [
+    "tatisauru"
+   ]
+  },
+  {
+   "display": "Taurovenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "taurovenator"
+   ],
+   "exact": [
+    "taurovenator"
+   ]
+  },
+  {
+   "display": "Taveirosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "taveirosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tawa",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tawa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tazoudasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tazoudasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tehuelchesaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tehuelchesauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Teinurosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "teinurosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Telmatosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "telmatosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tendaguria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tendaguria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tengrisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tengrisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tenontosaure",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tenontosaure",
+    "tenontosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Teratophoneus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "teratophoneu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Terminocavus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "terminocavu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tethyshadros",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tethyshadro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Texacephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "texacephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Teyuwasu",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "teyuwasu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tharosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tharosauru"
+   ],
+   "exact": [
+    "tharosauru"
+   ]
+  },
+  {
+   "display": "Thecocoelurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "thecocoeluru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thecodontosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "thecodontosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thecospondylus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "thecospondylu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Theiophytalia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "theiophytalia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "therizinosaure",
+   "tier": 6,
+   "score": 0.3,
+   "forms": [
+    "therizinosaure",
+    "therizinosauru",
+    "therizinosauru cheloniformi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thescelosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bugenasaura",
+    "thescelosaure",
+    "thescelosauridae",
+    "thescelosaurinae",
+    "thescelosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thyreosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "thyreosauru"
+   ],
+   "exact": [
+    "thyreosauru"
+   ]
+  },
+  {
+   "display": "Tianchisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tianchiasauru",
+    "tianchisauru"
+   ],
+   "exact": [
+    "tianchisauru"
+   ]
+  },
+  {
+   "display": "Tianyulong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tianyulong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tienshanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tienshanosauru"
+   ],
+   "exact": [
+    "tienshanosauru"
+   ]
+  },
+  {
+   "display": "Timimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "timimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Timurlengia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "timurlengia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Titanoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "titanoceratop"
+   ],
+   "exact": [
+    "titanoceratop"
+   ]
+  },
+  {
+   "display": "Titanomachya",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "titanomachya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "titanosaure",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "titanosaure",
+    "titanosauru"
+   ],
+   "exact": [
+    "titanosaure",
+    "titanosauru"
+   ]
+  },
+  {
+   "display": "Tlatolophus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tlatolophu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tochisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tochisauru"
+   ],
+   "exact": [
+    "tochisauru"
+   ]
+  },
+  {
+   "display": "Tonganosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tonganosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tongtianlong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tongtianlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tornieria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tornieria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "torosaure",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "torosaure",
+    "torosauru"
+   ],
+   "exact": [
+    "torosaure",
+    "torosauru"
+   ]
+  },
+  {
+   "display": "torvosaure",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "torvosaure",
+    "torvosauru"
+   ],
+   "exact": [
+    "torvosaure",
+    "torvosauru"
+   ]
+  },
+  {
+   "display": "Tototlmimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tototlmimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tralkasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tralkasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Transylvanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "transylvanosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Traukutitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "traukutitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tricératops",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "triceratop",
+    "triceratopse"
+   ],
+   "exact": [
+    "triceratop"
+   ]
+  },
+  {
+   "display": "Trierarchuncus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "trierarchuncu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trigonosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "trigonosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trimucrodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "trimucrodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "troodon",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "troodon",
+    "troodonte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tsaagan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tsaagan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tsintaosaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tsintaosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tuebingosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tuebingosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tuojiangosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tuojiangosaure",
+    "tuojiangosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Turanoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "turanoceratop"
+   ],
+   "exact": [
+    "turanoceratop"
+   ]
+  },
+  {
+   "display": "Turiasaurus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "turiasaure",
+    "turiasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tylocephale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tylocephale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tyrannomimus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tyrannomimu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tyrannosaure",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "t rex",
+    "tirex",
+    "trex",
+    "tyrannosaure",
+    "tyrannosaure rex",
+    "tyrannosauru",
+    "tyrannosauru rex",
+    "tyranosaure"
+   ],
+   "exact": [
+    "tirex",
+    "tyranosaure"
+   ]
+  },
+  {
+   "display": "Tyrannotitan",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tyrannotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Uberabatitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "uberabatitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Udanoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "udanoceratop"
+   ],
+   "exact": [
+    "udanoceratop"
+   ]
+  },
+  {
+   "display": "Udelartitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "udelartitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ugrunaaluk",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ugrunaaluk",
+    "ugrunaaluk kuukpikensi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ultrasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ultrasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ulughbegsaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ulughbegsauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Unenlagia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "unenlagia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Unquillosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "unquillosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Urbacodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "urbacodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Uriash",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "uriash"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Utahceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "utahceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "utahraptor",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "utahraptor",
+    "utahraptor ostrommaysi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Uteodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "uteodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vagaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vagaceratop"
+   ],
+   "exact": [
+    "vagaceratop"
+   ]
+  },
+  {
+   "display": "Valdoraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "valdoraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Valdosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "valdosauru"
+   ],
+   "exact": [
+    "valdosauru"
+   ]
+  },
+  {
+   "display": "Vallibonavenatrix",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vallibonavenatrix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Variraptor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "variraptor",
+    "variraptor mechinorum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vectiraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vectiraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vectisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vectisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Velafrons",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "velafron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Velocipes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "velocipe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vélociraptor",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "raptor",
+    "velociraptor",
+    "velociraptor mongoliensi"
+   ],
+   "exact": [
+    "raptor"
+   ]
+  },
+  {
+   "display": "Velocisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "velocisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Venenosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "venenosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vespersaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vespersauru"
+   ],
+   "exact": [
+    "vespersauru"
+   ]
+  },
+  {
+   "display": "Veterupristisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "veterupristisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Viavenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "viavenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vitakridrinda",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vitakridrinda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vitakrisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vitakrisauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Volkheimeria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "volkheimeria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vouivria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vouivria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vulcanodon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "vulcanodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wakinosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wakinosauru"
+   ],
+   "exact": [
+    "wakinosauru"
+   ]
+  },
+  {
+   "display": "Walgettosuchus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "walgettosuchu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wamweracaudia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wamweracaudia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wannanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wannanosauru"
+   ],
+   "exact": [
+    "wannanosauru"
+   ]
+  },
+  {
+   "display": "Weewarrasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "weewarrasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wellnhoferia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wellnhoferia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wendicératops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wendiceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wiehenvenator",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wiehenvenator"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Willinakaqe",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "willinakaqe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wintonotitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wintonotitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wuerhosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wuerhosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wulagasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wulagasauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xenoceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xenoceratop"
+   ],
+   "exact": [
+    "xenoceratop"
+   ]
+  },
+  {
+   "display": "Xenoposeidon",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xenoposeidon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xenotarsosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xenotarsosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xianshanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xianshanosauru"
+   ],
+   "exact": [
+    "xianshanosauru"
+   ]
+  },
+  {
+   "display": "Xiaosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xiaosauru"
+   ],
+   "exact": [
+    "xiaosauru"
+   ]
+  },
+  {
+   "display": "Xinjiangtitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xinjiangtitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xiongguanlong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xiongguanlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xixiasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xixiasauru"
+   ],
+   "exact": [
+    "xixiasauru"
+   ]
+  },
+  {
+   "display": "Xixiposaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xixiposauru"
+   ],
+   "exact": [
+    "xixiposauru"
+   ]
+  },
+  {
+   "display": "Xuanhanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xuanhanosauru",
+    "xuanhanosauru qilixiaensi"
+   ],
+   "exact": [
+    "xuanhanosauru"
+   ]
+  },
+  {
+   "display": "Xuanhuaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xuanhuaceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xuwulong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "xuwulong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yamaceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yamaceratop"
+   ],
+   "exact": [
+    "yamaceratop"
+   ]
+  },
+  {
+   "display": "Yamatosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yamatosauru"
+   ],
+   "exact": [
+    "yamatosauru"
+   ]
+  },
+  {
+   "display": "Yandusaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yandusauru"
+   ],
+   "exact": [
+    "yandusauru"
+   ]
+  },
+  {
+   "display": "Yangchuanosaurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "yangchuanosaure",
+    "yangchuanosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yantaloong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yantaloong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yaverlandia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yaverlandia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yehuecauhceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yehuecauhceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yimenosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yimenosauru"
+   ],
+   "exact": [
+    "yimenosauru"
+   ]
+  },
+  {
+   "display": "Yingshanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yingshanosauru"
+   ],
+   "exact": [
+    "yingshanosauru"
+   ]
+  },
+  {
+   "display": "Yizhousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yizhousauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yongjinglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yongjinglong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ypupiara",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ypupiara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yuanmouraptor",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yuanmouraptor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yuanmousaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yuanmousauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yuanyanglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yuanyanglong"
+   ],
+   "exact": [
+    "yuanyanglong"
+   ]
+  },
+  {
+   "display": "Yueosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yueosauru"
+   ],
+   "exact": [
+    "yueosauru"
+   ]
+  },
+  {
+   "display": "Yunganglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yunganglong"
+   ],
+   "exact": [
+    "yunganglong"
+   ]
+  },
+  {
+   "display": "Yunmenglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yunmenglong"
+   ],
+   "exact": [
+    "yunmenglong"
+   ]
+  },
+  {
+   "display": "Yunnanosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yunnanosauru"
+   ],
+   "exact": [
+    "yunnanosauru"
+   ]
+  },
+  {
+   "display": "Yutyrannus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "yutyrannu"
+   ],
+   "exact": [
+    "yutyrannu"
+   ]
+  },
+  {
+   "display": "Yuxisaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yuxisauru"
+   ],
+   "exact": [
+    "yuxisauru"
+   ]
+  },
+  {
+   "display": "Zalmoxes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zalmoxe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zanabazar",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zanabazar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zapalasaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zapalasauru"
+   ],
+   "exact": [
+    "zapalasauru"
+   ]
+  },
+  {
+   "display": "Zapsalis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zapsali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zaraapelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zaraapelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zephyrosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zephyrosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhanghenglong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhanghenglong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhejiangosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhejiangosauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhenyuanlong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhenyuanlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhongjianornis",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhongjianorni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhongyuansaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhongyuansauru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhuchengceratops",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhuchengceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhuchengtitan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhuchengtitan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zhuchengtyrannus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zhuchengtyrannu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ziapelta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ziapelta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zigongosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zigongosauru"
+   ],
+   "exact": [
+    "zigongosauru"
+   ]
+  },
+  {
+   "display": "Zizhongosaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zizhongosauru"
+   ],
+   "exact": [
+    "zizhongosauru"
+   ]
+  },
+  {
+   "display": "Zuniceratops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zuniceratop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zunityranns",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zunityrann",
+    "zunityrannu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zuolong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zuolong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zuoyunlong",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zuoyunlong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zupaysaurus",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zupaysauru"
+   ],
+   "exact": []
+  }
+ ]
+}

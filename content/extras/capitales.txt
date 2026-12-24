@@ -1,0 +1,233 @@
+# Capitales des États souverains (les 197 de pays-du-monde : ONU, Vatican, Palestine, Kosovo, Taïwan).
+# Format : libellé | alias. Fait foi (Wikidata P36 est lacunaire : Norvège, Kenya… sans capitale libellée en FR).
+# Choix documentés :
+# - plusieurs capitales officielles acceptées : constitutionnelle, siège du gouvernement, législative,
+#   judiciaire, administrative, « capitale historique » inscrite dans la constitution (Cetinje).
+# - refusées : anciennes capitales (Rio, Bonn, Lagos, Almaty, Rangoun, Karachi, Istanbul, Dar es Salaam),
+#   grandes villes non capitales (Sydney, Genève, Zurich, Casablanca, New York, Tel Aviv), capitales de
+#   pays constitutifs non souverains (Édimbourg, Cardiff, Belfast, Nuuk) : à trancher par un humain.
+# - les anciens noms d'une même ville sont des alias (Nour-Soultan, Léopoldville, Tananarive).
+
+# Europe
+Paris
+Londres | London
+Berlin
+Madrid
+Rome | Roma
+Lisbonne | Lisboa
+Bruxelles | Brussel
+Amsterdam
+La Haye | Den Haag | The Hague  # Pays-Bas : siège du gouvernement (Amsterdam est la capitale constitutionnelle)
+Luxembourg | Luxembourg-Ville
+Berne | Bern
+Vienne | Wien
+Vaduz
+Monaco | Monaco-Ville
+Andorre-la-Vieille | Andorra la Vella
+Saint-Marin | San Marino | Cité de Saint-Marin
+Vatican | Cité du Vatican
+La Valette | Valletta
+Dublin
+Reykjavik
+Oslo
+Stockholm
+Copenhague | København
+Helsinki | Helsingfors
+Tallinn
+Riga
+Vilnius
+Varsovie | Warszawa
+Prague | Praha
+Bratislava
+Budapest
+Ljubljana
+Zagreb
+Sarajevo
+Belgrade | Beograd
+Podgorica | Titograd
+Cetinje  # Monténégro : « ancienne capitale royale », statut inscrit dans la constitution de 2007
+Pristina | Prishtina | Priština
+Skopje
+Tirana
+Athènes | Athina
+Sofia
+Bucarest | București
+Chișinău | Chisinau | Kichinev
+Kiev | Kyiv | Kyïv
+Minsk
+Moscou | Moskva
+Nicosie | Lefkosia
+
+# Caucase, Asie centrale, Moyen-Orient
+Ankara
+Tbilissi | Tbilisi
+Erevan | Yerevan
+Bakou | Baku
+Astana | Nour-Soultan | Akmola | Tselinograd
+Tachkent | Tashkent
+Bichkek | Bishkek | Frounze
+Douchanbé | Dushanbe
+Achgabat | Ashgabat | Achkhabad
+Kaboul | Kabul
+Téhéran | Tehran
+Bagdad
+Damas
+Beyrouth
+Amman
+Jérusalem | Jérusalem-Est  # Israël (capitale proclamée) et Palestine (capitale revendiquée)
+Ramallah  # Palestine : siège de l'Autorité palestinienne
+Riyad | Riyadh
+Koweït | Koweït City | Koweït-Ville | Kuwait City
+Manama
+Doha
+Abou Dabi | Abu Dhabi | Abou Dhabi
+Mascate | Muscat
+Sanaa | Sana'a
+Aden  # Yémen : capitale provisoire du gouvernement reconnu depuis 2015
+
+# Asie du Sud, de l'Est et du Sud-Est
+Islamabad
+New Delhi | Delhi | New-Delhi
+Katmandou | Kathmandu
+Thimphou | Thimphu
+Dacca | Dhaka
+Sri Jayawardenapura Kotte | Sri Jayawardenepura Kotte | Kotte | Sri Jayawardenapura  # Sri Lanka : capitale officielle et législative
+Colombo  # Sri Lanka : capitale exécutive et judiciaire
+Malé
+Naypyidaw | Naypyitaw | Nay Pyi Taw
+Bangkok
+Vientiane
+Phnom Penh
+Hanoï
+Kuala Lumpur
+Putrajaya  # Malaisie : capitale administrative fédérale
+Singapour | Singapore
+Jakarta | Djakarta
+Nusantara  # Indonésie : capitale désignée par la loi de 2022, en construction
+Bandar Seri Begawan
+Dili
+Manille | Manila
+Pékin | Beijing | Peking
+Taipei | Taïpei | Taipeh
+Séoul | Seoul
+Pyongyang
+Tokyo
+Oulan-Bator | Ulaanbaatar | Oulan-Baatar
+
+# Afrique
+Alger
+Tunis
+Rabat
+Tripoli
+Le Caire | Cairo
+Khartoum
+Djouba | Juba
+Addis-Abeba | Addis Ababa
+Asmara
+Djibouti
+Mogadiscio | Mogadishu
+Nairobi
+Kampala
+Kigali
+Gitega  # Burundi : capitale politique depuis 2019
+Bujumbura  # Burundi : capitale économique (loi de 2019)
+Dodoma
+Lilongwe
+Lusaka
+Harare | Salisbury
+Maputo | Lourenço Marques
+Antananarivo | Tananarive | Tana
+Moroni
+Port-Louis
+Victoria  # Seychelles
+Gaborone
+Windhoek
+Pretoria | Tshwane  # Afrique du Sud : capitale exécutive
+Le Cap | Cape Town  # Afrique du Sud : capitale législative
+Bloemfontein  # Afrique du Sud : capitale judiciaire
+Maseru
+Mbabane  # Eswatini : capitale administrative
+Lobamba  # Eswatini : capitale royale et législative
+Luanda
+Kinshasa | Léopoldville
+Brazzaville
+Libreville
+Malabo
+Ciudad de la Paz | Oyala  # Guinée équatoriale : nouvelle capitale officielle, transfert décrété
+São Tomé | Sao Tomé
+Yaoundé
+Bangui
+N'Djaména | Ndjamena | Fort-Lamy
+Abuja
+Niamey
+Porto-Novo  # Bénin : capitale officielle
+Cotonou  # Bénin : siège du gouvernement
+Lomé
+Accra
+Ouagadougou | Ouaga
+Yamoussoukro  # Côte d'Ivoire : capitale politique depuis 1983
+Abidjan  # Côte d'Ivoire : capitale économique, siège de fait des institutions
+Monrovia
+Freetown
+Conakry
+Bissau
+Banjul
+Dakar
+Nouakchott
+Bamako
+Praia
+
+# Amériques
+Washington | Washington D.C. | Washington DC
+Ottawa
+Mexico | Mexico City | Ciudad de México
+Guatemala | Guatemala City | Ciudad de Guatemala
+Belmopan
+San Salvador
+Tegucigalpa
+Managua
+San José
+Panama | Panama City | Ciudad de Panamá
+La Havane | Havana | La Habana
+Kingston
+Port-au-Prince
+Saint-Domingue | Santo Domingo
+Nassau
+Basseterre
+Saint John's
+Roseau
+Castries
+Kingstown
+Bridgetown
+Saint-Georges | Saint George's
+Port-d'Espagne | Port of Spain
+Caracas
+Bogota
+Quito
+Lima
+La Paz  # Bolivie : siège du gouvernement
+Sucre  # Bolivie : capitale constitutionnelle
+Santiago | Santiago du Chili | Santiago de Chile
+Valparaíso  # Chili : siège du Congrès national (capitale législative)
+Buenos Aires
+Montevideo
+Asuncion
+Brasilia
+Georgetown
+Paramaribo
+
+# Océanie
+Canberra
+Wellington
+Port Moresby
+Honiara
+Port-Vila
+Suva
+Nuku'alofa
+Apia
+Funafuti
+Tarawa | Tarawa-Sud | South Tarawa
+Majuro
+Palikir
+Ngerulmud | Melekeok
+Yaren  # Nauru n'a pas de capitale officielle : Yaren est le siège du gouvernement

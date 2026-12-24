@@ -1,0 +1,284 @@
+# Plats de la cuisine française : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Choix : plats salés (entrées, plats, spécialités régionales, outre-mer compris). Refusés : desserts (question
+# à part), pains et viennoiseries (baguette, croissant), sauces seules (béchamel, mayonnaise), fromages seuls,
+# plats étrangers très présents en France (couscous, pizza, paella). La crêpe est acceptée (repas en crêperie).
+# Les déclinaisons d'un même plat (potée lorraine/auvergnate, fondue comtoise, quiche aux poireaux…) sont des alias.
+
+# Grands classiques
+bœuf bourguignon | bourguignon | bœuf à la bourguignonne
+blanquette de veau | blanquette | blanquette à l'ancienne
+pot-au-feu | pot au feu | bœuf gros sel
+cassoulet | cassoulet de Castelnaudary | cassoulet toulousain
+ratatouille | ratatouille niçoise
+choucroute | choucroute garnie | choucroute alsacienne
+quiche lorraine | quiche | quiche aux lardons
+coq au vin
+gratin dauphinois | gratin | gratin de pommes de terre
+tartiflette
+bouillabaisse
+hachis parmentier | parmentier | hachis | parmentier de canard
+croque-monsieur | croque monsieur | croque
+raclette
+fondue savoyarde | fondue | fondue au fromage | fondue comtoise
+soupe à l'oignon | gratinée | gratinée à l'oignon | soupe à l'oignon gratinée
+foie gras | foie gras de canard | foie gras d'oie | foie gras poêlé
+escargots | escargots de Bourgogne | escargots à la bourguignonne | escargot
+cuisses de grenouille | grenouilles | grenouilles à la provençale
+confit de canard | confit | cuisse de canard confite
+magret de canard | magret
+steak frites | steak-frites | bifteck frites | steak
+steak tartare | tartare | tartare de bœuf
+moules-frites | moules frites
+salade niçoise | niçoise
+croque-madame | croque madame
+crêpe | crêpes
+galette bretonne | galette de sarrasin | galette de blé noir | galette complète | crêpe salée | galette
+aligot | aligot de l'Aubrac
+flammekueche | tarte flambée | flammenkueche | flammekuche
+poule au pot | poule au riz
+poulet basquaise | basquaise
+moules marinières | moules à la marinière | moules à la crème
+gigot d'agneau | gigot | gigot de sept heures | agneau de sept heures
+canard à l'orange
+tête de veau | tête de veau sauce gribiche | tête de veau ravigote
+endives au jambon | chicons au gratin | endives braisées au jambon
+andouillette | andouillette lyonnaise | andouillette de Troyes | andouillette AAAAA
+boudin noir | boudin | boudin aux pommes
+omelette | omelette aux cèpes | omelette de la mère Poulard | omelette aux fines herbes
+potée | potée lorraine | potée auvergnate | potée champenoise | potée limousine | potée berrichonne | potée comtoise | potée savoyarde
+frites | pommes frites
+entrecôte | entrecôte bordelaise | entrecôte frites | entrecôte à la bordelaise
+sole meunière | sole
+plateau de fruits de mer | fruits de mer
+huîtres | huître | huîtres chaudes
+fondue bourguignonne
+petit salé aux lentilles | petit salé | saucisse aux lentilles
+vol-au-vent | bouchée à la reine | vol au vent
+tomates farcies | tomate farcie
+brandade de morue | brandade | brandade de Nîmes | brandade parmentière
+soufflé au fromage | soufflé
+tripes à la mode de Caen | tripes | tripes à la caennaise
+lapin à la moutarde | lapin
+coquilles Saint-Jacques | Saint-Jacques | noix de Saint-Jacques | coquilles Saint-Jacques à la bretonne
+quenelles | quenelle | quenelles de brochet | quenelles sauce Nantua | quenelle lyonnaise
+œuf mayonnaise | œufs mayonnaise | œuf mayo | œufs mayo
+carbonade flamande | carbonnade flamande | carbonade | carbonnade
+jambon-beurre | jambon beurre | sandwich jambon-beurre | parisien
+rillettes | rillettes du Mans | rillettes de Tours | rillettes de porc
+pissaladière
+piperade | pipérade
+terrine | terrine de campagne | terrine de canard
+daube | daube provençale | bœuf en daube | daube de bœuf
+navarin d'agneau | navarin | navarin printanier
+bœuf carottes | bœuf aux carottes
+œufs mimosa | œuf mimosa
+salade de chèvre chaud | chèvre chaud | toast de chèvre chaud
+steak au poivre | pavé au poivre | filet au poivre
+boudin blanc | boudin blanc de Rethel
+aïoli | grand aïoli | aïoli provençal | aïoli garni
+soupe au pistou | pistou
+pan bagnat | pan-bagnat
+welsh | welsh rarebit | welsh rarebit ch'ti
+paupiettes | paupiette | paupiettes de veau
+côte de bœuf
+saucisse de Toulouse
+truffade
+baeckeoffe | baeckeofe | baekenofe | bäckeoffe
+chou farci | chou farci auvergnat | sou fassum
+pâté de campagne | pâté | pâté breton | pâté de campagne breton
+bisque de homard | bisque | bisque de crustacés
+andouille | andouille de Vire | andouille de Guémené
+dinde aux marrons | dinde de Noël | dinde farcie
+tapenade
+bavette à l'échalote | bavette | onglet à l'échalote | onglet
+ris de veau
+saucisse de Morteau | morteau
+accras de morue | accras | acras
+purée | purée de pommes de terre | pommes purée | écrasé de pommes de terre
+soupe de poissons | soupe de poisson | soupe de poissons de roche
+civet de lièvre | civet | civet de sanglier | civet de chevreuil | civet de lapin
+rognons | rognons de veau | rognons à la moutarde
+garbure
+céleri rémoulade | céleri-rave rémoulade
+gougères | gougère
+soupe aux choux | soupe au chou
+chateaubriand | châteaubriant
+poulet rôti | poulet du dimanche
+tournedos Rossini | tournedos
+truite aux amandes
+langue de bœuf | langue sauce piquante | langue de veau
+bœuf mode | bœuf à la mode
+pommes dauphine | pommes dauphines
+jambon de Bayonne
+œufs en meurette | œuf en meurette | œufs à la bourguignonne
+pâté en croûte
+poulet chasseur | lapin chasseur | escalope chasseur
+raie au beurre noir | raie aux câpres
+œufs cocotte | œuf cocotte | œufs en cocotte
+socca
+Mont d'Or chaud | boîte chaude | mont d'or au four
+petits farcis | petits farcis niçois | légumes farcis | courgettes farcies
+saucisse-purée | saucisse purée
+foie de veau | foie de veau à la vénitienne
+harengs pommes à l'huile | hareng pommes à l'huile | harengs à l'huile | hareng fumé
+colombo | colombo de poulet | colombo de porc
+kig ha farz | kig-ha-farz | kig ha fars
+axoa | axoa de veau | axoa d'Espelette
+salade lyonnaise | salade lyonnaise aux lardons
+salade landaise | salade de gésiers | gésiers
+salade piémontaise | piémontaise
+tian | tian provençal | tian de légumes
+vichyssoise
+rougail saucisse | rougail | rougail saucisses
+escalope normande | escalope à la crème | escalope de veau à la crème
+spaetzle | spätzle | spätzles | spaetzles
+galette-saucisse | galette saucisse
+tacos français | french tacos | tacos lyonnais
+sardines grillées | sardinade
+carottes râpées
+crudités
+poireaux vinaigrette | poireau vinaigrette
+potjevleesch | potjevlesch | pot'je vleesch
+waterzoï | waterzooi | waterzoi
+carré d'agneau
+tarte au maroilles | flamiche au maroilles | goyère
+veau Marengo | sauté de veau Marengo | poulet Marengo | sauté de veau
+coq au riesling
+boudin créole
+gratin savoyard
+ravioles du Dauphiné | ravioles de Romans | ravioles
+potage Parmentier | potage parmentier
+fricassée de poulet | fricassée | poulet à la crème
+lapin aux pruneaux
+maquereaux au vin blanc | maquereau au vin blanc
+pommes sarladaises | pommes de terre sarladaises
+jambon persillé | jambon persillé de Bourgogne
+lotte à l'armoricaine | lotte à l'américaine
+homard à l'armoricaine | homard à l'américaine
+homard Thermidor
+chapon | chapon de Noël | chapon rôti
+cervelle de canut | claqueret
+filet de sandre au beurre blanc | sandre au beurre blanc | brochet au beurre blanc
+gardiane de taureau | gardiane
+bourride | bourride sétoise
+coquillettes au jambon | coquillettes jambon | coquillettes jambon truffe
+tablier de sapeur
+figatellu | figatelli | figatellu grillé
+flamiche | flamiche aux poireaux
+croziflette
+diots au vin blanc | diots | diot
+mouclade | mouclade charentaise
+panisse | panisses
+tielle sétoise | tielle
+gras-double | gras double
+pommes duchesse
+bulots mayonnaise | bulots
+fromage de tête | tête pressée
+crozets | gratin de crozets
+poularde aux morilles | poulet aux morilles | poulet de Bresse aux morilles | poulet à la crème et aux morilles
+salade de museau | museau vinaigrette | museau
+pâté lorrain
+chipirons | chipirons à l'encre | chipirons à la plancha
+matelote | matelote d'anguille
+saucisson brioché
+ficelle picarde
+lièvre à la royale
+pieds paquets | pieds et paquets
+anchoïade | anchoiade
+cari | carry | cari réunionnais | cari poulet
+bokit
+consommé | consommé de bœuf
+pommes boulangère | pommes de terre boulangère
+cotriade
+choucroute de la mer
+croûte au fromage
+saumon à l'oseille | escalope de saumon à l'oseille
+coq au vin jaune | poulet au vin jaune
+salmis de palombe | salmis | palombe
+cagouilles | cagouilles à la charentaise | escargots à la charentaise
+rillons
+truite meunière
+galantine
+veau Orloff | rôti Orloff | rôti de veau Orloff
+hochepot
+alouettes sans tête
+cardons à la moelle | gratin de cardons
+marmite dieppoise
+tomates à la provençale | tomates provençales
+poisson cru à la tahitienne | poisson cru au lait de coco
+ttoro
+caille aux raisins | cailles aux raisins
+perdrix aux choux | perdreau aux choux
+ortolan
+truite au bleu
+pochouse | pauchouse
+pounti | pountari
+tripoux
+encornets farcis | calamars farcis
+poulet vallée d'Auge
+sole normande
+fouées | fouée
+tourin | tourain | soupe à l'ail
+lamproie à la bordelaise
+pâté de pommes de terre | pâté aux pommes de terre | tourte aux pommes de terre
+cèpes à la bordelaise
+artichauts à la barigoule | barigoule
+beignets de fleurs de courgette
+farçon | farcement | farcement savoyard
+artichaut vinaigrette
+knepfle | knepfles | knoepfle
+fleischnacka | fleischschnacka
+tourte lorraine
+potage Saint-Germain
+éclade | églade
+pommes Anna
+pommes noisette
+poularde demi-deuil
+gâteau de foies de volaille
+tourte de blettes | tourte aux blettes
+poulet au vinaigre
+poulet à l'estragon
+veau aux olives
+berthoud
+pela | péla
+croûte aux morilles
+œufs en gelée | œuf en gelée
+aspic
+tarte à la tomate
+moules farcies à la sétoise | moules farcies
+ballottine | ballotine
+pâté de Pâques | pâté berrichon
+farçous | farcous
+tellines | tellines en persillade
+macaronade
+seiche à la rouille | rouille de seiches
+cou farci | cou d'oie farci
+millas | milhas
+gaudes
+farci poitevin
+merlu koskera | merlu à la koskera
+loup au fenouil | loup grillé au fenouil
+pieds de porc | pieds de cochon | pied de porc pané
+barbajuans | barbajuan
+estofinade | stockfisch | estocaficada | estocafic
+mounjetado | mongetada
+tripes à la niçoise
+falette
+chaud-froid
+alicot | alicuit
+blaff | blaff de poisson
+féroce d'avocat | féroce
+poulet boucané
+bouillon d'awara
+aziminu
+presskopf
+petatou
+trouchia | trouchia niçoise
+aubergines à la bonifacienne
+estouffade | estouffade de bœuf
+brissaouda
+saucisson chaud | saucisson pistaché
+poulet aux écrevisses
+estouffat
+pâté créole
+cromesquis

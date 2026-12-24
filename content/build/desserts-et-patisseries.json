@@ -1,0 +1,3425 @@
+{
+ "id": "desserts-et-patisseries",
+ "prompt": "Cite un dessert ou une pâtisserie",
+ "categorie": "cuisine",
+ "built_at": "2026-12-24T21:27:00+00:00",
+ "answers": [
+  {
+   "display": "affogato",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "affogato"
+   ],
+   "exact": []
+  },
+  {
+   "display": "alfajor",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "alfajor",
+    "alfajore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "amandine",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "amandine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ANZAC biscuit",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "anzac biscuit",
+    "biscuit anzac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baba au rhum",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "baba",
+    "baba au rhum",
+    "savarin"
+   ],
+   "exact": [
+    "baba"
+   ]
+  },
+  {
+   "display": "babka",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "babka"
+   ],
+   "exact": [
+    "babka"
+   ]
+  },
+  {
+   "display": "Bakewell tart",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "bakewell tart",
+    "tarte bakewell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baklava",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "baklava",
+    "baklawa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "banana bread",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "banana bread",
+    "pain aux banane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "banana split",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "banana split"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bananes flambées",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "banane flambee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "barre Nanaimo",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "barre nanaimo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "basboussa",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "basbousa",
+    "basboussa",
+    "kalb el louz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bavarois",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "bavaroi",
+    "bavaroise"
+   ],
+   "exact": [
+    "bavaroise"
+   ]
+  },
+  {
+   "display": "beignet",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "beignet",
+    "beignet a la confiture",
+    "beignet au chocolat",
+    "berliner",
+    "berlinoi",
+    "boule de berlin"
+   ],
+   "exact": [
+    "berliner"
+   ]
+  },
+  {
+   "display": "bettelman",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "bettelman",
+    "bettelmann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "biscuit rose",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "biscuit de reim",
+    "biscuit rose",
+    "biscuit rose de reim"
+   ],
+   "exact": [
+    "biscuit rose"
+   ]
+  },
+  {
+   "display": "blondie",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "blondie"
+   ],
+   "exact": [
+    "blondie"
+   ]
+  },
+  {
+   "display": "bolo rei",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bolo rei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bombe glacée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bombe glacee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bombolone",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bombolone",
+    "bomboloni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bostock",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bostock"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bourdelot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bourdelot",
+    "douillon",
+    "pomme en cage",
+    "rabote"
+   ],
+   "exact": [
+    "bourdelot",
+    "douillon",
+    "rabote"
+   ]
+  },
+  {
+   "display": "bredele",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "bredala",
+    "bredele",
+    "bredle",
+    "petit gateau de noel alsacien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bricelet",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bricelet"
+   ],
+   "exact": [
+    "bricelet"
+   ]
+  },
+  {
+   "display": "brigadeiro",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "brigadeiro"
+   ],
+   "exact": [
+    "brigadeiro"
+   ]
+  },
+  {
+   "display": "brioche",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "brioche",
+    "brioche au sucre",
+    "brioche de nanterre",
+    "brioche tressee",
+    "brioche vendeenne"
+   ],
+   "exact": [
+    "brioche"
+   ]
+  },
+  {
+   "display": "brioche feuilletée",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "brioche feuilletee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brioche suisse",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "brioche suisse",
+    "pain suisse",
+    "suisse",
+    "suisse au chocolat"
+   ],
+   "exact": [
+    "suisse"
+   ]
+  },
+  {
+   "display": "brownie",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "brownie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "broyé du Poitou",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "broye",
+    "broye du poitou"
+   ],
+   "exact": [
+    "broye"
+   ]
+  },
+  {
+   "display": "bûche de Noël",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "buche",
+    "buche de noel",
+    "buche glacee"
+   ],
+   "exact": [
+    "buche"
+   ]
+  },
+  {
+   "display": "bugnes",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "bugne",
+    "ganse",
+    "merveille",
+    "oreillette"
+   ],
+   "exact": [
+    "bugne",
+    "ganse",
+    "merveille",
+    "oreillette"
+   ]
+  },
+  {
+   "display": "café gourmand",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "cafe gourmand"
+   ],
+   "exact": []
+  },
+  {
+   "display": "café liégeois",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cafe glace liegeoi",
+    "cafe liegeoi",
+    "chocolat liegeoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cajasse",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "cajasse",
+    "cajasse sarladaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cake",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cake",
+    "cake au citron",
+    "cake aux fruit",
+    "cake marbre",
+    "gateau marbre",
+    "marbre"
+   ],
+   "exact": [
+    "marbre"
+   ]
+  },
+  {
+   "display": "calisson",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "calisson",
+    "calisson d aix"
+   ],
+   "exact": [
+    "calisson"
+   ]
+  },
+  {
+   "display": "canelé",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "canele",
+    "canele de bordeau",
+    "cannele",
+    "cannele bordelai"
+   ],
+   "exact": [
+    "cannele"
+   ]
+  },
+  {
+   "display": "canistrelli",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "canestrelli",
+    "canistrelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cannoli",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cannoli",
+    "cannolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carac",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "carac"
+   ],
+   "exact": [
+    "carac"
+   ]
+  },
+  {
+   "display": "carrot cake",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "carrot cake",
+    "gateau aux carotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cassate",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cassata",
+    "cassata sicilienne",
+    "cassate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "charlotte",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "charlotte",
+    "charlotte au chocolat",
+    "charlotte aux fraise",
+    "charlotte aux poire",
+    "charlotte russe"
+   ],
+   "exact": [
+    "charlotte"
+   ]
+  },
+  {
+   "display": "chausson aux pommes",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "chausson",
+    "chausson aux pomme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cheesecake",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "cheese cake",
+    "cheesecake",
+    "gateau au fromage",
+    "new york cheesecake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chichi",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "chichi",
+    "chichi fregi",
+    "churro provencal"
+   ],
+   "exact": [
+    "chichi"
+   ]
+  },
+  {
+   "display": "chou à la crème",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "chou",
+    "chou a la creme",
+    "chou chantilly"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chouquette",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chouquette"
+   ],
+   "exact": [
+    "chouquette"
+   ]
+  },
+  {
+   "display": "Christmas pudding",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "christma pudding",
+    "plum pudding"
+   ],
+   "exact": []
+  },
+  {
+   "display": "churros",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "churro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cigarette russe",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "cigarette russe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "clafoutis",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "clafouti",
+    "clafouti aux cerise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cobbler",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cobbler"
+   ],
+   "exact": [
+    "cobbler"
+   ]
+  },
+  {
+   "display": "compote",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "compote",
+    "compote de pomme"
+   ],
+   "exact": [
+    "compote"
+   ]
+  },
+  {
+   "display": "conversation",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "conversation"
+   ],
+   "exact": [
+    "conversation"
+   ]
+  },
+  {
+   "display": "cookie",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "cookie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cornes de gazelle",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "corne de gazelle",
+    "kaab el ghazal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cornet de Murat",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cornet de murat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cougnou",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "cougnolle",
+    "cougnou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coupe glacée",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "colonel",
+    "coupe colonel",
+    "coupe de glace",
+    "coupe glacee",
+    "sundae"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coussin de Lyon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "coussin de lyon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cramique",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "cramique"
+   ],
+   "exact": [
+    "cramique"
+   ]
+  },
+  {
+   "display": "craquelin",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "craquelin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crème anglaise",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "creme anglaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crème brûlée",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "creme brulee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crème caramel",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "creme caramel",
+    "creme renversee",
+    "creme renversee au caramel",
+    "flan caramel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crème catalane",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "crema catalana",
+    "creme catalane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crème dessert",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "creme au chocolat",
+    "creme dessert",
+    "creme vanille",
+    "danette"
+   ],
+   "exact": [
+    "creme au chocolat",
+    "danette"
+   ]
+  },
+  {
+   "display": "crêpe",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "crepe",
+    "crepe au chocolat",
+    "crepe au sucre",
+    "crepe nutella"
+   ],
+   "exact": [
+    "crepe",
+    "crepe au chocolat"
+   ]
+  },
+  {
+   "display": "crêpe dentelle",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "crepe dentelle",
+    "gavotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crêpe Suzette",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "crepe suzette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croissant",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "croissant",
+    "croissant au beurre"
+   ],
+   "exact": [
+    "croissant"
+   ]
+  },
+  {
+   "display": "croissant aux amandes",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "croissant aux amande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croquant",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "croquant",
+    "croquant de corde"
+   ],
+   "exact": [
+    "croquant"
+   ]
+  },
+  {
+   "display": "croquembouche",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "croquembouche",
+    "piece montee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croquet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "croquet"
+   ],
+   "exact": [
+    "croquet"
+   ]
+  },
+  {
+   "display": "crostata",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "crostata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croustade aux pommes",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "croustade",
+    "croustade aux pomme",
+    "pasti gascon",
+    "pasti landai",
+    "tourtiere gasconne"
+   ],
+   "exact": [
+    "croustade"
+   ]
+  },
+  {
+   "display": "croustillon",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "croustillon",
+    "smoutebollen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crumble",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "crumble",
+    "crumble aux fruit rouge",
+    "crumble aux pomme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cupcake",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "cupcake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dacquoise",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "dacquoise"
+   ],
+   "exact": [
+    "dacquoise"
+   ]
+  },
+  {
+   "display": "dame blanche",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "coupe dame blanche",
+    "dame blanche"
+   ],
+   "exact": [
+    "dame blanche"
+   ]
+  },
+  {
+   "display": "diplomate",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "diplomate"
+   ],
+   "exact": [
+    "diplomate"
+   ]
+  },
+  {
+   "display": "dobos",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "dobo",
+    "dobo torta",
+    "gateau dobo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "donut",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "beignet americain",
+    "donut",
+    "doughnut"
+   ],
+   "exact": [
+    "donut"
+   ]
+  },
+  {
+   "display": "dorayaki",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dorayaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dulce de leche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "confiture de lait",
+    "dulce de leche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dunes blanches",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dune blanche"
+   ],
+   "exact": [
+    "dune blanche"
+   ]
+  },
+  {
+   "display": "échaudé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "echaude"
+   ],
+   "exact": [
+    "echaude"
+   ]
+  },
+  {
+   "display": "éclair",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "eclair",
+    "eclair a la vanille",
+    "eclair au cafe",
+    "eclair au chocolat"
+   ],
+   "exact": [
+    "eclair"
+   ]
+  },
+  {
+   "display": "ensaïmada",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ensaimada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Esterházy",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "esterhazy",
+    "esterhazy torta",
+    "gateau esterhazy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eton mess",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "eton mes"
+   ],
+   "exact": []
+  },
+  {
+   "display": "falculelle",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "falculella",
+    "falculelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fallue",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "fallue"
+   ],
+   "exact": [
+    "fallue"
+   ]
+  },
+  {
+   "display": "far breton",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "far",
+    "far aux pruneau",
+    "far breton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fénétra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fenetra"
+   ],
+   "exact": [
+    "fenetra"
+   ]
+  },
+  {
+   "display": "fiadone",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "fiadone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "financier",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "financier"
+   ],
+   "exact": [
+    "financier"
+   ]
+  },
+  {
+   "display": "flan",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "flan",
+    "flan aux oeuf",
+    "flan parisien",
+    "flan patissier",
+    "tarte au flan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flaugnarde",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "flaugnarde",
+    "flognarde",
+    "millard",
+    "milliard"
+   ],
+   "exact": [
+    "millard"
+   ]
+  },
+  {
+   "display": "flaune",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "flaune",
+    "flaune aveyronnaise"
+   ],
+   "exact": [
+    "flaune"
+   ]
+  },
+  {
+   "display": "fondant au chocolat",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "coulant au chocolat",
+    "fondant",
+    "fondant au chocolat",
+    "mi cuit au chocolat",
+    "moelleu au chocolat"
+   ],
+   "exact": [
+    "fondant"
+   ]
+  },
+  {
+   "display": "fondue au chocolat",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "fondue au chocolat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fontainebleau",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "fontainebleau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "forêt-noire",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "foret noire",
+    "gateau foret noire",
+    "schwarzwalder kirschtorte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fouace",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fouace",
+    "fouace aveyronnaise",
+    "fouasse"
+   ],
+   "exact": [
+    "fouasse"
+   ]
+  },
+  {
+   "display": "fraisier",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "fraisier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "framboisier",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "framboisier"
+   ],
+   "exact": [
+    "framboisier"
+   ]
+  },
+  {
+   "display": "galaktoboureko",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "galaktoboureko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "galette des rois",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "frangipane",
+    "galette",
+    "galette des roi",
+    "galette frangipane",
+    "pithivier"
+   ],
+   "exact": [
+    "frangipane",
+    "galette"
+   ]
+  },
+  {
+   "display": "galette pérougienne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "galette au sucre de perouge",
+    "galette de perouge",
+    "galette perougienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau à la broche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "baumkuchen",
+    "gateau a la broche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau au chocolat",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "gateau au chocolat",
+    "gateau au chocolat noir",
+    "gateau chocolat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau au yaourt",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "gateau au yaourt",
+    "gateau au yogourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau aux noix",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gateau aux noix",
+    "gateau aux noix du perigord",
+    "gateau de noix",
+    "gateau grenobloi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau basque",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "gateau basque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau Battenberg",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "battenberg",
+    "gateau battenberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau battu",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gateau battu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau breton",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "gateau breton",
+    "gateau breton fourre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau de riz",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "gateau de riz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau de Savoie",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "biscuit de savoie",
+    "gateau de savoie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau des rois",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "brioche des roi",
+    "couronne des roi",
+    "gateau des roi",
+    "gateau des roi provencal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau magique",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gateau magique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau mollet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gateau mollet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau nantais",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gateau nantai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau renversé",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gateau a l anana",
+    "gateau renverse",
+    "gateau renverse a l anana",
+    "upside down cake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau roulé",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "biscuit roule",
+    "gateau roule",
+    "roule a la confiture"
+   ],
+   "exact": [
+    "biscuit roule"
+   ]
+  },
+  {
+   "display": "gaufre",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "gaufre",
+    "gaufre de bruxelle",
+    "gaufre de liege"
+   ],
+   "exact": [
+    "gaufre de liege"
+   ]
+  },
+  {
+   "display": "gaufre fourrée",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "gaufre de lille",
+    "gaufre fourree",
+    "gaufre fourree lilloise",
+    "gaufre lilloise"
+   ],
+   "exact": [
+    "gaufre de lille"
+   ]
+  },
+  {
+   "display": "génoise",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "genoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Germknödel",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "germknodel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "glace",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "cornet de glace",
+    "creme glacee",
+    "esquimau",
+    "gelato",
+    "glace",
+    "glace a l eau",
+    "glace a l italienne"
+   ],
+   "exact": [
+    "glace"
+   ]
+  },
+  {
+   "display": "gochtial",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "gochtial"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grands-pères au sirop d'érable",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "grand pere",
+    "grand pere au sirop d erable"
+   ],
+   "exact": [
+    "grand pere"
+   ]
+  },
+  {
+   "display": "granité",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "granita",
+    "granite"
+   ],
+   "exact": [
+    "granita",
+    "granite"
+   ]
+  },
+  {
+   "display": "gulab jamun",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gulab jamun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "halva",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "halva",
+    "halwa"
+   ],
+   "exact": [
+    "halva"
+   ]
+  },
+  {
+   "display": "île flottante",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "ile flottante",
+    "oeuf a la neige"
+   ],
+   "exact": []
+  },
+  {
+   "display": "imbrucciata",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "imbrucciata",
+    "inucciata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jésuite",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "jesuite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaiserschmarrn",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "kaiserschmarrn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kanelbulle",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "brioche a la cannelle",
+    "cinnamon roll",
+    "kanelbulle",
+    "roule a la cannelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kanougas",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kanouga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kheer",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "kheer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kipferl",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "kipferl",
+    "vanillekipferl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kouglof",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "gugelhupf",
+    "kougelhopf",
+    "kouglof",
+    "kugelhopf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kouign-amann",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "kouign amann",
+    "kouignamann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "koulitch",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "koulitch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kulfi",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "kulfi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kunafa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kadaif",
+    "kataifi",
+    "knafeh",
+    "konafa",
+    "kunafa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kürtőskalács",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "chimney cake",
+    "kurto",
+    "kurtoskalac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lamington",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "lamington"
+   ],
+   "exact": []
+  },
+  {
+   "display": "langue de chat",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "langue de chat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "leche frita",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "leche frita"
+   ],
+   "exact": []
+  },
+  {
+   "display": "linzertorte",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "linzer torte",
+    "linzertorte",
+    "tarte de linz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "loukoum",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "loukoum",
+    "rahat loukoum"
+   ],
+   "exact": [
+    "loukoum"
+   ]
+  },
+  {
+   "display": "loukoumades",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "lokma",
+    "loukouma",
+    "loukoumade"
+   ],
+   "exact": [
+    "loukouma"
+   ]
+  },
+  {
+   "display": "maamoul",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "maamoul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "macaron",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "macaron",
+    "macaron de pari",
+    "macaron parisien"
+   ],
+   "exact": [
+    "macaron"
+   ]
+  },
+  {
+   "display": "macaron à l'ancienne",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "macaron a l ancienne",
+    "macaron d amien",
+    "macaron de cormery",
+    "macaron de joyeuse",
+    "macaron de montmorillon",
+    "macaron de nancy",
+    "macaron de saint emilion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "madeleine",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "madeleine",
+    "madeleine de commercy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "makrout",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "makroud",
+    "makrout"
+   ],
+   "exact": []
+  },
+  {
+   "display": "malakoff",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gateau malakoff",
+    "malakoff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "malasada",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "malasada",
+    "malassada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mannele",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bonhomme de saint nicola",
+    "manala",
+    "mannala",
+    "mannele"
+   ],
+   "exact": [
+    "mannele"
+   ]
+  },
+  {
+   "display": "marquise au chocolat",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "marquise",
+    "marquise au chocolat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marron glacé",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "marron glace"
+   ],
+   "exact": []
+  },
+  {
+   "display": "medovik",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gateau au miel russe",
+    "medovik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mendiant",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "mendiant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "meringue",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "meringue",
+    "meringue francaise"
+   ],
+   "exact": [
+    "meringue"
+   ]
+  },
+  {
+   "display": "merveilleux",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "merveilleu"
+   ],
+   "exact": [
+    "merveilleu"
+   ]
+  },
+  {
+   "display": "millas",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "milha",
+    "milla",
+    "millassou"
+   ],
+   "exact": [
+    "milla"
+   ]
+  },
+  {
+   "display": "mille-crêpes",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "gateau de crepe",
+    "mille crepe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "millefeuille",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "mille feuille",
+    "millefeuille",
+    "napoleon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mince pie",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "mince pie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mirliton",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "mirliton",
+    "mirliton de pont audemer",
+    "mirliton de rouen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "misérable",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "miserable"
+   ],
+   "exact": [
+    "miserable"
+   ]
+  },
+  {
+   "display": "mochi",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "daifuku",
+    "mochi",
+    "mochi glace"
+   ],
+   "exact": [
+    "mochi"
+   ]
+  },
+  {
+   "display": "moka",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "gateau moka",
+    "moka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mont-Blanc",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "gateau mont blanc",
+    "mont blanc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mousse au chocolat",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "mousse au chocolat",
+    "mousse chocolat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mousse au citron",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "mousse a la framboise",
+    "mousse au citron",
+    "mousse aux fraise",
+    "mousse aux fruit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "muffin",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "muffin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "natillas",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "natilla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "navette",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "navette",
+    "navette de marseille"
+   ],
+   "exact": [
+    "navette"
+   ]
+  },
+  {
+   "display": "nid d'abeille",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "bienenstich",
+    "nid d abeille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "niflettes",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "niflette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nonnette",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "nonnette"
+   ],
+   "exact": [
+    "nonnette"
+   ]
+  },
+  {
+   "display": "nougat",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "nougat",
+    "nougat de montelimar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nougat glacé",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "nougat glace"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nougatine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "nougatine",
+    "nougatine de never"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œufs au lait",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "oeuf au lait"
+   ],
+   "exact": []
+  },
+  {
+   "display": "omelette norvégienne",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "omelette norvegienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "opéra",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "gateau opera",
+    "opera"
+   ],
+   "exact": [
+    "opera"
+   ]
+  },
+  {
+   "display": "oranais",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "abricotine",
+    "oranai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain à la grecque",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "pain a la grecque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain au chocolat",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "chocolatine",
+    "pain au chocolat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain au lait",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "pain au lait"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain aux raisins",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "escargot aux raisin",
+    "pain aux raisin",
+    "schnecke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain d'épices",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "pain d epice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain de Gênes",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pain de gene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pain perdu",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "pain perdu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "palmier",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "palmier"
+   ],
+   "exact": [
+    "palmier"
+   ]
+  },
+  {
+   "display": "pancake",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "pancake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pandoro",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pandoro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "panettone",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "panettone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "panforte",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "panforte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "panna cotta",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "panna cotta",
+    "pannacotta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pão de ló",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "pao de lo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "parfait glacé",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "parfait",
+    "parfait glace"
+   ],
+   "exact": [
+    "parfait"
+   ]
+  },
+  {
+   "display": "Paris-Brest",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "pari brest"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paska",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "paska"
+   ],
+   "exact": [
+    "paska"
+   ]
+  },
+  {
+   "display": "pastel de nata",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "pastei de belem",
+    "pastei de nata",
+    "pastel de belem",
+    "pastel de nata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pastiera",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pastiera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pavlova",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "pavlova"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pêche Melba",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "peche melba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pets-de-nonne",
+   "tier": 6,
+   "score": 0.42,
+   "forms": [
+    "pet de nonne",
+    "soupir de nonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petit four",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "mignardise",
+    "petit four"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plombières",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "glace plombiere",
+    "plombiere"
+   ],
+   "exact": [
+    "plombiere"
+   ]
+  },
+  {
+   "display": "pogne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pogne",
+    "pogne de roman"
+   ],
+   "exact": [
+    "pogne"
+   ]
+  },
+  {
+   "display": "poires au vin",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "poire au vin",
+    "poire pochee",
+    "poire pochee au vin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poire Belle-Hélène",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "poire belle helene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polka",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "polka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polonaise",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "polonaise"
+   ],
+   "exact": [
+    "polonaise"
+   ]
+  },
+  {
+   "display": "polvorón",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "polvoron",
+    "polvorone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pomme au four",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "pomme au four"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pompe à l'huile",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "fougasse d aigue morte",
+    "gibassier",
+    "pompe a huile",
+    "pompe a l huile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pompe aux pommes",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "pompe aux pomme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pot de crème",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "creme au cafe",
+    "petit pot de creme",
+    "pot de creme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pouding chômeur",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pouding chomeur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prinzregententorte",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "prinzregententorte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "profiteroles",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "profiterole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pudding",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "bread pudding",
+    "pouding",
+    "pudding"
+   ],
+   "exact": []
+  },
+  {
+   "display": "puits d'amour",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "puit d amour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Punschkrapfen",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "punschkrapfen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quatre-quarts",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "pound cake",
+    "quatre quart"
+   ],
+   "exact": []
+  },
+  {
+   "display": "queijada",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "queijada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "queue de castor",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "queue de castor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "red velvet",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "red velvet",
+    "red velvet cake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "religieuse",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "religieuse",
+    "religieuse au cafe",
+    "religieuse au chocolat"
+   ],
+   "exact": [
+    "religieuse"
+   ]
+  },
+  {
+   "display": "riz à l'impératrice",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "riz a l imperatrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "riz au lait",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "arroz con leche",
+    "riz au lait"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rocher coco",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "congolai",
+    "rocher a la noix de coco",
+    "rocher coco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rugelach",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "rugelach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "russe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gateau russe",
+    "russe",
+    "russe d oloron"
+   ],
+   "exact": [
+    "russe"
+   ]
+  },
+  {
+   "display": "sabayon",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "sabayon",
+    "zabaglione",
+    "zabaione"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sablé",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "galette bretonne",
+    "palet breton",
+    "sable",
+    "sable breton",
+    "sable normand"
+   ],
+   "exact": [
+    "sable"
+   ]
+  },
+  {
+   "display": "sablé viennois",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sable viennoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sachertorte",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gateau sacher",
+    "sacher",
+    "sacher torte",
+    "sachertorte"
+   ],
+   "exact": [
+    "sacher"
+   ]
+  },
+  {
+   "display": "sacristain",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sacristain"
+   ],
+   "exact": [
+    "sacristain"
+   ]
+  },
+  {
+   "display": "Saint-Genix",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "brioche aux praline",
+    "brioche aux praline rose",
+    "brioche de saint genix",
+    "saint genix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Honoré",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "saint honore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Marc",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "saint marc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salade de fruits",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "macedoine de fruit",
+    "salade de fruit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salambo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "salambo",
+    "salammbo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scone",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "scone"
+   ],
+   "exact": [
+    "scone"
+   ]
+  },
+  {
+   "display": "semifreddo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "semifreddo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "semla",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "semla",
+    "semlor"
+   ],
+   "exact": [
+    "semla"
+   ]
+  },
+  {
+   "display": "semoule au lait",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "gateau de semoule",
+    "semoule",
+    "semoule au lait"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sfogliatelle",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sfogliatella",
+    "sfogliatelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shortbread",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "shortbread"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sorbet",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "sorbet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soufflé",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "souffle",
+    "souffle au chocolat",
+    "souffle au grand marnier",
+    "souffle glace"
+   ],
+   "exact": [
+    "souffle"
+   ]
+  },
+  {
+   "display": "spéculoos",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "speculo",
+    "speculoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sticky toffee pudding",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sticky toffee pudding"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stollen",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "christstollen",
+    "stollen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "streusel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "streusel",
+    "streuselkuchen",
+    "tarte au streusel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stroopwafel",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gaufre hollandaise",
+    "stroopwafel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "strudel",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "apfelstrudel",
+    "strudel",
+    "strudel aux pomme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "struffoli",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "struffoli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "succès",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gateau succe",
+    "progre",
+    "succe"
+   ],
+   "exact": [
+    "progre",
+    "succe"
+   ]
+  },
+  {
+   "display": "suisse de Valence",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "suisse de valence",
+    "suisse valentinoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "taiyaki",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "taiyaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarta de Santiago",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "gateau de saint jacque",
+    "tarta de santiago"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte à la rhubarbe",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "tarte a la rhubarbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte alsacienne",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "tarte alsacienne",
+    "tarte aux fruit alsacienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au chocolat",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "tarte au chocolat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au citron",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "tarte au citron",
+    "tarte au citron meringuee",
+    "tarte citron meringuee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au citron vert",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "key lime pie",
+    "tarte au citron vert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au fromage blanc",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "kasekuchen",
+    "tarte au fromage",
+    "tarte au fromage blanc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au libouli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tarte a gro bord",
+    "tarte a l gro bord",
+    "tarte au libouli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au potiron",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "pumpkin pie",
+    "tarte a la citrouille",
+    "tarte au potiron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au riz",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "tarte au riz"
+   ],
+   "exact": [
+    "tarte au riz"
+   ]
+  },
+  {
+   "display": "tarte au sucre",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "tarte au sucre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au vin",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gateau au vin cuit",
+    "tarte au vin",
+    "tarte au vin cuit"
+   ],
+   "exact": [
+    "tarte au vin"
+   ]
+  },
+  {
+   "display": "tarte aux abricots",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tarte aux abricot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte aux fraises",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "tarte aux fraise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte aux fruits",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "cherry pie",
+    "tarte aux cerise",
+    "tarte aux figue",
+    "tarte aux framboise",
+    "tarte aux fruit",
+    "tarte aux fruit rouge",
+    "tarte aux mirabelle",
+    "tarte aux peche",
+    "tarte aux prune",
+    "tarte aux quetsche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte aux myrtilles",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tarte aux myrtille",
+    "tarte aux myrtille des vosge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte aux noix",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "pecan pie",
+    "tarte aux noix",
+    "tarte aux noix de pecan",
+    "tarte aux pacane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte aux pignons",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tarte aux pignon",
+    "tarte aux pignon de pin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte aux pommes",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "apple pie",
+    "tarte aux pomme"
+   ],
+   "exact": [
+    "tarte aux pomme"
+   ]
+  },
+  {
+   "display": "tarte aux pralines",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "tarte a la praline",
+    "tarte aux praline",
+    "tarte praline"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte Bourdaloue",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "bourdaloue",
+    "tarte amandine",
+    "tarte aux poire",
+    "tarte aux poire bourdaloue",
+    "tarte bourdaloue"
+   ],
+   "exact": [
+    "tarte aux poire"
+   ]
+  },
+  {
+   "display": "tarte normande",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "tarte aux pomme normande",
+    "tarte normande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte Tatin",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "tarte tatin",
+    "tarte tatin aux pomme",
+    "tatin"
+   ],
+   "exact": [
+    "tatin"
+   ]
+  },
+  {
+   "display": "tarte tropézienne",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "tarte tropezienne",
+    "tropezienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tartelette",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tartelette",
+    "tartelette aux fruit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "teurgoule",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bourgoule",
+    "terrinee",
+    "teurgoule"
+   ],
+   "exact": [
+    "terrinee"
+   ]
+  },
+  {
+   "display": "tiramisu",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "tiramisu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "torta caprese",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "torta caprese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tourteau fromager",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tourteau fromager"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tres leches",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "gateau tre leche",
+    "pastel de tre leche",
+    "tre leche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trifle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "trifle"
+   ],
+   "exact": [
+    "trifle"
+   ]
+  },
+  {
+   "display": "truffe au chocolat",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "truffe",
+    "truffe au chocolat",
+    "truffe en chocolat"
+   ],
+   "exact": [
+    "truffe"
+   ]
+  },
+  {
+   "display": "tuile",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "tuile",
+    "tuile aux amande"
+   ],
+   "exact": [
+    "tuile"
+   ]
+  },
+  {
+   "display": "turrón",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "touron",
+    "turron"
+   ],
+   "exact": [
+    "touron"
+   ]
+  },
+  {
+   "display": "vacherin",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "vacherin",
+    "vacherin glace"
+   ],
+   "exact": [
+    "vacherin"
+   ]
+  },
+  {
+   "display": "Viennetta",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "viennetta"
+   ],
+   "exact": [
+    "viennetta"
+   ]
+  },
+  {
+   "display": "visitandine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "visitandine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "whoopie pie",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "whoopie pie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yaourt",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "yaourt",
+    "yaourt nature",
+    "yogourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yaourt glacé",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "frozen yogurt",
+    "glace au yaourt",
+    "yaourt glace"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zeppole",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "zeppole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zlabia",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "jalebi",
+    "zalabia",
+    "zlabia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zuppa inglese",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "zuppa inglese"
+   ],
+   "exact": []
+  }
+ ]
+}

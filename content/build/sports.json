@@ -1,0 +1,2760 @@
+{
+ "id": "sports",
+ "prompt": "Cite un sport",
+ "categorie": "sport",
+ "built_at": "2026-12-24T21:23:51+00:00",
+ "answers": [
+  {
+   "display": "aérobic",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "aerobic",
+    "aerobic sportive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agility",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "agility"
+   ],
+   "exact": [
+    "agility"
+   ]
+  },
+  {
+   "display": "aïkido",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aikido"
+   ],
+   "exact": []
+  },
+  {
+   "display": "alpinisme",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "alpinisme"
+   ],
+   "exact": [
+    "alpinisme"
+   ]
+  },
+  {
+   "display": "apnée",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "apnee",
+    "chasse sou marine",
+    "plongee en apnee"
+   ],
+   "exact": [
+    "apnee"
+   ]
+  },
+  {
+   "display": "aquagym",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aquagym"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arts martiaux mixtes",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "art martial mixte",
+    "combat libre",
+    "free fight",
+    "mma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "athlétisme",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "athletisme"
+   ],
+   "exact": [
+    "athletisme"
+   ]
+  },
+  {
+   "display": "attelage",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "attelage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aviron",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "aviron"
+   ],
+   "exact": [
+    "aviron"
+   ]
+  },
+  {
+   "display": "badminton",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "badminton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ball-trap",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ball trap",
+    "tir au plateau",
+    "tir aux pigeon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "balle au tambourin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "balle au tambourin",
+    "tambourin"
+   ],
+   "exact": [
+    "tambourin"
+   ]
+  },
+  {
+   "display": "balle aux prisonniers",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "balle aux prisonnier",
+    "ballon prisonnier",
+    "dodgeball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bandy",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bandy",
+    "hockey russe"
+   ],
+   "exact": [
+    "bandy"
+   ]
+  },
+  {
+   "display": "base jump",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "base jump"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baseball",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "base ball",
+    "baseball"
+   ],
+   "exact": [
+    "base ball",
+    "baseball"
+   ]
+  },
+  {
+   "display": "basket-ball",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "basket",
+    "basket ball",
+    "basketball"
+   ],
+   "exact": [
+    "basket ball",
+    "basketball"
+   ]
+  },
+  {
+   "display": "beach soccer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "beach soccer",
+    "foot de plage",
+    "football de plage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "beach tennis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "beach tenni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "beach-volley",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "beach volley",
+    "beach volley ball",
+    "volley de plage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "biathlon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "biathlon"
+   ],
+   "exact": [
+    "biathlon"
+   ]
+  },
+  {
+   "display": "billard",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "billard",
+    "billard americain",
+    "billard anglai",
+    "billard francai",
+    "carambole",
+    "snooker"
+   ],
+   "exact": [
+    "billard",
+    "carambole"
+   ]
+  },
+  {
+   "display": "BMX",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bicros",
+    "bmx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bobsleigh",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bob",
+    "bobsleigh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boccia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "boccia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bodyboard",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bodyboard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boules lyonnaises",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "boule lyonnaise",
+    "lyonnaise",
+    "sport boule"
+   ],
+   "exact": [
+    "lyonnaise"
+   ]
+  },
+  {
+   "display": "bowling",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bowling"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boxe",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "boxe",
+    "boxe anglaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boxe française",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "boxe francaise",
+    "savate"
+   ],
+   "exact": [
+    "savate"
+   ]
+  },
+  {
+   "display": "boxe thaïlandaise",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "boxe thai",
+    "boxe thailandaise",
+    "muay thai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bras de fer",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "armwrestling",
+    "bra de fer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "breakdance",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "break dance",
+    "breakdance",
+    "breaking",
+    "danse hip hop",
+    "hip hop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canicross",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "canicros"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canne de combat",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "canne",
+    "canne de combat"
+   ],
+   "exact": [
+    "canne"
+   ]
+  },
+  {
+   "display": "canoë-kayak",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "canoe",
+    "canoe kayak",
+    "canoe slalom",
+    "kayak",
+    "kayak de descente"
+   ],
+   "exact": [
+    "canoe"
+   ]
+  },
+  {
+   "display": "canoë-polo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "canoe polo",
+    "kayak polo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canyoning",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "canyoning",
+    "canyonisme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "capoeira",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "capoeira"
+   ],
+   "exact": []
+  },
+  {
+   "display": "catch",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "catch"
+   ],
+   "exact": [
+    "catch"
+   ]
+  },
+  {
+   "display": "cécifoot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cecifoot",
+    "football a 5 pour aveugle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "char à voile",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "char a voile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cheerleading",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cheerleading",
+    "pom pom",
+    "pom pom girl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "combiné nordique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "combine nordique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "concours complet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cce",
+    "concour complet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course à pied",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "course",
+    "course a pied",
+    "footing",
+    "jogging",
+    "running"
+   ],
+   "exact": [
+    "course"
+   ]
+  },
+  {
+   "display": "course camarguaise",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "course camarguaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course d'obstacles",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "course a obstacle",
+    "course d obstacle",
+    "spartan race"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course d'orientation",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "course d orientation",
+    "orientation"
+   ],
+   "exact": [
+    "orientation"
+   ]
+  },
+  {
+   "display": "course de chiens de traîneau",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chien de traineau",
+    "course de chien de traineau",
+    "mushing",
+    "traineau",
+    "traineau a chien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course de fond",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "10 000 m",
+    "10000 m",
+    "5 000 m",
+    "5000 m",
+    "course de fond",
+    "fond"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course de haies",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "100 m haie",
+    "110 m haie",
+    "400 m haie",
+    "course de haie",
+    "haie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course de lévriers",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "course de levrier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "course hippique",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "course de cheval",
+    "course hippique",
+    "galop",
+    "trot attele",
+    "turf"
+   ],
+   "exact": [
+    "galop"
+   ]
+  },
+  {
+   "display": "course landaise",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "course landaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cricket",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cricket"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croquet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "croquet"
+   ],
+   "exact": [
+    "croquet"
+   ]
+  },
+  {
+   "display": "cross-country",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cros",
+    "cros country"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crossfit",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cros training",
+    "crossfit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "culturisme",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bodybuilding",
+    "culturisme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "curling",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "curling"
+   ],
+   "exact": [
+    "curling"
+   ]
+  },
+  {
+   "display": "cyclisme",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "course cycliste",
+    "cyclisme",
+    "cyclisme sur route",
+    "velo",
+    "velo de route"
+   ],
+   "exact": [
+    "cyclisme"
+   ]
+  },
+  {
+   "display": "cyclisme sur piste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cyclisme sur piste",
+    "keirin",
+    "velodrome"
+   ],
+   "exact": [
+    "velodrome"
+   ]
+  },
+  {
+   "display": "cyclo-cross",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cyclo cros",
+    "cyclocros"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "danse",
+    "danse sportive"
+   ],
+   "exact": [
+    "danse"
+   ]
+  },
+  {
+   "display": "décathlon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "decathlon"
+   ],
+   "exact": [
+    "decathlon"
+   ]
+  },
+  {
+   "display": "deltaplane",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "delta",
+    "deltaplane"
+   ],
+   "exact": [
+    "delta"
+   ]
+  },
+  {
+   "display": "demi-fond",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "1 500 m",
+    "1 500 metre",
+    "1500 m",
+    "800 m",
+    "800 metre",
+    "demi fond"
+   ],
+   "exact": [
+    "1 500 metre",
+    "1500 m",
+    "800 m",
+    "800 metre"
+   ]
+  },
+  {
+   "display": "disc golf",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "disc golf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dragon boat",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bateau dragon",
+    "dragon boat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dressage",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dressage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "drift",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "drift"
+   ],
+   "exact": []
+  },
+  {
+   "display": "duathlon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "duathlon"
+   ],
+   "exact": [
+    "duathlon"
+   ]
+  },
+  {
+   "display": "e-sport",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "e sport",
+    "esport",
+    "sport electronique"
+   ],
+   "exact": [
+    "esport"
+   ]
+  },
+  {
+   "display": "échecs",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "echec",
+    "jeu d echec"
+   ],
+   "exact": []
+  },
+  {
+   "display": "endurance équestre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "endurance equestre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "enduro",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "enduro"
+   ],
+   "exact": [
+    "enduro"
+   ]
+  },
+  {
+   "display": "équitation",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "cheval",
+    "equitation",
+    "hippisme",
+    "sport equestre"
+   ],
+   "exact": [
+    "cheval",
+    "equitation"
+   ]
+  },
+  {
+   "display": "escalade",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bloc",
+    "escalade",
+    "escalade sportive",
+    "grimpe",
+    "varappe"
+   ],
+   "exact": [
+    "escalade",
+    "grimpe"
+   ]
+  },
+  {
+   "display": "escrime",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "epee",
+    "escrime",
+    "fleuret",
+    "sabre"
+   ],
+   "exact": [
+    "fleuret",
+    "sabre"
+   ]
+  },
+  {
+   "display": "fitness",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "fitnes"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flag football",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "flag football"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fléchettes",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "flechette"
+   ],
+   "exact": [
+    "flechette"
+   ]
+  },
+  {
+   "display": "football",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "foot",
+    "football",
+    "soccer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "football à cinq",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "five",
+    "foot a 5",
+    "foot a cinq",
+    "football a cinq"
+   ],
+   "exact": []
+  },
+  {
+   "display": "football américain",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "foot us",
+    "football americain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "football australien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "foot australien",
+    "football australien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "football gaélique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "football gaelique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "force athlétique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dynamophilie",
+    "force athletique",
+    "powerlifting"
+   ],
+   "exact": []
+  },
+  {
+   "display": "force basque",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "force basque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "futsal",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "foot en salle",
+    "football en salle",
+    "futsal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "goalball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "goalball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "golf",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "golf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gouren",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gouren",
+    "lutte bretonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gymnastique",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "gym",
+    "gymnastique",
+    "gymnastique artistique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gymnastique acrobatique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gymnastique acrobatique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gymnastique rythmique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "grs",
+    "gymnastique rythmique",
+    "gymnastique rythmique et sportive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haltérophilie",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "halterophilie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "handball",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "hand",
+    "hand ball",
+    "handball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "handibasket",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "basket ball en fauteuil roulant",
+    "basket fauteuil",
+    "handibasket"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hapkido",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hapkido"
+   ],
+   "exact": []
+  },
+  {
+   "display": "heptathlon",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "heptathlon"
+   ],
+   "exact": [
+    "heptathlon"
+   ]
+  },
+  {
+   "display": "hockey subaquatique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hockey subaquatique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hockey sur gazon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "hockey sur gazon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hockey sur glace",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "hockey",
+    "hockey sur glace"
+   ],
+   "exact": [
+    "hockey"
+   ]
+  },
+  {
+   "display": "horse-ball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "horse ball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hurling",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hurling"
+   ],
+   "exact": [
+    "hurling"
+   ]
+  },
+  {
+   "display": "hydrospeed",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hydrospeed",
+    "nage en eau vive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jet-ski",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jet ski",
+    "scooter des mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jeu de paume",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jeu de paume",
+    "longue paume",
+    "paume"
+   ],
+   "exact": [
+    "paume"
+   ]
+  },
+  {
+   "display": "jiu-jitsu",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jiu jitsu",
+    "ju jitsu",
+    "jujitsu",
+    "jujutsu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jiu-jitsu brésilien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "grappling",
+    "jiu jitsu bresilien",
+    "jjb"
+   ],
+   "exact": [
+    "grappling"
+   ]
+  },
+  {
+   "display": "joute nautique",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "joute",
+    "joute languedocienne",
+    "joute nautique"
+   ],
+   "exact": [
+    "joute"
+   ]
+  },
+  {
+   "display": "judo",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "judo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kabaddi",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kabaddi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "karaté",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "karate",
+    "karate do"
+   ],
+   "exact": []
+  },
+  {
+   "display": "karting",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "kart",
+    "karting"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kendo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kendo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kick-boxing",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "full contact",
+    "kick boxing",
+    "kickboxing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kin-ball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kin ball",
+    "kinball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kitesurf",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "kite",
+    "kite surf",
+    "kitesurf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "korfbal",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "korfbal",
+    "korfball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "krav-maga",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "krav maga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kung-fu",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "kung fu",
+    "wushu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kyudo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kyudo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lacrosse",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "crosse",
+    "lacrosse"
+   ],
+   "exact": [
+    "crosse"
+   ]
+  },
+  {
+   "display": "lancer du disque",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "disque",
+    "lancer du disque"
+   ],
+   "exact": [
+    "disque"
+   ]
+  },
+  {
+   "display": "lancer du javelot",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "javelot",
+    "lancer du javelot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lancer du marteau",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "lancer du marteau",
+    "marteau"
+   ],
+   "exact": [
+    "marteau"
+   ]
+  },
+  {
+   "display": "lancer du poids",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "lancer du poid",
+    "poid"
+   ],
+   "exact": []
+  },
+  {
+   "display": "luge",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "luge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lutte",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "lutte",
+    "lutte greco romaine",
+    "lutte libre"
+   ],
+   "exact": [
+    "lutte"
+   ]
+  },
+  {
+   "display": "lutte suisse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lutte suisse",
+    "schwingen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marathon",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "marathon",
+    "semi marathon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marche athlétique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "marche athletique",
+    "marche sportive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marche nordique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "marche nordique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mini-golf",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "golf miniature",
+    "mini golf",
+    "minigolf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mölkky",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "molkky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "motocross",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "moto cros",
+    "motocros",
+    "supercros"
+   ],
+   "exact": []
+  },
+  {
+   "display": "motocyclisme",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "course de moto",
+    "moto",
+    "motocyclisme",
+    "motogp",
+    "sport motocycliste",
+    "vitesse moto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "motonautisme",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "motonautisme",
+    "offshore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "musculation",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "muscu",
+    "musculation"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nage en eau libre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "nage en eau libre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "natation",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "nage",
+    "natation"
+   ],
+   "exact": []
+  },
+  {
+   "display": "natation artistique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "nage synchronisee",
+    "natation artistique",
+    "natation synchronisee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "netball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "netball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "padel",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "padel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "palet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "palet",
+    "palet breton"
+   ],
+   "exact": [
+    "palet"
+   ]
+  },
+  {
+   "display": "parachutisme",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "chute libre",
+    "parachutisme",
+    "saut en parachute"
+   ],
+   "exact": [
+    "parachutisme"
+   ]
+  },
+  {
+   "display": "parapente",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "parapente"
+   ],
+   "exact": [
+    "parapente"
+   ]
+  },
+  {
+   "display": "parkour",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "art du deplacement",
+    "freerun",
+    "parkour"
+   ],
+   "exact": [
+    "parkour"
+   ]
+  },
+  {
+   "display": "patinage artistique",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "danse sur glace",
+    "patin a glace",
+    "patinage",
+    "patinage artistique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "patinage de vitesse",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "patinage de vitesse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pêche sportive",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "peche",
+    "peche a la ligne",
+    "peche a la mouche",
+    "peche sportive"
+   ],
+   "exact": [
+    "peche"
+   ]
+  },
+  {
+   "display": "pelote basque",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cesta punta",
+    "chistera",
+    "main nue",
+    "pala",
+    "pelote",
+    "pelote basque"
+   ],
+   "exact": [
+    "pelote"
+   ]
+  },
+  {
+   "display": "pentathlon moderne",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pentathlon",
+    "pentathlon moderne"
+   ],
+   "exact": [
+    "pentathlon"
+   ]
+  },
+  {
+   "display": "pétanque",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "boule",
+    "jeu de boule",
+    "petanque"
+   ],
+   "exact": [
+    "boule"
+   ]
+  },
+  {
+   "display": "pickleball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pickleball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pilates",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pilate"
+   ],
+   "exact": [
+    "pilate"
+   ]
+  },
+  {
+   "display": "planche à voile",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "planche a voile",
+    "windsurf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plongée sous-marine",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "plongee",
+    "plongee sou marine"
+   ],
+   "exact": [
+    "plongee"
+   ]
+  },
+  {
+   "display": "plongeon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "plongeon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pole dance",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pole dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "polo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pony-games",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pony game"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quidditch",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "quadball",
+    "quidditch",
+    "quidditch moldu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quilles",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "quille"
+   ],
+   "exact": [
+    "quille"
+   ]
+  },
+  {
+   "display": "racquetball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "racquetball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rafting",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rafting"
+   ],
+   "exact": []
+  },
+  {
+   "display": "raid multisport",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "raid aventure",
+    "raid multisport"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rallye",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "rallye",
+    "rallye automobile"
+   ],
+   "exact": [
+    "rallye"
+   ]
+  },
+  {
+   "display": "rallye-raid",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dakar",
+    "pari dakar",
+    "rallye raid"
+   ],
+   "exact": []
+  },
+  {
+   "display": "randonnée",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "marche",
+    "rando",
+    "randonnee",
+    "randonnee pedestre",
+    "trekking"
+   ],
+   "exact": [
+    "marche",
+    "randonnee"
+   ]
+  },
+  {
+   "display": "raquettes",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "randonnee en raquette",
+    "raquette",
+    "raquette a neige"
+   ],
+   "exact": [
+    "raquette"
+   ]
+  },
+  {
+   "display": "relais",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "4 x 100 m",
+    "relai",
+    "relai 4 x 100 m"
+   ],
+   "exact": [
+    "relai"
+   ]
+  },
+  {
+   "display": "ringuette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ringuette"
+   ],
+   "exact": [
+    "ringuette"
+   ]
+  },
+  {
+   "display": "rodéo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rodeo"
+   ],
+   "exact": [
+    "rodeo"
+   ]
+  },
+  {
+   "display": "roller",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "patin a roulette",
+    "patinage a roulette",
+    "roller",
+    "roller en ligne"
+   ],
+   "exact": [
+    "roller"
+   ]
+  },
+  {
+   "display": "roller hockey",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hockey sur roulette",
+    "inline hockey",
+    "rink hockey",
+    "roller hockey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rugby",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "rugby",
+    "rugby a quinze",
+    "rugby a xv",
+    "rugby union"
+   ],
+   "exact": [
+    "rugby a xv"
+   ]
+  },
+  {
+   "display": "rugby à sept",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rugby a 7",
+    "rugby a sept",
+    "rugby a vii",
+    "rugby seven"
+   ],
+   "exact": [
+    "rugby a 7",
+    "rugby a vii"
+   ]
+  },
+  {
+   "display": "rugby à XIII",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jeu a treize",
+    "rugby a 13",
+    "rugby a treize",
+    "rugby a xiii",
+    "rugby league"
+   ],
+   "exact": [
+    "rugby a 13",
+    "rugby a xiii"
+   ]
+  },
+  {
+   "display": "rugby fauteuil",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rugby fauteuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sambo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sambo"
+   ],
+   "exact": [
+    "sambo"
+   ]
+  },
+  {
+   "display": "saut à l'élastique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "benji",
+    "bungee",
+    "saut a l elastique"
+   ],
+   "exact": [
+    "benji"
+   ]
+  },
+  {
+   "display": "saut à la perche",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "perche",
+    "saut a la perche"
+   ],
+   "exact": [
+    "perche"
+   ]
+  },
+  {
+   "display": "saut à ski",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "saut a ski",
+    "tremplin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saut d'obstacles",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "concour de saut d obstacle",
+    "cso",
+    "jumping",
+    "saut d obstacle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saut en hauteur",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "saut en hauteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saut en longueur",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "saut en longueur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sauvetage sportif",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sauvetage sportif"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sepak takraw",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "footvolley thai",
+    "sepak takraw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "short-track",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "patinage de vitesse sur piste courte",
+    "short track"
+   ],
+   "exact": []
+  },
+  {
+   "display": "skateboard",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "longboard",
+    "planche a roulette",
+    "skate",
+    "skateboard"
+   ],
+   "exact": [
+    "skate"
+   ]
+  },
+  {
+   "display": "skeleton",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "skeleton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ski",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "descente",
+    "ski",
+    "ski alpin",
+    "slalom",
+    "slalom geant",
+    "super g"
+   ],
+   "exact": [
+    "descente"
+   ]
+  },
+  {
+   "display": "ski acrobatique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ski acrobatique",
+    "ski de bosse",
+    "ski freestyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ski de fond",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "ski de fond",
+    "ski nordique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ski de randonnée",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ski alpinisme",
+    "ski de rando",
+    "ski de randonnee",
+    "skimo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ski nautique",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "ski nautique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "skijoring",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ski joering",
+    "skijoring"
+   ],
+   "exact": []
+  },
+  {
+   "display": "slackline",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "highline",
+    "slackline"
+   ],
+   "exact": []
+  },
+  {
+   "display": "snowboard",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "snow",
+    "snowboard",
+    "surf des neige"
+   ],
+   "exact": []
+  },
+  {
+   "display": "snowkite",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "snowkite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "softball",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "softball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soule",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "choule",
+    "soule"
+   ],
+   "exact": [
+    "choule",
+    "soule"
+   ]
+  },
+  {
+   "display": "speedminton",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "speedminton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "spéléologie",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "speleo",
+    "speleologie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sport automobile",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "automobile",
+    "course automobile",
+    "course de voiture",
+    "f1",
+    "formule 1",
+    "sport automobile"
+   ],
+   "exact": [
+    "formule 1"
+   ]
+  },
+  {
+   "display": "sprint",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "100 m",
+    "100 metre",
+    "100m",
+    "200 m",
+    "200 metre",
+    "200m",
+    "400 m",
+    "400 metre",
+    "400m",
+    "course de vitesse",
+    "sprint"
+   ],
+   "exact": [
+    "100 m",
+    "100 metre",
+    "200 m",
+    "200 metre",
+    "400 m",
+    "400 metre"
+   ]
+  },
+  {
+   "display": "squash",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "squash"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stand up paddle",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "paddle",
+    "stand up paddle",
+    "sup"
+   ],
+   "exact": []
+  },
+  {
+   "display": "steeple",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "3 000 m steeple",
+    "3000 m steeple",
+    "steeple"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stock-car",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "stock car"
+   ],
+   "exact": []
+  },
+  {
+   "display": "strongman",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "homme fort",
+    "strongman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sumo",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "sumo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "surf",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "surf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "swimrun",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "swimrun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "taekwondo",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "taekwon do",
+    "taekwondo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "taï-chi-chuan",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tai chi",
+    "tai chi chuan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tchoukball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tchoukball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "télémark",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "telemark"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tennis",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "teni",
+    "tenni"
+   ],
+   "exact": [
+    "tenni"
+   ]
+  },
+  {
+   "display": "tennis de table",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "ping pong",
+    "pingpong",
+    "tenni de table"
+   ],
+   "exact": []
+  },
+  {
+   "display": "teqball",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "teqball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tir à l'arc",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "archerie",
+    "tir a l arc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tir à la corde",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tir a la corde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tir sportif",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tir",
+    "tir a la carabine",
+    "tir au pistolet",
+    "tir sportif"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trail",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "course en montagne",
+    "trail",
+    "trail running",
+    "ultra trail"
+   ],
+   "exact": [
+    "trail"
+   ]
+  },
+  {
+   "display": "trampoline",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "trampoline"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trial",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "trial",
+    "trial moto"
+   ],
+   "exact": [
+    "trial"
+   ]
+  },
+  {
+   "display": "triathlon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "ironman",
+    "triathlon"
+   ],
+   "exact": [
+    "triathlon"
+   ]
+  },
+  {
+   "display": "triple saut",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "triple saut"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trottinette",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "trottinette",
+    "trottinette freestyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tumbling",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tumbling"
+   ],
+   "exact": []
+  },
+  {
+   "display": "twirling bâton",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "twirling",
+    "twirling baton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ultimate",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "frisbee",
+    "ultimate",
+    "ultimate frisbee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "unihockey",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "unihockey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "via ferrata",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "via ferrata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "viet vo dao",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "viet vo dao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "voile",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "course au large",
+    "navigation a voile",
+    "regate",
+    "voile"
+   ],
+   "exact": [
+    "regate",
+    "voile"
+   ]
+  },
+  {
+   "display": "vol à voile",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "planeur",
+    "vol a voile"
+   ],
+   "exact": [
+    "planeur"
+   ]
+  },
+  {
+   "display": "volley-ball",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "volley",
+    "volley ball",
+    "volleyball"
+   ],
+   "exact": []
+  },
+  {
+   "display": "voltige aérienne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "voltige aerienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "voltige équestre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "voltige equestre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "VTT",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "descente vtt",
+    "mountain bike",
+    "velo tout terrain",
+    "vtt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wakeboard",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "wakeboard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "water-polo",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "water polo",
+    "waterpolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wing foil",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "foil",
+    "wing foil",
+    "wingfoil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wingsuit",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "wingsuit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yoga",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "yoga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zumba",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "zumba"
+   ],
+   "exact": []
+  }
+ ]
+}

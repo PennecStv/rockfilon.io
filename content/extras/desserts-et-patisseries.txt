@@ -1,0 +1,331 @@
+# Desserts et pâtisseries : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Choix : desserts, gâteaux, entremets, glaces, viennoiseries (vendues en pâtisserie) et grands biscuits.
+# Refusés : termes génériques (gâteau, tarte, dessert, pâtisserie, viennoiserie, biscuit), fruits nature,
+# confiseries de pure épicerie (bonbon, chocolat). Les parfums d'une même recette sont des alias
+# (éclair au café → éclair, tarte au citron meringuée → tarte au citron).
+
+# Grands classiques français
+mousse au chocolat | mousse chocolat
+crème brûlée | creme brulee
+tarte Tatin | tatin | tarte tatin aux pommes
+tiramisu | tiramisù
+crêpe | crêpes | crêpe au sucre | crêpe Nutella | crêpe au chocolat
+éclair | éclair au chocolat | éclair au café | éclair à la vanille | éclairs
+île flottante | îles flottantes | œufs à la neige | œuf à la neige
+millefeuille | mille-feuille | mille feuilles | napoléon
+macaron | macarons | macaron parisien | macaron de Paris
+profiteroles | profiterole
+tarte aux pommes | apple pie
+tarte au citron | tarte au citron meringuée | tarte citron meringuée
+fondant au chocolat | moelleux au chocolat | coulant au chocolat | mi-cuit au chocolat | fondant
+gâteau au chocolat | gâteau chocolat | gâteau au chocolat noir
+cheesecake | cheese-cake | gâteau au fromage | New York cheesecake
+crumble | crumble aux pommes | crumble aux fruits rouges
+Paris-Brest | paris brest
+religieuse | religieuse au chocolat | religieuse au café
+clafoutis | clafoutis aux cerises
+galette des rois | galette | frangipane | galette frangipane | pithiviers
+bûche de Noël | bûche | bûche glacée
+gaufre | gaufres | gaufre de Bruxelles | gaufre de Liège
+croissant | croissant au beurre
+pain au chocolat | chocolatine
+flan | flan pâtissier | flan parisien | flan aux œufs | tarte au flan
+crème caramel | crème renversée | flan caramel | crème renversée au caramel
+riz au lait | arroz con leche
+glace | crème glacée | glaces | gelato | cornet de glace | esquimau | glace à l'italienne | glace à l'eau
+tarte aux fraises
+madeleine | madeleines | madeleine de Commercy
+Saint-Honoré | saint honoré
+brownie | brownies
+cookie | cookies
+charlotte | charlotte aux fraises | charlotte aux poires | charlotte au chocolat | charlotte russe
+fraisier
+opéra | gâteau opéra
+baba au rhum | baba | savarin
+far breton | far | far aux pruneaux
+kouign-amann | kouign amann | kouignamann
+beignet | beignets | beignet au chocolat | beignet à la confiture | boule de Berlin | berlinois | Berliner
+forêt-noire | forêt noire | gâteau forêt-noire | Schwarzwälder Kirschtorte
+salade de fruits | macédoine de fruits
+sorbet | sorbets
+crêpe Suzette | crêpes Suzette
+financier | financiers
+canelé | cannelé | canelé de Bordeaux | cannelé bordelais
+panna cotta | pannacotta
+brioche | brioche de Nanterre | brioche tressée | brioche vendéenne | brioche au sucre
+chou à la crème | choux à la crème | chou | chou chantilly
+chouquette | chouquettes
+quatre-quarts | quatre quarts | pound cake
+tarte au chocolat
+compote | compote de pommes
+poire Belle-Hélène | poire belle hélène
+croquembouche | pièce montée
+donut | doughnut | donuts | beignet américain
+pancake | pancakes
+yaourt | yogourt | yaourt nature
+muffin | muffins
+crème dessert | Danette | crème au chocolat | crème vanille
+gâteau basque
+pain perdu
+tarte normande | tarte aux pommes normande
+tarte au sucre
+gâteau de riz
+pêche Melba
+cupcake | cupcakes
+meringue | meringues | meringue française
+pain aux raisins | escargot aux raisins | schnecke
+chausson aux pommes | chausson
+tarte Bourdaloue | tarte aux poires Bourdaloue | bourdaloue | tarte amandine | tarte aux poires
+crème anglaise
+tarte aux myrtilles | tarte aux myrtilles des Vosges
+gâteau au yaourt | gâteau au yogourt
+cake | cake aux fruits | cake marbré | marbré | cake au citron | gâteau marbré
+omelette norvégienne
+vacherin | vacherin glacé
+nougat glacé
+kouglof | kougelhopf | kugelhopf | gugelhupf
+tarte tropézienne | tropézienne
+carrot cake | gâteau aux carottes
+sablé | sablés | sablé breton | galette bretonne | palet breton | sablé normand
+tarte aux abricots
+tarte alsacienne | tarte aux fruits alsacienne
+tarte aux pralines | tarte à la praline | tarte praline
+Mont-Blanc | mont blanc | gâteau mont-blanc
+bavarois | bavaroise
+soufflé | soufflé au Grand Marnier | soufflé au chocolat | soufflé glacé
+dame blanche | coupe dame blanche
+café liégeois | chocolat liégeois | café glacé liégeois
+strudel | apfelstrudel | strudel aux pommes
+baklava | baklawa | baklavas
+churros | churro
+tarte aux fruits | tarte aux figues | cherry pie | tarte aux fruits rouges | tarte aux framboises | tarte aux cerises | tarte aux mirabelles | tarte aux quetsches | tarte aux prunes | tarte aux pêches
+tartelette | tartelettes | tartelette aux fruits
+génoise
+gâteau roulé | biscuit roulé | roulé à la confiture
+bugnes | bugne | merveilles | oreillettes | ganses | merveille | oreillette
+gâteau de Savoie | biscuit de Savoie
+pain d'épices | pain d'épice
+crème catalane | crema catalana
+diplomate
+pudding | pouding | bread pudding
+framboisier
+nonnette | nonnettes
+pastel de nata | pastéis de nata | pastel de Belém | pastéis de Belém
+banana split
+tarte au fromage blanc | käsekuchen | tarte au fromage
+tourteau fromager
+cannoli | cannolo
+pavlova
+tarte au riz
+sabayon | zabaglione | zabaione
+Saint-Marc
+tarte aux noix | tarte aux noix de pécan | pecan pie | tarte aux pacanes
+tarte au citron vert | key lime pie
+gâteau des rois | couronne des rois | gâteau des rois provençal | brioche des rois
+sachertorte | sacher | sacher torte | gâteau Sacher
+fontainebleau
+crêpe dentelle | crêpes dentelles | gavottes
+fondue au chocolat
+Saint-Genix | brioche de Saint-Genix | brioche aux pralines | brioche aux pralines roses
+mousse au citron | mousse aux fruits | mousse aux fraises | mousse à la framboise
+parfait glacé | parfait
+succès | gâteau succès | progrès
+granité | granita
+coupe glacée | coupe Colonel | colonel | sundae | coupe de glace
+bredele | bredala | bredle | petits gâteaux de Noël alsaciens
+spéculoos | speculoos | spéculos
+palmier | palmiers
+tuile | tuiles | tuile aux amandes
+langue de chat | langues de chat
+cigarette russe | cigarettes russes
+mendiant | mendiants
+pain au lait
+croissant aux amandes
+amandine
+polonaise
+truffe au chocolat | truffes en chocolat | truffe
+calisson | calissons | calisson d'Aix
+nougat | nougat de Montélimar
+marron glacé | marrons glacés
+brioche suisse | suisse | suisse au chocolat | pain suisse
+tarte à la rhubarbe
+petit four | petits fours | mignardise | mignardises
+tarte au potiron | pumpkin pie | tarte à la citrouille
+panettone
+trifle
+loukoum | loukoums | rahat-loukoum
+cornes de gazelle | corne de gazelle | kaab el ghazal
+makrout | makroud
+zlabia | zalabia | jalebi
+halva | halwa
+mochi | mochis | daifuku | mochi glacé
+scone | scones
+linzertorte | tarte de Linz | linzer torte
+stollen | christstollen
+kanelbulle | brioche à la cannelle | cinnamon roll | roulé à la cannelle
+bostock
+oranais | abricotine
+croustade aux pommes | pastis gascon | pastis landais | croustade | tourtière gasconne
+teurgoule | terrinée | bourgoule
+gâteau breton | gâteau breton fourré
+fiadone
+navette | navettes | navette de Marseille
+pompe à l'huile | pompe à huile | gibassier | fougasse d'Aigues-Mortes
+bourdelot | douillon | rabote | pomme en cage
+pomme au four | pommes au four
+broyé du Poitou | broyé
+croquant | croquants | croquants de Cordes
+craquelin
+cramique
+gaufre fourrée | gaufre lilloise | gaufre fourrée lilloise | gaufre de Lille
+merveilleux
+biscuit rose | biscuit rose de Reims | biscuit de Reims
+gâteau magique
+nid d'abeille | bienenstich
+fénétra
+gâteau à la broche | baumkuchen
+flaugnarde | flognarde | millard | milliard
+pogne | pogne de Romans
+suisse de Valence | suisse valentinois
+coussin de Lyon
+visitandine
+puits d'amour
+jésuite
+conversation
+dacquoise
+gâteau aux noix | gâteau aux noix du Périgord | gâteau de noix | gâteau grenoblois
+galette pérougienne | galette de Pérouges | galette au sucre de Pérouges
+cornet de Murat
+pompe aux pommes
+millas | milhas | millassou
+gâteau battu
+sacristain | sacristains
+mirliton | mirliton de Rouen | mirliton de Pont-Audemer
+pets-de-nonne | pet-de-nonne | pet de nonne | soupir de nonne
+croustillon | croustillons | smoutebollen
+chichi | chichis | chichi frégi | churros provençal
+pain de Gênes
+russe | gâteau russe | russe d'Oloron
+sablé viennois | sablés viennois
+brioche feuilletée
+moka | gâteau moka
+kanougas | kanouga
+rocher coco | rocher à la noix de coco | congolais
+marquise au chocolat | marquise
+canistrelli | canestrelli
+falculelle | falculella
+imbrucciata | inucciata
+gochtial
+fallue
+niflettes | niflette
+cajasse | cajasse sarladaise
+flaune | flaune aveyronnaise
+bettelman | bettelmann
+streusel | streuselkuchen | tarte au streusel
+mannele | mannala | manala | bonhomme de Saint-Nicolas
+tarte au vin | tarte au vin cuit | gâteau au vin cuit
+croquet | croquets
+dunes blanches | dune blanche
+tarte aux pignons | tarte aux pignons de pin
+nougatine | nougatine de Nevers
+cassate | cassata | cassata sicilienne
+sfogliatelle | sfogliatella
+pandoro
+zuppa inglese
+semifreddo
+affogato
+bombe glacée
+riz à l'impératrice
+Kipferl | vanillekipferl
+dobos | dobos torta | gâteau Dobos
+tarta de Santiago | gâteau de Saint-Jacques
+turrón | touron | turron
+polvorón | polvorones
+leche frita
+tres leches | gâteau tres leches | pastel de tres leches
+alfajor | alfajores
+brigadeiro | brigadeiros
+dulce de leche | confiture de lait
+whoopie pie | whoopie pies
+banana bread | pain aux bananes
+Eton mess
+sticky toffee pudding
+Christmas pudding | plum-pudding | plum pudding
+mince pie | mince pies
+shortbread
+Bakewell tart | tarte Bakewell
+kunafa | knafeh | kadaïf | kataïfi | konafa
+basboussa | basbousa | kalb el louz
+maamoul
+gulab jamun
+kheer
+dorayaki
+taiyaki
+lamington
+ANZAC biscuit | biscuit ANZAC
+bolo rei
+queijada | queijadas
+pão de ló
+malasada | malassada
+loukoumades | loukoumas | lokma
+galaktoboureko
+Esterházy | Esterházy torta | gâteau Esterházy
+Punschkrapfen
+Kaiserschmarrn
+Germknödel
+Prinzregententorte
+
+# Ajouts : variantes régionales et desserts de ménage
+macaron à l'ancienne | macaron de Nancy | macaron de Saint-Émilion | macaron d'Amiens | macaron de Montmorillon | macaron de Cormery | macaron de Joyeuse
+tarte au libouli | tarte à l'gros bord | tarte à gros bord
+fouace | fouace aveyronnaise | fouasse
+polka
+gâteau mollet
+échaudé | échaudés
+malakoff | gâteau Malakoff
+pastiera
+semoule au lait | gâteau de semoule | semoule
+pot de crème | petit pot de crème | crème au café
+œufs au lait | œuf au lait
+poires au vin | poire au vin | poires pochées au vin | poires pochées
+bananes flambées | banane flambée
+mille-crêpes | gâteau de crêpes
+
+# Ajouts après comparaison avec Wikidata
+stroopwafel | gaufre hollandaise
+kulfi
+red velvet | red velvet cake
+semla | semlor
+babka
+panforte
+rugelach
+Viennetta
+yaourt glacé | frozen yogurt | glace au yaourt
+kürtőskalács | kürtős | chimney cake
+gâteau Battenberg | battenberg
+torta caprese
+medovik | gâteau au miel russe
+blondie
+cobbler
+gâteau renversé | gâteau renversé à l'ananas | gâteau à l'ananas | upside-down cake
+ensaïmada
+crostata
+bombolone | bomboloni
+zeppole
+struffoli
+natillas
+plombières | glace Plombières
+misérable
+café gourmand
+gâteau nantais
+salambo | salammbô
+cougnou | cougnolle | cougnoux
+pain à la grecque
+carac
+bricelet | bricelets
+pouding chômeur
+grands-pères au sirop d'érable | grands-pères
+queue de castor
+barre Nanaimo
+koulitch
+paska

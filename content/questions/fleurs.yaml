@@ -1,0 +1,9 @@
+id: fleurs
+prompt: "Cite une fleur"
+categorie: nature
+sources:
+  - type: liste_manuelle  # noms usuels ; « fleur + qualificatif » (tulipe noire, lys martagon) = alias de la fleur
+    fichier: extras/fleurs.txt
+rarete: llm  # aucune source automatique ne mesure ce qu'on cite spontanément
+pepite: "rafflésie"  # à valider : la plus grande fleur du monde (près d'un mètre), qui sent la viande pourrie
+exclure: [fleur, fleur des champs, bouquet]

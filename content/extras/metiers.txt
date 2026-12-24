@@ -1,0 +1,520 @@
+# Métiers d'aujourd'hui et d'autrefois. Format : libellé | féminin | autres noms
+# Choix éditoriaux :
+# - libellé au masculin, féminin(s) en alias (boulanger | boulangère), noms familiers en alias (flic, toubib) ;
+# - une spécialité qui porte son propre nom est une réponse (pédiatre, ébéniste) ; « métier + instrument » reste
+#   en alias du métier (pianiste -> musicien), comme les grades et intitulés voisins (CRS -> policier) ;
+# - refusés : statuts et catégories (cadre, salarié, retraité, chômeur), titres et rangs (général, roi),
+#   activités non professionnelles (chasseur, supporter), termes génériques (artisan, employé, métier).
+# `#@ <score> <justification>` : score de familiarité repris dans scores/metiers.csv
+
+#@ 98 réflexe, cité par tout le monde
+médecin | médecin généraliste | généraliste | médecin de famille | docteur | doctoresse | toubib
+boulanger | boulangère | boulanger-pâtissier | boulangère-pâtissière
+professeur | professeure | prof | enseignant | enseignante | professeur de collège | professeur de lycée
+policier | policière | flic | agent de police | gardien de la paix | CRS | officier de police | policier municipal
+pompier | pompière | sapeur-pompier | soldat du feu
+infirmier | infirmière
+avocat | avocate
+plombier | plombière | plombier-chauffagiste
+
+#@ 93 très courant
+boucher | bouchère
+cuisinier | cuisinière | chef cuisinier | chef de cuisine | cuistot | chef
+électricien | électricienne
+maçon | maçonne
+menuisier | menuisière
+agriculteur | agricultrice | fermier | fermière | paysan | paysanne | cultivateur | cultivatrice | exploitant agricole
+coiffeur | coiffeuse
+dentiste | chirurgien-dentiste
+vétérinaire | véto
+pharmacien | pharmacienne
+architecte
+ingénieur | ingénieure
+journaliste | reporter | reporteur | reportrice
+facteur | factrice | postier | postière | préposé
+pilote | pilote de ligne | pilote d'avion | aviateur | aviatrice | commandant de bord | pilote de chasse | pilote automobile | pilote de course
+mécanicien | mécanicienne | mécano | garagiste
+caissier | caissière | hôte de caisse | hôtesse de caisse
+serveur | serveuse | garçon de café
+vendeur | vendeuse | vendeur ambulant
+secrétaire | secrétaire de direction | assistant de direction | assistante de direction
+comptable
+juge | juge d'instruction
+instituteur | institutrice | professeur des écoles | maître d'école | maîtresse d'école | maîtresse
+gendarme
+militaire | soldat | soldate
+chirurgien | chirurgienne
+pâtissier | pâtissière
+jardinier | jardinière
+astronaute | spationaute | cosmonaute | taïkonaute
+acteur | actrice | comédien | comédienne
+chanteur | chanteuse
+informaticien | informaticienne
+
+#@ 84 connu de tous, moins réflexe
+musicien | musicienne | pianiste | guitariste | violoniste | batteur | batteuse | bassiste | violoncelliste | saxophoniste | trompettiste | organiste | harpiste
+peintre | artiste peintre | peintre en bâtiment
+fleuriste
+banquier | banquière | conseiller bancaire | conseillère bancaire
+notaire
+chauffeur de taxi | taxi | taxiteur | chauffeur VTC | VTC
+chauffeur routier | routier | routière | camionneur | camionneuse | chauffeur poids lourd
+chauffeur | chauffeuse | chauffeur de bus | conducteur de bus | conductrice de bus | chauffeur de car | chauffeur privé
+charcutier | charcutière
+poissonnier | poissonnière
+libraire
+bibliothécaire
+kinésithérapeute | kiné | masseur-kinésithérapeute | masseuse-kinésithérapeute
+sage-femme | maïeuticien | homme sage-femme
+aide-soignant | aide-soignante
+ambulancier | ambulancière
+psychologue | psy
+psychiatre
+ophtalmologue | ophtalmo | ophtalmologiste
+opticien | opticienne
+pédiatre
+chercheur | chercheuse | scientifique
+archéologue
+moniteur | monitrice | moniteur de ski | monitrice de ski | moniteur d'auto-école | monitrice d'auto-école
+maître-nageur | maître nageuse | maître-nageur sauveteur | MNS
+entraîneur | entraîneuse | coach | coach sportif
+animateur | animatrice | animateur de colonie | animatrice de colonie | mono
+traducteur | traductrice
+détective | détective privé | privé
+douanier | douanière
+marin | matelot
+agent de sécurité | vigile | agent de sûreté
+garde du corps
+politicien | politicienne | homme politique | femme politique | député | députée | sénateur | sénatrice | maire | ministre
+agent immobilier | agente immobilière
+éboueur | éboueuse | agent de propreté | ripeur | balayeur | balayeuse
+conducteur de train | conductrice de train | mécanicien de train
+hôtesse de l'air | steward | hôte de l'air | personnel navigant
+barman | barmaid | barmaid | bartender
+réceptionniste
+concierge | gardien d'immeuble | gardienne d'immeuble | gardien | gardienne
+femme de ménage | homme de ménage | agent d'entretien | technicien de surface | aide ménagère
+nounou | nourrice | assistante maternelle | assistant maternel
+esthéticienne | esthéticien
+tatoueur | tatoueuse
+livreur | livreuse | coursier | coursière
+déménageur | déménageuse
+cordonnier | cordonnière
+horloger | horlogère
+bijoutier | bijoutière
+serrurier | serrurière
+couturier | couturière | couturier
+mannequin | top model | top-modèle
+photographe
+charpentier | charpentière
+sculpteur | sculptrice
+forgeron | forgeronne
+bûcheron | bûcheronne
+ramoneur | ramoneuse
+éleveur | éleveuse
+berger | bergère | pâtre
+vigneron | vigneronne | viticulteur | viticultrice
+pêcheur | pêcheuse | marin-pêcheur | marin pêcheur
+mineur
+ouvrier | ouvrière | ouvrier d'usine | ouvrière d'usine
+développeur | développeuse | programmeur | programmeuse | codeur | codeuse | développeur web
+youtubeur | youtubeuse | youtuber
+influenceur | influenceuse
+commercial | commerciale | représentant de commerce | VRP
+chef d'entreprise | patron | patronne | entrepreneur | entrepreneuse | PDG | directeur général | directrice générale | directeur | directrice
+écrivain | écrivaine | auteur | autrice | romancier | romancière
+dessinateur | dessinatrice | illustrateur | illustratrice | auteur de bande dessinée | bédéiste
+réalisateur | réalisatrice | cinéaste
+danseur | danseuse | danseur étoile | ballerine
+clown
+magicien | magicienne | prestidigitateur | illusionniste
+humoriste | comique
+présentateur | présentatrice | animateur télé | animatrice télé | présentateur télé
+footballeur | footballeuse | joueur de foot
+sportif | sportive | sportif professionnel | athlète
+arbitre
+prêtre | curé | abbé
+pizzaiolo | pizzaïolo
+fonctionnaire
+surveillant | surveillante | pion | assistant d'éducation | AED
+assistant social | assistante sociale | travailleur social | travailleuse sociale
+hôtesse d'accueil | hôte d'accueil | agent d'accueil | agente d'accueil
+
+#@ 62 connu, cité surtout par les curieux
+orthophoniste
+ostéopathe | ostéo
+gynécologue | gynéco
+cardiologue
+dermatologue | dermato
+radiologue | manipulateur radio | manipulatrice radio
+anesthésiste | médecin anesthésiste
+orthodontiste
+podologue | pédicure | pédicure-podologue
+diététicien | diététicienne | nutritionniste
+neurologue
+urgentiste
+médecin légiste | légiste
+brancardier | brancardière
+auxiliaire de vie | aide à domicile
+puéricultrice | puériculteur | auxiliaire de puériculture
+biologiste
+physicien | physicienne
+chimiste
+mathématicien | mathématicienne
+paléontologue
+historien | historienne
+géologue
+philosophe
+économiste
+volcanologue | vulcanologue
+météorologue | météorologiste | présentateur météo | présentatrice météo | Monsieur Météo
+éducateur | éducatrice | éducateur spécialisé | éducatrice spécialisée
+ATSEM | agent territorial spécialisé des écoles maternelles
+égoutier | égoutière
+cantonnier | cantonnière | agent de voirie
+femme de chambre | valet de chambre | valet
+agent de surveillance de la voie publique | ASVP | contractuel | contractuelle | pervenche
+guide | guide touristique | guide conférencier | guide de haute montagne | guide de montagne
+interprète
+huissier | huissière | huissier de justice | commissaire de justice
+magistrat | magistrate
+procureur | procureure
+commissaire | commissaire de police
+inspecteur | inspectrice | inspecteur de police
+espion | espionne | agent secret
+démineur | démineuse
+garde champêtre
+diplomate | ambassadeur | ambassadrice
+contrôleur | contrôleuse | contrôleur de train | contrôleuse de train
+contrôleur aérien | contrôleuse aérienne | aiguilleur du ciel
+cheminot | cheminote
+docker | débardeur
+grutier | grutière
+magasinier | magasinière
+pompiste
+commerçant | commerçante | marchand | marchande
+épicier | épicière
+fromager | fromagère
+sommelier | sommelière
+glacier | glacière
+plongeur | plongeuse
+restaurateur | restauratrice
+baby-sitter | babysitteur | babysitteuse | garde d'enfants
+barbier
+maquilleur | maquilleuse
+masseur | masseuse
+croupier | croupière
+assureur | assureuse | agent d'assurances
+trader | tradeur | tradeuse
+manager | manageuse | manageur
+technicien | technicienne | technicien informatique | technicienne informatique
+testeur de jeux vidéo | testeuse de jeux vidéo
+scénariste
+metteur en scène | metteuse en scène
+producteur | productrice
+caméraman | cadreur | cadreuse | camérawoman
+cascadeur | cascadeuse
+acrobate
+jongleur | jongleuse
+trapéziste
+dompteur | dompteuse
+DJ | disc-jockey | disc jockey
+chef d'orchestre | cheffe d'orchestre
+poète | poétesse
+plâtrier | plâtrière | plaquiste
+chauffagiste
+soudeur | soudeuse
+carrossier | carrossière
+tailleur de pierre | tailleuse de pierre
+vitrier | vitrière
+géomètre | géomètre-expert
+paysagiste
+potier | potière | céramiste
+luthier | luthière
+antiquaire
+brocanteur | brocanteuse
+maraîcher | maraîchère
+apiculteur | apicultrice
+ostréiculteur | ostréicultrice
+meunier | meunière
+jockey
+dresseur | dresseuse
+toiletteur | toiletteuse
+maréchal-ferrant | maréchale-ferrante
+gardien de phare | gardienne de phare
+moine | moniale
+religieuse | bonne sœur | nonne
+pasteur | pastoresse
+rabbin
+imam
+croque-mort | agent funéraire | employé des pompes funèbres | ordonnateur des pompes funèbres
+parfumeur | parfumeuse | nez
+œnologue
+astronome
+capitaine | capitaine de navire | commandant de navire
+styliste | créateur de mode | créatrice de mode
+couvreur | couvreuse
+carreleur | carreleuse
+ébéniste
+graphiste
+chocolatier | chocolatière
+garde forestier | forestier | agent forestier | garde forestière
+gardien de prison | surveillant pénitentiaire  # pas « maton » : il forcerait une saisie exacte de « maçon »
+explorateur | exploratrice
+dépanneur | dépanneuse
+directeur d'école | directrice d'école
+standardiste
+
+#@ 35 rare, spécialisé ou disparu
+facteur d'orgues
+accordeur de piano | accordeur
+orfèvre
+joaillier | joaillière
+graveur | graveuse
+relieur | relieuse
+typographe
+tonnelier | tonnelière
+vannier | vannière
+sabotier | sabotière
+tanneur | tanneuse
+cordier
+tisserand | tisserande
+rémouleur | rémouleuse
+rempailleur | rempailleuse
+chiffonnier | chiffonnière
+colporteur | colporteuse
+lavandière
+porteur d'eau
+crieur public
+allumeur de réverbères | allumeur de réverbère | allumeuse de réverbères
+poinçonneur | poinçonneuse
+garde-barrière
+télégraphiste
+dactylo | dactylographe
+charron
+cocher
+sonneur de cloches | sonneur
+bedeau
+sacristain
+écrivain public
+scribe
+copiste | moine copiste
+enlumineur | enlumineuse
+apothicaire
+alchimiste
+bourreau
+troubadour | ménestrel
+bouffon | fou du roi
+écuyer
+charbonnier
+bourrelier | sellier
+ferblantier | rétameur
+chaudronnier | chaudronnière
+fondeur | fondeuse
+tourneur | tourneuse | tourneur-fraiseur | fraiseur
+ajusteur | ajusteuse
+mécanicien aéronautique | mécanicien avion
+frigoriste
+terrassier
+conducteur d'engins | conductrice d'engins
+zingueur
+parqueteur
+staffeur
+étancheur
+façadier
+sushiman
+tripier | tripière
+volailler | volaillère
+écailler | écaillère
+confiseur | confiseuse
+distillateur | bouilleur de cru
+paludier | paludière | saunier
+goémonier
+mytiliculteur
+pisciculteur | piscicultrice
+trufficulteur
+AESH | AVS | accompagnant d'élèves en situation de handicap
+doreur | doreuse
+vitrailliste | maître verrier
+mosaïste
+restaurateur d'œuvres d'art | restaurateur de tableaux | restauratrice d'œuvres d'art
+gladiateur
+mercenaire
+geisha
+sylviculteur | sylvicultrice
+vendangeur | vendangeuse
+saisonnier | saisonnière | ouvrier agricole | ouvrière agricole
+vacher | vachère
+porcher | porchère
+lad
+garde-pêche
+scaphandrier | scaphandrière
+mousse
+passeur
+sauveteur en mer | sauveteuse en mer
+garde-côte
+glaciologue
+sismologue
+botaniste
+zoologiste | zoologue
+entomologiste
+ornithologue
+anthropologue
+ethnologue
+linguiste
+statisticien | statisticienne
+actuaire
+analyste | analyste financier | analyste financière
+contrôleur de gestion | contrôleuse de gestion
+logisticien | logisticienne
+acheteur | acheteuse
+urologue
+oto-rhino-laryngologiste | ORL | oto-rhino
+pneumologue
+gastro-entérologue | gastro
+rhumatologue
+endocrinologue
+oncologue | cancérologue
+gériatre
+anatomopathologiste
+ergothérapeute
+psychomotricien | psychomotricienne
+orthoptiste
+audioprothésiste
+prothésiste dentaire
+sophrologue
+acupuncteur | acupunctrice
+naturopathe
+hypnothérapeute | hypnotiseur
+psychanalyste
+secouriste
+aumônier
+évêque
+astrologue | voyant | voyante | cartomancienne | cartomancien
+saltimbanque
+camelot
+ouvreuse | ouvreur
+bruiteur | bruiteuse
+perchman
+souffleur de théâtre
+crieur de journaux | kiosquier | marchand de journaux
+liftier
+cireur de chaussures
+nettoyeur de vitres | laveur de vitres
+cordiste
+expert en cybersécurité | experte en cybersécurité
+webmaster
+hacker éthique | pentesteur
+gestionnaire de paie
+agent d'escale
+navigateur | navigatrice
+skipper
+psychothérapeute
+préparateur en pharmacie | préparatrice en pharmacie
+laborantin | laborantine | technicien de laboratoire | technicienne de laboratoire
+astrophysicien | astrophysicienne
+sociologue
+océanographe
+généticien | généticienne
+proviseur
+conseiller principal d'éducation | conseillère principale d'éducation | CPE
+domestique | servante | bonne
+formateur | formatrice
+documentaliste
+archiviste
+conservateur de musée | conservatrice de musée | conservateur
+greffier | greffière
+juriste
+officier | officière
+légionnaire
+garde-chasse
+convoyeur de fonds | convoyeuse de fonds
+chef de gare
+cariste
+manutentionnaire
+préparateur de commandes | préparatrice de commandes
+primeur | marchand de fruits et légumes
+traiteur
+caviste
+buraliste | débitant de tabac
+crêpier | crêpière
+commis de cuisine | commis
+maître d'hôtel
+hôtelier | hôtelière
+cafetier | cafetière | patron de bar | tenancier
+majordome
+gouvernante
+jeune fille au pair | au pair
+manucure | prothésiste ongulaire
+courtier | courtière
+expert-comptable | experte-comptable
+auditeur | auditrice
+consultant | consultante
+téléconseiller | téléconseillère | téléopérateur | téléopératrice
+recruteur | recruteuse | DRH | responsable des ressources humaines | chargé de recrutement
+chef de projet | cheffe de projet
+publicitaire
+chargé de communication | chargée de communication | communicant
+community manager
+webdesigner | web designer
+designer | designeuse | designer graphique
+data scientist
+administrateur système | administratrice système | administrateur réseau | sysadmin
+électronicien | électronicienne
+game designer | concepteur de jeux vidéo
+streamer | streameuse
+éditeur | éditrice
+imprimeur | imprimeuse
+correcteur | correctrice
+rédacteur | rédactrice | rédacteur en chef | rédactrice en chef
+monteur | monteuse | chef monteur
+ingénieur du son | ingénieure du son | preneur de son
+mime
+compositeur | compositrice
+ferronnier | ferronnière
+tapissier | tapissière
+décorateur | décoratrice | décorateur d'intérieur | décoratrice d'intérieur
+architecte d'intérieur
+urbaniste
+élagueur | élagueuse
+souffleur de verre | souffleuse de verre | verrier | verrière
+tailleur | tailleuse
+modiste | chapelier | chapelière
+maroquinier | maroquinière
+teinturier | teinturière | pressing
+retoucheur | retoucheuse
+commissaire-priseur | commissaire-priseuse
+encadreur | encadreuse
+horticulteur | horticultrice
+pépiniériste
+arboriculteur | arboricultrice
+laitier | laitière
+soigneur | soigneuse | soigneur animalier | soigneuse animalière
+palefrenier | palefrenière
+éclusier | éclusière
+batelier | batelière  # pas « marinier » : il forcerait une saisie exacte de « jardinier »
+fossoyeur | fossoyeuse
+thanatopracteur | thanatopractrice | embaumeur
+taxidermiste | empailleur
+torréfacteur | torréfactrice
+brasseur | brasseuse
+cartographe
+topographe
+forain | foraine
+figurant | figurante
+doubleur | comédien de doublage | comédienne de doublage
+projectionniste
+régisseur | régisseuse
+costumier | costumière
+éclairagiste
+machiniste
+attaché de presse | attachée de presse
+clerc de notaire
+agent de voyage | agente de voyage | agent de voyages
+voiturier
+bagagiste
+portier | portière
+groom
+videur | videuse
+gardien de musée | gardienne de musée
+guichetier | guichetière

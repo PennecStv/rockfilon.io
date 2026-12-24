@@ -1,0 +1,13 @@
+id: metiers
+prompt: "Cite un métier"
+categorie: société
+sources:
+  # liste manuelle : les « occupations » Wikidata mélangent métiers, fonctions, titres honorifiques et rôles de fiction,
+  # et leurs libellés FR sont au masculin sans les féminins
+  - type: liste_manuelle
+    fichier: extras/metiers.txt
+rarete: llm  # le Lexique mesure le mot (« maître », « garde », « juge » surcotés), pas le métier
+pepite: "allumeur de réverbères"  # à valider : métier disparu avec l'éclairage électrique, immortalisé par Le Petit Prince
+# Féminins en alias. Refusés : statuts (cadre, salarié, retraité), titres et rangs (roi, général),
+# activités non professionnelles (chasseur), termes génériques (artisan, artiste, employé).
+exclure: [métier, artisan, artiste, employé, salarié, cadre, retraité, chômeur]

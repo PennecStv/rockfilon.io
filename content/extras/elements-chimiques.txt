@@ -1,0 +1,133 @@
+# Les 118 éléments du tableau périodique (noms IUPAC français). Format : libellé | alias
+# Les symboles seuls (« C », « O », « Fe ») sont volontairement refusés : trop faciles et ambigus (« Or », « As »).
+# Alias : anciens noms français (glucinium, nitrogène), noms latins ou étrangers courants, noms systématiques
+# provisoires (ununoctium…) que certains ont appris avant 2016.
+# `#@ <score> <justification>` : score de familiarité repris dans scores/elements-chimiques.csv
+
+#@ 98 réflexe, cité par tout le monde
+hydrogène
+oxygène
+carbone
+azote | nitrogène
+hélium
+fer
+
+#@ 93 très courant, appris au collège
+or #@ 96 métal précieux, réflexe
+argent
+cuivre
+sodium | natrium
+chlore
+uranium
+plomb
+mercure | vif-argent | hydrargyre
+calcium
+potassium | kalium
+zinc
+néon
+aluminium | aluminum
+soufre | souffre | sulfur  # « souffre » : faute très courante, sinon bloquée par le verbe souffrir
+magnésium
+fluor
+plutonium
+lithium
+platine
+phosphore
+silicium
+étain
+iode
+
+#@ 82 connu de tous, moins réflexe
+nickel
+titane | titanium
+argon
+radium
+cobalt
+chrome
+manganèse
+krypton
+arsenic
+polonium
+brome
+xénon
+radon
+tungstène | wolfram
+bore
+béryllium  # pas l’alias « glucinium » : il forcerait une saisie exacte d’« aluminium »
+césium | caesium
+baryum
+cadmium
+palladium
+bismuth
+sélénium
+strontium
+germanium
+osmium
+thorium
+
+#@ 62 connu des amateurs de sciences
+gallium
+niobium | columbium
+iridium
+rhodium
+vanadium
+curium
+américium
+néodyme | néodymium
+zirconium
+scandium
+molybdène | molybdenum
+tantale | tantalum
+indium
+lanthane | lanthanum
+antimoine | stibium
+einsteinium
+californium
+tellure | tellurium
+rubidium
+technétium
+thallium
+cérium
+nobélium
+neptunium
+europium
+astate | astatine
+actinium
+yttrium
+rhénium
+ruthénium
+hafnium
+gadolinium
+mendélévium
+fermium
+berkélium
+francium
+
+#@ 40 terre rare ou élément superlourd, rarement cité
+praséodyme | praséodymium
+prométhium
+samarium
+terbium
+dysprosium
+holmium
+erbium
+thulium
+ytterbium
+lutécium | lutétium | cassiopéium
+protactinium
+lawrencium
+rutherfordium | kurchatovium
+dubnium
+seaborgium
+bohrium
+hassium
+meitnérium
+darmstadtium | ununnilium
+roentgenium | unununium
+copernicium | ununbium
+nihonium | ununtrium
+flérovium | ununquadium
+moscovium | ununpentium
+livermorium | ununhexium
+tennesse | tennessine | ununseptium
+oganesson | ununoctium

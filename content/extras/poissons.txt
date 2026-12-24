@@ -1,0 +1,196 @@
+# Poissons : liste de référence, elle fait foi. Format : libellé | alias | alias
+# Mer et eau douce, noms usuels et noms de marché (cabillaud = morue, merlu = colin, bar = loup).
+# Règle genre/espèce : « poisson + qualificatif » (thon rouge, truite arc-en-ciel, requin blanc) est un alias :
+# accepté, mais pas plus payé. Un nom à part entière (germon, bonite, omble, roussette) est une réponse distincte.
+# Acceptés : requins et raies (poissons cartilagineux), lamproie (traditionnellement rangée chez les poissons),
+# hippocampe. Refusés : baleine, dauphin, orque (mammifères), calmar, poulpe, seiche, crevette, crabe, homard,
+# coquillages, méduse, étoile de mer (pas des poissons).
+
+# Les classiques de la poissonnerie
+saumon | saumon atlantique | saumon de l'Atlantique | saumon du Pacifique | saumon sauvage | saumon d'élevage | saumon rouge | saumon royal | saumon argenté | saumon coho | coho | saumon keta | keta | saumon sockeye | sockeye | saumon chinook | chinook | saumon rose | saumon fumé | saumon de l'Adour
+thon | thon rouge | thon albacore | albacore | thon jaune | thon obèse | thon blanc | thon listao | listao | thon à nageoires jaunes | thon de l'Atlantique
+truite | truite fario | truite arc-en-ciel | truite de mer | truite saumonée | truite commune | truite de rivière | truite de lac | truite brune
+sardine | sardine commune | pilchard | sardinelle | sardine à l'huile
+cabillaud | skrei | morue | morue de l'Atlantique | morue fraîche | morue salée | dorsch | stockfisch
+requin | squale | requin blanc | grand requin blanc | requin marteau | requin-marteau | requin baleine | requin-baleine | requin tigre | requin bouledogue | requin mako | mako | requin pèlerin | requin-pèlerin | requin bleu | peau bleue | requin-taupe | requin taupe | requin citron | requin nourrice | requin à pointes noires | requin-lutin | requin du Groenland | requin-tapis | requin lézard | grand requin
+carpe | carpe commune | carpe koï | koï | carpe miroir | carpe cuir | carpe argentée | carpe amour | amour blanc | carpe chinoise
+brochet | brocheton
+maquereau | maquereau espagnol | lisette
+sole | sole commune | sole de Douvres | sole perdrix | céteau | sole tropicale
+dorade | daurade | dorade royale | daurade royale | dorade grise | daurade grise | dorade rose | daurade rose | dorade sébaste | griset
+bar | loup | loup de mer | bar commun | bar de ligne | bar moucheté | loubine
+merlu | colin | merlu blanc | merlu commun | merluchon | colin blanc | merlu argenté | merlu du Cap
+anchois | anchois commun
+hareng | hareng saur | harengs | hareng fumé | rollmops | kipper | bouffi
+poisson rouge | carassin doré | cyprin doré | poisson-rouge
+poisson-clown | poisson clown | Nemo
+espadon | poisson-épée | poisson épée | xiphias
+raie | raie manta | manta | raie bouclée | raie lisse
+perche | perche commune | perchette | perche soleil | perche-soleil | perche arc-en-ciel
+anguille | civelle | pibale | anguille européenne | anguille argentée
+lotte | baudroie | lotte de mer | diable de mer | crapaud de mer | baudroie abyssale
+piranha | piranha rouge
+turbot | turbotin
+poisson-chat | poisson chat | barbotte | ictalurus | poisson-chat américain
+rouget | rouget barbet | rouget de roche | rouget de vase | surmulet | barbarin
+merlan | merlan bleu | poutassou
+hippocampe | cheval marin | cheval de mer
+sandre | doré jaune | doré
+esturgeon | esturgeon blanc | béluga | sterlet | esturgeon d'Europe | esturgeon sibérien
+gardon | gardon commun | roche
+lieu | lieu noir | colin noir | lieu jaune | colin jaune | goberge | lieu de l'Alaska | colin d'Alaska | lieu d'Alaska
+murène | murène de Méditerranée | murène géante
+mérou | mérou brun | mérou géant | mérou noir | mérou de Méditerranée
+silure | silure glane | glane
+barracuda | bécune | brochet de mer
+saint-pierre | zée | Saint-Pierre doré | dorée | poisson Saint-Pierre
+limande | limande commune | limande-sole | limande sole | sole-limande
+carrelet | plie | plie commune | plie franche
+flétan | flétan noir | flétan de l'Atlantique | flétan du Groenland | halibut | elbot
+poisson-globe | poisson globe | fugu | tétraodon | tétrodon | poisson-ballon | poisson ballon
+églefin | aiglefin | haddock | ânon
+poisson volant | poisson-volant | exocet
+tilapia
+rascasse | rascasse rouge | chapon | scorpène | rascasse brune | rascasse noire
+pangasius | panga | pangas
+mulet | muge | mulet doré | mulet porc | mulet lippu | poutargue
+poisson-lune | môle | môle commun | poisson lune
+goujon | goujon de rivière
+grondin | grondin rouge | rouget grondin | rouget-grondin | grondin gris | grondin perlon | perlon | trigle
+congre | congre commun | anguille de mer
+tanche
+chinchard | saurel | chinchard commun
+marlin | marlin bleu | marlin noir | makaire
+ablette
+omble | omble chevalier | omble de fontaine | saumon de fontaine | ombre chevalier | cristivomer | omble du Canada
+poisson-scie | poisson scie | requin-scie | pristis
+lamproie | lamproie marine | lamproie de rivière | lamproie fluviatile | lamproie de Planer
+barbeau | barbeau commun | barbeau fluviatile
+brème | brème commune | brème bordelière | brème de mer
+vairon
+poisson-lion | poisson lion | rascasse volante | ptéroïs
+sar | sar commun | sargue | sar à museau pointu
+vive | grande vive | petite vive
+poisson-perroquet | poisson perroquet | perroquet de mer | scare
+lingue | julienne | lingue franche | lingue bleue
+chevesne | chevaine | meunier | chevenne
+sprat | esprot | sprat fumé
+alose | alose vraie | alose feinte | gatte
+bonite | bonite à dos rayé | pélamide | bonite à ventre rayé
+germon | thon germon
+éperlan | éperlan d'Europe
+roussette | petite roussette | grande roussette | saumonette | chat de mer
+poisson-ange | poisson ange | poisson-ange empereur | holacanthe
+poisson-chirurgien | poisson chirurgien | chirurgien bleu | Dory | chirurgien
+poisson-pierre | poisson pierre | synancée | synancée verruqueuse
+voilier | poisson voilier | espadon voilier
+pastenague | raie pastenague | pastenague commune
+maigre | courbine | ombrine
+ombre | ombre commun
+torpille | raie torpille | torpille marbrée | raie électrique
+guppy | gupi
+rémora | poisson-ventouse | remora
+black-bass | black bass | achigan | perche truitée | achigan à grande bouche
+capelan | capelan de Méditerranée | œufs de capelan
+gymnote | anguille électrique | anguille électrique d'Amazonie
+poisson-zèbre | danio | danio zèbre | zebrafish
+combattant | poisson combattant | combattant du Siam | betta | betta splendens
+épinoche | épinoche à trois épines | épinochette
+néon | néon bleu | néon cardinal | tétra néon
+scalaire | poisson-ange d'eau douce | pterophyllum
+perche du Nil | capitaine | lates
+carassin | carassin commun | carassin argenté | gibèle
+corégone | féra | lavaret | bondelle | palée | corégone lavaret
+poisson-papillon | poisson papillon | chétodon
+coryphène | mahi-mahi | mahi mahi | dorade coryphène | dorado
+carangue | carangue bleue | carangue grosse tête | carangue noire
+orphie | aiguillette | aiguille de mer | bécassine de mer
+gobie | gobie noir | gobie à tache noire | gobie paganel
+rotengle
+loche | loche franche | loche d'étang
+baliste | poisson-baliste | balaliste | poisson-gâchette
+lompe | lump | poule de mer | grosse poule de mer | œufs de lump
+poisson-coffre | poisson coffre | ostracion
+sériole | sériole couronnée | liche
+chabot | chabot commun | chabot de rivière
+vandoise | dard | vandoise commune
+pageot | pageot rouge | pageot commun | pageot acarné
+denté | denté commun
+tacaud | tacaud commun | petit tacaud
+barbue
+flet | flet commun
+discus | poisson disque | symphysodon
+gourami | gourami nain | gourami perlé
+poisson-pilote | poisson pilote
+grenadier | grenadier de roche
+empereur | hoplostète | hoplostète orange | poisson empereur
+hoki | grenadier bleu
+sébaste | rascasse du Nord | poisson rouge du Nord | sébaste du Nord
+labre | vieille | labre vert | labre mêlé
+girelle | girelle commune | girelle paon
+blennie | baveuse
+tassergal | tassergal commun
+lançon | équille | lançon commun
+brosme
+cardine | cardine franche
+oblade
+saupe
+bogue
+pagre | pagre commun
+serran | serran écriture | perche de mer
+molly
+platy
+xipho | porte-épée | porte-glaive | xiphophore
+cichlidé | cichlide | ciclidé
+oscar | astronotus
+arowana | arawana
+corydoras | poisson-chat nain
+ancistrus | pléco | plécostome | hypostomus
+tétra
+rasbora
+barbus | barbu de Sumatra
+apron | apron du Rhône
+grémille | perche goujonnière
+hotu
+huchon | saumon du Danube
+poisson-crapaud | poisson crapaud | batrachoïde
+poisson-lanterne | poisson lanterne | myctophe
+poisson-hachette | poisson hachette
+poisson-vipère | poisson vipère | chauliode
+régalec | roi des harengs | poisson-ruban | poisson ruban
+chimère | chimère commune | rat de mer
+émissole | émissole lisse | émissole tachetée
+aiguillat | aiguillat commun | chien de mer
+ange de mer | ange de mer commun | angelot | squatina
+syngnathe
+marbré | marbré commun | morme
+corb | corbeau de mer
+mendole
+picarel
+cotte | chaboisseau | scorpion de mer
+motelle | mustèle | loche de mer
+mostelle
+bichir | polyptère
+dipneuste | protoptère | poisson à poumons
+tarpon | tarpon de l'Atlantique
+poisson-archer | poisson archer | toxotes
+périophtalme | poisson marcheur | gobie des vases
+thazard | thazard bâtard | wahoo
+vivaneau | vivaneau rouge | lutjan | snapper
+thiof | mérou blanc
+tambour | tambour rouge | ombrine tambour
+opah | lampris | poisson-lune royal | poisson lune royal
+poisson-hérisson | poisson hérisson | diodon
+poisson-grenouille | poisson grenouille | antennaire
+poisson-loup | poisson loup | loup tacheté | anarhique
+sabre | poisson-sabre | sabre noir | sabre argenté | coutelas
+napoléon | labre napoléon | poisson napoléon
+arapaïma | pirarucu | arapaima
+bouvière
+ide | ide mélanote | orfe
+aspe
+spirlin
+blageon
+labéo | labeo | labéo à queue rouge
+poisson-trompette | poisson trompette | aulostome
+cœlacanthe | coelacanthe | latimeria | latimérie

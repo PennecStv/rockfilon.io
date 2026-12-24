@@ -1,0 +1,8 @@
+id: capitales
+prompt: "Cite une capitale d'un pays"
+categorie: géographie
+sources:
+  - type: liste_manuelle  # les choix (capitales multiples, refus) sont documentés en tête du fichier
+    fichier: extras/capitales.txt
+rarete: llm  # les vues Wikipédia suivent l'actualité, pas ce qu'on cite spontanément
+pepite: "Thimphou"  # à valider : capitale du Bhoutan, seule capitale au monde sans feu tricolore (le seul posé a été retiré)

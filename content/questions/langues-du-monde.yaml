@@ -1,0 +1,35 @@
+id: langues-du-monde
+prompt: "Cite une langue"
+categorie: société
+sources:
+  - type: liste_manuelle
+    fichier: extras/langues-du-monde.txt
+  - type: wikidata_sparql
+    query: |
+      # langues (vivantes, mortes, construites, des signes, dialectes nommés) ayant un article sur Wikipédia FR ;
+      # le seuil de sitelinks coupe la longue traîne des langues sans nom usuel en français
+      SELECT ?item ?label ?alias ?sitelinks WHERE {
+        VALUES ?type { wd:Q34770 wd:Q1288568 wd:Q33742 wd:Q45762 wd:Q38058796 wd:Q33215 wd:Q34228 wd:Q33384 wd:Q152559 wd:Q436240 wd:Q33289 wd:Q20162172 wd:Q138638548 wd:Q2315359 }
+        ?item wdt:P31 ?type ; rdfs:label ?label ; wikibase:sitelinks ?sitelinks .
+        FILTER(?sitelinks >= 40)
+        FILTER(LANG(?label) = "fr")
+        ?article schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> .
+        OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = "fr") }
+      }
+rarete: llm  # les sitelinks surcotent les langues à Wikipédia de bots (sylheti, cébouano)
+pepite: "volapük"  # à valider : langue universelle de 1879, devenue synonyme de charabia (« quelque volapük intégré », de Gaulle, 1962)
+exclure:
+  # familles, protolangues reconstruites, écritures
+  - indo-européen commun
+  - langues anatoliennes
+  - linéaire A
+  - min  # groupe de langues chinoises, forme trop courte
+  # alias Wikidata qui ne désignent pas la langue
+  - patois
+  - oviedo
+alias:
+  # variantes rangées sous la langue (une précision ne doit pas valoir plus que la langue elle-même)
+  écossais: [scots d'Ulster]
+  bas allemand: [bas saxon]
+  romani: [manouche]
+  sotho du Sud: [sotho]

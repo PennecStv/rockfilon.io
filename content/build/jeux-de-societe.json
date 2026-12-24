@@ -1,0 +1,2504 @@
+{
+ "id": "jeux-de-societe",
+ "prompt": "Cite un jeu de société",
+ "categorie": "société",
+ "built_at": "2026-12-24T21:25:01+00:00",
+ "answers": [
+  {
+   "display": "10 000",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "10 000",
+    "dix mille",
+    "farkle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "421",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "4 2 1",
+    "421",
+    "jeu du 421",
+    "quatre cent vingt et un"
+   ],
+   "exact": []
+  },
+  {
+   "display": "6 qui prend",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "6 nimmt",
+    "6 qui prend",
+    "six qui prend"
+   ],
+   "exact": []
+  },
+  {
+   "display": "7 Wonders",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "7 wonder",
+    "7 wonder architect",
+    "7 wonder duel",
+    "seven wonder"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abalone",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "abalone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acquire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "acquire"
+   ],
+   "exact": [
+    "acquire"
+   ]
+  },
+  {
+   "display": "Action ou vérité",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "action ou verite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agricola",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "agricola"
+   ],
+   "exact": [
+    "agricola"
+   ]
+  },
+  {
+   "display": "alquerque",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "alquerque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aluette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "aluette",
+    "jeu d aluette",
+    "vache",
+    "vache jeu de carte"
+   ],
+   "exact": [
+    "aluette",
+    "vache"
+   ]
+  },
+  {
+   "display": "L'Appel de Cthulhu",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "appel de cthulhu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ark Nova",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ark nova"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Avalon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "avalon",
+    "resistance",
+    "the resistance"
+   ],
+   "exact": [
+    "resistance"
+   ]
+  },
+  {
+   "display": "Les Aventuriers du rail",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "aventurier du rail",
+    "ticket to ride"
+   ],
+   "exact": []
+  },
+  {
+   "display": "awalé",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "adji boto",
+    "awale",
+    "awele",
+    "kalah",
+    "mancala",
+    "ouri",
+    "wale"
+   ],
+   "exact": [
+    "awale"
+   ]
+  },
+  {
+   "display": "Axis & Allies",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "axi allie",
+    "axi and allie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Azul",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "azul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baccara",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "baccara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "backgammon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "backgammon",
+    "jacquet",
+    "jeu de jacquet"
+   ],
+   "exact": [
+    "jacquet"
+   ]
+  },
+  {
+   "display": "Bang!",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "barbu",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "barbu",
+    "tafferan"
+   ],
+   "exact": [
+    "barbu"
+   ]
+  },
+  {
+   "display": "Bata-Waf",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bata waf",
+    "batawaf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bataille",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bataille",
+    "bataille corse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bataille navale",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bataille navale",
+    "touche coule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bataille norvégienne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bataille norvegienne",
+    "danish",
+    "no me fuedech",
+    "nom fuedech",
+    "shithead"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bazar Bizarre",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bazar bizarre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "belote",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "belote",
+    "belotte"
+   ],
+   "exact": [
+    "belote",
+    "belotte"
+   ]
+  },
+  {
+   "display": "bésigue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "besigue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "blackjack",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "21",
+    "black jack",
+    "blackjack",
+    "trente et un",
+    "vingt et un",
+    "vingt un"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Blanc-manger Coco",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "blanc manger coco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Blokus",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bloku"
+   ],
+   "exact": [
+    "bloku"
+   ]
+  },
+  {
+   "display": "Blood Bowl",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "blood bowl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bohnanza",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bohnanza"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Bonne Paye",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bonne paye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brass",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bras"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bridge",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bridge"
+   ],
+   "exact": [
+    "bridge"
+   ]
+  },
+  {
+   "display": "briscola",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "briscola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cadavre exquis",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cadavre exqui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Can't Stop",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "can t stop",
+    "can t stop jeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canasta",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "canasta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Captain Sonar",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "captain sonar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carcassonne",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "carcassonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cards Against Humanity",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "card against humanity"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cartes Pokémon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "carte pokemon",
+    "jcc pokemon",
+    "jeu de carte pokemon",
+    "pokemon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cascadia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cascadia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Catan",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "catan",
+    "catane",
+    "colon de catane",
+    "colon de katane",
+    "katane"
+   ],
+   "exact": [
+    "catan",
+    "catane",
+    "katane"
+   ]
+  },
+  {
+   "display": "Caylus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "caylu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Les Châteaux de Bourgogne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chateau de bourgogne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chouine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chouine"
+   ],
+   "exact": [
+    "chouine"
+   ]
+  },
+  {
+   "display": "Citadelles",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "citadelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clank!",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "clank"
+   ],
+   "exact": [
+    "clank"
+   ]
+  },
+  {
+   "display": "Cluedo",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "clue",
+    "cluedo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Codenames",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "code name",
+    "codename"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coinche",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "belote bridgee",
+    "belote coinchee",
+    "belote contree",
+    "coinche",
+    "contree"
+   ],
+   "exact": [
+    "coinche",
+    "contree"
+   ]
+  },
+  {
+   "display": "Colt Express",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "colt expres"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Concept",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "concept"
+   ],
+   "exact": [
+    "concept"
+   ]
+  },
+  {
+   "display": "Concordia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "concordia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coup",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "coup"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cranium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cranium"
+   ],
+   "exact": [
+    "cranium"
+   ]
+  },
+  {
+   "display": "craps",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "crap"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crapette",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "crapette"
+   ],
+   "exact": [
+    "crapette"
+   ]
+  },
+  {
+   "display": "cribbage",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cribbage",
+    "jeu de cribbage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Croque-Carotte",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "croque carotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cul de chouette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cul de chouette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyclades",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cyclade",
+    "cyclade jeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dames",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "dame",
+    "dame internationale",
+    "dame polonaise",
+    "jeu de dame"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dames chinoises",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "dame chinoise",
+    "etoile chinoise",
+    "jeu de dame chinoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dame de pique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dame de pique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Descent",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "descent"
+   ],
+   "exact": [
+    "descent"
+   ]
+  },
+  {
+   "display": "Destins",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "destin",
+    "destin le jeu de la vie",
+    "jeu de la vie"
+   ],
+   "exact": [
+    "destin",
+    "jeu de la vie"
+   ]
+  },
+  {
+   "display": "Diamant",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "diamant",
+    "diamant jeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dice Forge",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dice forge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diplomatie",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "diplomacy",
+    "diplomatie"
+   ],
+   "exact": [
+    "diplomacy",
+    "diplomatie"
+   ]
+  },
+  {
+   "display": "Disney Lorcana",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "disney lorcana",
+    "lorcana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dixit",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "dixit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dobble",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "dobble",
+    "doble",
+    "spot it"
+   ],
+   "exact": [
+    "dobble",
+    "doble"
+   ]
+  },
+  {
+   "display": "Docteur Maboul",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "docteur maboul",
+    "dr maboul",
+    "operation"
+   ],
+   "exact": [
+    "operation"
+   ]
+  },
+  {
+   "display": "Dominion",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dominion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dominos",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "domino"
+   ],
+   "exact": [
+    "domino"
+   ]
+  },
+  {
+   "display": "Donjons et Dragons",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "d d",
+    "donjon dragon",
+    "donjon et dragon",
+    "dungeon dragon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dune : Imperium",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dune imperium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Durak",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "durak"
+   ],
+   "exact": [
+    "durak"
+   ]
+  },
+  {
+   "display": "écarté",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ecarte"
+   ],
+   "exact": [
+    "ecarte"
+   ]
+  },
+  {
+   "display": "échecs",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "echec",
+    "jeu d echec"
+   ],
+   "exact": []
+  },
+  {
+   "display": "El Grande",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "el grande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "escape game",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "escape game",
+    "exit",
+    "jeu d evasion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Everdell",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "everdell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Exploding Kittens",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "exploding kitten"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fanorona",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fanorona"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Five Tribes",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "five tribe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Flamme Rouge",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "flamme rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Formule Dé",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "formula d",
+    "formule de"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Full Métal Planète",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "full metal planet",
+    "full metal planete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galèrapagos",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "galerapago"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gloomhaven",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gloomhaven"
+   ],
+   "exact": []
+  },
+  {
+   "display": "go",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "go",
+    "jeu de go"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gomoku",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gomoku",
+    "renju"
+   ],
+   "exact": [
+    "renju"
+   ]
+  },
+  {
+   "display": "Great Western Trail",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "great western trail"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Halli Galli",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "halli galli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hanabi",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "hanabi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hanafuda",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hanafuda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heckmeck",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "heckmeck",
+    "pickomino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "HeroQuest",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "hero quest",
+    "heroquest"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hippos gloutons",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "hippo glouton",
+    "hungry hippo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hitster",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "hitster"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hnefatafl",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hnefatafl",
+    "tafl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Horreur à Arkham",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "arkham horror",
+    "horreur a arkham"
+   ],
+   "exact": []
+  },
+  {
+   "display": "huit américain",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "8 americain",
+    "attrape couillon",
+    "crazy eight",
+    "huit americain",
+    "jeu pis yedili",
+    "pis yedili"
+   ],
+   "exact": [
+    "8 americain"
+   ]
+  },
+  {
+   "display": "Illuminati",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "illuminati"
+   ],
+   "exact": [
+    "illuminati"
+   ]
+  },
+  {
+   "display": "Imagine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "imagine"
+   ],
+   "exact": [
+    "imagine"
+   ]
+  },
+  {
+   "display": "Les Incollables",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "incollable"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jaipur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jaipur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jenga",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "jenga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jeu de l'oie",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "jeu de l oie",
+    "jeu de l oye"
+   ],
+   "exact": [
+    "jeu de l oie"
+   ]
+  },
+  {
+   "display": "jeu des 7 familles",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "7 famille",
+    "jeu de 7 famille",
+    "jeu de sept famille",
+    "jeu des 7 famille",
+    "jeu des sept famille",
+    "sept famille"
+   ],
+   "exact": [
+    "7 famille"
+   ]
+  },
+  {
+   "display": "jeu du moulin",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jeu de merelle",
+    "jeu du charret",
+    "jeu du moulin",
+    "marelle assise",
+    "merelle",
+    "moulin"
+   ],
+   "exact": [
+    "merelle"
+   ]
+  },
+  {
+   "display": "jeu royal d'Ur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jeu d ur",
+    "jeu royal d ur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jungle Speed",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "jungle speed"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Just One",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "just one"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kems",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "kem",
+    "kem s",
+    "quem"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kemet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kemet"
+   ],
+   "exact": [
+    "kemet"
+   ]
+  },
+  {
+   "display": "King of Tokyo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "king of tokyo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kingdomino",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "kingdomino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Labyrinthe",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "labyrinthe",
+    "labyrinthe magique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lansquenet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lansquenet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Le Lièvre et la Tortue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lievre et la tortue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Limite Limite",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "limite limite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "loto",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bingo",
+    "loto",
+    "loto traditionnel"
+   ],
+   "exact": [
+    "bingo"
+   ]
+  },
+  {
+   "display": "Loups-garous de Thiercelieux",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "loup garou",
+    "loup garou de miller s hollow",
+    "loup garou de thiercelieu",
+    "mafia",
+    "miller s hollow"
+   ],
+   "exact": [
+    "mafia"
+   ]
+  },
+  {
+   "display": "Love Letter",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "love letter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lynx",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "lynx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Magic : l'Assemblée",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "magic",
+    "magic l assemblee",
+    "magic the gathering"
+   ],
+   "exact": [
+    "magic"
+   ]
+  },
+  {
+   "display": "mah-jong",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "mah jong",
+    "mahjong",
+    "majong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manille",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "manille"
+   ],
+   "exact": [
+    "manille"
+   ]
+  },
+  {
+   "display": "Mascarade",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mascarade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mastermind",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "master mind",
+    "mastermind"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mémoire 44",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "memoir 44",
+    "memoire 44"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Memory",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "jeu de memoire",
+    "memory"
+   ],
+   "exact": []
+  },
+  {
+   "display": "menteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bluff",
+    "menteur"
+   ],
+   "exact": [
+    "bluff",
+    "menteur"
+   ]
+  },
+  {
+   "display": "Mikado",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "mikado"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mille Bornes",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "1000 borne",
+    "mille borne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mille Sabords",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mille sabord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mistigri",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "mistigri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monopoly",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "monopoli",
+    "monopolie",
+    "monopoly",
+    "monopoly deal",
+    "monopoly junior"
+   ],
+   "exact": [
+    "monopoli",
+    "monopolie",
+    "monopoly"
+   ]
+  },
+  {
+   "display": "morpion",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "morpion",
+    "oxo",
+    "tic tac toe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mr. Jack",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mister jack",
+    "mr jack"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mysterium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mysterium"
+   ],
+   "exact": [
+    "mysterium"
+   ]
+  },
+  {
+   "display": "nain jaune",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "nain jaune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orléans",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "orlean"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Othello",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "othello",
+    "reversi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pachisi",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pachisi",
+    "parchi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pandémie",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "pandemic",
+    "pandemie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Patchwork",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "patchwork"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pendu",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "jeu du pendu",
+    "pendu"
+   ],
+   "exact": [
+    "pendu"
+   ]
+  },
+  {
+   "display": "Perudo",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "dudo",
+    "perudo",
+    "poker menteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petit bac",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "baccalaureat",
+    "jeu du baccalaureat",
+    "jeu du petit bac",
+    "petit bac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petits chevaux",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "dada",
+    "jeu des petit cheval",
+    "ludo",
+    "petit cheval",
+    "t en fai pas"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pharaon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pharaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phase 10",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "phase 10"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pictionary",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "dessinez c est gagne",
+    "pictionary",
+    "pictionnary"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Les Piliers de la Terre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pilier de la terre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pique Plume",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pique plume"
+   ],
+   "exact": []
+  },
+  {
+   "display": "piquet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "piquet"
+   ],
+   "exact": [
+    "piquet"
+   ]
+  },
+  {
+   "display": "poker",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "poker",
+    "poker texa hold em",
+    "texa hold em"
+   ],
+   "exact": [
+    "poker"
+   ]
+  },
+  {
+   "display": "pouilleux",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "pouilleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "président",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "jeu hierarchique",
+    "president",
+    "trou de cul",
+    "trou du cul"
+   ],
+   "exact": [
+    "president"
+   ]
+  },
+  {
+   "display": "Puerto Rico",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "puerto rico"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Puissance 4",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "puissance 4",
+    "puissance quatre",
+    "puissance4"
+   ],
+   "exact": [
+    "puissance 4",
+    "puissance4"
+   ]
+  },
+  {
+   "display": "Pylos",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pylo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pyramide",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pyramide",
+    "pyramide patience"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quarto",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "quarto"
+   ],
+   "exact": [
+    "quarto"
+   ]
+  },
+  {
+   "display": "Qui est-ce ?",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "qui est ce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quixo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "quixo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quoridor",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "quoridor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qwirkle",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "qwirkle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qwixx",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "qwixx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rami",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "gin rami",
+    "rami",
+    "rummy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Res Arcana",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "res arcana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ricochet Robots",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rasende roboter",
+    "ricochet robot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Risk",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "conquete du monde",
+    "risk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Room 25",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "room 25"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Root",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "root"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Ruche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hive",
+    "ruche"
+   ],
+   "exact": [
+    "ruche"
+   ]
+  },
+  {
+   "display": "Saboteur",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "saboteur"
+   ],
+   "exact": [
+    "saboteur"
+   ]
+  },
+  {
+   "display": "Santorini",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "santorini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scopa",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "scopa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scotland Yard",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "scotland yard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scrabble",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "scrabble",
+    "scrable"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Seasons",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "season"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Secret Hitler",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "secret hitler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "senet",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "jeu de senet",
+    "senet"
+   ],
+   "exact": [
+    "senet"
+   ]
+  },
+  {
+   "display": "serpents et échelles",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "echelle et serpent",
+    "jeu de serpent et echelle",
+    "jeu des serpent et echelle",
+    "serpent et echelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shadow Hunters",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "shadow hunter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sherlock Holmes Détective Conseil",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "detective conseil",
+    "sherlock holme",
+    "sherlock holme detective conseil",
+    "sherlock holme detective conseil les meurtre de la tamise et autre enquete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shogi",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "echec japonai",
+    "shogi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Similo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "similo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Skip-Bo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "skip bo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Skull",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "skull",
+    "skull rose"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Skyjo",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "skyjo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Small World",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "small world",
+    "smallworld"
+   ],
+   "exact": []
+  },
+  {
+   "display": "solitaire",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "patience",
+    "reussite",
+    "solitaire"
+   ],
+   "exact": [
+    "patience",
+    "reussite",
+    "solitaire"
+   ]
+  },
+  {
+   "display": "Space Hulk",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "space hulk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Speed Cups",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "speed cup"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spirit Island",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "spirit island"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Splendor",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "splendor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stratego",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "stratego"
+   ],
+   "exact": [
+    "stratego"
+   ]
+  },
+  {
+   "display": "Subbuteo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "subbuteo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sushi Go",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sushi go"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taboo",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "taboo",
+    "tabou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Takenoko",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "takenoko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Talisman",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "talisman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tamalou",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cabo",
+    "cactu",
+    "cambio",
+    "dutch",
+    "gabo",
+    "kobo",
+    "tamalou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarot",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "jeu de 78 carte",
+    "jeu de tarot",
+    "tarot",
+    "tarot francai"
+   ],
+   "exact": [
+    "tarot"
+   ]
+  },
+  {
+   "display": "Terra Mystica",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "terra mystica"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Terraforming Mars",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "terraforming mar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "The Crew",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "the crew",
+    "the crew en quete de la neuvieme planete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "The Mind",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "the mind"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tic Tac Boum",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tic tac boum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tigre & Euphrate",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tigre et euphrate",
+    "tigre euphrate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Time's Up",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "time s up",
+    "time up"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tokaido",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tokaido"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trictrac",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jeu de trictrac",
+    "jeu du trictrac",
+    "tric trac",
+    "tricque trac",
+    "trictrac"
+   ],
+   "exact": [
+    "tric trac"
+   ]
+  },
+  {
+   "display": "Triominos",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tri omino",
+    "triomino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trivial Pursuit",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "trivial",
+    "trivial pursuit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tsuro",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tsuro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Twilight Imperium",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "twilight imperium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Twilight Struggle",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "twilight struggle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Twister",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "twister"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Unanimo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "unanimo"
+   ],
+   "exact": [
+    "unanimo"
+   ]
+  },
+  {
+   "display": "Unlock!",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "unlock"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Uno",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "uno",
+    "uno flip"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Le Verger",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "verger"
+   ],
+   "exact": [
+    "verger"
+   ]
+  },
+  {
+   "display": "Warhammer",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "warhammer",
+    "warhammer 40 000",
+    "warhammer 40k",
+    "warhammer battle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wavelength",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "wavelength"
+   ],
+   "exact": []
+  },
+  {
+   "display": "whist",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "whist"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wingspan",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "wingspan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "xiangqi",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "co tuong",
+    "echec chinoi",
+    "echec de l elephant",
+    "echiquier des elephant",
+    "hsiang ch i",
+    "jeu de l elephant",
+    "xiang qi",
+    "xiangqi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yams",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "yahtzee",
+    "yam",
+    "yam s",
+    "yatzy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yu-Gi-Oh!",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "yu gi oh",
+    "yugioh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zanzibar",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "zanzibar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zombicide",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "zombicide"
+   ],
+   "exact": [
+    "zombicide"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2136 @@
+{
+ "id": "fleurs",
+ "prompt": "Cite une fleur",
+ "categorie": "nature",
+ "built_at": "2026-12-24T21:19:36+00:00",
+ "answers": [
+  {
+   "display": "achillée",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "achillee",
+    "achillee millefeuille",
+    "herbe aux charpentier",
+    "millefeuille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aconit",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "aconit",
+    "aconit napel",
+    "casque de jupiter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agapanthe",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "agapanthe",
+    "agapanthu"
+   ],
+   "exact": [
+    "agapanthu"
+   ]
+  },
+  {
+   "display": "ajonc",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "ajonc",
+    "ajonc d europe"
+   ],
+   "exact": [
+    "ajonc"
+   ]
+  },
+  {
+   "display": "allium",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ail d ornement",
+    "ail geant",
+    "allium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "alstroemeria",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "alstroemere",
+    "alstroemeria",
+    "lis des inca",
+    "lys des inca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "amaryllis",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "amarylli",
+    "hippeastrum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ancolie",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "ancolie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anémone",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "anemone",
+    "anemone de caen",
+    "anemone des boi",
+    "anemone du japon",
+    "anemone pulsatille",
+    "anemone sylvie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anthurium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "anthurium",
+    "langue de feu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arnica",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "arnica",
+    "arnica des montagne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arum",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "arum",
+    "arum blanc",
+    "arum d ethiopie",
+    "arum tachete",
+    "calla",
+    "zantedeschia"
+   ],
+   "exact": [
+    "calla"
+   ]
+  },
+  {
+   "display": "arum titan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "amorphophallu",
+    "arum titan",
+    "fleur cadavre",
+    "phallu de titan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aster",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aster",
+    "aster d automne",
+    "marguerite d automne"
+   ],
+   "exact": [
+    "aster"
+   ]
+  },
+  {
+   "display": "azalée",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "azalee"
+   ],
+   "exact": [
+    "azalee"
+   ]
+  },
+  {
+   "display": "bégonia",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "begonia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "belle-de-jour",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "belle de jour",
+    "liseron tricolore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "belle-de-nuit",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "belle de nuit",
+    "merveille du perou",
+    "mirabili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bleuet",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "barbeau",
+    "bleuet",
+    "bluet",
+    "centauree bleuet"
+   ],
+   "exact": [
+    "barbeau",
+    "bleuet",
+    "bluet"
+   ]
+  },
+  {
+   "display": "bougainvillier",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "bougainvillea",
+    "bougainvillee",
+    "bougainvillier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bourrache",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bourrache",
+    "fleur de bourrache"
+   ],
+   "exact": [
+    "bourrache"
+   ]
+  },
+  {
+   "display": "bouton d'or",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "bouton d or",
+    "renoncule acre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bruyère",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "bruyere",
+    "bruyere commune",
+    "bruyere d hiver",
+    "callune"
+   ],
+   "exact": [
+    "bruyere"
+   ]
+  },
+  {
+   "display": "buddleia",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "arbre aux papillon",
+    "buddleia",
+    "buddleja"
+   ],
+   "exact": []
+  },
+  {
+   "display": "camélia",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "camelia",
+    "camellia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "camomille",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "camomille",
+    "camomille romaine",
+    "camomille sauvage",
+    "matricaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "campanule",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "campanule",
+    "campanule des carpate",
+    "clochette"
+   ],
+   "exact": [
+    "clochette"
+   ]
+  },
+  {
+   "display": "capucine",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "capucine",
+    "grande capucine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carline",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carline",
+    "carline acaule",
+    "chardon de bugey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cattleya",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cattleya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "centaurée",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "centauree",
+    "centauree jacee",
+    "centauree scabieuse"
+   ],
+   "exact": [
+    "centauree"
+   ]
+  },
+  {
+   "display": "chardon",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "chardon",
+    "chardon bleu",
+    "chardon des champ",
+    "chardon marie",
+    "cirse",
+    "panicaut"
+   ],
+   "exact": [
+    "chardon",
+    "cirse"
+   ]
+  },
+  {
+   "display": "chèvrefeuille",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "chevrefeuille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chicorée",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "chicoree",
+    "chicoree sauvage",
+    "fleur de chicoree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chrysanthème",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "chrysantheme",
+    "chrysantheme des jardin",
+    "mum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cinéraire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cineraire"
+   ],
+   "exact": [
+    "cineraire"
+   ]
+  },
+  {
+   "display": "clématite",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "clematite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "clivia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "clivia",
+    "clivie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "colchique",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "colchique",
+    "colchique d automne",
+    "safran des pre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "consoude",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "consoude"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coquelicot",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "coquelicot",
+    "pavot coquelicot",
+    "ponceau"
+   ],
+   "exact": [
+    "ponceau"
+   ]
+  },
+  {
+   "display": "coquelourde",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coquelourde",
+    "coquelourde des jardin",
+    "lychni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coréopsis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "coreopsi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cosmos",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "cosmo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crocus",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "crocu",
+    "crocu printanier"
+   ],
+   "exact": [
+    "crocu"
+   ]
+  },
+  {
+   "display": "cyclamen",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "cyclamen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cymbidium",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cymbidium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dahlia",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "dahlia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "delphinium",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "dauphinelle",
+    "delphinium",
+    "pied d alouette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dendrobium",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dendrobium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "digitale",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "digitale",
+    "digitale pourpre",
+    "gant de notre dame"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dipladénia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dipladenia",
+    "mandevilla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "échinacée",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "echinacea",
+    "echinacee",
+    "rudbeckie pourpre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "edelweiss",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "edelweis",
+    "etoile des glacier",
+    "immortelle des neige"
+   ],
+   "exact": []
+  },
+  {
+   "display": "églantine",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "eglantier",
+    "eglantine",
+    "rose des chien",
+    "rosier des chien",
+    "rosier sauvage"
+   ],
+   "exact": [
+    "eglantine",
+    "rose des chien",
+    "rosier sauvage"
+   ]
+  },
+  {
+   "display": "épilobe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "epilobe",
+    "epilobe en epi",
+    "laurier de saint antoine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ficaire",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ficaire",
+    "ficaire fausse renoncule",
+    "petite chelidoine"
+   ],
+   "exact": [
+    "ficaire"
+   ]
+  },
+  {
+   "display": "fleur d'oranger",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "fleur d oranger",
+    "fleur d oranger amer",
+    "neroli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fleur de cerisier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "fleur de cerisier",
+    "fleur de cerisier du japon",
+    "sakura"
+   ],
+   "exact": [
+    "sakura"
+   ]
+  },
+  {
+   "display": "fleur de vanille",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fleur de vanille",
+    "vanille",
+    "vanillier"
+   ],
+   "exact": [
+    "vanille",
+    "vanillier"
+   ]
+  },
+  {
+   "display": "forsythia",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "forsythia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "frangipanier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "frangipane",
+    "frangipani",
+    "frangipanier",
+    "plumeria"
+   ],
+   "exact": [
+    "frangipane"
+   ]
+  },
+  {
+   "display": "freesia",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "freesia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fritillaire",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "couronne imperiale",
+    "damier",
+    "fritillaire",
+    "fritillaire pintade"
+   ],
+   "exact": [
+    "damier"
+   ]
+  },
+  {
+   "display": "fuchsia",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "fuchsia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gaillarde",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gaillarde",
+    "gaillardia"
+   ],
+   "exact": [
+    "gaillarde",
+    "gaillardia"
+   ]
+  },
+  {
+   "display": "gardénia",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "gardenia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gazania",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gazania"
+   ],
+   "exact": []
+  },
+  {
+   "display": "genêt",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "genet",
+    "genet a balai",
+    "genet d espagne"
+   ],
+   "exact": [
+    "genet"
+   ]
+  },
+  {
+   "display": "gentiane",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "gentiane",
+    "gentiane acaule",
+    "gentiane bleue",
+    "gentiane jaune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "géranium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "geranium",
+    "geranium lierre",
+    "geranium vivace",
+    "geranium zonale",
+    "pelargonium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gerbera",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "gerbera"
+   ],
+   "exact": [
+    "gerbera"
+   ]
+  },
+  {
+   "display": "giroflée",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "giroflee",
+    "giroflee des muraille",
+    "violier"
+   ],
+   "exact": [
+    "violier"
+   ]
+  },
+  {
+   "display": "glaïeul",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "gladiolu",
+    "glaieul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gloxinia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gloxinia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "glycine",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "glycine",
+    "wisteria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gueule-de-loup",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "gueule de lion",
+    "gueule de loup",
+    "muflier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "guimauve",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "guimauve",
+    "guimauve officinale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gypsophile",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "brouillard",
+    "gypsophila",
+    "gypsophile"
+   ],
+   "exact": [
+    "brouillard"
+   ]
+  },
+  {
+   "display": "héliconia",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "bec de perroquet",
+    "heliconia",
+    "pince de homard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hémérocalle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hemerocalle",
+    "hemerocalle fauve",
+    "lis d un jour",
+    "lys d un jour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hépatique",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anemone hepatique",
+    "hepatique"
+   ],
+   "exact": [
+    "hepatique"
+   ]
+  },
+  {
+   "display": "hibiscus",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "althea",
+    "hibiscu",
+    "hibiscu des jardin",
+    "rose de chine"
+   ],
+   "exact": [
+    "althea",
+    "rose de chine"
+   ]
+  },
+  {
+   "display": "hortensia",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "hortensia",
+    "hortensia bleu",
+    "hydrangea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hoya",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fleur de cire",
+    "fleur de porcelaine",
+    "hoya"
+   ],
+   "exact": [
+    "fleur de cire"
+   ]
+  },
+  {
+   "display": "immortelle",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "helichryse",
+    "helichrysum",
+    "immortelle",
+    "immortelle d italie"
+   ],
+   "exact": [
+    "immortelle"
+   ]
+  },
+  {
+   "display": "impatiens",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "balsamine",
+    "impatien",
+    "impatien de nouvelle guinee",
+    "impatiente"
+   ],
+   "exact": [
+    "balsamine",
+    "impatien",
+    "impatiente"
+   ]
+  },
+  {
+   "display": "iris",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "iri",
+    "iri d allemagne",
+    "iri des marai",
+    "iri germanique",
+    "iri jaune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ixia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ixia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jacinthe",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "endymion",
+    "jacinthe",
+    "jacinthe d orient",
+    "jacinthe des boi",
+    "jacinthe sauvage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jacinthe d'eau",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "eichhornia",
+    "jacinthe aquatique",
+    "jacinthe d eau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jasmin",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "jasmin",
+    "jasmin d hiver",
+    "jasmin etoile",
+    "jasmin officinal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jonc fleuri",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "butome",
+    "jonc fleuri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jonquille",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "jonquille",
+    "narcisse jaune",
+    "narcisse jonquille"
+   ],
+   "exact": [
+    "jonquille"
+   ]
+  },
+  {
+   "display": "kalanchoé",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "kalanchoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lamier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lamier",
+    "ortie blanche"
+   ],
+   "exact": [
+    "lamier"
+   ]
+  },
+  {
+   "display": "lantana",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lantana",
+    "lantanier"
+   ],
+   "exact": [
+    "lantanier"
+   ]
+  },
+  {
+   "display": "laurier-rose",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "laurier rose",
+    "oleandre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lavande",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "lavande",
+    "lavande aspic",
+    "lavande papillon",
+    "lavande vraie",
+    "lavandin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lavatère",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lavatere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lilas",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "fleur de lila",
+    "lila",
+    "lila commun"
+   ],
+   "exact": [
+    "fleur de lila"
+   ]
+  },
+  {
+   "display": "lin",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "fleur de lin",
+    "lin",
+    "lin bleu",
+    "lin cultive"
+   ],
+   "exact": [
+    "fleur de lin"
+   ]
+  },
+  {
+   "display": "lis de mer",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lis de mer",
+    "lys de mer",
+    "pancrai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "liseron",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "ipomee",
+    "liseron",
+    "liseron des champ",
+    "liseron des haie",
+    "volubili"
+   ],
+   "exact": [
+    "volubili"
+   ]
+  },
+  {
+   "display": "lotier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lotier",
+    "lotier cornicule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lotus",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "fleur de lotu",
+    "lotu",
+    "lotu blanc",
+    "lotu indien",
+    "lotu sacre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lupin",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "lupin"
+   ],
+   "exact": [
+    "lupin"
+   ]
+  },
+  {
+   "display": "lys",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "fleur de lis",
+    "fleur de lys",
+    "lis",
+    "lys",
+    "lys blanc",
+    "lys de la madone",
+    "lys martagon",
+    "lys royal",
+    "lys tigre",
+    "martagon"
+   ],
+   "exact": [
+    "fleur de lis",
+    "fleur de lys"
+   ]
+  },
+  {
+   "display": "magnolia",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "fleur de magnolia",
+    "magnolia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marguerite",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "anthemi",
+    "grande marguerite",
+    "leucantheme",
+    "marguerite",
+    "marguerite des pre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mauve",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "mauve",
+    "mauve sylvestre"
+   ],
+   "exact": [
+    "mauve"
+   ]
+  },
+  {
+   "display": "millepertuis",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "millepertui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mimosa",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "fleur de mimosa",
+    "mimosa",
+    "mimosa d hiver"
+   ],
+   "exact": []
+  },
+  {
+   "display": "muguet",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "lys des vallee",
+    "muguet",
+    "muguet de mai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "muscari",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "ail a toupet",
+    "jacinthe a grappe",
+    "muscari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "myosotis",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "myosoti",
+    "ne m oubliez pas",
+    "oreille de souri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "narcisse",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "jeannette",
+    "narcisse",
+    "narcisse des poete",
+    "narcisse trompette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nénuphar",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "nenuphar",
+    "nenuphar blanc",
+    "nenuphar geant",
+    "nenuphar jaune",
+    "nymphaea",
+    "nymphea"
+   ],
+   "exact": [
+    "nymphea"
+   ]
+  },
+  {
+   "display": "nielle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nielle",
+    "nielle des ble"
+   ],
+   "exact": [
+    "nielle"
+   ]
+  },
+  {
+   "display": "nigelle",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cheveu de venu",
+    "herbe a capucin",
+    "nigelle",
+    "nigelle de dama"
+   ],
+   "exact": [
+    "nigelle"
+   ]
+  },
+  {
+   "display": "nivéole",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "niveole",
+    "niveole de printemp"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œillet",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "mignardise",
+    "oeillet",
+    "oeillet de poete",
+    "oeillet des fleuriste",
+    "oeillet mignardise",
+    "oeillet rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œillet d'Inde",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "oeillet d inde",
+    "rose d inde",
+    "tagete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oncidium",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oncidium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ophrys",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ophry",
+    "ophry abeille",
+    "ophry araignee",
+    "ophry mouche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "orchidée",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "orchi",
+    "orchidee",
+    "orchidee sauvage"
+   ],
+   "exact": [
+    "orchi"
+   ]
+  },
+  {
+   "display": "orpin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "orpin",
+    "sedum"
+   ],
+   "exact": [
+    "sedum"
+   ]
+  },
+  {
+   "display": "osteospermum",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dimorphotheca",
+    "marguerite du cap",
+    "osteospermum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâquerette",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "paquerette",
+    "petite marguerite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "parnassie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "parnassie",
+    "parnassie des marai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "passiflore",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "fleur de la passion",
+    "passiflore",
+    "passiflore bleue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pavot",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "eschscholzia",
+    "pavot",
+    "pavot bleu",
+    "pavot d orient",
+    "pavot de californie",
+    "pavot somnifere"
+   ],
+   "exact": [
+    "pavot"
+   ]
+  },
+  {
+   "display": "pensée",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "pensee",
+    "pensee sauvage",
+    "violette tricolore"
+   ],
+   "exact": [
+    "pensee"
+   ]
+  },
+  {
+   "display": "perce-neige",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "galanthu",
+    "perce neige"
+   ],
+   "exact": [
+    "galanthu"
+   ]
+  },
+  {
+   "display": "pervenche",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "grande pervenche",
+    "pervenche",
+    "pervenche de madagascar",
+    "petite pervenche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petite centaurée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erythree",
+    "petite centauree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pétunia",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "petunia",
+    "surfinia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "phalaenopsis",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "orchidee papillon",
+    "phalaenopsi",
+    "phalenopsi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "phlox",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "phlox"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pissenlit",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "dent de lion",
+    "fleur de pissenlit",
+    "pissenlit",
+    "taraxacum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pivoine",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "pivoine",
+    "pivoine arbustive",
+    "pivoine de chine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plumbago",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dentelaire",
+    "plumbago"
+   ],
+   "exact": [
+    "dentelaire"
+   ]
+  },
+  {
+   "display": "pois de senteur",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "gesse odorante",
+    "poi de senteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poinsettia",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "etoile de noel",
+    "euphorbe pulcherrima",
+    "poinsettia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pourpier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "portulaca",
+    "pourpier",
+    "pourpier a grande fleur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "primevère",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "coucou",
+    "coucou jaune",
+    "primerose",
+    "primevere",
+    "primevere acaule",
+    "primevere des jardin",
+    "primevere officinale"
+   ],
+   "exact": [
+    "coucou"
+   ]
+  },
+  {
+   "display": "protea",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "protea",
+    "protee"
+   ],
+   "exact": [
+    "protee"
+   ]
+  },
+  {
+   "display": "pulmonaire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pulmonaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rafflésie",
+   "tier": 6,
+   "score": 0.3,
+   "forms": [
+    "rafflesia",
+    "rafflesia arnoldii",
+    "rafflesie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "reine-des-prés",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "reine des pre",
+    "spiree ulmaire",
+    "ulmaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "renoncule",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ranunculu",
+    "renoncule",
+    "renoncule des jardin",
+    "renoncule rampante"
+   ],
+   "exact": [
+    "renoncule"
+   ]
+  },
+  {
+   "display": "rhododendron",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "rhododendron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rose",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "rose",
+    "rose ancienne",
+    "rose anglaise",
+    "rose blanche",
+    "rose de dama",
+    "rose noire",
+    "rose rouge",
+    "rose sauvage",
+    "rose the",
+    "rosier"
+   ],
+   "exact": [
+    "rose sauvage",
+    "rosier"
+   ]
+  },
+  {
+   "display": "rose de Noël",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ellebore",
+    "hellebore",
+    "hellebore noir",
+    "rose de careme",
+    "rose de noel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rose trémière",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "alcee",
+    "althaea",
+    "passe rose",
+    "rose tremiere"
+   ],
+   "exact": [
+    "alcee",
+    "althaea"
+   ]
+  },
+  {
+   "display": "rudbeckia",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "rudbeckia",
+    "rudbeckie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sabot de Vénus",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cypripede",
+    "paphiopedilum",
+    "sabot de venu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "safran",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "crocu a safran",
+    "fleur de safran",
+    "safran"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saintpaulia",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "saintpaulia",
+    "violette africaine",
+    "violette du cap"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salicaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lythrum",
+    "salicaire"
+   ],
+   "exact": [
+    "salicaire"
+   ]
+  },
+  {
+   "display": "sauge",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "salvia",
+    "sauge",
+    "sauge des pre",
+    "sauge eclatante",
+    "sauge officinale"
+   ],
+   "exact": [
+    "sauge"
+   ]
+  },
+  {
+   "display": "saxifrage",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saxifrage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scabieuse",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "scabieuse"
+   ],
+   "exact": [
+    "scabieuse"
+   ]
+  },
+  {
+   "display": "scille",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "scilla",
+    "scille",
+    "scille de siberie"
+   ],
+   "exact": [
+    "scille"
+   ]
+  },
+  {
+   "display": "seringat",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "philadelphu",
+    "seringa",
+    "seringat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "silène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "compagnon blanc",
+    "compagnon rouge",
+    "silene",
+    "silene enfle"
+   ],
+   "exact": [
+    "silene"
+   ]
+  },
+  {
+   "display": "souci",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "calendula",
+    "souci",
+    "souci des jardin"
+   ],
+   "exact": [
+    "souci"
+   ]
+  },
+  {
+   "display": "souci d'eau",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "populage",
+    "populage des marai",
+    "souci d eau"
+   ],
+   "exact": [
+    "populage"
+   ]
+  },
+  {
+   "display": "statice",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lavande de mer",
+    "limonium",
+    "statice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stéphanotis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jasmin de madagascar",
+    "stephanoti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "strelitzia",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "oiseau de paradi",
+    "strelitzia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tiaré",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "fleur de tiare",
+    "gardenia de tahiti",
+    "tiare"
+   ],
+   "exact": [
+    "fleur de tiare",
+    "tiare"
+   ]
+  },
+  {
+   "display": "tournesol",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "grand soleil",
+    "helianthe",
+    "soleil",
+    "tournesol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trèfle",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "trefle",
+    "trefle blanc",
+    "trefle des pre",
+    "trefle incarnat",
+    "trefle rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trolle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boule d or",
+    "trolle",
+    "trolle d europe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tulipe",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "tulipe",
+    "tulipe noire",
+    "tulipe perroquet",
+    "tulipe sauvage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "valériane",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "centranthe",
+    "lila d espagne",
+    "valeriane",
+    "valeriane rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vanda",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "vanda"
+   ],
+   "exact": [
+    "vanda"
+   ]
+  },
+  {
+   "display": "verveine",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "verbena",
+    "verveine",
+    "verveine de bueno aire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "victoria",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nenuphar d amazonie",
+    "victoria",
+    "victoria amazonica",
+    "victoria regia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "violette",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "violette",
+    "violette de toulouse",
+    "violette odorante"
+   ],
+   "exact": [
+    "violette"
+   ]
+  },
+  {
+   "display": "vipérine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "viperine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zinnia",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "zinnia"
+   ],
+   "exact": []
+  }
+ ]
+}

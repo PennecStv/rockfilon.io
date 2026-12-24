@@ -1,0 +1,260 @@
+# Jeux de société : plateau, cartes, dés, tuiles, ambiance, papier-crayon, cartes à collectionner, jeux de rôle.
+# Format : libellé | alias. Liste croisée avec Wikidata (jeux de plateau et de cartes ayant un article FR).
+# Choix éditoriaux :
+# - un jeu = une réponse ; éditions et déclinaisons en alias (Monopoly Junior -> Monopoly, Uno Flip -> Uno) ;
+# - acceptés : jeux de cartes traditionnels (belote, tarot…), jeux de papier (morpion, pendu, petit bac),
+#   jeux d'adresse sur table (Jenga, Mikado), cartes à collectionner, jeux de rôle et de figurines ;
+# - refusés : jeux de cour et de plein air (cache-cache, marelle), jeux de casino sans cartes (roulette),
+#   casse-têtes solitaires (sudoku, Rubik's Cube), jeux vidéo, termes génériques (jeu de cartes, jeu de plateau).
+# `#@ <score> <justification>` : score de familiarité repris dans scores/jeux-de-societe.csv
+
+#@ 98 réflexe, cité par tout le monde
+Monopoly | Monopolie | Monopoli | Monopoly Junior | Monopoly Deal
+échecs | jeu d'échecs
+Scrabble | Scrable
+Uno | Uno Flip
+dames | jeu de dames | dames internationales
+Cluedo | Clue
+Trivial Pursuit | Trivial
+
+#@ 93 grand classique, très courant
+Puissance 4 | Puissance quatre | Puissance4
+Mille Bornes | 1000 Bornes
+Risk | La Conquête du monde
+jeu de l'oie
+petits chevaux | jeu des petits chevaux | dada | ludo | t'en fais pas
+Dixit
+Catan | Les Colons de Catane | Colons de Catane | Catane
+Les Aventuriers du rail | Aventuriers du rail | Ticket to Ride
+Carcassonne
+Pictionary | Pictionnary | Dessinez c'est gagné
+Taboo | Tabou
+Time's Up | Times Up
+Dobble | Doble | Spot it
+belote | belotte
+tarot | jeu de tarot | tarot français
+poker | Texas hold'em | poker Texas hold'em
+bataille navale | touché-coulé | touché coulé
+Mastermind | Master Mind
+Jungle Speed
+Qui est-ce ? | Qui est-ce | Qui est ce
+loto | bingo | loto traditionnel
+dominos | domino
+Jenga
+Loups-garous de Thiercelieux | Les Loups-garous de Miller's Hollow | Miller's Hollow | Loups-garous | Loup-garou | Les Loups-garous | Mafia
+yams | Yahtzee | yam's | yatzy
+jeu des 7 familles | 7 familles | sept familles | jeu des sept familles | jeu de 7 familles
+Skyjo
+
+#@ 82 connu de tous, moins réflexe
+La Bonne Paye | Bonne Paye
+Docteur Maboul | Dr Maboul | Opération
+Labyrinthe | Labyrinthe magique
+Mikado
+Twister
+backgammon | jacquet
+bataille | bataille corse
+bridge
+président | trou du cul | trou-de-cul
+rami | gin rami | rummy
+huit américain | 8 américain | crazy eight
+solitaire | réussite | patience
+coinche | belote coinchée | belote contrée | contrée
+go | jeu de go
+mah-jong | mahjong | majong
+Othello | reversi
+Stratego
+Abalone
+awalé | awélé | mancala | awale | kalah
+dames chinoises
+morpion | tic-tac-toe | oxo
+pendu | jeu du pendu
+petit bac | jeu du petit bac | baccalauréat | jeu du baccalauréat
+7 Wonders | Seven Wonders | 7 Wonders Duel | 7 Wonders Architects
+Pandémie | Pandemic
+Codenames | Code Names
+Saboteur
+Citadelles
+Bang!
+6 qui prend | six qui prend | 6 nimmt
+Perudo | poker menteur | dudo
+Exploding Kittens
+Blanc-manger Coco
+Cards Against Humanity
+Action ou vérité
+Magic : l'Assemblée | Magic | Magic the Gathering | Magic l'Assemblée
+cartes Pokémon | Pokémon | JCC Pokémon | jeu de cartes Pokémon
+Yu-Gi-Oh! | Yu-Gi-Oh | Yugioh
+Donjons et Dragons | Donjons & Dragons | D&D | Dungeons & Dragons
+Memory | jeu de mémoire | Mémory
+Hippos gloutons | Hippo glouton | Hungry Hippos
+Lynx
+blackjack | black-jack | vingt-et-un | 21
+Destins | Destins : le jeu de la vie | jeu de la vie
+421 | quatre-cent-vingt-et-un | 4-2-1
+mistigri
+pouilleux
+nain jaune
+Bazar Bizarre
+Blokus
+
+#@ 62 connu des amateurs de jeux
+Azul
+escape game | jeu d'évasion | Exit
+Splendor
+Just One
+Unlock!
+Kingdomino
+Small World | Smallworld
+King of Tokyo
+Concept
+Mysterium
+Terraforming Mars
+Takenoko
+Wingspan
+Hanabi
+The Mind
+Skull | Skull & Roses
+Colt Express
+Mr. Jack | Mister Jack
+Galèrapagos | Galerapagos
+Zombicide
+HeroQuest | Hero Quest
+Warhammer | Warhammer 40 000 | Warhammer 40k | Warhammer Battle
+Scotland Yard
+Diplomatie | Diplomacy
+Cranium
+Halli Galli
+Skip-Bo
+Phase 10
+Triominos | Triomino | Tri-Ominos
+Qwirkle
+Quarto
+Quoridor
+Mille Sabords
+Formule Dé | Formula D
+Bata-Waf | Batawaf
+Les Incollables | Incollables
+Tic Tac Boum
+Croque-Carotte
+Limite Limite
+crapette
+canasta
+whist
+manille
+baccara
+pyramide
+tamalou | Dutch | cactus
+Sushi Go | Sushi Go!
+Hitster
+Le Verger
+Disney Lorcana | Lorcana
+xiangqi | échecs chinois
+gomoku | renju
+jeu du moulin | mérelles | marelle assise | moulin
+serpents et échelles | échelles et serpents | jeu des serpents et échelles
+cadavre exquis
+Kems | Kem's
+
+#@ 35 rare, connu des initiés
+senet | jeu de senet
+jeu royal d'Ur | jeu d'Ur
+trictrac | tric-trac
+pachisi | parchís
+hnefatafl | tafl
+fanorona
+alquerque
+Twilight Imperium
+Twilight Struggle
+Axis & Allies | Axis and Allies
+Caylus
+Res Arcana
+Spirit Island
+Brass
+Terra Mystica
+Great Western Trail
+Concordia
+Orléans
+Ark Nova
+Five Tribes
+Clank!
+Flamme Rouge
+Bohnanza
+Les Piliers de la Terre
+Tigre & Euphrate | Tigre et Euphrate
+El Grande
+Le Lièvre et la Tortue
+Full Métal Planète
+Room 25
+Captain Sonar
+Secret Hitler
+Avalon | La Résistance | The Resistance
+Wavelength
+Similo
+Imagine
+Speed Cups
+Pique Plume
+Ricochet Robots
+Pylos
+Quixo
+Tsuro
+Heckmeck | Pickomino
+Qwixx
+Can't Stop
+10 000 | dix mille | farkle
+zanzibar
+craps
+cul de chouette
+bésigue
+écarté
+piquet
+lansquenet
+pharaon
+aluette | vache
+chouine
+barbu
+dame de pique
+scopa
+briscola
+cribbage
+bataille norvégienne
+menteur | le menteur | bluff
+Illuminati
+Blood Bowl
+Descent
+Talisman
+Space Hulk
+Hanafuda
+Subbuteo
+Acquire
+Unanimo
+Durak
+Les Châteaux de Bourgogne
+Agricola
+Puerto Rico
+Dominion
+Love Letter
+Coup
+Diamant
+Jaipur
+Patchwork
+Santorini
+La Ruche | Hive
+Sherlock Holmes Détective Conseil
+Shadow Hunters
+Mascarade
+Kemet
+Cyclades
+Dice Forge
+Tokaido
+Seasons
+Mémoire 44 | Memoir 44
+L'Appel de Cthulhu
+Horreur à Arkham | Arkham Horror
+Gloomhaven
+Root
+Dune : Imperium | Dune Imperium
+Cascadia
+Everdell
+The Crew | The Crew : en quête de la neuvième planète
+shogi | échecs japonais

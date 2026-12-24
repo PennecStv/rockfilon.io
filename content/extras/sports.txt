@@ -1,0 +1,272 @@
+# Sports olympiques et non olympiques, traditionnels et régionaux. Format : libellé | alias
+# Choix éditoriaux :
+# - les disciplines olympiques connues sont des réponses distinctes (saut à la perche, marathon, décathlon…),
+#   mais les distances de course sont regroupées (« 100 m », « 200 m » -> sprint) pour ne pas multiplier les réponses
+#   gratuites, et les variantes d'un même sport restent en alias (slalom -> ski, fleuret -> escrime, semi-marathon -> marathon) ;
+# - les nages (crawl, brasse) et les agrès (poutre, barres) ne sont pas des sports : refusés ;
+# - les familles (« sports de combat », « arts martiaux », « sports d'hiver ») sont refusées : trop génériques ;
+# - chasse et tauromachie refusées (pas couramment considérées comme des sports) ; échecs, e-sport et catch acceptés.
+# `#@ <score> <justification>` : score de familiarité repris dans scores/sports.csv
+
+#@ 98 réflexe, cité par tout le monde
+football | foot | soccer
+tennis | tenis
+rugby | rugby à XV | rugby à quinze | rugby union
+basket-ball | basket | basketball
+handball | hand | hand-ball
+natation | nage
+cyclisme | vélo | course cycliste | cyclisme sur route | vélo de route
+
+#@ 93 très courant
+volley-ball | volley | volleyball
+judo
+ski | ski alpin | slalom | slalom géant | descente | super-G
+athlétisme
+boxe | boxe anglaise
+golf
+équitation | cheval | sport équestre | hippisme
+escrime | épée | fleuret | sabre
+badminton
+tennis de table | ping-pong | pingpong
+course à pied | course | running | jogging | footing
+gymnastique | gym | gymnastique artistique
+karaté | karate-do
+pétanque | boules | jeu de boules
+surf
+escalade | varappe | grimpe | escalade sportive | bloc
+hockey sur glace | hockey
+baseball | base-ball
+patinage artistique | patinage | patin à glace | danse sur glace
+sport automobile | course automobile | automobile | Formule 1 | F1 | course de voitures
+danse | danse sportive
+voile | navigation à voile | régate | course au large
+skateboard | skate | planche à roulettes | longboard
+randonnée | randonnée pédestre | rando | trekking | marche
+marathon | semi-marathon
+musculation | muscu
+plongée sous-marine | plongée
+roller | patin à roulettes | rollers | patinage à roulettes | roller en ligne
+
+#@ 82 connu de tous, moins réflexe
+water-polo | waterpolo
+plongeon
+triathlon | Ironman
+biathlon
+décathlon
+saut en hauteur
+saut en longueur
+saut à la perche | perche
+triple saut
+lancer du javelot | javelot
+lancer du disque | disque
+lancer du poids | poids
+sprint | course de vitesse | 100 m | 100 mètres | 100m | 200 m | 200 mètres | 200m | 400 m | 400 mètres | 400m
+course de haies | haies | 110 m haies | 100 m haies | 400 m haies
+ski de fond | ski nordique
+saut à ski | saut à skis | tremplin
+snowboard | surf des neiges | snow
+bobsleigh | bob
+luge
+curling
+aviron
+canoë-kayak | canoë | kayak | canoë kayak | canoë slalom | kayak de descente
+planche à voile | windsurf
+kitesurf | kite surf | kite
+ski nautique
+tir à l'arc | archerie
+tir sportif | tir | tir à la carabine | tir au pistolet
+haltérophilie
+lutte | lutte gréco-romaine | lutte libre
+sumo
+taekwondo | taekwon-do
+kung-fu | kung fu | wushu
+arts martiaux mixtes | MMA | free fight | combat libre
+squash
+padel
+cricket
+football américain | foot US
+hockey sur gazon
+BMX | bicross
+VTT | vélo tout terrain | mountain bike | descente VTT
+motocyclisme | moto | MotoGP | course de moto | sport motocycliste | vitesse moto
+motocross | moto-cross | supercross
+karting | kart
+rallye | rallye automobile
+parapente
+parachutisme | saut en parachute | chute libre
+alpinisme
+beach-volley | volley de plage | beach volley-ball
+billard | snooker | billard américain | billard français | billard anglais | carambole
+fléchettes
+bowling
+yoga
+trail | ultra-trail | trail running | course en montagne
+pelote basque | pelote | chistera | cesta punta | main nue | pala
+course hippique | courses de chevaux | turf | course de chevaux | galop | trot attelé | courses hippiques
+breakdance | breaking | break dance | danse hip-hop | hip-hop
+e-sport | esport | sport électronique
+
+#@ 62 connu des amateurs
+rugby à XIII | rugby à treize | jeu à treize | rugby league | rugby à 13
+rugby à sept | rugby à 7 | rugby sevens | rugby à VII
+heptathlon
+pentathlon moderne | pentathlon
+combiné nordique
+ski acrobatique | ski freestyle | ski de bosses
+ski de randonnée | ski-alpinisme | ski de rando | skimo
+skeleton
+short-track | patinage de vitesse sur piste courte | short track
+marche athlétique | marche sportive
+marche nordique
+course de fond | fond | 5 000 m | 10 000 m | 5000 m | 10000 m
+demi-fond | 800 m | 1 500 m | 1500 m | 800 mètres | 1 500 mètres
+steeple | 3 000 m steeple | 3000 m steeple
+cross-country | cross
+course d'orientation | orientation
+cyclisme sur piste | keirin | vélodrome
+cyclo-cross | cyclocross
+échecs | jeu d'échecs
+boxe française | savate
+jiu-jitsu | ju-jitsu | jujitsu | jujutsu
+jiu-jitsu brésilien | JJB | grappling
+krav-maga | krav maga
+capoeira
+taï-chi-chuan | taï-chi | tai chi | tai-chi-chuan
+softball
+lacrosse | crosse
+ultimate | ultimate frisbee | frisbee
+boules lyonnaises | sport-boules | lyonnaise | boule lyonnaise
+bodyboard
+wakeboard
+stand up paddle | paddle | SUP
+apnée | plongée en apnée | chasse sous-marine
+char à voile
+course camarguaise
+course landaise
+spéléologie | spéléo
+canyoning | canyonisme
+deltaplane | delta
+vol à voile | planeur
+saut à l'élastique | bungee | benji
+dressage
+rodéo
+culturisme | bodybuilding
+bras de fer | armwrestling
+tir à la corde
+pêche sportive | pêche | pêche à la ligne | pêche à la mouche
+parkour | art du déplacement | freerun
+trottinette | trottinette freestyle
+mini-golf | minigolf | golf miniature
+ball-trap | tir aux pigeons | tir au plateau
+quilles
+mölkky
+jeu de paume | paume | longue paume
+pilates
+zumba
+lancer du marteau | marteau
+relais | 4 x 100 m | relais 4 x 100 m
+aïkido
+kick-boxing | kickboxing | full-contact
+boxe thaïlandaise | boxe thaï | muay-thaï | muay thai
+polo
+futsal | foot en salle | football en salle
+natation artistique | natation synchronisée | nage synchronisée
+gymnastique rythmique | GRS | gymnastique rythmique et sportive
+trampoline
+patinage de vitesse
+crossfit | cross-training
+rafting
+saut d'obstacles | CSO | concours de saut d'obstacles | jumping
+catch
+aquagym
+fitness
+
+#@ 35 rare, connu des initiés
+football gaélique
+kabaddi
+sepak takraw | sepak-takraw | footvolley thaï
+kin-ball | kinball
+korfbal | korfball
+netball
+tchoukball
+unihockey  # pas « floorball » : à 2 lettres de « football », il forcerait une saisie exacte du charbon
+ringuette
+bandy | hockey russe
+canoë-polo | kayak-polo
+quidditch | quadball | quidditch moldu
+balle aux prisonniers | ballon prisonnier | dodgeball
+beach soccer | foot de plage | football de plage
+football à cinq | foot à 5 | five | foot à cinq
+racquetball
+pickleball
+beach tennis
+disc golf
+croquet
+palet | palet breton
+balle au tambourin | tambourin
+soule | choule
+gouren | lutte bretonne
+canne de combat | canne
+force basque
+joute nautique | joutes | joute | joutes nautiques | joute languedocienne
+sambo
+kyudo | kyūdō
+viet vo dao | viêt võ dao
+hapkido
+télémark
+course de chiens de traîneau | mushing | chiens de traîneau | traîneau à chiens | traîneau
+raquettes | raquette à neige | randonnée en raquettes
+snowkite
+skijoring | ski joëring
+voltige aérienne
+wingsuit
+base jump | BASE jump
+via ferrata
+slackline | highline
+endurance équestre
+attelage
+voltige équestre
+pony-games | pony games
+enduro
+trial | trial moto
+rallye-raid | rallye raid | Dakar | Paris-Dakar
+stock-car
+drift
+motonautisme | offshore
+jet-ski | scooter des mers
+dragon boat | bateau-dragon
+hydrospeed | nage en eaux vives
+sauvetage sportif
+hockey subaquatique
+wing foil | wingfoil | foil
+swimrun
+raid multisport | raid aventure
+canicross
+agility
+course de lévriers
+boccia
+goalball
+cécifoot | football à 5 pour aveugles
+twirling bâton | twirling
+strongman | homme fort
+lutte suisse | schwingen
+teqball
+speedminton
+flag football
+gymnastique acrobatique
+tumbling
+course d'obstacles | course à obstacles | Spartan Race
+duathlon
+kendo
+football australien | foot australien
+hurling
+nage en eau libre
+concours complet | CCE
+horse-ball
+force athlétique | powerlifting | dynamophilie
+pole dance
+cheerleading | pom-pom girls | pom-pom
+roller hockey | rink hockey | hockey sur roulettes | inline hockey
+handibasket | basket fauteuil | basket-ball en fauteuil roulant
+rugby fauteuil
+aérobic | aérobic sportive

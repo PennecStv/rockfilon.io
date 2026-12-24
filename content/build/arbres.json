@@ -1,0 +1,2322 @@
+{
+ "id": "arbres",
+ "prompt": "Cite un arbre",
+ "categorie": "nature",
+ "built_at": "2026-12-24T21:26:53+00:00",
+ "answers": [
+  {
+   "display": "abricotier",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "abricotier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "acacia",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "acacia",
+    "acacia du senegal",
+    "acacia fal gommier",
+    "acacia gommier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "acajou",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "acajou",
+    "mahogany",
+    "swietenia"
+   ],
+   "exact": [
+    "acajou"
+   ]
+  },
+  {
+   "display": "ailante",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "ailante",
+    "ailanthe",
+    "arbre des dieu",
+    "arbre du ciel",
+    "fal verni du japon",
+    "verni du japon"
+   ],
+   "exact": [
+    "ailante"
+   ]
+  },
+  {
+   "display": "albizia",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "acacia de constantinople",
+    "albizia",
+    "arbre a soie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "alisier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "alisier",
+    "alisier blanc",
+    "alisier torminal",
+    "alouchier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "amandier",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "amandier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anacardier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "acajou a pomme",
+    "anacardier",
+    "cajou",
+    "noix de cajou",
+    "pomme de cajou",
+    "pommier cajou"
+   ],
+   "exact": [
+    "cajou"
+   ]
+  },
+  {
+   "display": "araucaria",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "araucaria",
+    "araucaria du chili",
+    "desespoir des singe",
+    "desespoir du singe",
+    "pin de norfolk",
+    "pin de parana",
+    "pin du chili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arbousier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "arbousier",
+    "arbre aux fraise"
+   ],
+   "exact": [
+    "arbousier"
+   ]
+  },
+  {
+   "display": "arbre à pain",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "arbre a pain",
+    "arbre a pain du pacifique",
+    "artocarpe",
+    "fruit a pain",
+    "uru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arbre à thé",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arbre a the",
+    "melaleuca",
+    "niaouli",
+    "tea tree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arbre de Josué",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arbre de josue",
+    "joshua tree",
+    "yucca brevifolia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arbre de Judée",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "arbre de juda",
+    "arbre de judee",
+    "gainier",
+    "gainier de judee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arbre du voyageur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "arbre du voyageur",
+    "ravenala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arganier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "arbre a argan",
+    "argan",
+    "arganier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "argousier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "argousier"
+   ],
+   "exact": [
+    "argousier"
+   ]
+  },
+  {
+   "display": "arolle",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "arole",
+    "arolle"
+   ],
+   "exact": [
+    "arole"
+   ]
+  },
+  {
+   "display": "aubépine",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "aubepin",
+    "aubepine",
+    "aubepine monogyne",
+    "epine blanche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aulne",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "aulne",
+    "aulne blanc",
+    "aulne glutineu",
+    "aune",
+    "vergne",
+    "verne"
+   ],
+   "exact": [
+    "aulne blanc",
+    "vergne",
+    "verne"
+   ]
+  },
+  {
+   "display": "avocatier",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "avocatier"
+   ],
+   "exact": [
+    "avocatier"
+   ]
+  },
+  {
+   "display": "azerolier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "azerolier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "badamier",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "amandier des inde",
+    "badamier"
+   ],
+   "exact": [
+    "badamier"
+   ]
+  },
+  {
+   "display": "badianier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ani etoile",
+    "badiane",
+    "badianier"
+   ],
+   "exact": [
+    "badianier"
+   ]
+  },
+  {
+   "display": "balsa",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "balsa",
+    "boi de balsa"
+   ],
+   "exact": [
+    "balsa"
+   ]
+  },
+  {
+   "display": "bananier",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "bananier"
+   ],
+   "exact": [
+    "bananier"
+   ]
+  },
+  {
+   "display": "banian",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "banian",
+    "banyan",
+    "figuier des banian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baobab",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "adansonia",
+    "baobab",
+    "baobab africain",
+    "pain de singe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bergamotier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bergamote",
+    "bergamotier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bois de rose",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aniba",
+    "boi de rose"
+   ],
+   "exact": [
+    "aniba"
+   ]
+  },
+  {
+   "display": "boswellia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arbre a encen",
+    "boswellia",
+    "oliban"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bouleau",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "bouleau",
+    "bouleau a papier",
+    "bouleau blanc",
+    "bouleau pleureur",
+    "bouleau pubescent",
+    "bouleau verruqueu"
+   ],
+   "exact": [
+    "bouleau"
+   ]
+  },
+  {
+   "display": "brachychiton",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arbre bouteille",
+    "brachychiton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "buis",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bui",
+    "bui commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cacaoyer",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cacao",
+    "cacaotier",
+    "cacaoyer"
+   ],
+   "exact": [
+    "cacao",
+    "cacaotier"
+   ]
+  },
+  {
+   "display": "caféier",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "arbre a cafe",
+    "cafe",
+    "cafeier",
+    "cafier"
+   ],
+   "exact": [
+    "cafeier",
+    "cafier"
+   ]
+  },
+  {
+   "display": "calocèdre",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "calocedre",
+    "cedre a encen",
+    "libocedre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "camphrier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arbre a camphre",
+    "camphre",
+    "camphrier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cannelier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cannelier",
+    "cannelle",
+    "cannellier"
+   ],
+   "exact": [
+    "cannelier"
+   ]
+  },
+  {
+   "display": "carambolier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carambole",
+    "carambolier"
+   ],
+   "exact": [
+    "carambole"
+   ]
+  },
+  {
+   "display": "caroubier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "caroube",
+    "caroubier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "catalpa",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "arbre aux haricot",
+    "catalpa",
+    "catalpa commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cédratier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cedrat",
+    "cedratier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cèdre",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "cedre",
+    "cedre bleu",
+    "cedre bleu de l atla",
+    "cedre de chypre",
+    "cedre de l atla",
+    "cedre de l himalaya",
+    "cedre deodar",
+    "cedre du liban",
+    "deodar"
+   ],
+   "exact": [
+    "cedre",
+    "cedre bleu"
+   ]
+  },
+  {
+   "display": "cerisier",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "bigarreautier",
+    "cerisier",
+    "cerisier a fleur",
+    "cerisier acide",
+    "cerisier de sainte lucie",
+    "cerisier du japon",
+    "cerisier japonai",
+    "cerisier sauvage",
+    "griottier",
+    "guignier",
+    "sakura"
+   ],
+   "exact": [
+    "cerisier",
+    "griottier",
+    "sakura"
+   ]
+  },
+  {
+   "display": "chalef",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arbre d argent",
+    "chalef",
+    "olivier de boheme"
+   ],
+   "exact": [
+    "chalef"
+   ]
+  },
+  {
+   "display": "charme",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "charme",
+    "charme commun",
+    "charmille"
+   ],
+   "exact": [
+    "charme",
+    "charmille"
+   ]
+  },
+  {
+   "display": "charme-houblon",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "charme houblon",
+    "ostrya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "châtaignier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chataigner",
+    "chataignier",
+    "chataignier commun"
+   ],
+   "exact": [
+    "chataigner",
+    "chataignier"
+   ]
+  },
+  {
+   "display": "chêne",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "chene",
+    "chene blanc",
+    "chene chevelu",
+    "chene des marai",
+    "chene kerme",
+    "chene liege",
+    "chene pedoncule",
+    "chene pubescent",
+    "chene rouge",
+    "chene rouge d amerique",
+    "chene rouvre",
+    "chene sessile",
+    "chene tauzin",
+    "chene truffier",
+    "chene vert",
+    "chene zeen",
+    "rouvre",
+    "tauzin",
+    "yeuse"
+   ],
+   "exact": [
+    "chene",
+    "rouvre"
+   ]
+  },
+  {
+   "display": "citronnier",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "citronnier",
+    "citronnier commun",
+    "citronnier meyer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "clémentinier",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "clementinier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cocotier",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "cocotier"
+   ],
+   "exact": [
+    "cocotier"
+   ]
+  },
+  {
+   "display": "cognassier",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cognassier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "combava",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "combava",
+    "combawa",
+    "kaffir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cormier",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cormier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cornouiller",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cornouiller",
+    "cornouiller a fleur",
+    "cornouiller du japon",
+    "cornouiller male",
+    "cornouiller sanguin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "corossolier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "annone",
+    "anone",
+    "cherimolier",
+    "corossol",
+    "corossolier"
+   ],
+   "exact": [
+    "annone"
+   ]
+  },
+  {
+   "display": "cryptoméria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cedre du japon",
+    "cryptomeria",
+    "sugi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cyprès",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "chamaecypari",
+    "cypre",
+    "cypre bleu",
+    "cypre d italie",
+    "cypre de l arizona",
+    "cypre de lambert",
+    "cypre de lawson",
+    "cypre de leyland",
+    "cypre de provence",
+    "cypre toujour vert",
+    "fal cypre"
+   ],
+   "exact": [
+    "cypre bleu"
+   ]
+  },
+  {
+   "display": "cyprès chauve",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cypre chauve",
+    "cypre de louisiane",
+    "cypre des marai",
+    "taxodium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cytise",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "aubour",
+    "cytise",
+    "cytise fal ebenier",
+    "pluie d or"
+   ],
+   "exact": [
+    "aubour"
+   ]
+  },
+  {
+   "display": "dattier",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "dattier",
+    "palmier dattier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "douglas",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dougla",
+    "dougla vert",
+    "pin de dougla",
+    "pin dougla",
+    "pseudotsuga",
+    "sapin de dougla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dragonnier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dracaena",
+    "dragonnier",
+    "dragonnier des canarie",
+    "sang dragon"
+   ],
+   "exact": [
+    "dragonnier"
+   ]
+  },
+  {
+   "display": "durian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "durian",
+    "durio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ébénier",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "boi d ebene",
+    "ebene",
+    "ebenier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "épicéa",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "epicea",
+    "epicea commun",
+    "epicea de serbie",
+    "epicea de sitka",
+    "epicea du colorado",
+    "epinette",
+    "picea",
+    "sapin rouge"
+   ],
+   "exact": [
+    "epicea"
+   ]
+  },
+  {
+   "display": "érable",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "erable",
+    "erable a sucre",
+    "erable argente",
+    "erable champetre",
+    "erable de montpellier",
+    "erable du japon",
+    "erable japonai",
+    "erable negundo",
+    "erable plane",
+    "erable rouge",
+    "erable sycomore",
+    "negundo"
+   ],
+   "exact": [
+    "erable"
+   ]
+  },
+  {
+   "display": "eucalyptus",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "eucalyptu",
+    "eucalyptu globulu",
+    "gommier",
+    "gommier bleu"
+   ],
+   "exact": [
+    "gommier"
+   ]
+  },
+  {
+   "display": "févier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fevier",
+    "fevier d amerique",
+    "gleditsia"
+   ],
+   "exact": [
+    "fevier"
+   ]
+  },
+  {
+   "display": "figuier",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "ficu",
+    "ficu benjamina",
+    "figuier",
+    "figuier commun",
+    "figuier de smyrne",
+    "figuier etrangleur",
+    "figuier pleureur"
+   ],
+   "exact": [
+    "figuier"
+   ]
+  },
+  {
+   "display": "filao",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "casuarina",
+    "filao",
+    "pin australien"
+   ],
+   "exact": [
+    "filao"
+   ]
+  },
+  {
+   "display": "flamboyant",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "arbre de feu",
+    "flamboyant",
+    "flamboyant royal"
+   ],
+   "exact": [
+    "flamboyant"
+   ]
+  },
+  {
+   "display": "frangipanier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "frangipani",
+    "frangipanier",
+    "plumeria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "frêne",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "frene",
+    "frene a fleur",
+    "frene commun",
+    "frene eleve",
+    "frene oxyphylle"
+   ],
+   "exact": [
+    "frene",
+    "frene commun"
+   ]
+  },
+  {
+   "display": "fusain",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bonnet d eveque",
+    "fusain",
+    "fusain d europe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gaïac",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "boi de gaiac",
+    "gaiac",
+    "gaiacier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "genévrier",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "cade",
+    "genevrier",
+    "genevrier cade",
+    "genevrier commun",
+    "genevrier de phenicie",
+    "genevrier thurifere",
+    "genievre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ginkgo",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "arbre aux 40 ecu",
+    "arbre aux quarante ecu",
+    "gingko",
+    "ginkgo",
+    "ginkgo biloba",
+    "ginko",
+    "noyer du japon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "giroflier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "clou de girofle",
+    "girofle",
+    "giroflier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "goyavier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "goyavier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grenadier",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "grenadier"
+   ],
+   "exact": [
+    "grenadier"
+   ]
+  },
+  {
+   "display": "hamamélis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hamameli",
+    "hamameli de virginie",
+    "noisetier de sorciere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hêtre",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "fayard",
+    "foyard",
+    "hetre",
+    "hetre commun",
+    "hetre pleureur",
+    "hetre pourpre"
+   ],
+   "exact": [
+    "fayard",
+    "foyard",
+    "hetre"
+   ]
+  },
+  {
+   "display": "hévéa",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "arbre a caoutchouc",
+    "caoutchouc",
+    "caoutchoutier",
+    "hevea",
+    "hevea du bresil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "houx",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "hou",
+    "hou commun",
+    "hou d europe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "if",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "if",
+    "if a baie",
+    "if commun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "iroko",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "iroko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jacaranda",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "jacaranda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jacquier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arbre a jacque",
+    "jacquier",
+    "jaquier"
+   ],
+   "exact": [
+    "arbre a jacque",
+    "jaquier"
+   ]
+  },
+  {
+   "display": "jujubier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "jujubier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kaki",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "arbre a kaki",
+    "kaki",
+    "kakier",
+    "plaqueminier",
+    "plaqueminier du japon",
+    "plaqueminier kaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kapokier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arbre a kapok",
+    "ceiba",
+    "fromager",
+    "kapok",
+    "kapokier"
+   ],
+   "exact": [
+    "fromager"
+   ]
+  },
+  {
+   "display": "karité",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "arbre a beurre",
+    "karite",
+    "karite du burkina"
+   ],
+   "exact": [
+    "karite"
+   ]
+  },
+  {
+   "display": "kauri",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "agathi",
+    "kaori",
+    "kauri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kolatier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cola",
+    "kola",
+    "kolatier",
+    "noix de kola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kumquat",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "kumquat",
+    "kumquatier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "laquier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arbre a laque",
+    "laquier",
+    "verni de chine"
+   ],
+   "exact": [
+    "arbre a laque",
+    "laquier"
+   ]
+  },
+  {
+   "display": "laurier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "laurier",
+    "laurier cerise",
+    "laurier d apollon",
+    "laurier du portugal",
+    "laurier noble",
+    "laurier palme",
+    "laurier sauce",
+    "laurier tin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "laurier-rose",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "laurier rose",
+    "nerion",
+    "oleandre"
+   ],
+   "exact": [
+    "nerion"
+   ]
+  },
+  {
+   "display": "lilas",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "lila",
+    "lila commun",
+    "lila des inde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "limettier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "citron vert",
+    "citronnier vert",
+    "lime",
+    "limettier",
+    "limettier de tahiti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "liquidambar",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "copalme",
+    "copalme d amerique",
+    "liquidambar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "litchi",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "letchi",
+    "litchi",
+    "litchi de chine",
+    "litchier",
+    "lychee"
+   ],
+   "exact": [
+    "lychee"
+   ]
+  },
+  {
+   "display": "longanier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "longan",
+    "longane",
+    "longanier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "macadamia",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "macadamia",
+    "macadamier",
+    "noyer du queensland"
+   ],
+   "exact": [
+    "macadamia"
+   ]
+  },
+  {
+   "display": "magnolia",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "magnolia",
+    "magnolia de soulange",
+    "magnolia grandiflora",
+    "magnolier"
+   ],
+   "exact": [
+    "magnolier"
+   ]
+  },
+  {
+   "display": "mancenillier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arbre de la mort",
+    "mancenillier",
+    "pomme de la mort"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mandarinier",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "mandarinier"
+   ],
+   "exact": [
+    "mandarinier"
+   ]
+  },
+  {
+   "display": "mangoustanier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mangoustan",
+    "mangoustanier",
+    "mangoustier"
+   ],
+   "exact": [
+    "mangoustier"
+   ]
+  },
+  {
+   "display": "manguier",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "manguier"
+   ],
+   "exact": [
+    "manguier"
+   ]
+  },
+  {
+   "display": "margousier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "margousier",
+    "neem",
+    "nim"
+   ],
+   "exact": [
+    "margousier"
+   ]
+  },
+  {
+   "display": "marronnier",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "marronnier",
+    "marronnier a fleur rouge",
+    "marronnier blanc",
+    "marronnier commun",
+    "marronnier d inde",
+    "marronnier rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mélèze",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "meleze",
+    "meleze d europe",
+    "meleze du japon",
+    "meleze hybride"
+   ],
+   "exact": [
+    "meleze"
+   ]
+  },
+  {
+   "display": "merisier",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "merisier"
+   ],
+   "exact": [
+    "merisier"
+   ]
+  },
+  {
+   "display": "métaséquoia",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "metasequoia",
+    "sequoia de chine",
+    "sequoia de l aube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "micocoulier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "falabreguier",
+    "micocoulier",
+    "micocoulier de provence"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mimosa",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "acacia dealbata",
+    "mimosa",
+    "mimosa d hiver",
+    "mimosa des fleuriste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moringa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ben aile",
+    "moringa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mûrier",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "murier",
+    "murier a papier",
+    "murier blanc",
+    "murier noir",
+    "murier platane"
+   ],
+   "exact": [
+    "murier"
+   ]
+  },
+  {
+   "display": "muscadier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "muscade",
+    "muscadier",
+    "noix de muscade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "néflier",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "bibacier",
+    "neflier",
+    "neflier commun",
+    "neflier du japon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nerprun",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bourdaine",
+    "nerprun"
+   ],
+   "exact": [
+    "bourdaine"
+   ]
+  },
+  {
+   "display": "noisetier",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "coudre",
+    "coudrier",
+    "noisetier",
+    "noisetier de byzance",
+    "noisetier tortueu"
+   ],
+   "exact": [
+    "coudre",
+    "coudrier",
+    "noisetier"
+   ]
+  },
+  {
+   "display": "noyer",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "noyer",
+    "noyer cendre",
+    "noyer commun",
+    "noyer d amerique",
+    "noyer de californie",
+    "noyer de pecan",
+    "noyer noir",
+    "noyer pecan",
+    "noyer royal"
+   ],
+   "exact": [
+    "noyer"
+   ]
+  },
+  {
+   "display": "okoumé",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "okoume"
+   ],
+   "exact": []
+  },
+  {
+   "display": "olivier",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "oleastre",
+    "olivier",
+    "olivier commun",
+    "olivier sauvage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oranger",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "bigaradier",
+    "oranger",
+    "oranger amer",
+    "oranger de seville",
+    "oranger dou"
+   ],
+   "exact": [
+    "oranger"
+   ]
+  },
+  {
+   "display": "orme",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "orme",
+    "orme champetre",
+    "orme de montagne",
+    "orme de siberie",
+    "orme lisse",
+    "ormeau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pacanier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pacanier",
+    "pecan",
+    "pecanier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "padouk",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "padouk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "palétuvier",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "manglier",
+    "paletuvier",
+    "paletuvier rouge",
+    "rhizophora"
+   ],
+   "exact": [
+    "manglier"
+   ]
+  },
+  {
+   "display": "palissandre",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "jacaranda du bresil",
+    "palissandre"
+   ],
+   "exact": [
+    "palissandre"
+   ]
+  },
+  {
+   "display": "palmier",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "chamaerop",
+    "palmier",
+    "palmier a chanvre",
+    "palmier a huile",
+    "palmier a sucre",
+    "palmier bleu",
+    "palmier de chine",
+    "palmier des canarie",
+    "palmier eventail",
+    "palmier nain",
+    "palmier royal",
+    "ronier",
+    "trachycarpu",
+    "washingtonia"
+   ],
+   "exact": [
+    "palmier",
+    "ronier"
+   ]
+  },
+  {
+   "display": "pamplemoussier",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "pamplemoussier",
+    "pomelier",
+    "pomelo"
+   ],
+   "exact": [
+    "pamplemoussier"
+   ]
+  },
+  {
+   "display": "papayer",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "papayer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paulownia",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "arbre imperial",
+    "paulownia",
+    "paulownia imperial"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pêcher",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "brugnonier",
+    "nectarinier",
+    "pecher",
+    "pecher de vigne"
+   ],
+   "exact": [
+    "pecher"
+   ]
+  },
+  {
+   "display": "peuplier",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "grisard",
+    "peuplier",
+    "peuplier baumier",
+    "peuplier blanc",
+    "peuplier d italie",
+    "peuplier du canada",
+    "peuplier euramericain",
+    "peuplier grisard",
+    "peuplier noir",
+    "ypreau"
+   ],
+   "exact": [
+    "ypreau"
+   ]
+  },
+  {
+   "display": "pin",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "pin",
+    "pin a crochet",
+    "pin a encen",
+    "pin blanc",
+    "pin bristlecone",
+    "pin cembro",
+    "pin d alep",
+    "pin de bristlecone",
+    "pin de corse",
+    "pin de montagne",
+    "pin de monterey",
+    "pin de salzmann",
+    "pin des canarie",
+    "pin des lande",
+    "pin laricio",
+    "pin maritime",
+    "pin mugo",
+    "pin noir",
+    "pin noir d autriche",
+    "pin parasol",
+    "pin pignon",
+    "pin pinier",
+    "pin sylvestre",
+    "pin weymouth"
+   ],
+   "exact": [
+    "pin blanc"
+   ]
+  },
+  {
+   "display": "pistachier",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "lentisque",
+    "pistachier",
+    "pistachier lentisque",
+    "pistachier terebinthe",
+    "terebinthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "platane",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "platane",
+    "platane a feuille d erable",
+    "platane commun",
+    "platane d occident",
+    "platane d orient"
+   ],
+   "exact": [
+    "platane"
+   ]
+  },
+  {
+   "display": "poirier",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "poirier",
+    "poirier a fleur",
+    "poirier commun",
+    "poirier de chine",
+    "poirier nashi",
+    "poirier sauvage"
+   ],
+   "exact": [
+    "poirier a fleur",
+    "poirier commun",
+    "poirier sauvage"
+   ]
+  },
+  {
+   "display": "pommier",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "pommier",
+    "pommier a fleur",
+    "pommier commun",
+    "pommier d ornement",
+    "pommier du japon",
+    "pommier sauvage"
+   ],
+   "exact": [
+    "pommier",
+    "pommier a fleur",
+    "pommier commun",
+    "pommier sauvage"
+   ]
+  },
+  {
+   "display": "prunellier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "epine noire",
+    "prunelier",
+    "prunellier"
+   ],
+   "exact": [
+    "prunelier",
+    "prunellier"
+   ]
+  },
+  {
+   "display": "prunier",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "mirabellier",
+    "myrobolan",
+    "prunier",
+    "prunier a fleur",
+    "prunier d ente",
+    "prunier myrobolan",
+    "prunier pourpre",
+    "quetschier",
+    "reine claudier"
+   ],
+   "exact": [
+    "prunier"
+   ]
+  },
+  {
+   "display": "quinquina",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arbre a quinine",
+    "cinchona",
+    "quinquina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ramboutan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ramboutan",
+    "ramboutanier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "robinier",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "fal acacia",
+    "robinier",
+    "robinier fal acacia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "santal",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "boi de santal",
+    "santal",
+    "santal blanc",
+    "santalier"
+   ],
+   "exact": [
+    "santalier"
+   ]
+  },
+  {
+   "display": "sapelli",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sapelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sapin",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "arbre de noel",
+    "nordmann",
+    "pinsapo",
+    "sapin",
+    "sapin baumier",
+    "sapin blanc",
+    "sapin bleu",
+    "sapin d espagne",
+    "sapin de cephalonie",
+    "sapin de coree",
+    "sapin de fraser",
+    "sapin de noel",
+    "sapin de nordmann",
+    "sapin de vancouver",
+    "sapin du colorado",
+    "sapin geant",
+    "sapin noble",
+    "sapin nordmann",
+    "sapin pectine"
+   ],
+   "exact": [
+    "sapin",
+    "sapin blanc"
+   ]
+  },
+  {
+   "display": "sapotillier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sapote",
+    "sapotier",
+    "sapotillier"
+   ],
+   "exact": [
+    "sapote"
+   ]
+  },
+  {
+   "display": "saucissonnier",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "arbre a saucisse",
+    "kigelia",
+    "saucissonnier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saule",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "marsault",
+    "osier",
+    "saule",
+    "saule blanc",
+    "saule cassant",
+    "saule crevette",
+    "saule des vannier",
+    "saule marsault",
+    "saule osier",
+    "saule pleureur",
+    "saule tetard",
+    "saule tortueu"
+   ],
+   "exact": [
+    "osier",
+    "saule",
+    "saule blanc"
+   ]
+  },
+  {
+   "display": "savonnier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "arbre aux lanterne",
+    "koelreuteria",
+    "savonnier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "séquoia",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "arbre mammouth",
+    "redwood",
+    "sequoia",
+    "sequoia a feuille d if",
+    "sequoia geant",
+    "sequoia semperviren",
+    "sequoia toujour vert",
+    "sequoiadendron",
+    "wellingtonia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sophora",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "arbre des pagode",
+    "sophora",
+    "sophora du japon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sorbier",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "sorbier",
+    "sorbier blanc",
+    "sorbier des oiseau",
+    "sorbier des oiseleur",
+    "sorbier domestique"
+   ],
+   "exact": [
+    "sorbier"
+   ]
+  },
+  {
+   "display": "sumac",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "sumac",
+    "sumac de virginie",
+    "sumac des corroyeur",
+    "vinaigrier"
+   ],
+   "exact": [
+    "vinaigrier"
+   ]
+  },
+  {
+   "display": "sureau",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "sureau",
+    "sureau noir",
+    "sureau rouge"
+   ],
+   "exact": [
+    "sureau"
+   ]
+  },
+  {
+   "display": "sycomore",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "figuier sycomore",
+    "sycomore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tamaris",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tamari",
+    "tamarix"
+   ],
+   "exact": [
+    "tamari",
+    "tamarix"
+   ]
+  },
+  {
+   "display": "tamarinier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "tamarin",
+    "tamarinier"
+   ],
+   "exact": [
+    "tamarin"
+   ]
+  },
+  {
+   "display": "teck",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "teak",
+    "teck"
+   ],
+   "exact": []
+  },
+  {
+   "display": "théier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arbre a the de chine",
+    "theier"
+   ],
+   "exact": [
+    "theier"
+   ]
+  },
+  {
+   "display": "thuya",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "cedre de l ouest",
+    "cedre rouge",
+    "thuja",
+    "thuya",
+    "thuya geant",
+    "thuya occidental"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tilleul",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "tilleuil",
+    "tilleul",
+    "tilleul a grande feuille",
+    "tilleul a petite feuille",
+    "tilleul argente",
+    "tilleul commun"
+   ],
+   "exact": [
+    "tilleul"
+   ]
+  },
+  {
+   "display": "tremble",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "peuplier tremble",
+    "tremble"
+   ],
+   "exact": [
+    "tremble"
+   ]
+  },
+  {
+   "display": "troène",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "troene",
+    "troene commun"
+   ],
+   "exact": [
+    "troene",
+    "troene commun"
+   ]
+  },
+  {
+   "display": "tsuga",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pruche",
+    "tsuga",
+    "tsuga du canada"
+   ],
+   "exact": [
+    "pruche"
+   ]
+  },
+  {
+   "display": "tulipier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "liriodendron",
+    "tulipier",
+    "tulipier de virginie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wengé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "wenge"
+   ],
+   "exact": [
+    "wenge"
+   ]
+  },
+  {
+   "display": "wollemia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pin de wollemi",
+    "pin wollemi",
+    "wollemia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ylang-ylang",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cananga",
+    "ylang ylang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zelkova",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "orme du caucase",
+    "zelkova"
+   ],
+   "exact": []
+  }
+ ]
+}

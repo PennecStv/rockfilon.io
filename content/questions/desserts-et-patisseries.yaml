@@ -1,0 +1,11 @@
+id: desserts-et-patisseries
+prompt: "Cite un dessert ou une pâtisserie"
+categorie: cuisine
+sources:
+  # Wikidata (desserts, pâtisseries, gâteaux) est très international et mêle plats salés : il a seulement
+  # servi à vérifier l'exhaustivité de la liste manuelle.
+  - type: liste_manuelle
+    fichier: extras/desserts-et-patisseries.txt
+rarete: llm
+pepite: "pets-de-nonne"  # à valider : beignets soufflés nés, dit la légende, d'un vent lâché par une novice de l'abbaye de Marmoutier
+# Refusés : « gâteau », « tarte », « dessert », « pâtisserie », « biscuit » (trop génériques), fruits nature

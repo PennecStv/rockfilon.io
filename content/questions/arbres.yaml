@@ -1,0 +1,9 @@
+id: arbres
+prompt: "Cite un arbre"
+categorie: nature
+sources:
+  - type: liste_manuelle  # noms usuels ; « genre + qualificatif » (chêne vert, pin parasol) = alias du genre
+    fichier: extras/arbres.txt
+rarete: llm  # aucune source automatique ne mesure ce qu'on cite spontanément (les vues Wikipédia suivent l'actualité)
+pepite: "arbre à pain"  # à valider : l'arbre que transportait la Bounty lors de la célèbre mutinerie (1789)
+exclure: [arbre, arbre fruitier, arbuste, bonsaï]

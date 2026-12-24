@@ -1,0 +1,2321 @@
+{
+ "id": "vetements",
+ "prompt": "Cite un vêtement",
+ "categorie": "société",
+ "built_at": "2026-12-24T21:23:48+00:00",
+ "answers": [
+  {
+   "display": "abaya",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "abaya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anorak",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "anorak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aube",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "aube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bandana",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bandana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bandeau",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bandeau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "barboteuse",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "barboteuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bas",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bas"
+   ],
+   "exact": []
+  },
+  {
+   "display": "béguin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "beguin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "béret",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "beret"
+   ],
+   "exact": [
+    "beret"
+   ]
+  },
+  {
+   "display": "bermuda",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bermuda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bicorne",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bicorne"
+   ],
+   "exact": [
+    "bicorne"
+   ]
+  },
+  {
+   "display": "bikini",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bikini",
+    "deu piece"
+   ],
+   "exact": []
+  },
+  {
+   "display": "blazer",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "blazer"
+   ],
+   "exact": [
+    "blazer"
+   ]
+  },
+  {
+   "display": "bleu de travail",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bleu de chauffe",
+    "bleu de travail"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bliaud",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bliaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bloomer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bloomer"
+   ],
+   "exact": [
+    "bloomer"
+   ]
+  },
+  {
+   "display": "blouse",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "blouse",
+    "blouse blanche",
+    "blouse de travail"
+   ],
+   "exact": [
+    "blouse"
+   ]
+  },
+  {
+   "display": "blouson",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "blouson",
+    "blouson en cuir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "blouson teddy",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "blouson teddy",
+    "teddy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boa",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "boa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bob",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bob"
+   ],
+   "exact": []
+  },
+  {
+   "display": "body",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "body",
+    "bodysuit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boléro",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bolero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bombers",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "blouson aviateur",
+    "bomber"
+   ],
+   "exact": [
+    "bomber"
+   ]
+  },
+  {
+   "display": "bonnet",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bonnet",
+    "bonnet de bain",
+    "bonnet de laine",
+    "bonnet de nuit",
+    "bonnet peruvien"
+   ],
+   "exact": [
+    "bonnet"
+   ]
+  },
+  {
+   "display": "bonnet phrygien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bonnet phrygien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boubou",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "boubou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boxer",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "boxer"
+   ],
+   "exact": [
+    "boxer"
+   ]
+  },
+  {
+   "display": "brassière",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "brassiere"
+   ],
+   "exact": [
+    "brassiere"
+   ]
+  },
+  {
+   "display": "bure",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bure",
+    "robe de bure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "burkini",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "burkini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "burnous",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "burnou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "burqa",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "burka",
+    "burqa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bustier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bustier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "caban",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "caban"
+   ],
+   "exact": [
+    "caban"
+   ]
+  },
+  {
+   "display": "cache-cœur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cache coeur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cache-col",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cache col",
+    "snood",
+    "tour de cou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cache-oreilles",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cache oreille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cache-poussière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cache poussiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "caftan",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cafetan",
+    "caftan",
+    "kaftan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cagoule",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cagoule",
+    "passe montagne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "caleçon",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "calecon",
+    "calecon long"
+   ],
+   "exact": []
+  },
+  {
+   "display": "calot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "calot"
+   ],
+   "exact": [
+    "calot"
+   ]
+  },
+  {
+   "display": "calotte",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "calotte"
+   ],
+   "exact": [
+    "calotte"
+   ]
+  },
+  {
+   "display": "camisole",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "camisole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canadienne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "canadienne"
+   ],
+   "exact": [
+    "canadienne"
+   ]
+  },
+  {
+   "display": "canotier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "canotier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cape",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cape"
+   ],
+   "exact": []
+  },
+  {
+   "display": "capeline",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "capeline"
+   ],
+   "exact": []
+  },
+  {
+   "display": "caraco",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "caraco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cardigan",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cardigan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carmagnole",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "carmagnole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "casaque",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "casaque"
+   ],
+   "exact": [
+    "casaque"
+   ]
+  },
+  {
+   "display": "casquette",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "casquette",
+    "casquette gavroche"
+   ],
+   "exact": [
+    "casquette"
+   ]
+  },
+  {
+   "display": "châle",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chale",
+    "pashmina"
+   ],
+   "exact": [
+    "chale"
+   ]
+  },
+  {
+   "display": "chapeau",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "chapeau",
+    "chapeau de cowboy",
+    "chapeau de paille"
+   ],
+   "exact": [
+    "chapeau"
+   ]
+  },
+  {
+   "display": "chapeau melon",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chapeau melon",
+    "melon"
+   ],
+   "exact": [
+    "melon"
+   ]
+  },
+  {
+   "display": "chapka",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chapka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chasuble",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chasuble"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chaussette",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chaussette",
+    "chaussette haute",
+    "socquette",
+    "soquette"
+   ],
+   "exact": [
+    "chaussette",
+    "socquette",
+    "soquette"
+   ]
+  },
+  {
+   "display": "chèche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cheche"
+   ],
+   "exact": [
+    "cheche"
+   ]
+  },
+  {
+   "display": "chemise",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "chemise",
+    "chemise a carreau",
+    "chemise hawaienne",
+    "chemisette",
+    "liquette"
+   ],
+   "exact": [
+    "chemise",
+    "liquette"
+   ]
+  },
+  {
+   "display": "chemise de nuit",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "chemise de nuit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chemisier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chemisier"
+   ],
+   "exact": [
+    "chemisier"
+   ]
+  },
+  {
+   "display": "chino",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chino",
+    "pantalon chino"
+   ],
+   "exact": [
+    "chino"
+   ]
+  },
+  {
+   "display": "chiton",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chiton"
+   ],
+   "exact": [
+    "chiton"
+   ]
+  },
+  {
+   "display": "chlamyde",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chlamyde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ciré",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coiffe",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "coiffe",
+    "coiffe bretonne"
+   ],
+   "exact": [
+    "coiffe"
+   ]
+  },
+  {
+   "display": "col roulé",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "col roule",
+    "pull a col roule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "collant",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "collant"
+   ],
+   "exact": [
+    "collant"
+   ]
+  },
+  {
+   "display": "combinaison",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "combi",
+    "combinaison",
+    "combinaison de plongee",
+    "combinaison de ski",
+    "combinaison de travail",
+    "combinaison pantalon",
+    "combishort"
+   ],
+   "exact": [
+    "combi"
+   ]
+  },
+  {
+   "display": "corsaire",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "corsaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "corset",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "corset"
+   ],
+   "exact": [
+    "corset"
+   ]
+  },
+  {
+   "display": "costume",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "complet",
+    "costard",
+    "costume",
+    "costume cravate",
+    "costume troi piece"
+   ],
+   "exact": [
+    "complet",
+    "costard",
+    "costume"
+   ]
+  },
+  {
+   "display": "cotte",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cotte"
+   ],
+   "exact": [
+    "cotte"
+   ]
+  },
+  {
+   "display": "coupe-vent",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "coupe vent",
+    "k way",
+    "kway"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cravate",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cravate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crinoline",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "crinoline"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cuissard",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cuissard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "culotte",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "culotte",
+    "petite culotte"
+   ],
+   "exact": [
+    "culotte"
+   ]
+  },
+  {
+   "display": "dashiki",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dashiki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "débardeur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "debardeur",
+    "marcel",
+    "tank top"
+   ],
+   "exact": [
+    "debardeur"
+   ]
+  },
+  {
+   "display": "déshabillé",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "deshabille"
+   ],
+   "exact": [
+    "deshabille"
+   ]
+  },
+  {
+   "display": "dhoti",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dhoti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dirndl",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dirndl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dishdasha",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dishdasha",
+    "thobe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "djellaba",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "djellaba",
+    "djellabah",
+    "jellaba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dolman",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dolman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "doudoune",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "doudoune",
+    "doudoune san manche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "duffle-coat",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "duffel coat",
+    "duffle coat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "écharpe",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "echarpe"
+   ],
+   "exact": [
+    "echarpe"
+   ]
+  },
+  {
+   "display": "étole",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "etole"
+   ],
+   "exact": [
+    "etole"
+   ]
+  },
+  {
+   "display": "faluche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "faluche"
+   ],
+   "exact": [
+    "faluche"
+   ]
+  },
+  {
+   "display": "fez",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chechia",
+    "fez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fichu",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fichu"
+   ],
+   "exact": [
+    "fichu"
+   ]
+  },
+  {
+   "display": "foulard",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "foulard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fraise",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "collerette",
+    "fraise"
+   ],
+   "exact": [
+    "fraise"
+   ]
+  },
+  {
+   "display": "fuseau",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "fuseau"
+   ],
+   "exact": [
+    "fuseau"
+   ]
+  },
+  {
+   "display": "gabardine",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gabardine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gaine",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "culotte gainante",
+    "gaine"
+   ],
+   "exact": [
+    "gaine"
+   ]
+  },
+  {
+   "display": "gandoura",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gandoura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gants",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "gant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gigoteuse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gigoteuse",
+    "turbulette"
+   ],
+   "exact": [
+    "turbulette"
+   ]
+  },
+  {
+   "display": "gilet",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "gilet",
+    "gilet de costume",
+    "gilet jaune",
+    "gilet san manche"
+   ],
+   "exact": [
+    "gilet"
+   ]
+  },
+  {
+   "display": "grenouillère",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "grenouillere"
+   ],
+   "exact": [
+    "grenouillere"
+   ]
+  },
+  {
+   "display": "guêpière",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "guepiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "guêtres",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "guetre"
+   ],
+   "exact": [
+    "guetre"
+   ]
+  },
+  {
+   "display": "hanbok",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hanbok"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haori",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "haori"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haut-de-chausses",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chausse",
+    "haut de chausse"
+   ],
+   "exact": [
+    "chausse"
+   ]
+  },
+  {
+   "display": "haut-de-forme",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chapeau haut de forme",
+    "haut de forme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "houppelande",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "houppelande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "imperméable",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "imper",
+    "impermeable",
+    "raincoat"
+   ],
+   "exact": [
+    "imper"
+   ]
+  },
+  {
+   "display": "jabot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jabot"
+   ],
+   "exact": [
+    "jabot"
+   ]
+  },
+  {
+   "display": "jambières",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jambiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jaquette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jaquette"
+   ],
+   "exact": [
+    "jaquette"
+   ]
+  },
+  {
+   "display": "jarretière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jarretelle",
+    "jarretiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jean",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "blue jean",
+    "denim",
+    "jean",
+    "jean slim",
+    "slim"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jodhpur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jodhpur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jupe",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "jupe",
+    "jupe crayon",
+    "jupe longue",
+    "jupe plissee",
+    "jupe portefeuille",
+    "jupette",
+    "mini jupe",
+    "minijupe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jupe-culotte",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jupe culotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jupon",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jupon"
+   ],
+   "exact": [
+    "jupon"
+   ]
+  },
+  {
+   "display": "justaucorps",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "justaucorp"
+   ],
+   "exact": []
+  },
+  {
+   "display": "keffieh",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "keffieh",
+    "keffiyeh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "képi",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "kepi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kilt",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "kilt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kimono",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "judogi",
+    "kimono",
+    "kimono de judo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kippa",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "kippa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "knickerbockers",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "knicker",
+    "knickerbocker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kurta",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kurta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lavallière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lavalliere"
+   ],
+   "exact": [
+    "lavalliere"
+   ]
+  },
+  {
+   "display": "lederhosen",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "culotte de peau",
+    "lederhosen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "legging",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "legging"
+   ],
+   "exact": []
+  },
+  {
+   "display": "liseuse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "liseuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "loden",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "loden"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maillot",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "maillot",
+    "maillot de foot",
+    "maillot de sport"
+   ],
+   "exact": [
+    "maillot"
+   ]
+  },
+  {
+   "display": "maillot de bain",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "maillot de bain",
+    "maillot de bain une piece",
+    "maillot une piece",
+    "short de bain",
+    "slip de bain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maillot de corps",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "maillot de corp"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manteau",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "fourrure",
+    "manteau",
+    "manteau d hiver",
+    "manteau de fourrure"
+   ],
+   "exact": [
+    "manteau"
+   ]
+  },
+  {
+   "display": "mantille",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mantille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marinière",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "mariniere"
+   ],
+   "exact": [
+    "mariniere"
+   ]
+  },
+  {
+   "display": "mi-bas",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mi bas"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mitaines",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mitaine"
+   ],
+   "exact": [
+    "mitaine"
+   ]
+  },
+  {
+   "display": "mitre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mitre"
+   ],
+   "exact": [
+    "mitre"
+   ]
+  },
+  {
+   "display": "monokini",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "monokini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moufles",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "moufle"
+   ],
+   "exact": [
+    "moufle"
+   ]
+  },
+  {
+   "display": "niqab",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "niqab"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nœud papillon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "noeud pap",
+    "noeud papillon",
+    "papillon"
+   ],
+   "exact": [
+    "papillon"
+   ]
+  },
+  {
+   "display": "nuisette",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "babydoll",
+    "nuisette"
+   ],
+   "exact": [
+    "nuisette"
+   ]
+  },
+  {
+   "display": "pagne",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pagne"
+   ],
+   "exact": [
+    "pagne"
+   ]
+  },
+  {
+   "display": "paletot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "paletot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "panama",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "panama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pantacourt",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "pantacourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pantalon",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "cargo",
+    "falzar",
+    "froc",
+    "futal",
+    "fute",
+    "pantalon",
+    "pantalon a pince",
+    "pantalon cargo",
+    "pantalon de costume",
+    "pantalon de ski",
+    "pantalon patte d eph",
+    "patte d elephant"
+   ],
+   "exact": [
+    "futal"
+   ]
+  },
+  {
+   "display": "pardessus",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pardessu"
+   ],
+   "exact": [
+    "pardessu"
+   ]
+  },
+  {
+   "display": "paréo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pareo"
+   ],
+   "exact": [
+    "pareo"
+   ]
+  },
+  {
+   "display": "parka",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "parka"
+   ],
+   "exact": [
+    "parka"
+   ]
+  },
+  {
+   "display": "peignoir",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "peignoir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pèlerine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pelerine"
+   ],
+   "exact": [
+    "pelerine"
+   ]
+  },
+  {
+   "display": "péplos",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "peplo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "perfecto",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "perfecto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polaire",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "laine polaire",
+    "polaire",
+    "veste polaire"
+   ],
+   "exact": [
+    "polaire"
+   ]
+  },
+  {
+   "display": "polo",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "polo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poncho",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "poncho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "porte-jarretelles",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "porte jarretelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pourpoint",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "doublet",
+    "pourpoint"
+   ],
+   "exact": [
+    "doublet",
+    "pourpoint"
+   ]
+  },
+  {
+   "display": "pull",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "chandail",
+    "pull",
+    "pull en laine",
+    "pull over",
+    "pullover",
+    "sweater",
+    "tricot"
+   ],
+   "exact": [
+    "tricot"
+   ]
+  },
+  {
+   "display": "pyjama",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "pyjama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "qamis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kami",
+    "qami"
+   ],
+   "exact": []
+  },
+  {
+   "display": "qipao",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cheongsam",
+    "qipao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "queue-de-pie",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "frac",
+    "habit de soiree",
+    "queue de pie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "redingote",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "redingote",
+    "riding coat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "robe",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "fourreau",
+    "petite robe noire",
+    "robe",
+    "robe chemise",
+    "robe d ete",
+    "robe de bal",
+    "robe de cocktail",
+    "robe de mariee",
+    "robe de soiree",
+    "robe fourreau",
+    "robe longue"
+   ],
+   "exact": [
+    "fourreau"
+   ]
+  },
+  {
+   "display": "robe à paniers",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "panier",
+    "robe a panier"
+   ],
+   "exact": [
+    "panier"
+   ]
+  },
+  {
+   "display": "robe de chambre",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "robe de chambre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saharienne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "saharienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salopette",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "salopette",
+    "salopette short"
+   ],
+   "exact": [
+    "salopette"
+   ]
+  },
+  {
+   "display": "salwar kamiz",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "salwar kamiz",
+    "shalwar kameez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sari",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "sari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sarong",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sarong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sarouel",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sarouel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "short",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "cycliste",
+    "mini short",
+    "short",
+    "short de sport"
+   ],
+   "exact": [
+    "short"
+   ]
+  },
+  {
+   "display": "shorty",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "shorty"
+   ],
+   "exact": [
+    "shorty"
+   ]
+  },
+  {
+   "display": "slip",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "slip",
+    "slip kangourou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "smoking",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "smoking"
+   ],
+   "exact": []
+  },
+  {
+   "display": "softshell",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "softshell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sombrero",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sombrero"
+   ],
+   "exact": [
+    "sombrero"
+   ]
+  },
+  {
+   "display": "sous-pull",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sou pull"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soutane",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "soutane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soutien-gorge",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "soutien gorge",
+    "soutif"
+   ],
+   "exact": []
+  },
+  {
+   "display": "spencer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "spencer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "string",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "string"
+   ],
+   "exact": []
+  },
+  {
+   "display": "survêtement",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bas de jogging",
+    "jogging",
+    "pantalon de survetement",
+    "survet",
+    "survetement",
+    "training",
+    "veste de survetement"
+   ],
+   "exact": [
+    "survet",
+    "survetement"
+   ]
+  },
+  {
+   "display": "sweat-shirt",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "hoodie",
+    "sweat",
+    "sweat a capuche",
+    "sweat capuche",
+    "sweat shirt",
+    "sweatshirt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "t-shirt",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "t shirt",
+    "t shirt a manche longue",
+    "tee",
+    "tee shirt",
+    "teeshirt",
+    "tshirt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tablier",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tablier"
+   ],
+   "exact": [
+    "tablier"
+   ]
+  },
+  {
+   "display": "tailleur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "tailleur",
+    "tailleur pantalon"
+   ],
+   "exact": [
+    "tailleur"
+   ]
+  },
+  {
+   "display": "tanga",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tanga"
+   ],
+   "exact": [
+    "tanga"
+   ]
+  },
+  {
+   "display": "tankini",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tankini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tchador",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tchador"
+   ],
+   "exact": []
+  },
+  {
+   "display": "toge",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "toge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "top",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "crop top",
+    "haut",
+    "top"
+   ],
+   "exact": []
+  },
+  {
+   "display": "toque",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "toque",
+    "toque de cuisinier"
+   ],
+   "exact": [
+    "toque"
+   ]
+  },
+  {
+   "display": "tournure",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fal cul",
+    "tournure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "treillis",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tenue de camouflage",
+    "treilli"
+   ],
+   "exact": [
+    "treilli"
+   ]
+  },
+  {
+   "display": "trench-coat",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "trench",
+    "trench coat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tricorne",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tricorne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trikini",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "trikini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tunique",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tunique"
+   ],
+   "exact": [
+    "tunique"
+   ]
+  },
+  {
+   "display": "turban",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "turban"
+   ],
+   "exact": [
+    "turban"
+   ]
+  },
+  {
+   "display": "tutu",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tutu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "twin-set",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "twin set"
+   ],
+   "exact": []
+  },
+  {
+   "display": "uniforme",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "uniforme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vareuse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "vareuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vertugadin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "vertugadin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "veste",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "veste",
+    "veste de costume",
+    "veste de cuisine",
+    "veste en cuir",
+    "veste en jean",
+    "veston"
+   ],
+   "exact": [
+    "veste",
+    "veston"
+   ]
+  },
+  {
+   "display": "voile",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "hijab",
+    "voile",
+    "voile islamique"
+   ],
+   "exact": [
+    "voile"
+   ]
+  },
+  {
+   "display": "yukata",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "yukata"
+   ],
+   "exact": []
+  }
+ ]
+}

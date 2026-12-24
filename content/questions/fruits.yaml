@@ -1,0 +1,11 @@
+id: fruits
+prompt: "Cite un fruit"
+categorie: cuisine
+sources:
+  # Wikidata (sous-classes de « fruit » au sens culinaire) liste surtout des variétés et des produits
+  # (Granny Smith, tomates en boîte) : il a seulement servi à vérifier l'exhaustivité de la liste manuelle.
+  - type: liste_manuelle
+    fichier: extras/fruits.txt
+rarete: llm
+pepite: "durian"  # à valider : le fruit le plus malodorant du monde, interdit dans les transports publics à Singapour
+# Refusés : maïs, haricot et autres légumes secs, épices (poivre, vanille, muscade), termes collectifs (fruits rouges, agrume)

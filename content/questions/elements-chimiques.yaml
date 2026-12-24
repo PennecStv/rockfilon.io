@@ -1,0 +1,10 @@
+id: elements-chimiques
+prompt: "Cite un élément chimique"
+categorie: sciences
+sources:
+  # ensemble fermé (118) : la liste manuelle suffit, Wikidata n'apporterait que des symboles en alias
+  - type: liste_manuelle
+    fichier: extras/elements-chimiques.txt
+rarete: llm  # le Lexique mesure le mot, pas l'élément : « or », « fer », « argent » y sont surcotés
+pepite: "francium"  # à valider : découvert en 1939 par Marguerite Perey à l'Institut Curie, baptisé en l'honneur de la France
+# Symboles seuls refusés exprès (« C », « O », « Fe », « Au ») : trop faciles, et ambigus une fois normalisés (« or », « as »).

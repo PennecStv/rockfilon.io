@@ -1,0 +1,2112 @@
+{
+ "id": "capitales",
+ "prompt": "Cite une capitale d'un pays",
+ "categorie": "géographie",
+ "built_at": "2026-12-24T21:28:26+00:00",
+ "answers": [
+  {
+   "display": "Abidjan",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "abidjan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abou Dabi",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "abou dabi",
+    "abou dhabi",
+    "abu dhabi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abuja",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "abuja"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Accra",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "accra"
+   ],
+   "exact": [
+    "accra"
+   ]
+  },
+  {
+   "display": "Achgabat",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "achgabat",
+    "achkhabad",
+    "ashgabat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Addis-Abeba",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "addi ababa",
+    "addi abeba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aden",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aden"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alger",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "alger"
+   ],
+   "exact": [
+    "alger"
+   ]
+  },
+  {
+   "display": "Amman",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "amman"
+   ],
+   "exact": [
+    "amman"
+   ]
+  },
+  {
+   "display": "Amsterdam",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "amsterdam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Andorre-la-Vieille",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "andorra la vella",
+    "andorre la vieille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ankara",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "ankara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antananarivo",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "antananarivo",
+    "tana",
+    "tananarive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "apia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asmara",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "asmara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astana",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "akmola",
+    "astana",
+    "nour soultan",
+    "tselinograd"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asuncion",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "asuncion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Athènes",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "athene",
+    "athina"
+   ],
+   "exact": [
+    "athene"
+   ]
+  },
+  {
+   "display": "Bagdad",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "bagdad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bakou",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "bakou",
+    "baku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bamako",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "bamako"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bandar Seri Begawan",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bandar seri begawan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bangkok",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "bangkok"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bangui",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "bangui"
+   ],
+   "exact": [
+    "bangui"
+   ]
+  },
+  {
+   "display": "Banjul",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "banjul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Basseterre",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "basseterre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Belfast",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "belfast"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Belgrade",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "belgrade",
+    "beograd"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Belmopan",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "belmopan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Berlin",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "berlin"
+   ],
+   "exact": [
+    "berlin"
+   ]
+  },
+  {
+   "display": "Berne",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "bern",
+    "berne"
+   ],
+   "exact": [
+    "berne"
+   ]
+  },
+  {
+   "display": "Beyrouth",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "beyrouth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bichkek",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bichkek",
+    "bishkek",
+    "frounze"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bissau",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bissau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bloemfontein",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bloemfontein"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bogota",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bogota"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brasilia",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "brasilia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bratislava",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "bratislava"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brazzaville",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "brazzaville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bridgetown",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bridgetown"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bruxelles",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "brussel",
+    "bruxelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bucarest",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "bucarest",
+    "bucuresti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Budapest",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "budapest"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Buenos Aires",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "bueno aire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bujumbura",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bujumbura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Le Caire",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "caire",
+    "cairo"
+   ],
+   "exact": [
+    "caire"
+   ]
+  },
+  {
+   "display": "Canberra",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "canberra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Le Cap",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "cap",
+    "cape town"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caracas",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "caraca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cardiff",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cardiff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Castries",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "castrie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cetinje",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "cetinje"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chișinău",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "chisinau",
+    "kichinev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ciudad de la Paz",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "ciudad de la paz",
+    "oyala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Colombo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "colombo"
+   ],
+   "exact": [
+    "colombo"
+   ]
+  },
+  {
+   "display": "Conakry",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "conakry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Copenhague",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "copenhague",
+    "k benhavn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cotonou",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "cotonou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dacca",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dacca",
+    "dhaka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dakar",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "dakar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Damas",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "dama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dili",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Djibouti",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "djibouti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Djouba",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "djouba",
+    "juba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dodoma",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dodoma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Doha",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "doha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Douchanbé",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "douchanbe",
+    "dushanbe"
+   ],
+   "exact": [
+    "douchanbe"
+   ]
+  },
+  {
+   "display": "Dublin",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "dublin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Édimbourg",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "edimbourg",
+    "edinburgh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erevan",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "erevan",
+    "yerevan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Freetown",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "freetown"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Funafuti",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "funafuti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gaborone",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gaborone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georgetown",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "georgetown"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gitega",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gitega"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guatemala",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "ciudad de guatemala",
+    "guatemala",
+    "guatemala city"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hanoï",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "hanoi"
+   ],
+   "exact": [
+    "hanoi"
+   ]
+  },
+  {
+   "display": "Harare",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "harare",
+    "salisbury"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Havane",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "habana",
+    "havana",
+    "havane"
+   ],
+   "exact": [
+    "havane"
+   ]
+  },
+  {
+   "display": "La Haye",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "den haag",
+    "haye",
+    "the hague"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Helsinki",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "helsingfor",
+    "helsinki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Honiara",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "honiara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Islamabad",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "islamabad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jakarta",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "djakarta",
+    "jakarta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jérusalem",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "jerusalem",
+    "jerusalem est"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaboul",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "kaboul",
+    "kabul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kampala",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "kampala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Katmandou",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "kathmandu",
+    "katmandou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Khartoum",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "khartoum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kiev",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "kiev",
+    "kyiv"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kigali",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "kigali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kingston",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "kingston"
+   ],
+   "exact": [
+    "kingston"
+   ]
+  },
+  {
+   "display": "Kingstown",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "kingstown"
+   ],
+   "exact": [
+    "kingstown"
+   ]
+  },
+  {
+   "display": "Kinshasa",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "kinshasa",
+    "leopoldville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Koweït",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "koweit",
+    "koweit city",
+    "koweit ville",
+    "kuwait city"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kuala Lumpur",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "kuala lumpur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Libreville",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "libreville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lilongwe",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lilongwe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lima",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "lima"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lisbonne",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "lisboa",
+    "lisbonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ljubljana",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "ljubljana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lobamba",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "lobamba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lomé",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "lome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Londres",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "london",
+    "londre"
+   ],
+   "exact": [
+    "londre"
+   ]
+  },
+  {
+   "display": "Luanda",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "luanda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lusaka",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "lusaka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luxembourg",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "luxembourg",
+    "luxembourg ville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Madrid",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "madrid"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Majuro",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "majuro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malabo",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "malabo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malé",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "male"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Managua",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "managua"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manama",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "manama"
+   ],
+   "exact": [
+    "manama"
+   ]
+  },
+  {
+   "display": "Manille",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "manila",
+    "manille"
+   ],
+   "exact": [
+    "manille"
+   ]
+  },
+  {
+   "display": "Maputo",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "lourenco marque",
+    "maputo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mascate",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "mascate",
+    "muscat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maseru",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maseru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mbabane",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mbabane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mexico",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "ciudad de mexico",
+    "mexico",
+    "mexico city"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Minsk",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "minsk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mogadiscio",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "mogadiscio",
+    "mogadishu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monaco",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "monaco",
+    "monaco ville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monrovia",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "monrovia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Montevideo",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "montevideo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Moroni",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "moroni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Moscou",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "moscou",
+    "moskva"
+   ],
+   "exact": []
+  },
+  {
+   "display": "N'Djaména",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "fort lamy",
+    "n djamena",
+    "ndjamena"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nairobi",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "nairobi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nassau",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "nassau"
+   ],
+   "exact": [
+    "nassau"
+   ]
+  },
+  {
+   "display": "Naypyidaw",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "nay pyi taw",
+    "naypyidaw",
+    "naypyitaw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "New Delhi",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "delhi",
+    "new delhi"
+   ],
+   "exact": [
+    "delhi"
+   ]
+  },
+  {
+   "display": "Ngerulmud",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "melekeok",
+    "ngerulmud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niamey",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "niamey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicosie",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "lefkosia",
+    "nicosie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nouakchott",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "nouakchott"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nuku'alofa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "nuku alofa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nusantara",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "nusantara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oslo",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "oslo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ottawa",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "ottawa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ouagadougou",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "ouaga",
+    "ouagadougou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oulan-Bator",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "oulan baatar",
+    "oulan bator",
+    "ulaanbaatar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Palikir",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "palikir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panama",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "ciudad de panama",
+    "panama",
+    "panama city"
+   ],
+   "exact": [
+    "panama"
+   ]
+  },
+  {
+   "display": "Paramaribo",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "paramaribo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paris",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "pari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Paz",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "paz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pékin",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "beijing",
+    "pekin",
+    "peking"
+   ],
+   "exact": [
+    "pekin"
+   ]
+  },
+  {
+   "display": "Phnom Penh",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "phnom penh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Podgorica",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "podgorica",
+    "titograd"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Port-au-Prince",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "port au prince"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Port-d'Espagne",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "port d espagne",
+    "port of spain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Port-Louis",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "port loui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Port Moresby",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "port moresby"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Port-Vila",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "port vila"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porto-Novo",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "porto novo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prague",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "prague",
+    "praha"
+   ],
+   "exact": [
+    "prague",
+    "praha"
+   ]
+  },
+  {
+   "display": "Praia",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "praia"
+   ],
+   "exact": [
+    "praia"
+   ]
+  },
+  {
+   "display": "Pretoria",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "pretoria",
+    "tshwane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pristina",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "prishtina",
+    "pristina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Putrajaya",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "putrajaya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyongyang",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "pyongyang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quito",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "quito"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rabat",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "rabat"
+   ],
+   "exact": [
+    "rabat"
+   ]
+  },
+  {
+   "display": "Ramallah",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "ramallah"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Reykjavik",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "reykjavik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riga",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "riga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riyad",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "riyad",
+    "riyadh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rome",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "roma",
+    "rome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Roseau",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "roseau"
+   ],
+   "exact": [
+    "roseau"
+   ]
+  },
+  {
+   "display": "Saint-Domingue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "saint domingue",
+    "santo domingo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Georges",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "saint george",
+    "saint george s"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint John's",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "saint john s"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Marin",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "cite de saint marin",
+    "saint marin",
+    "san marino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "San José",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "san jose"
+   ],
+   "exact": []
+  },
+  {
+   "display": "San Salvador",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "san salvador"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sanaa",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "sana a",
+    "sanaa"
+   ],
+   "exact": [
+    "sanaa"
+   ]
+  },
+  {
+   "display": "Santiago",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "santiago",
+    "santiago de chile",
+    "santiago du chili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "São Tomé",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sao tome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sarajevo",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "sarajevo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Séoul",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "seoul"
+   ],
+   "exact": [
+    "seoul"
+   ]
+  },
+  {
+   "display": "Singapour",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "singapore",
+    "singapour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Skopje",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "skopje"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sofia",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "sofia"
+   ],
+   "exact": [
+    "sofia"
+   ]
+  },
+  {
+   "display": "Sri Jayawardenapura Kotte",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kotte",
+    "sri jayawardenapura",
+    "sri jayawardenapura kotte",
+    "sri jayawardenepura kotte"
+   ],
+   "exact": [
+    "kotte"
+   ]
+  },
+  {
+   "display": "Stockholm",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "stockholm"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sucre",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "sucre"
+   ],
+   "exact": [
+    "sucre"
+   ]
+  },
+  {
+   "display": "Suva",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "suva"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tachkent",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "tachkent",
+    "tashkent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taipei",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "taipeh",
+    "taipei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tallinn",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "tallinn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tarawa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "south tarawa",
+    "tarawa",
+    "tarawa sud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tbilissi",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tbilisi",
+    "tbilissi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tegucigalpa",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "tegucigalpa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Téhéran",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "teheran",
+    "tehran"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thimphou",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "thimphou",
+    "thimphu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tirana",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "tirana"
+   ],
+   "exact": [
+    "tirana"
+   ]
+  },
+  {
+   "display": "Tokyo",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "tokyo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tripoli",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "tripoli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tunis",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "tuni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vaduz",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "vaduz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Valette",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "valette",
+    "valletta"
+   ],
+   "exact": [
+    "valette"
+   ]
+  },
+  {
+   "display": "Valparaíso",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "valparaiso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Varsovie",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "varsovie",
+    "warszawa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vatican",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "cite du vatican",
+    "vatican"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Victoria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "victoria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vienne",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "vienne",
+    "wien"
+   ],
+   "exact": [
+    "vienne"
+   ]
+  },
+  {
+   "display": "Vientiane",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "vientiane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vilnius",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "vilniu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Washington",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "washington",
+    "washington d c",
+    "washington dc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wellington",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "wellington"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Windhoek",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "windhoek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yamoussoukro",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "yamoussoukro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yaoundé",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "yaounde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yaren",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "yaren"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zagreb",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "zagreb"
+   ],
+   "exact": []
+  }
+ ]
+}

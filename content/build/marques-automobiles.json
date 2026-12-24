@@ -1,0 +1,3279 @@
+{
+ "id": "marques-automobiles",
+ "prompt": "Cite une marque de voiture",
+ "categorie": "société",
+ "built_at": "2026-12-24T21:25:58+00:00",
+ "answers": [
+  {
+   "display": "Abarth",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "abarth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "AC",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ac",
+    "ac car"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acura",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "acura"
+   ],
+   "exact": [
+    "acura"
+   ]
+  },
+  {
+   "display": "Adler",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adler"
+   ],
+   "exact": [
+    "adler"
+   ]
+  },
+  {
+   "display": "Aero",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "aero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aiways",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aiway"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aixam",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "aixam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alfa Romeo",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "alfa",
+    "alfa romeo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Allard",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "allard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alpina",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "alpina"
+   ],
+   "exact": [
+    "alpina"
+   ]
+  },
+  {
+   "display": "Alpine",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "alpine",
+    "alpine renault"
+   ],
+   "exact": [
+    "alpine"
+   ]
+  },
+  {
+   "display": "Alvis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alvi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "AMC",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "amc",
+    "american motor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "AMG",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "amg",
+    "mercede amg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amilcar",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "amilcar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphicar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphicar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anadol",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "anadol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ansaldo",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "ansaldo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ariel",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ariel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Armstrong Siddeley",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "armstrong siddeley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ARO",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "aro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Artega",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "artega"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aston Martin",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "aston martin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ATS",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ats"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Auburn",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "auburn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Audi",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "audi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aurus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "auru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Austin",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "austin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Austin-Healey",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "austin healey",
+    "healey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Auto Union",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "auto union"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Autobianchi",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "autobianchi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Avatr",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "avatr"
+   ],
+   "exact": [
+    "avatr"
+   ]
+  },
+  {
+   "display": "BAC",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "BAIC",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "baic"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Baojun",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "baojun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bellier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bellier"
+   ],
+   "exact": [
+    "bellier"
+   ]
+  },
+  {
+   "display": "Bentley",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "bentley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Berliet",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "berliet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bianchi",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bianchi"
+   ],
+   "exact": [
+    "bianchi"
+   ]
+  },
+  {
+   "display": "Biscúter",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "biscuter"
+   ],
+   "exact": [
+    "biscuter"
+   ]
+  },
+  {
+   "display": "Bitter",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bitter"
+   ],
+   "exact": [
+    "bitter"
+   ]
+  },
+  {
+   "display": "Bizzarrini",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bizzarrini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "BMW",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "bmw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Borgward",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "borgward"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brabus",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "brabu"
+   ],
+   "exact": [
+    "brabu"
+   ]
+  },
+  {
+   "display": "Brilliance",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brilliance"
+   ],
+   "exact": [
+    "brilliance"
+   ]
+  },
+  {
+   "display": "Bristol",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bristol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bucciali",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bucciali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bugatti",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "bugatti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Buick",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "buick"
+   ],
+   "exact": []
+  },
+  {
+   "display": "BYD",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "byd"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cadillac",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "cadillac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Casalini",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "casalini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caterham",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "caterham"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ceirano",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "ceirano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Changan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "changan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chatenet",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "chatenet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Checker",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "checker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chenard-Walcker",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "chenard et walcker",
+    "chenard walcker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chery",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "chery"
+   ],
+   "exact": [
+    "chery"
+   ]
+  },
+  {
+   "display": "Chevrolet",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "chevrolet",
+    "chevy"
+   ],
+   "exact": [
+    "chevrolet",
+    "chevy"
+   ]
+  },
+  {
+   "display": "Chrysler",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chrysler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cisitalia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cisitalia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Citroën",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "citroen"
+   ],
+   "exact": [
+    "citroen"
+   ]
+  },
+  {
+   "display": "Cizeta",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "cizeta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clément-Bayard",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "clement bayard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cord",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crosley",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "crosley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cupra",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cupra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Czinger",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "czinger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dacia",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "dacia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daewoo",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "daewoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "DAF",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "daf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daihatsu",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "daihatsu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daimler",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "daimler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dallara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dallara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Darracq",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "darracq"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Datsun",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "datsun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "De Dion-Bouton",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "de dion",
+    "de dion bouton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "De Tomaso",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "de tomaso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Delage",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "delage"
+   ],
+   "exact": [
+    "delage"
+   ]
+  },
+  {
+   "display": "Delahaye",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "delahaye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "DeLorean",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "delorean"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Denza",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "denza"
+   ],
+   "exact": []
+  },
+  {
+   "display": "DeSoto",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "desoto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Detroit Electric",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "detroit electric"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Deutsch-Bonnet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "db",
+    "deutsch bonnet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diatto",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "diatto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "DKW",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "dkw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dodge",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "dodge"
+   ],
+   "exact": [
+    "dodge"
+   ]
+  },
+  {
+   "display": "Dongfeng",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dongfeng"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Donkervoort",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "donkervoort"
+   ],
+   "exact": []
+  },
+  {
+   "display": "DS",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "ds",
+    "ds automobile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Duesenberg",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "duesenberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eagle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eagle"
+   ],
+   "exact": [
+    "eagle"
+   ]
+  },
+  {
+   "display": "Edsel",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "edsel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elva",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "elva"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Excalibur",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "excalibur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Exeed",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "exeed"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Facel Vega",
+   "tier": 6,
+   "score": 0.3,
+   "forms": [
+    "facel",
+    "facel vega"
+   ],
+   "exact": [
+    "facel"
+   ]
+  },
+  {
+   "display": "Faraday Future",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "faraday future"
+   ],
+   "exact": []
+  },
+  {
+   "display": "FAW",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "faw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferrari",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "ferrari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fiat",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "fiat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fisker",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fisker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "FN",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ford",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "ford"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Frazer Nash",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "frazer nash"
+   ],
+   "exact": []
+  },
+  {
+   "display": "FSO",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fso",
+    "polonez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fuldamobil",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "fuldamobil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "GAC",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "GAZ",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "gaz",
+    "volga"
+   ],
+   "exact": [
+    "volga"
+   ]
+  },
+  {
+   "display": "Geely",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "geely"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Genesis",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "genesi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Geo",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "geo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giannini",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "giannini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ginetta",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ginetta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Glas",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "GMC",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "gmc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Goliath",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "goliath"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gordini",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "gordini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gordon-Keeble",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "gordon keeble"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Graham-Paige",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "graham paige"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Great Wall",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "great wall",
+    "great wall motor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Grecav",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "grecav"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gumpert",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "apollo",
+    "gumpert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gurgel",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "gurgel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gutbrod",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "gutbrod"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haima",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "haima"
+   ],
+   "exact": [
+    "haima"
+   ]
+  },
+  {
+   "display": "Hanomag",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hanomag"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hansa",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "hansa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haval",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "haval"
+   ],
+   "exact": [
+    "haval"
+   ]
+  },
+  {
+   "display": "Heinkel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heinkel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hennessey",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hennessey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hillman",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hillman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hindustan",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hindustan",
+    "hindustan motor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hispano-Suiza",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "hispano",
+    "hispano suiza"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Holden",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "holden"
+   ],
+   "exact": [
+    "holden"
+   ]
+  },
+  {
+   "display": "Hommell",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hommell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Honda",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "honda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hongqi",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "hongqi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hopium",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "hopium"
+   ],
+   "exact": [
+    "hopium"
+   ]
+  },
+  {
+   "display": "Horch",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "horch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hotchkiss",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "hotchkis"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hudson",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "hudson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Humber",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "humber"
+   ],
+   "exact": [
+    "humber"
+   ]
+  },
+  {
+   "display": "Hummer",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "hummer"
+   ],
+   "exact": [
+    "hummer"
+   ]
+  },
+  {
+   "display": "Hupmobile",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "hupmobile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyundai",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "hyundai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Imperia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "imperia"
+   ],
+   "exact": [
+    "imperia"
+   ]
+  },
+  {
+   "display": "Ineos",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ineo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Infiniti",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "infiniti"
+   ],
+   "exact": [
+    "infiniti"
+   ]
+  },
+  {
+   "display": "Innocenti",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "innocenti"
+   ],
+   "exact": [
+    "innocenti"
+   ]
+  },
+  {
+   "display": "International Harvester",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "international harvester"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Invicta",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "invicta"
+   ],
+   "exact": [
+    "invicta"
+   ]
+  },
+  {
+   "display": "Iran Khodro",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iran khodro",
+    "paykan"
+   ],
+   "exact": [
+    "paykan"
+   ]
+  },
+  {
+   "display": "Isdera",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "isdera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iso",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "iso",
+    "iso rivolta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isotta Fraschini",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "isotta fraschini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isuzu",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "isuzu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Itala",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "itala"
+   ],
+   "exact": [
+    "itala"
+   ]
+  },
+  {
+   "display": "Izh",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ij",
+    "izh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "JAC",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jaecoo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jaecoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jaguar",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "jag",
+    "jaguar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "JDM",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jdm",
+    "jdm simpa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jeep",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "jeep"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jensen",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "jensen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jetour",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "jetour"
+   ],
+   "exact": [
+    "jetour"
+   ]
+  },
+  {
+   "display": "Jowett",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "jowett"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaiser",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kaiser"
+   ],
+   "exact": [
+    "kaiser"
+   ]
+  },
+  {
+   "display": "Kia",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "kia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Koenigsegg",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "koenigsegg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lada",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "avtovaz",
+    "jigouli",
+    "lada",
+    "vaz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lagonda",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lagonda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lamborghini",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "lambo",
+    "lamborghini"
+   ],
+   "exact": [
+    "lambo"
+   ]
+  },
+  {
+   "display": "Lanchester",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lanchester"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lancia",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "lancia"
+   ],
+   "exact": [
+    "lancia"
+   ]
+  },
+  {
+   "display": "Land Rover",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "land rover"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laraki",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "laraki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "LaSalle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lasalle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laurin & Klement",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "laurin et klement",
+    "laurin klement"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lea-Francis",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "lea franci"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leapmotor",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "leapmotor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lexus",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "lexu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Li Auto",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "li auto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ligier",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "ligier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lincoln",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "lincoln"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lister",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "lister"
+   ],
+   "exact": [
+    "lister"
+   ]
+  },
+  {
+   "display": "Lloyd",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "lloyd"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lorraine-Dietrich",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "de dietrich",
+    "lorraine dietrich"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lotus",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "lotu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lucid",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "lucid",
+    "lucid motor"
+   ],
+   "exact": [
+    "lucid"
+   ]
+  },
+  {
+   "display": "Luxgen",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "luxgen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lynk & Co",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "lynk and co",
+    "lynk co"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mahindra",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "mahindra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Marcos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marco"
+   ],
+   "exact": [
+    "marco"
+   ]
+  },
+  {
+   "display": "Marmon",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "marmon"
+   ],
+   "exact": [
+    "marmon"
+   ]
+  },
+  {
+   "display": "Marussia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "marussia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maruti",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "maruti",
+    "maruti suzuki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maserati",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "maserati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mastretta",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "mastretta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Matford",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "matford"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mathis",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "mathi"
+   ],
+   "exact": [
+    "mathi"
+   ]
+  },
+  {
+   "display": "Matra",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "matra",
+    "matra automobile"
+   ],
+   "exact": [
+    "matra"
+   ]
+  },
+  {
+   "display": "Maybach",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "maybach",
+    "mercede maybach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mazda",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "mazda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "McLaren",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "mclaren"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mega",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "mega"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Melkus",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "melku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mercedes-Benz",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "benz",
+    "daimler benz",
+    "mercede",
+    "mercede benz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mercury",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "mercury"
+   ],
+   "exact": [
+    "mercury"
+   ]
+  },
+  {
+   "display": "Messerschmitt",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "messerschmitt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "MG",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "mg",
+    "mg motor",
+    "morri garage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Microcar",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "microcar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Microlino",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "microlino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Minerva",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "minerva"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mini",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "mini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mitsubishi",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "mitsubishi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mitsuoka",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mitsuoka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monica",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "monica"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monteverdi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "monteverdi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mors",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Moretti",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "moretti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morgan",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "morgan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morris",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "morri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Moskvitch",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "moskvitch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mosler",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "mosler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Napier",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "napier"
+   ],
+   "exact": [
+    "napier"
+   ]
+  },
+  {
+   "display": "Nash",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "nash"
+   ],
+   "exact": []
+  },
+  {
+   "display": "NIO",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "nio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nissan",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "nissan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "NSU",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "nsu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oakland",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "oakland"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oldsmobile",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "oldsmobile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oltcit",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "oltcit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Omoda",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "omoda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Opel",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "opel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ora",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ora"
+   ],
+   "exact": []
+  },
+  {
+   "display": "OSCA",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "osca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Packard",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "packard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pagani",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "pagani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panhard",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "panhard",
+    "panhard et levassor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panoz",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "panoz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Peel",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "peel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pegaso",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pegaso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Perodua",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perodua"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Peugeot",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "peugeot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "PGO",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pgo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierce-Arrow",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pierce arrow"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pininfarina",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "automobili pininfarina",
+    "pininfarina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plymouth",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "plymouth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polestar",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "polestar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polski Fiat",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "polski fiat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pontiac",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "pontiac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porsche",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "porsche"
+   ],
+   "exact": [
+    "porsche"
+   ]
+  },
+  {
+   "display": "Praga",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "praga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Proton",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "proton"
+   ],
+   "exact": [
+    "proton"
+   ]
+  },
+  {
+   "display": "Qoros",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "qoro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Radical",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "radical"
+   ],
+   "exact": [
+    "radical"
+   ]
+  },
+  {
+   "display": "Ram",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ram"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rambler",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "rambler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Range Rover",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "range rover"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Reliant",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "reliant"
+   ],
+   "exact": [
+    "reliant"
+   ]
+  },
+  {
+   "display": "Renault",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "renault"
+   ],
+   "exact": []
+  },
+  {
+   "display": "René Bonnet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rene bonnet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "REO",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "reo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riley",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "riley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rimac",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "rimac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rinspeed",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rinspeed"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rivian",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "rivian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rolls-Royce",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "roll",
+    "roll royce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rosengart",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "rosengart"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rover",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "rover"
+   ],
+   "exact": [
+    "rover"
+   ]
+  },
+  {
+   "display": "Ruf",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ruf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saab",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "saab"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saipa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "saipa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saleen",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "saleen"
+   ],
+   "exact": [
+    "saleen"
+   ]
+  },
+  {
+   "display": "Salmson",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "salmson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Samsung",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "renault samsung",
+    "samsung"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saturn",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "saturn"
+   ],
+   "exact": [
+    "saturn"
+   ]
+  },
+  {
+   "display": "Sbarro",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sbarro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scion",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "scion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "SEAT",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "seat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Seres",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shelby",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "shelby",
+    "shelby american"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Siata",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Simca",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "simca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Singer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "singer"
+   ],
+   "exact": [
+    "singer"
+   ]
+  },
+  {
+   "display": "Škoda",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "skoda"
+   ],
+   "exact": [
+    "skoda"
+   ]
+  },
+  {
+   "display": "Smart",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "smart"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spyker",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "spyker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "SsangYong",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "kg mobility",
+    "kgm",
+    "ssangyong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "SSC",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ssc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stanguellini",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "stanguellini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stanley",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stanley",
+    "stanley steamer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stoewer",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "stoewer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Studebaker",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "studebaker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stutz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stutz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Subaru",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "subaru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sunbeam",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "sunbeam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Suzuki",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "suzuki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Talbot",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "talbot",
+    "talbot lago"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tata",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "tata",
+    "tata motor"
+   ],
+   "exact": [
+    "tata"
+   ]
+  },
+  {
+   "display": "Tatra",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "tatra"
+   ],
+   "exact": [
+    "tatra"
+   ]
+  },
+  {
+   "display": "Teilhol",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "teilhol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tesla",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "tesla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Togg",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "togg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Toyota",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "toyota"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trabant",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "trabant"
+   ],
+   "exact": [
+    "trabant"
+   ]
+  },
+  {
+   "display": "Tracta",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "tracta"
+   ],
+   "exact": [
+    "tracta"
+   ]
+  },
+  {
+   "display": "Tramontana",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "tramontana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Triumph",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "triumph"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Troller",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "troller"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tucker",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "tucker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "TVR",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "tvr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "UAZ",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "uaz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Unic",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "unic"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vanden Plas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "vanden pla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vauxhall",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "vauxhall"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Velorex",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "velorex"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Venturi",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "venturi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Veritas",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "verita"
+   ],
+   "exact": [
+    "verita"
+   ]
+  },
+  {
+   "display": "VinFast",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "vinfast"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Voisin",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "avion voisin",
+    "voisin"
+   ],
+   "exact": [
+    "voisin"
+   ]
+  },
+  {
+   "display": "Volkswagen",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "volk",
+    "volkswagen",
+    "vw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Volvo",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "volvo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Voyah",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "voyah"
+   ],
+   "exact": [
+    "voyah"
+   ]
+  },
+  {
+   "display": "W Motors",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "w motor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wanderer",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "wanderer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wartburg",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "wartburg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wey",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wiesmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "wiesmann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Willys",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "willy",
+    "willy overland"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wolseley",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "wolseley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wuling",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "wuling"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xiaomi",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "xiaomi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xpeng",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "xpeng"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yangwang",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "yangwang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zastava",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "yugo",
+    "zastava"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ZAZ",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "zaporojet",
+    "zaz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zeekr",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "zeekr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zenvo",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "zenvo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ZIL",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "zil",
+    "zis"
+   ],
+   "exact": []
+  }
+ ]
+}
