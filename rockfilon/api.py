@@ -6,7 +6,8 @@ from collections import Counter
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException, Query
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from sqlalchemy import func, select, update
@@ -15,11 +16,13 @@ from sqlalchemy.exc import IntegrityError
 
 from rockfilon import config
 from rockfilon.models import Answer, Attempt, Daily, Question, Session
-from rockfilon.text import match
+from rockfilon.text import match, suggest
 
 app = FastAPI(title="rockfilon")
+app.add_middleware(GZipMiddleware, minimum_size=2000)  # les listes complètes de réponses pèsent jusqu'à 200 Ko
 PARIS = ZoneInfo(config.TIMEZONE)
-TIME_LIMIT = dt.timedelta(seconds=config.SECONDS_PER_QUESTION + config.GRACE_SECONDS)
+READ = dt.timedelta(seconds=config.READ_SECONDS)
+TIME_LIMIT = dt.timedelta(seconds=config.READ_SECONDS + config.SECONDS_PER_QUESTION + config.GRACE_SECONDS)
 
 
 def now() -> dt.datetime:  # remplacé dans les tests
@@ -82,15 +85,21 @@ def daily_for(s, d: dt.date) -> Daily:
     if daily:
         return daily
     last_used = func.max(Daily.date)
-    ids = s.scalars(
-        select(Question.id)
+    rows = s.execute(
+        select(Question.id, Question.categorie)
         .outerjoin(Daily, Question.id == func.any(Daily.question_ids))
         .group_by(Question.id)
         .order_by(last_used.asc().nulls_first(), func.random())
-        .limit(config.QUESTIONS_PER_DAY)
     ).all()
-    if len(ids) < config.QUESTIONS_PER_DAY:
+    n = config.QUESTIONS_PER_DAY
+    if len(rows) < n:
         raise HTTPException(503, "Mine fermée : pas assez de questions chargées.")
+    ids, cats = [], set()
+    for qid, cat in rows[: 2 * n]:  # parmi les moins récentes, une question par catégorie d'abord
+        if cat not in cats and len(ids) < n:
+            ids.append(qid)
+            cats.add(cat)
+    ids += [qid for qid, _ in rows if qid not in ids][: n - len(ids)]
     s.execute(insert(Daily).values(date=d, question_ids=ids, recycled=True).on_conflict_do_nothing())
     s.commit()
     return s.get(Daily, d)
@@ -152,14 +161,37 @@ def start_question(idx: int, pid: uuid.UUID = Depends(player), s=Depends(db)):
         except IntegrityError:  # double clic : l'autre requête a déjà lancé le chrono
             s.rollback()
             a = s.get(Attempt, (pid, d, idx))
-    prompt = s.scalar(select(Question.prompt).where(Question.id == daily.question_ids[idx]))
+    q = s.get(Question, daily.question_ids[idx])
     # recharger la page renvoie le même started_at : le chrono ne repart pas de zéro
     return {
         "idx": idx,
-        "prompt": prompt,
-        "deadline": a.started_at + dt.timedelta(seconds=config.SECONDS_PER_QUESTION),
+        "prompt": q.prompt,
+        "categorie": q.categorie,
+        "clock": a.started_at + READ,  # le chrono part après le temps de lecture
+        "deadline": a.started_at + READ + dt.timedelta(seconds=config.SECONDS_PER_QUESTION),
         "now": now(),
     }
+
+
+# shortcut: compteur en mémoire, propre à chaque processus ; à passer en base si l'API tourne sur plusieurs workers
+_suggest_calls: dict[tuple, int] = {}
+
+
+@app.get("/api/daily/question/{idx}/suggest")
+def suggest_answers(idx: int, q: str = Query(max_length=100), pid: uuid.UUID = Depends(player), s=Depends(db)):
+    """Autocorrection en direct, seulement pendant la question en cours et sans jamais dire le palier."""
+    d = today()
+    a = s.get(Attempt, (pid, d, idx))
+    if a is None or a.answered_at is not None or now() > a.started_at + TIME_LIMIT:
+        return []
+    if any(k[1] != d for k in _suggest_calls):  # on oublie les jours passés
+        _suggest_calls.clear()
+    key = (pid, d, idx)
+    _suggest_calls[key] = _suggest_calls.get(key, 0) + 1
+    if _suggest_calls[key] > config.SUGGEST_MAX_CALLS:
+        return []
+    forms, by_id = answers_of(s, s.get(Daily, d).question_ids[idx])
+    return [by_id[aid][0] for aid in suggest(q, forms)]
 
 
 class AnswerIn(BaseModel):
@@ -223,13 +255,7 @@ def day_summary(s, pid: uuid.UUID, d: dt.date, require_finished: bool) -> dict:
     questions = []
     for i, qid in enumerate(daily.question_ids):
         _, by_id = answers_of(s, qid)
-        counts = dict(
-            s.execute(
-                select(Attempt.answer_id, func.count())
-                .where(Attempt.date == d, Attempt.idx == i, Attempt.answered_at.is_not(None))
-                .group_by(Attempt.answer_id)
-            ).all()
-        )
+        counts = counts_of(s, d, i)
         n = sum(counts.values())
         pct = lambda aid: round(100 * counts.get(aid, 0) / n) if n else 0  # noqa: E731
         pepite_id = next((aid for aid, (_, tier) in by_id.items() if tier == config.PEPITE_TIER), None)
@@ -240,6 +266,7 @@ def day_summary(s, pid: uuid.UUID, d: dt.date, require_finished: bool) -> dict:
         questions.append(
             {
                 "prompt": s.scalar(select(Question.prompt).where(Question.id == qid)),
+                "categorie": s.scalar(select(Question.categorie).where(Question.id == qid)),
                 "players": n,
                 "mine": mine
                 and {
@@ -261,6 +288,39 @@ def day_summary(s, pid: uuid.UUID, d: dt.date, require_finished: bool) -> dict:
 @app.get("/api/daily/results")
 def daily_results(pid: uuid.UUID = Depends(player), s=Depends(db)):
     return day_summary(s, pid, today(), require_finished=True)
+
+
+def counts_of(s, d: dt.date, idx: int) -> dict[int | None, int]:
+    return dict(
+        s.execute(
+            select(Attempt.answer_id, func.count())
+            .where(Attempt.date == d, Attempt.idx == idx, Attempt.answered_at.is_not(None))
+            .group_by(Attempt.answer_id)
+        ).all()
+    )
+
+
+@app.get("/api/day/{d}/answers/{idx}")
+def day_answers(d: dt.date, idx: int, pid: uuid.UUID = Depends(player), s=Depends(db)):
+    """Toutes les réponses valides d'une question, avec leur palier du jour : seulement une fois la plongée finie."""
+    if d > today():
+        raise HTTPException(403, "Ce jour n'est pas encore arrivé.")
+    daily = s.get(Daily, d)
+    if daily is None or not 0 <= idx < len(daily.question_ids):
+        raise HTTPException(404, "Pas de question à ce numéro.")
+    if d == today():
+        atts = attempts_of(s, pid, d)
+        if any(i not in atts or atts[i].answered_at is None for i in range(len(daily.question_ids))):
+            raise HTTPException(403, "Termine d'abord ta plongée.")
+    _, by_id = answers_of(s, daily.question_ids[idx])
+    counts = counts_of(s, d, idx)
+    n = sum(counts.values())
+    rows = [
+        {"display": disp, "tier": final_tier(tier, counts.get(aid, 0), n), "share": round(100 * counts.get(aid, 0) / n) if n else 0}
+        for aid, (disp, tier) in by_id.items()
+    ]
+    rows.sort(key=lambda r: (r["tier"], -r["share"], r["display"].lower()))
+    return {"players": n, "answers": rows}
 
 
 @app.get("/api/archive")
