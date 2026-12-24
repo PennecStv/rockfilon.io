@@ -215,7 +215,7 @@ export function Facts({ w, h, surface, scale, cx, dim, top = 90 }: { w: number; 
           <p
             key={f.m}
             className="absolute flex items-center gap-2 text-[20px] leading-none whitespace-nowrap text-foreground/45"
-            style={{ top: y - 10, right: w - cx + 70, maxWidth: cx - 110, flexDirection: "row-reverse" }}
+            style={{ top: y - 10, right: w - cx + 180, maxWidth: cx - 220, flexDirection: "row-reverse" }} // laisse la place aux étiquettes de minerai
           >
             <span className="h-[2px] w-6 shrink-0 bg-foreground/25" />
             <span className="overflow-hidden text-ellipsis">
