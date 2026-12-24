@@ -60,7 +60,9 @@ def wikidata_sparql(query: str) -> list[dict]:
     if not cache.exists():
         url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query, "format": "json"})
         cache.parent.mkdir(parents=True, exist_ok=True)
-        cache.write_bytes(_fetch(url))
+        raw = _fetch(url)
+        json.loads(raw)  # une réponse coupée au bout des 60 s du service ne doit pas finir en cache
+        cache.write_bytes(raw)
     items: dict[str, dict] = {}
     for row in json.loads(cache.read_bytes())["results"]["bindings"]:
         v = {k: x["value"] for k, x in row.items()}

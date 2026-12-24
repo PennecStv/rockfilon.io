@@ -212,7 +212,7 @@ def post_answer(body: AnswerIn, pid: uuid.UUID = Depends(player), s=Depends(db))
     late = t > a.started_at + TIME_LIMIT
     answer_id = None if late else match(body.text, forms)
 
-    tier, points, share, canonical = None, 0, None, None
+    tier, points, share, canonical, n = None, 0, None, None, 0
     if answer_id is not None:
         same_q = (Attempt.date == d, Attempt.idx == body.idx, Attempt.answered_at.is_not(None))
         n, count = s.execute(
@@ -239,6 +239,7 @@ def post_answer(body: AnswerIn, pid: uuid.UUID = Depends(player), s=Depends(db))
         "points": points,
         "meters": points * config.METERS_PER_POINT,
         "share": share,
+        "players": n + 1 if answer_id is not None else None,  # joueurs ayant répondu, soi compris
     }
 
 

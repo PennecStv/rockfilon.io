@@ -1,74 +1,113 @@
-import type { CSSProperties } from "react";
-import type { Daily } from "@/api";
-import { sceneLayout, SoundButton, useViewport } from "@/game/hud";
+import { motion } from "motion/react";
+import { useEffect, useState, type CSSProperties } from "react";
+import { api, type Daily, type Me } from "@/api";
+import { ORE_NAMES, TIER_COLOR, type Tier } from "@/game/geology";
+import { camera, cap, meters, SoundButton, useViewport } from "@/game/hud";
 import { PixelWorld } from "@/game/PixelWorld";
 import { Sprite } from "@/game/Sprite";
-import { HELMET, ORES, PICKAXE } from "@/game/sprites";
+import { ORES, PICKAXE } from "@/game/sprites";
 
-/** Accueil : la surface, la plongée du jour et les règles en trois temps. */
+const RULES = [
+  { title: "7 questions, 25 secondes", text: "Une seule réponse par question. Tu as 3 secondes pour lire avant que le chrono parte." },
+  { title: "Plus c'est rare, plus tu creuses", text: "Une évidence rapporte du charbon (5 points), une réponse que presque personne ne trouve, un diamant (85)." },
+  { title: "Le béryl rouge", text: "Chaque question cache une pépite choisie à la main : 100 points pour qui la déterre." },
+];
+
+/** Accueil : la surface au crépuscule, la plongée du jour, les règles et ta collection. */
 export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) {
   const { w, h } = useViewport();
-  const surface = Math.round(h * 0.52);
-  const { px, panelTop, scale } = sceneLayout(w, h, 0, 0.72, surface);
+  const [me, setMe] = useState<Me | null>(null);
+  useEffect(() => {
+    api.me().then(setMe, () => {}); // les stats ne sont qu'un bonus
+  }, []);
+  const { px, scale } = camera(w, h);
+  const surface = Math.round(h * 0.56);
   const started = daily.progress.some((p) => p.status !== "todo");
+  const done = daily.progress.every((p) => p.status === "done");
   const date = new Date(`${daily.date}T12:00:00`).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  const cxRatio = w >= 1100 ? 0.72 : 0.85;
 
   return (
-    <main className="relative h-dvh overflow-hidden" style={{ "--px": `${px}px` } as CSSProperties}>
-      <PixelWorld w={w} h={h} px={px} surface={surface} scale={scale} depth={0} finds={[]} lamp={1} panelTop={panelTop} labels={w >= 1100} />
+    <main className="relative h-dvh overflow-clip" style={{ "--px": `${px}px` } as CSSProperties}>
+      <PixelWorld w={w} h={h} px={px} surface={surface} scale={scale} depth={0} finds={[]} lamp={1} cxRatio={cxRatio} drill={{ frame: 0, jitter: 0, dust: null }} />
 
-      <div className="absolute inset-x-0 top-0 flex items-center justify-end px-5 pt-4 md:px-10 md:pt-6">
+      <div className="absolute top-0 right-0 z-10 flex gap-2 px-5 pt-4 md:px-8">
+        <a href="#/archives" className="pixel-frame grid h-11 place-items-center bg-face/90 px-4 font-display text-[30px] leading-none hover:text-primary">
+          Archives
+        </a>
         <SoundButton />
       </div>
 
-      <section className="absolute top-16 left-5 max-w-[46rem] md:left-10 md:top-14">
-        <h1 className="pixel-shadow font-display text-[100px] leading-[0.8] text-primary md:text-[160px]">rockfilon</h1>
-        <p className="mt-6 max-w-xl text-xl">
-          Chaque jour, 7 questions. Les réponses évidentes grattent la surface, les réponses rares creusent profond.
+      <section className="absolute left-5 z-10 max-w-[48rem] md:left-12" style={{ top: Math.max(40, h * 0.08) }}>
+        <motion.h1
+          className="font-display text-[110px] leading-[0.8] text-primary md:text-[180px]"
+          style={{ textShadow: "calc(var(--px) * 2) calc(var(--px) * 2) 0 #000" }}
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+        >
+          rockfilon
+        </motion.h1>
+        <p className="mt-5 max-w-xl text-[30px] leading-[1.1]">
+          Le jeu de culture générale où les réponses rares font creuser profond.
         </p>
-        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
           <button
             type="button"
             onClick={onStart}
             autoFocus
-            className="pixel-button flex h-14 items-center gap-3 bg-primary px-5 font-display text-[30px] leading-none text-primary-foreground"
+            className="pixel-button flex h-16 items-center gap-3 bg-primary px-6 font-display text-[40px] leading-none text-primary-foreground"
           >
-            <Sprite def={PICKAXE} px={2} />
-            {started ? "Reprendre la plongée" : "Descendre dans la mine"}
+            <Sprite def={PICKAXE} px={3} />
+            {done ? "Voir mon bilan" : started ? "Reprendre la plongée" : "Descendre dans la mine"}
           </button>
           <p className="font-display text-[30px] leading-none text-muted-foreground">
-            Plongée n°{daily.number}, {date}
+            Plongée n°{daily.number}
+            <br />
+            {cap(date)}
           </p>
         </div>
-      </section>
-
-      <section className="absolute inset-x-0 bottom-0 px-5 pb-8 md:px-10" style={{ top: panelTop + 24 }} aria-label="Règles">
-        <ol className="mx-auto grid h-full max-w-6xl items-center gap-8 md:grid-cols-3">
-          <li className="flex items-start gap-4">
-            <Sprite def={HELMET} px={4} className="shrink-0" style={{ "--lamp-fill": "#ffc65c" } as CSSProperties} />
-            <p className="text-xl">
-              <strong className="block font-display text-[30px] leading-none font-normal">7 questions, 25 secondes</strong>
-              Une seule réponse par question : ta lampe s'éteint quand le temps est écoulé.
-            </p>
-          </li>
-          <li className="flex items-start gap-4">
-            <span className="flex shrink-0">
-              {([1, 3, 5] as const).map((t) => (
-                <Sprite key={t} def={ORES[t]} px={3} />
+        {me && me.days_played > 0 && (
+          <div className="pixel-frame mt-8 inline-flex flex-wrap items-center gap-x-6 gap-y-2 bg-face/85 px-5 py-3 text-xl">
+            <span>
+              Série <strong className="font-display text-[30px] font-normal text-primary">{me.streak}</strong> jour{me.streak > 1 ? "s" : ""}
+            </span>
+            <span>
+              Record <strong className="font-display text-[30px] font-normal text-primary">{meters(me.best_meters)} m</strong>
+            </span>
+            <span className="flex items-center gap-3" aria-label="Collection de minerais">
+              {([1, 2, 3, 4, 5, 6] as Tier[]).map((t) => (
+                <span key={t} className="flex items-center gap-1" title={ORE_NAMES[t]}>
+                  <Sprite def={ORES[t]} px={2} label={ORE_NAMES[t]} />
+                  <span className="tabular-nums" style={{ color: me.collection[t] ? TIER_COLOR[t] : undefined }}>
+                    {me.collection[t] ?? 0}
+                  </span>
+                </span>
               ))}
             </span>
-            <p className="text-xl">
-              <strong className="block font-display text-[30px] leading-none font-normal">Plus c'est rare, plus tu creuses</strong>
-              Du charbon (5 points) pour une réponse évidente au diamant (85 points) pour celle que personne ne trouve.
-            </p>
-          </li>
-          <li className="flex items-start gap-4">
-            <Sprite def={ORES[6]} px={4} className="beryl-blink shrink-0" />
-            <p className="text-xl">
-              <strong className="block font-display text-[30px] leading-none font-normal">Le béryl rouge</strong>
-              Chaque question cache une pépite choisie à la main : 100 points pour qui la touche.
-            </p>
-          </li>
+          </div>
+        )}
+      </section>
+
+      <section className="absolute inset-x-0 bottom-0 z-10 px-5 pb-8 md:px-12" style={{ top: surface + 60 }} aria-label="Règles">
+        <ol className="grid h-full max-w-6xl items-start gap-6 md:grid-cols-3">
+          {RULES.map((r, i) => (
+            <motion.li
+              key={r.title}
+              className="pixel-frame bg-face/85 p-5"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2 + i * 0.1 }}
+            >
+              <p className="flex items-center gap-3 font-display text-[30px] leading-none">
+                {i === 0 && <Sprite def={PICKAXE} px={2} />}
+                {i === 1 && ([1, 3, 5] as Tier[]).map((t) => <Sprite key={t} def={ORES[t]} px={2} />)}
+                {i === 2 && <Sprite def={ORES[6]} px={2} className="beryl-blink" />}
+                {r.title}
+              </p>
+              <p className="mt-2 text-xl text-foreground/85">{r.text}</p>
+            </motion.li>
+          ))}
         </ol>
       </section>
     </main>
