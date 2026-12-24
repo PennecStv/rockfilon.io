@@ -181,10 +181,10 @@ export function Game({ daily, onFinished }: { daily: Daily; onFinished: () => vo
   return (
     <motion.main ref={scope} className="relative h-dvh overflow-clip select-none" style={{ "--px": `${px}px` } as CSSProperties}>
       <PixelWorld w={w} h={h} px={px} surface={surface} scale={scale} depth={shown} finds={finds} lamp={lamp} cxRatio={cxRatio} burst={burst} drill={drill} />
-      <Facts w={w} h={h} surface={surface} scale={scale} cx={w * cxRatio} dim={!playing} />
+      <Facts w={w} h={h} surface={surface} scale={scale} cx={w * cxRatio} dim={!playing} top={cardTop + 220} />
       <DepthRuler h={h} surface={surface} scale={scale} depth={shown} />
       {(phase === "digging" || (phase === "result" && reached)) && (
-        <TierLines w={w} surface={surface} scale={scale} base={base} shown={shown} reached={reached} tiers={daily.tiers} metersPerPoint={daily.meters_per_point} />
+        <TierLines top={phase === "result" ? cardTop + 230 : 110} w={w} surface={surface} scale={scale} base={base} shown={shown} reached={reached} tiers={daily.tiers} metersPerPoint={daily.meters_per_point} />
       )}
       <AnimatePresence>
         {flash && (

@@ -28,8 +28,10 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
   const cxRatio = w >= 1100 ? 0.72 : 0.85;
 
   return (
-    <main className="relative h-dvh overflow-clip" style={{ "--px": `${px}px` } as CSSProperties}>
-      <PixelWorld w={w} h={h} px={px} surface={surface} scale={scale} depth={0} finds={[]} lamp={1} cxRatio={cxRatio} drill={{ frame: 0, jitter: 0, dust: null }} />
+    <main className="relative flex min-h-dvh flex-col overflow-x-clip" style={{ "--px": `${px}px` } as CSSProperties}>
+      <div className="fixed inset-0">
+        <PixelWorld w={w} h={h} px={px} surface={surface} scale={scale} depth={0} finds={[]} lamp={1} cxRatio={cxRatio} drill={{ frame: 0, jitter: 0, dust: null }} />
+      </div>
 
       <div className="absolute top-0 right-0 z-10 flex gap-2 px-5 pt-4 md:px-8">
         <a href="#/archives" className="pixel-frame grid h-11 place-items-center bg-face/90 px-4 font-display text-[30px] leading-none hover:text-primary">
@@ -38,7 +40,7 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
         <SoundButton />
       </div>
 
-      <section className="absolute left-5 z-10 max-w-[48rem] md:left-12" style={{ top: Math.max(40, h * 0.08) }}>
+      <section className="relative z-10 max-w-[52rem] px-5 md:px-12" style={{ paddingTop: Math.max(70, h * 0.08) }}>
         <motion.h1
           className="font-display text-[110px] leading-[0.8] text-primary md:text-[180px]"
           style={{ textShadow: "calc(var(--px) * 2) calc(var(--px) * 2) 0 #000" }}
@@ -56,7 +58,7 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
             type="button"
             onClick={onStart}
             autoFocus
-            className="pixel-button flex h-16 items-center gap-3 bg-primary px-6 font-display text-[40px] leading-none text-primary-foreground"
+            className="pixel-button flex h-16 items-center gap-3 bg-primary px-6 font-display text-[30px] leading-none whitespace-nowrap text-primary-foreground sm:text-[40px]"
           >
             <Sprite def={PICKAXE} px={3} />
             {done ? "Voir mon bilan" : started ? "Reprendre la plongée" : "Descendre dans la mine"}
@@ -68,7 +70,7 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
           </p>
         </div>
         <p className="mt-6 flex flex-wrap items-center gap-2 text-xl text-foreground/80">
-          Au menu aujourd'hui :
+          <span className="bg-background/70 px-1">Au menu aujourd'hui :</span>
           {[...new Set(daily.categories)].map((c) => (
             <span key={c} className="pixel-frame bg-face/85 px-2 leading-7">
               {c}
@@ -97,8 +99,8 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
         )}
       </section>
 
-      <section className="absolute inset-x-0 bottom-0 z-10 px-5 pb-8 md:px-12" style={{ top: surface + 60 }} aria-label="Règles">
-        <ol className="grid h-full max-w-6xl items-start gap-6 md:grid-cols-3">
+      <section className="relative z-10 mt-auto px-5 pt-12 pb-8 md:px-12" aria-label="Règles">
+        <ol className="grid max-w-6xl items-start gap-6 md:grid-cols-3">
           {RULES.map((r, i) => (
             <motion.li
               key={r.title}

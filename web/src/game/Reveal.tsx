@@ -18,6 +18,10 @@ const FLAVOR: Record<Tier, string[]> = {
 function shareLine(r: AnswerResult) {
   if (!r.players || r.players <= 1) return "Premier mineur du jour ici : la rareté s'affinera avec les suivants.";
   if (r.share !== null && r.share <= 1) return `Presque personne parmi les ${r.players} mineurs du jour n'a trouvé ça.`;
+  if (r.players < 20) {
+    const same = Math.max(1, Math.round(((r.share ?? 0) * r.players) / 100));
+    return same === 1 ? `Tu es le seul sur ${r.players} mineurs du jour.` : `${same} mineurs sur ${r.players} ont trouvé la même chose.`;
+  }
   return `${r.share} % des ${r.players} mineurs du jour ont trouvé la même chose.`;
 }
 

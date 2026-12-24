@@ -175,7 +175,7 @@ export function DepthRuler({ h, surface, scale, depth }: { h: number; surface: n
   const ticks = [];
   for (let m = top; m <= bottom; m += 20) {
     if (m < 0) continue;
-    const major = m % 100 === 0;
+    const major = m % 100 === 0 && Math.abs(y(m) - y(depth)) > 14; // le repère « toi » passe devant
     ticks.push(
       <div key={m} className="absolute right-0 flex items-center gap-2" style={{ top: y(m) - 1 }}>
         {major && <span className="text-[10px] leading-none text-foreground/60 tabular-nums">{meters(m)} m</span>}
@@ -205,12 +205,12 @@ export function DepthRuler({ h, surface, scale, depth }: { h: number; surface: n
 }
 
 /** Repères réels le long du puits, à gauche ; estompés quand les lignes de palier occupent la scène. */
-export function Facts({ w, h, surface, scale, cx, dim }: { w: number; h: number; surface: number; scale: number; cx: number; dim?: boolean }) {
+export function Facts({ w, h, surface, scale, cx, dim, top = 90 }: { w: number; h: number; surface: number; scale: number; cx: number; dim?: boolean; top?: number }) {
   return (
     <motion.div className="pointer-events-none absolute inset-0 z-0 hidden md:block" aria-hidden="true" animate={{ opacity: dim ? 0.25 : 1 }}>
       {FACTS.map((f) => {
         const y = surface + f.m * scale;
-        if (y < 90 || y > h - 150) return null;
+        if (y < top || y > h - 240) return null; // ni sous la carte de question, ni sous les suggestions
         return (
           <p
             key={f.m}
@@ -238,7 +238,9 @@ export function TierLines({
   reached,
   tiers,
   metersPerPoint,
+  top = 110,
 }: {
+  top?: number;
   w: number;
   surface: number;
   scale: number;
@@ -257,6 +259,7 @@ export function TierLines({
         const passed = shown >= m - 0.5;
         const hit = reached === tier && passed;
         const color = TIER_COLOR[tier];
+        if (y < top || y > window.innerHeight + 10) return null; // jamais sous le tableau de bord ni la carte
         return (
           <div key={t.tier} className="absolute inset-x-0" style={{ top: y }}>
             <motion.div
