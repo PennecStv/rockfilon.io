@@ -28,7 +28,7 @@ export function Home({ daily, onStart }: { daily: Daily; onStart: () => void }) 
   const cxRatio = w >= 1100 ? 0.72 : 0.85;
 
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-x-clip" style={{ "--px": `${px}px` } as CSSProperties}>
+    <main className="relative flex h-dvh flex-col overflow-x-clip overflow-y-auto" style={{ "--px": `${px}px` } as CSSProperties}>
       <div className="fixed inset-0">
         <PixelWorld w={w} h={h} px={px} surface={surface} scale={scale} depth={0} finds={[]} lamp={1} cxRatio={cxRatio} drill={{ frame: 0, jitter: 0, dust: null }} />
       </div>

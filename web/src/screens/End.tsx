@@ -110,18 +110,26 @@ export function End({ daily, date, onHome }: Props) {
             {archive && " · archive"}
           </p>
           <h1 id="bilan" className="pixel-shadow mt-2 flex items-baseline font-display text-[120px] leading-[0.8]">
-            {meters(res.meters)}
-            <span className="ml-3 text-[40px] text-muted-foreground">m</span>
+            {played ? (
+              <>
+                {meters(res.meters)}
+                <span className="ml-3 text-[40px] text-muted-foreground">m</span>
+              </>
+            ) : (
+              <span className="text-[80px]">Les réponses</span>
+            )}
           </h1>
           <p className="mt-3 text-xl">
-            {played ? `${res.points} points, ${finds.length} minerai${finds.length > 1 ? "s" : ""} sur ${res.questions.length}.` : "Tu n'as pas joué cette plongée."}
+            {played ? `${res.points} points, ${finds.length} minerai${finds.length > 1 ? "s" : ""} sur ${res.questions.length}.` : "Tu n'as pas joué cette plongée : voici ses questions, ses pépites et toutes les réponses valides."}
             {!archive && ` Prochaine plongée dans ${next}.`}
           </p>
           {played && (
             <p className="mt-1 text-xl text-primary">
               {res.deeper_than === null
-                ? "Tu es le premier mineur remonté aujourd'hui : reviens voir ton classement plus tard."
-                : `Plus profond que ${res.deeper_than} % des ${res.divers - 1} autres mineurs du jour.`}
+                ? archive
+                  ? "Tu étais le seul mineur ce jour-là."
+                  : "Tu es le premier mineur remonté aujourd'hui : reviens voir ton classement plus tard."
+                : `Plus profond que ${res.deeper_than} % des ${res.divers - 1} autres mineurs ${archive ? "ce jour-là" : "du jour"}.`}
             </p>
           )}
           <div className="mt-5 flex flex-wrap items-center gap-5">
