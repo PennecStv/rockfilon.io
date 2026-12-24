@@ -1,0 +1,2061 @@
+# Peintres : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Générée depuis Wikidata (occupation P106 = artiste peintre, libellé fr ou mul) puis relue à la main :
+#   - au moins 30 sitelinks et au moins 5 tableaux attribués dans Wikidata (P170), ce qui écarte écrivains,
+#     acteurs, souverains… qui peignaient en amateur ;
+#   - de 20 à 29 sitelinks, ou peintres de nationalité française dès 10 sitelinks : au moins 2 tableaux.
+# Alias : nom de famille seul (« Monet », « Van Gogh », « La Tour ») ; quand plusieurs peintres le partagent, il va
+# au plus connu (« Bruegel » -> Pieter l'Ancien, « Holbein » -> le Jeune, « Rousseau » -> le Douanier).
+# Ajouts manuels : peintres absents de Wikidata ou sous les seuils (Le Nain, Combas, Méheut, Escher, Apelle…).
+A. R. Penck | Penck | R. Penck
+Abanîndranâth Tagore | Tagore
+Abbott Handerson Thayer | Handerson Thayer | Thayer
+Abd al-Samad | al-Samad
+Abel de Pujol | de Pujol | Pujol
+Abel Faivre | Faivre
+Abraham Bloemaert | Bloemaert
+Abraham Bosse
+Abraham Brueghel
+Abraham Janssens I | Janssens
+Abraham Mignon
+Abraham van Beijeren | van Beijeren
+Abram Arkhipov | Arkhipov
+Achille Devéria | Devéria
+Achille Etna Michallon | Etna Michallon | Michallon
+Adam Elsheimer | Elsheimer
+Adam François van der Meulen | François van der Meulen | van der Meulen
+Adélaïde Labille-Guiard | Labille-Guiard
+Adèle Romany | Romany
+Adolf Wölfli | Wölfli
+Adolph Gottlieb | Gottlieb
+Adolph Tidemand | Tidemand
+Adolph von Menzel | von Menzel
+Adolphe Appian | Appian
+Adolphe-Félix Cals
+Adolphe Léon Willette | Léon Willette | Willette
+Adolphe Monticelli | Monticelli
+Adolphe Yvon | Yvon
+Adriaen Brouwer | Brouwer
+Adriaen van de Velde
+Adriaen van der Werff | van der Werff
+Adriaen van Ostade | van Ostade
+Adrian Ludwig Richter | Ludwig Richter
+Adrien Manglard | Manglard
+Adrien Moreau
+Adrienne Marie Louise Grandpierre-Deverzy | Grandpierre-Deverzy | Marie Louise Grandpierre-Deverzy
+Aernout van der Neer | van der Neer
+Agnes Martin
+Agnolo Gaddi
+Agostino Carracci
+Agostino Scilla | Scilla
+Aizik Feder | Feder
+Akseli Gallen-Kallela | Gallen-Kallela
+Albert Anker | Anker
+Albert Aublet | Aublet
+Albert Bartholomé | Bartholomé
+Albert Besnard | Besnard
+Albert Bettannier | Bettannier
+Albert Bierstadt | Bierstadt
+Albert Chmielowski | Chmielowski
+Albert Cuyp | Cuyp
+Albert Dubois-Pillet | Dubois-Pillet
+Albert Edelfelt | Edelfelt
+Albert Gleizes | Gleizes
+Albert Guillaume
+Albert Lebourg | Lebourg
+Albert Lynch | Lynch
+Albert Marquet | Marquet
+Albert Namatjira | Namatjira
+Albert Oehlen | Oehlen
+Albert Paris Gütersloh | Gütersloh | Paris Gütersloh
+Albert Pinkham Ryder | Pinkham Ryder | Ryder
+Albert van Ouwater | van Ouwater
+Alberto Burri | Burri
+Alberto Giacometti | Giacometti
+Alberto Magnelli | Magnelli
+Alberto Savinio | Savinio
+Albrecht Adam
+Albrecht Altdorfer | Altdorfer
+Albrecht Dürer | Dürer
+Aleksander Gierymski | Gierymski
+Aleksander Orłowski | Orłowski
+Aleksandra Belcova | Belcova
+Alessandro Allori | Allori
+Alessandro Bonvicino | Bonvicino
+Alessandro Magnasco | Magnasco
+Alesso Baldovinetti | Baldovinetti
+Alex Katz | Katz
+Alexander Calder | Calder
+Alexander Liberman | Liberman
+Alexandra Exter | Exter
+Alexandre Antigna | Antigna
+Alexandre Archipenko | Archipenko
+Alexandre Cabanel | Cabanel
+Alexandre Calame | Calame
+Alexandre Deïneka | Deïneka
+Alexandre-Évariste Fragonard
+Alexandre Falguière | Falguière
+Alexandre-François Caminade | Caminade
+Alexandre-François Desportes | Desportes
+Alexandre Frenel | Frenel
+Alexandre-Gabriel Decamps | Decamps
+Alexandre Golovine | Golovine
+Alexandre Guerassimov | Guerassimov
+Alexandre Hesse
+Alexandre Iacovleff | Iacovleff
+Alexandre Ivanov | Ivanov
+Alexandre-Jacques Chantron | Chantron
+Alexandre Mourachko | Mourachko
+Alexandre Nikolaïevitch Benois | Benois | Nikolaïevitch Benois
+Alexandre Rodtchenko | Rodtchenko
+Alexandre Roslin | Roslin
+Alexandre Roubtzoff | Roubtzoff
+Alexeï Bogolioubov | Bogolioubov
+Alexeï Savrassov | Savrassov
+Alexeï Venetsianov | Venetsianov
+Alexej von Jawlensky | von Jawlensky
+Alexis Simon Belle | Simon Belle
+Alfred Agache | Agache
+Alfred de Dreux | de Dreux | Dreux
+Alfred Dehodencq | Dehodencq
+Alfred Manessier | Manessier
+Alfred Roll
+Alfred Sisley | Sisley
+Alfred Stevens | Stevens
+Alice Halicka | Halicka
+Alice Neel | Neel
+Alice Pike Barney | Barney | Pike Barney
+Alice Rahon | Rahon
+Allaert van Everdingen | van Everdingen
+Allan Ramsay | Ramsay
+Alonso Berruguete | Berruguete
+Alonso Cano | Cano
+Alonso Sánchez Coello | Coello | Sánchez Coello
+Alphonse Colas | Colas
+Alphonse de Neuville | de Neuville | Neuville
+Alphonse Legros | Legros
+Alphonse Mucha | Mucha
+Alphonse Osbert | Osbert
+Altichiero da Zevio | da Zevio | Zevio
+Alvise Vivarini
+Amadeo de Souza-Cardoso | de Souza-Cardoso | Souza-Cardoso
+Amalia Lindegren | Lindegren
+Amaury-Duval
+Ambrogio Lorenzetti | Lorenzetti
+Ambroise Dubois
+Ambroise Louis Garneray | Garneray | Louis Garneray
+Ambrosius Bosschaert | Bosschaert
+Ambrosius Holbein
+Amédée Ozenfant | Ozenfant
+Amedeo Modigliani | Modigliani
+Amélie Beaury-Saurel | Beaury-Saurel
+Amélie Helga Lundahl | Helga Lundahl | Lundahl
+Amrita Sher-Gil | Sher-Gil
+Ana Mendieta | Mendieta
+Anders Zorn | Zorn
+André Bauchant | Bauchant
+André Castaigne | Castaigne
+André Derain | Derain
+André Devambez | Devambez
+André Dunoyer de Segonzac | de Segonzac | Dunoyer de Segonzac | Segonzac
+André Favory | Favory
+André Gill | Gill
+André Lhote | Lhote
+André Masson | Masson
+Andreas Achenbach | Achenbach
+Andrea Appiani | Appiani
+Andrea del Castagno | Castagno | del Castagno
+Andrea del Sarto | del Sarto | Sarto
+Andrea del Verrocchio | del Verrocchio | Verrocchio
+Andrea Mantegna | Mantegna
+Andrea Orcagna | Orcagna
+Andrea Pozzo | Pozzo
+Andrea Sacchi | Sacchi
+Andrea Solari | Solari
+Andreï Riabouchkine | Riabouchkine
+Andreï Roublev | Roublev
+Andrew Wyeth | Wyeth
+Andy Warhol | Warhol
+Angelica Garnett | Garnett
+Angelica Kauffmann | Kauffmann
+Anita Malfatti | Malfatti
+Anita Rée | Rée
+Anna Ancher | Ancher
+Anna Bilińska-Bohdanowicz | Bilińska-Bohdanowicz
+Anna Boch
+Anna Chromý | Chromý
+Anna Dorothea Therbusch | Dorothea Therbusch | Therbusch
+Anna Elisabeth Klumpke | Elisabeth Klumpke | Klumpke
+Anna-Eva Bergman | Bergman
+Anna Ostroumova-Lebedeva | Ostroumova-Lebedeva
+Anna Palm de Rosa | de Rosa | Palm de Rosa
+Anne-Louis Girodet | Girodet | Girodet-Trioson
+Anne Vallayer-Coster | Vallayer-Coster
+Annibale Carracci | Annibal Carrache | Carracci | Carrache
+Anselm Feuerbach | Feuerbach
+Anselm Kiefer | Kiefer
+Ants Laikmaa | Laikmaa
+Anthon van Rappard | van Rappard
+Antoine Bourdelle | Bourdelle
+Antoine Caron | Caron
+Antoine Chintreuil | Chintreuil
+Antoine Coypel | Coypel
+Antoine Étex | Étex
+Antoine Favray | Favray
+Antoine-François Callet | Callet
+Antoine Guillemet
+Antoine-Jean Gros
+Antoine-Louis Barye | Barye
+Antoine Pesne | Pesne
+Antoine Pevsner | Pevsner
+Antoine van Dyck | Anthony van Dyck | van Dyck
+Antoine Vestier | Vestier
+Antoine Vollon | Vollon
+Antoine Watteau | Watteau
+Antoine Wiertz | Wiertz
+Anton Ažbe | Ažbe
+Anton Graff | Graff
+Anton Mauve
+Anton Raphael Mengs | Mengs | Raphael Mengs
+Anton von Werner | von Werner
+Antonello de Messine | de Messine
+Antoni Clavé | Clavé
+Antoni Tàpies
+Antonin Mercié | Mercié
+Antonio Berni | Berni
+Antonio Canova | Canova
+Antonio Ciseri | Ciseri
+Antonio de La Gandara | La Gandara
+Antonio López García | García | López García
+Antonio Moro | Moro
+Antonio Palomino | Palomino
+Antonio Pollaiuolo | Pollaiuolo
+Antonio Rotta | Rotta
+Antonio Saura
+Antonio Seguí | Seguí
+Antonio Vivarini
+Apelle
+Apollinaire Vasnetsov
+Araniko
+Arent de Gelder | de Gelder | Gelder
+Aristarkh Lentoulov | Lentoulov
+Aristide Maillol | Maillol
+Arkhip Kouïndji | Kouïndji
+Arman
+Armand Guillaumin | Guillaumin
+Armand Seguin | Seguin
+Arnold Böcklin | Böcklin
+Arnold Houbraken | Houbraken
+Árpád Szenes | Szenes
+Arshile Gorky | Gorky
+Artemisia Gentileschi | Gentileschi
+Arthur Dove | Dove
+Arthur Hughes | Hughes
+Arthur Streeton | Streeton
+Arthur Wesley Dow | Dow | Wesley Dow
+Artur Grottger | Grottger
+Ary Scheffer | Scheffer
+Asger Jorn | Jorn
+Asher Brown Durand | Brown Durand
+August Friedrich Schenk | Friedrich Schenk | Schenk
+August Macke | Macke
+Auguste-Barthélemy Glaize | Glaize
+Auguste Charpentier
+Auguste Clésinger | Clésinger
+Auguste Couder | Couder
+Auguste de Forbin | de Forbin | Forbin
+Auguste Feyen-Perrin | Feyen-Perrin
+Auguste Herbin | Herbin
+Auguste-Hyacinthe Debay | Debay
+Auguste Lepère | Lepère
+Auguste Mayer
+Auguste Raffet | Raffet
+Auguste Renoir | Pierre-Auguste Renoir | Renoir
+Auguste Toulmouche | Toulmouche
+Augustin Théodule Ribot | Ribot | Théodule Ribot
+Augustus John
+Aurélie Nemours | Nemours
+Avigdor Arikha | Arikha
+Äzim Äzimzadä | Äzimzadä
+Baccio Bandinelli | Bandinelli
+Baciccio
+Baldassarre Peruzzi | Peruzzi
+Balthasar van der Ast | van der Ast
+Balthus
+Banksy
+Barbara Longhi
+Barnett Newman | Newman
+Bart van der Leck | van der Leck
+Barthélemy d'Eyck | d'Eyck
+Bartholomeus Spranger | Spranger
+Bartholomeus van der Helst | van der Helst
+Bartolomé Bermejo | Bermejo
+Bartolomé Esteban Murillo | Esteban Murillo | Murillo
+Bartolomeo Cincani | Cincani
+Bartolomeo Manfredi | Manfredi
+Bartolomeo Vivarini | Vivarini
+Basawan
+Ben Nicholson | Nicholson
+Ben Shahn | Shahn
+Ben Vautier | Ben | Vautier
+Benedetto Luti | Luti
+Benjamin West | West
+Benjamin Wilson
+Benozzo Gozzoli | Gozzoli
+Benvenuto Tisi | Tisi
+Bernard Buffet | Buffet
+Bernard van Orley | van Orley
+Bernardino Luini | Luini
+Bernardo Bellotto | Bellotto
+Bernardo Daddi | Daddi
+Bernardo Strozzi | Strozzi
+Le Bernin | Bernini
+Bernt Notke | Notke
+Bertha Wegmann | Wegmann
+Berthe Morisot | Morisot
+Blanche Hoschedé | Hoschedé
+Bob Ross
+Boris Grigoriev | Grigoriev
+Boris Koustodiev | Koustodiev
+Boris Taslitzky | Taslitzky
+Bracha L. Ettinger | Ettinger
+Bramantino
+Bridget Riley | Riley
+Briton Rivière
+Bronzino
+Bruno Liljefors | Liljefors
+Caesar van Everdingen
+Camille Bombois | Bombois
+Camille Corot | Corot | Jean-Baptiste Camille Corot
+Camille Pissarro | Pissarro
+Camille Roqueplan | Roqueplan
+Canaletto
+Candido Portinari | Portinari
+Le Caravage | Caravaggio
+Carel Fabritius | Fabritius
+Carel van Mander | van Mander
+Carl Blechen | Blechen
+Carl Friedrich Lessing | Friedrich Lessing | Lessing
+Carl Gustav Carus | Carus | Gustav Carus
+Carl Heinrich Bloch | Bloch | Heinrich Bloch
+Carl-Henning Pedersen | Pedersen
+Carl Larsson | Larsson
+Carl Spitzweg | Spitzweg
+Carle Vernet
+Carlo Bazzi | Bazzi
+Carlo Carrà | Carrà
+Carlo Cignani | Cignani
+Carlo Crivelli | Crivelli
+Carlos Cruz-Diez | Cruz-Diez
+Carlo Dolci | Dolci
+Carlo Maratta | Maratta
+Carlos Schwabe | Schwabe
+Carmen Herrera
+Carmontelle
+Carolus-Duran
+Caspar David Friedrich | David Friedrich | Friedrich
+Caspar Netscher | Netscher
+Cassandre
+Cassius Marcellus Coolidge | Coolidge | Marcellus Coolidge
+Catharina van Hemessen | van Hemessen
+Cavalier d'Arpin | d'Arpin
+Cecilia Beaux
+Cennino Cennini | Cennini
+César Manrique | Manrique
+Chaim Jacob Lipchitz | Jacob Lipchitz | Lipchitz
+Chaïm Soutine | Soutine
+Chang Dai-chien
+Charles-Alphonse Du Fresnoy | Fresnoy
+Charles Amédée Philippe van Loo | Amédée Philippe van Loo
+Charles André van Loo | André van Loo
+Charles Angrand | Angrand
+Charles Antoine Coypel
+Charles Atamian | Atamian
+Charles Bargue | Bargue
+Charles Camoin | Camoin
+Charles Cottet | Cottet
+Charles Dana Gibson | Dana Gibson | Gibson
+Charles de Steuben | de Steuben | Steuben
+Charles Demuth | Demuth
+Charles Dufresne | Dufresne
+Charles-Émile Callande de Champmartin | Callande de Champmartin | Champmartin | de Champmartin
+Charles Errard | Errard
+Charles Filiger | Filiger
+Charles-François Daubigny | Daubigny
+Charles Gleyre | Gleyre
+Charles Guérin
+Charles Jacque
+Charles-Joseph Natoire | Natoire
+Charles Landelle | Landelle
+Charles Laval | Laval
+Charles Le Brun | Le Brun
+Charles Léandre | Léandre
+Charles-Louis Clérisseau | Clérisseau
+Charles Marion Russell | Marion Russell | Russell
+Charles Mengin | Mengin
+Charles Meynier | Meynier
+Charles Nègre
+Charles Paul Landon | Landon | Paul Landon
+Charles-Philippe Larivière | Larivière
+Charles R. Knight | R. Knight
+Charles Rennie Mackintosh | Mackintosh | Rennie Mackintosh
+Charles Sheeler | Sheeler
+Charles-Théodore Frère
+Charles Thévenin | Thévenin
+Charles Willson Peale | Peale | Willson Peale
+Charley Toorop
+Chen Danqing | Danqing
+Chen Hongshou
+Chéri Samba
+Childe Hassam | Hassam
+Chris Ofili | Ofili
+Christen Købke | Købke
+Christian Albrecht Jensen | Albrecht Jensen | Jensen
+Christian Bérard | Bérard
+Christian Krohg | Krohg
+Christian Rohlfs | Rohlfs
+Christo
+Christoffer Wilhelm Eckersberg | Eckersberg | Wilhelm Eckersberg
+Christoph Amberger | Amberger
+Chuck Close
+Cima da Conegliano | da Conegliano
+Cimabue
+Clara Peeters | Peeters
+Claude Deruet | Deruet
+Claude-Ferdinand Gaillard
+Claude Gillot | Gillot
+Claude Lefèbvre
+Claude Lorrain | Claude Gellée | Gellée | Lorrain
+Claude Mellan | Mellan
+Claude Monet | Monet
+Claude Viallat | Viallat
+Claudio Coello
+Clémentine-Hélène Dufau | Dufau
+Clovis Trouille
+Clyfford Still | Still
+Colantonio
+Columbano Bordalo Pinheiro | Bordalo Pinheiro | Pinheiro
+Constance-Marie Charpentier
+Constance Mayer | Mayer
+Constant Nieuwenhuis | Nieuwenhuis
+Constant Permeke | Permeke
+Constant Troyon | Troyon
+Constantin Guys
+Constantin Hansen | Hansen
+Constantin Juon | Juon
+Constantin Korovine | Korovine
+Constantin Makovski | Makovski
+Constantin Meunier | Meunier
+Constantin Savitski | Savitski
+Constantin Somov | Somov
+Coppo di Marcovaldo | di Marcovaldo | Marcovaldo
+Le Corbusier
+Corneille de Lyon | de Lyon
+Cornelis Cornelisz van Haarlem | Cornelisz van Haarlem | van Haarlem
+Cornelis de Bruijn | Bruijn | de Bruijn
+Cornelis de Vos | de Vos
+Cornelis Engebrechtsz | Engebrechtsz
+Corneliu Baba
+Le Corrège | Correggio
+Cosimo Rosselli | Rosselli
+Cosmè Tura | Tura
+Cristofano Allori
+Cy Twombly | Twombly
+Dale Chihuly | Chihuly
+Damien Hirst | Hirst
+Daniel Buren | Buren
+Daniel Chodowiecki | Chodowiecki
+Daniele da Volterra | da Volterra
+Dante Gabriel Rossetti | Gabriel Rossetti | Rossetti
+David Alfaro Siqueiros | Alfaro Siqueiros | Siqueiros
+David Allan
+David Bourliouk | Bourliouk
+David Hockney | Hockney
+David Roberts
+David Teniers le Jeune | Teniers
+David Wilkie | Wilkie
+Delphin Enjolras | Enjolras
+Denis Calvaert | Calvaert
+Desmond Morris
+Diego Rivera | Rivera
+Diego Vélasquez | Diego Velázquez | Vélasquez | Velázquez
+Dimitri Gregoriovitch Levitzky | Gregoriovitch Levitzky | Levitzky
+Dirck van Baburen | van Baburen
+Dirk Bouts
+Domenico Beccafumi | Beccafumi
+Domenico Fetti | Fetti
+Domenico Ghirlandaio | Ghirlandaio
+Domenico Morelli | Morelli
+Domenico Veneziano | Veneziano
+Le Dominiquin
+Dong Qichang
+Dong Yuan
+Dora Carrington
+Dorothea Tanning | Tanning
+Dosso Dossi | Dossi
+Duccio di Buoninsegna | Buoninsegna | di Buoninsegna | Duccio
+Duncan Grant
+Edgar Chahine | Chahine
+Edgar Degas | Degas
+Edmond Aman-Jean | Aman-Jean
+Edmond Dulac | Dulac
+Edmund Blair Leighton | Blair Leighton
+Édouard Cortès | Cortès
+Édouard Debat-Ponsan | Debat-Ponsan
+Édouard Detaille
+Édouard Joseph Dantan | Dantan | Joseph Dantan
+Édouard Louis Dubufe | Dubufe | Louis Dubufe
+Édouard Manet | Manet
+Édouard Vuillard | Vuillard
+Eduard Wiiralt | Wiiralt
+Eduardo Paolozzi | Paolozzi
+Edvard Munch | Munch
+Edward Burne-Jones | Burne-Jones
+Edward Hicks | Hicks
+Edward Hopper | Hopper
+Edward Lear | Lear
+Edward Mitchell Bannister | Bannister | Mitchell Bannister
+Edward Poynter | Poynter
+Edward Ruscha | Ruscha
+Edward Steichen | Steichen
+Edwin Austin Abbey | Abbey | Austin Abbey
+Edwin Landseer | Landseer
+Eero Järnefelt | Järnefelt
+Egon Schiele | Schiele
+Eilif Peterssen | Peterssen
+El Anatsui
+Elaine de Kooning
+Elena Gouro | Gouro
+Elin Danielson-Gambogi | Danielson-Gambogi
+Élisabeth Chaplin | Chaplin
+Elisabeth Jerichau-Baumann | Jerichau-Baumann
+Élisabeth-Sophie Chéron | Chéron
+Élisabeth Vigée Le Brun | Madame Vigée Le Brun | Vigée Le Brun | Vigée-Lebrun
+Elisabetta Sirani | Sirani
+Elizabeth Catlett | Catlett
+Elizabeth Jane Gardner Bouguereau | Jane Gardner Bouguereau
+Elizabeth Siddal | Siddal
+Elizabeth Thompson | Thompson
+Ellen Thesleff | Thesleff
+Ellsworth Kelly
+Emanuel de Witte | de Witte | Witte
+Emanuel Leutze | Leutze
+Emil Nolde | Nolde
+Emil Orlík | Orlík
+Émile Bayard | Bayard
+Émile Bernard
+Émile Bin | Bin
+Émile Friant | Friant
+Émile Jourdan | Jourdan
+Émile Lévy
+Émile Schuffenecker | Schuffenecker
+Émile Signol | Signol
+Émilie Charmy | Charmy
+Emily Carr | Carr
+Emmanuel Mané-Katz | Mané-Katz
+Enguerrand Quarton | Quarton
+Enrique Simonet | Simonet
+Ercole de’ Roberti | de’ Roberti | Roberti
+Eric Fischl | Fischl
+Erich Heckel | Heckel
+Erik Werenskiold | Werenskiold
+Ernest de Chamaillard | Chamaillard | de Chamaillard
+Ernest Hébert | Hébert
+Ernest Howard Shepard | Howard Shepard | Shepard
+Ernest Laurent
+Ernest Meissonier | Meissonier
+Ernst Fuchs | Fuchs
+Ernst Josephson | Josephson
+Ernst Ludwig Kirchner | Kirchner | Ludwig Kirchner
+Erró
+Erwin Bowien | Bowien
+Esaias Van de Velde l'Ancien
+Etel Adnan | Adnan
+Étienne Allegrain | Allegrain
+Étienne Aubry | Aubry
+Étienne Dinet | Dinet
+Étienne Jeaurat | Jeaurat
+Étienne Moreau-Nélaton | Moreau-Nélaton
+Étienne Terrus | Terrus
+Ettore Sottsass | Sottsass
+Eugen de Blaas | Blaas | de Blaas
+Eugen Dücker | Dücker
+Eugène Boudin | Boudin
+Eugène Buland | Buland
+Eugène Carrière
+Eugène Delacroix | Delacroix
+Eugène Devéria
+Eugène Flandin | Flandin
+Eugène Fromentin | Fromentin
+Eugène Girardet
+Eugène Giraud | Giraud
+Eugène Grasset | Grasset
+Eugène Isabey
+Eugène Jansson | Jansson
+Eugène Lami | Lami
+Eugène Lanceray | Lanceray
+Eustache Le Sueur | Le Sueur
+Eva Bonnier | Bonnier
+Eva Gonzalès | Gonzalès
+Eva Hesse | Hesse
+Évariste-Vital Luminais | Luminais
+Evelyn De Morgan | De Morgan | Morgan
+Fahrelnissa Zeid | Zeid
+Faith Ringgold | Ringgold
+Fede Galizia | Galizia
+Federico Barocci | Barocci
+Federico de Madrazo | de Madrazo | Madrazo
+Federico Zuccari | Zuccari
+Félicien Rops | Rops
+Félix-Auguste Clément
+Félix-Joseph Barrias | Barrias
+Felix Nussbaum | Nussbaum
+Félix Vallotton | Vallotton
+Félix Ziem | Ziem
+Ferdinand Bol
+Ferdinand de Braekeleer l'Ancien | Braekeleer | de Braekeleer
+Ferdinand Georg Waldmüller | Georg Waldmüller | Waldmüller
+Ferdinand Hodler | Hodler
+Ferdinand Humbert | Humbert
+Ferdynand Ruszczyc | Ruszczyc
+Fernand Cormon | Cormon
+Fernand Khnopff | Khnopff
+Fernand Léger | Léger
+Fernand Pelez | Pelez
+Fernando Botero | Botero
+Fernando Fader | Fader
+Filippino Lippi
+Fiodor Alekseïev | Alekseïev
+Fiodor Bruni | Bruni
+Fleury François Richard | François Richard
+Florence Fuller | Fuller
+Ford Madox Brown | Brown | Madox Brown
+Fra Angelico | Angelico
+Fra Bartolomeo | Bartolomeo
+Fra Filippo Lippi | Filippo Lippi | Lippi
+Frans Floris I | Floris
+Frans Hals | Hals
+Frans Masereel | Masereel
+Frans Snyders | Snyders
+Frans van Mieris l'Ancien | van Mieris
+Francesco Albani | Albani
+Francesco Botticini | Botticini
+Francesco Clemente | Clemente
+Francesco del Cossa | Cossa | del Cossa
+Francesco di Giorgio Martini
+Francesco Filippini | Filippini
+Francesco Francia | Francia
+Francesco Guardi | Guardi
+Francesco Hayez | Hayez
+Francesco Salviati | Salviati
+Francesco Solimena | Solimena
+Francesco Squarcione | Squarcione
+Francesco Virgolini | Virgolini
+Francesco Zuccarelli | Zuccarelli
+Francis Bacon | Bacon
+Francis Davis Millet | Davis Millet
+Francis Gruber | Gruber
+Francis Leggatt Chantrey | Chantrey | Leggatt Chantrey
+Francis Picabia | Picabia
+Francisco de Goya | de Goya | Goya
+Francisco de Herrera le Vieux | de Herrera | Herrera
+Francisco de Zurbarán | de Zurbarán | Zurbarán
+Francisco Pacheco | Pacheco
+Francisco Pradilla y Ortiz | Ortiz | Pradilla y Ortiz | y Ortiz
+François-André Vincent
+François-Auguste Biard | Biard
+François Bonvin | Bonvin
+François Boucher | Boucher
+François Bouchot | Bouchot
+François Clouet | Clouet
+François de Troy
+François Dumont
+François-Édouard Picot | Picot
+François Flameng | Flameng
+François-Gabriel Lépaulle | Lépaulle
+François Gérard
+François-Guillaume Ménageot | Ménageot
+François-Hubert Drouais | Drouais
+François-Joseph Heim | Heim
+François Lemoyne | Lemoyne
+François-Léon Benouville | Benouville
+François-Louis Français
+François Marius Granet | Granet | Marius Granet
+François Morellet | Morellet
+François Perrier | Perrier
+François-Xavier Fabre | Fabre
+Françoise Duparc | Duparc
+Frank Auerbach | Auerbach
+Frank Bernard Dicksee | Bernard Dicksee | Dicksee
+Frank Brangwyn | Brangwyn
+Frank Frazetta | Frazetta
+Frank Stella | Stella
+Frank Weston Benson | Benson | Weston Benson
+Frankétienne
+František Kupka | Kupka
+Franz Anton Maulbertsch | Anton Maulbertsch | Maulbertsch
+Franz Kline | Kline
+Franz Marc
+Franz Roubaud | Roubaud
+Franz von Defregger | von Defregger
+Franz von Lenbach | von Lenbach
+Franz von Stuck | von Stuck
+Franz Xaver Winterhalter | Winterhalter | Xaver Winterhalter
+Fred Uhlman | Uhlman
+Frédéric Bazille | Bazille
+Frederic Edwin Church | Church | Edwin Church
+Frederic Leighton | Leighton
+Frederic Remington | Remington
+Frederick Sandys | Sandys
+Frida Kahlo | Kahlo
+Friedensreich Hundertwasser | Hundertwasser
+Friedrich von Amerling | von Amerling
+Frits Thaulow | Thaulow
+Fritz von Uhde | von Uhde
+Gabriel Ferrier | Ferrier
+Gabriel-François Doyen
+Gabriel Metsu | Metsu
+Gabriel von Max | von Max
+Gabriele Münter | Münter
+Gaspard Dughet | Dughet
+Gaston Bussière | Bussière
+Gaston Chaissac | Chaissac
+Geneviève Asse | Asse
+Geneviève Claisse | Claisse
+Gentile Bellini
+Gentile da Fabriano | da Fabriano
+Georg Baselitz | Baselitz
+Georg Kolbe | Kolbe
+Georg von Rosen | von Rosen
+Georg Wenzeslaus von Knobelsdorff | von Knobelsdorff | Wenzeslaus von Knobelsdorff
+Georges-Achille Fould | Fould
+Georges-Antoine Rochegrosse | Rochegrosse
+George Bellows | Bellows
+Georges Braque | Braque
+George Caleb Bingham | Bingham | Caleb Bingham
+George Catlin | Catlin
+Georges Clairin | Clairin
+George Clausen | Clausen
+George Cruikshank | Cruikshank
+George-Daniel de Monfreid | de Monfreid | Monfreid
+George Dawe | Dawe
+Georges de Feure | de Feure | Feure
+Georges de La Tour | de La Tour
+George Desvallières | Desvallières
+Georges Dufrénoy | Dufrénoy
+George Frederic Watts | Frederic Watts
+George Grosz | Grosz
+George Hendrik Breitner | Breitner | Hendrik Breitner
+George Inness | Inness
+Georges Lacombe | Lacombe
+Georges Mathieu
+Georges Michel
+George Romney | Romney
+George Roux
+Georges Rouault | Rouault
+Georges Rouget | Rouget
+Georges Seurat | Seurat
+George Stubbs | Stubbs
+George Turner
+Georges Valmier | Valmier
+Georgette Agutte | Agutte
+Georgia O'Keeffe | O'Keeffe
+Gérard David
+Gérard de Lairesse | de Lairesse | Lairesse
+Gérard de Saint-Jean | de Saint-Jean | Saint-Jean
+Gérard Dou
+Gérard Edelinck | Edelinck
+Gérard Fromanger | Fromanger
+Gérard Garouste | Garouste
+Gerard ter Borch | ter Borch
+Gérard van Spaendonck | van Spaendonck
+Gerbrand van den Eeckhout | van den Eeckhout
+Gerda Wegener | Wegener
+Gerhard Richter | Richter
+Gerhard von Kügelgen | von Kügelgen
+Gerrit Berckheyde | Berckheyde
+Gerrit van Honthorst | van Honthorst
+Gertrude Abercrombie | Abercrombie
+Ghada Amer
+Giacomo Balla | Balla
+Giambattista Tiepolo | Tiepolo
+Giandomenico Tiepolo
+Gilbert Stuart | Stuart
+Gillis van Coninxloo | van Coninxloo
+Gino Severini | Severini
+Giorgio De Chirico | Chirico | De Chirico
+Giorgio Morandi | Morandi
+Giorgio Vasari | Vasari
+Giorgione
+Giotto | Giotto di Bondone
+Giovanna Garzoni | Garzoni
+Giovanni Antonio Boltraffio | Antonio Boltraffio | Boltraffio
+Giovanni Baglione | Baglione
+Giovanni Battista Moroni | Battista Moroni | Moroni
+Giovanni Battista Piazzetta | Battista Piazzetta | Piazzetta
+Giovanni Battista Pittoni | Battista Pittoni | Pittoni
+Giovanni Battista Salvi | Battista Salvi | Salvi
+Giovanni Bellini | Bellini
+Giovanni Benedetto Castiglione | Benedetto Castiglione | Castiglione
+Giovanni Boldini | Boldini
+Giovanni Fattori | Fattori
+Giovanni Lanfranco | Lanfranco
+Giovanni Niccolò Servandoni | Niccolò Servandoni | Servandoni
+Giovanni Paolo Lomazzo | Lomazzo | Paolo Lomazzo
+Giovanni Paolo Panini | Panini | Paolo Panini
+Giovanni Santi | Santi
+Giovanni Segantini | Segantini
+Giulio Clovio | Clovio
+Giulio Romano | Romano
+Giuseppe Arcimboldo | Arcimboldo
+Giuseppe Castiglione
+Giuseppe De Nittis | De Nittis | Nittis
+Giuseppe Maria Crespi | Crespi | Maria Crespi
+Godfrey Kneller | Kneller
+Gottfried Helnwein | Helnwein
+Govert Flinck | Flinck
+Graham Sutherland | Sutherland
+Grandma Moses
+Grant Wood | Wood
+Le Greco | El Greco
+Greta Knutson | Knutson
+Grigori Miassoïedov | Miassoïedov
+Guan Daosheng
+Le Guerchin | Guercino
+Guido da Siena | da Siena
+Guido Reni | Reni
+Guillaume Bottazzi | Bottazzi
+Guillaume Cornelis van Beverloo | Cornelis van Beverloo | van Beverloo
+Guillaume Dubufe
+Guillaume Guillon Lethière | Guillon Lethière | Lethière
+Guillaume Taraval | Taraval
+Gunta Stölzl | Stölzl
+Guo Xi
+Gustav Klimt | Klimt
+Gustav Klucis | Klucis
+Gustave Boulanger
+Gustave Caillebotte | Caillebotte
+Gustave Courbet | Courbet
+Gustave Courtois
+Gustave Doré | Doré
+Gustave Guillaumet | Guillaumet
+Gustave Le Gray | Le Gray
+Gustave Loiseau | Loiseau
+Gustave Moreau | Moreau
+Gwen John
+Gyula Benczúr | Benczúr
+Hakuin Ekaku
+Hans Baldung | Baldung
+Hans Baluschek | Baluschek
+Hans Bellmer | Bellmer
+Hans Burgkmair | Burgkmair
+Hans Fredrik Gude | Fredrik Gude | Gude
+Han Gan
+Hans Hartung | Hartung
+Hans Hofmann | Hofmann
+Hans Holbein l'Ancien
+Hans Holbein le Jeune | Holbein | Holbein le Jeune
+Hans Makart | Makart
+Hans Memling | Memling
+Hans Richter
+Hans Sebald Beham | Beham | Sebald Beham
+Hans Thoma
+Han van Meegeren | van Meegeren
+Hans von Aachen | von Aachen
+Hans von Marées | von Marées
+Hans Vredeman de Vries | de Vries | Vredeman de Vries | Vries
+Hanna Pauli | Pauli
+Hannah Höch | Höch
+Hansi
+Harald Sohlberg | Sohlberg
+Harriet Backer | Backer
+Hasegawa Tōhaku
+Heinrich Aldegrever | Aldegrever
+Heinrich Campendonk | Campendonk
+Heinrich Friedrich Füger | Friedrich Füger | Füger
+Heinrich Vogeler | Vogeler
+Helen Allingham | Allingham
+Helen Frankenthaler | Frankenthaler
+Helena Westermarck | Westermarck
+Helene Schjerfbeck | Schjerfbeck
+Hendrick Avercamp | Avercamp
+Hendrick ter Brugghen | ter Brugghen
+Hendrik Goltzius | Goltzius
+Hendrik Willem Mesdag | Mesdag | Willem Mesdag
+Henri Bellechose | Bellechose
+Henri Biva | Biva
+Henri de Toulouse-Lautrec | de Toulouse-Lautrec | Lautrec | Toulouse-Lautrec
+Henri Delaborde | Delaborde
+Henri-Edmond Cross | Cross
+Henri Evenepoel | Evenepoel
+Henri Fantin-Latour | Fantin-Latour
+Henri Félix Emmanuel Philippoteaux | Félix Emmanuel Philippoteaux | Philippoteaux
+Henri-Gabriel Ibels | Ibels
+Henri Gaudier-Brzeska | Gaudier-Brzeska
+Henri Gervex | Gervex
+Henri Harpignies | Harpignies
+Henri Jules Jean Geoffroy | Jules Jean Geoffroy
+Henri Laurens
+Henri Le Fauconnier | Le Fauconnier
+Henri Le Sidaner | Le Sidaner
+Henri Lebasque | Lebasque
+Henri Lehmann | Lehmann
+Henri-Léopold Lévy | Lévy
+Henri Manguin | Manguin
+Henri Martin
+Henri Matisse | Matisse
+Henri-Paul Motte
+Henri-Pierre Picou | Picou
+Henri Regnault
+Henri Rouart | Rouart
+Henri Rousseau | Douanier Rousseau | Rousseau
+Henri Zuber | Zuber
+Henriette Browne | Browne
+Henriette Lorimier | Lorimier
+Henriëtte Ronner-Knip | Ronner-Knip
+Henry de Groux | de Groux | Groux
+Henry Lerolle | Lerolle
+Henry Moret | Moret
+Henry Ossawa Tanner | Ossawa Tanner | Tanner
+Henry Raeburn | Raeburn
+Henry Scheffer
+Henry Scott Tuke | Scott Tuke | Tuke
+Henry van de Velde | van de Velde
+Henryk Siemiradzki | Siemiradzki
+Herbert Bayer | Bayer
+Herbert Draper | Draper
+Hercules Seghers | Seghers
+Hermann Nitsch | Nitsch
+Hermine David
+Hervé Di Rosa | Di Rosa
+Hervé Télémaque | Télémaque
+Hilma af Klint | af Klint
+Hippolyte Bellangé | Bellangé
+Hippolyte Flandrin | Flandrin
+Hippolyte Lecomte | Lecomte
+Hippolyte Petitjean | Petitjean
+Hiroshige | Utagawa Hiroshige
+Hokusai | Katsushika Hokusai
+Honoré Daumier | Daumier
+Horace Vernet | Vernet
+Hortense Haudebourt-Lescot | Haudebourt-Lescot
+Howard Pyle | Pyle
+Hubert-François Gravelot | Gravelot
+Hubert Robert
+Hubert van Eyck
+Hubert von Herkomer | von Herkomer
+Hugo Simberg | Simberg
+Hugo van der Goes | van der Goes
+Hugues Merle
+Hyacinthe Rigaud | Rigaud
+Iacopo Bellini
+Ignacio Zuloaga | Zuloaga
+Ilia Répine | Ilya Repin | Repin | Répine
+Ilka Gedő | Gedő
+Illarion Prianichnikov | Prianichnikov
+Ilya Kabakov | Kabakov
+Ion Andreescu | Andreescu
+Irma Stern | Stern
+Isaac Israëls
+Isaac Levitan | Levitan
+Isaac Oliver | Oliver
+Isaac Rosenberg | Rosenberg
+Isaac van Ostade
+Isaachar Ryback | Ryback
+Isaak Brodsky | Brodsky
+Isidore Pils | Pils
+Israel Tsvaygenbaum | Tsvaygenbaum
+Ivan Aguéli | Aguéli
+Ivan Aïvazovski | Aïvazovski
+Ivan Chichkine | Chichkine
+Ivan Grohar | Grohar
+Ivan Kramskoï | Kramskoï
+Ivan Martchouk | Martchouk
+Ivana Kobilca | Kobilca
+Jacek Malczewski | Malczewski
+Jack Butler Yeats | Butler Yeats | Yeats
+Jackson Pollock | Pollock
+Jacob Jordaens | Jordaens
+Jacob Lawrence
+Jacob Maris
+Jacob Philipp Hackert | Hackert | Philipp Hackert
+Jacob van Campen | van Campen
+Jacob van Loo
+Jacob van Ruisdael | van Ruisdael
+Jacob van Schuppen | van Schuppen
+Jacopo Amigoni | Amigoni
+Jacopo Bassano | Bassano
+Jacopo de' Barbari | Barbari | de' Barbari
+Jacques Bellange
+Jacques Blanchard
+Jacques Callot | Callot
+Jacques Carrey | Carrey
+Jacques d'Agar | d'Agar
+Jacques de Lajoüe | de Lajoüe | Lajoüe
+Jacques-Émile Blanche
+Jacques Fouquières | Fouquières
+Jacques-Laurent Agasse | Agasse
+Jacques Linard | Linard
+Jacques-Louis David | David
+Jacques Majorelle | Majorelle
+Jacques Monory | Monory
+Jacques Ochs | Ochs
+Jacques Raymond Brascassat | Brascassat | Raymond Brascassat
+Jacques Villeglé | Villeglé
+Jacques Villon | Villon
+Jacqueline Marval | Marval
+Jakob Bogdani | Bogdani
+James Abbott McNeill Whistler | Abbott McNeill Whistler | James Whistler | Whistler
+James Collinson | Collinson
+James Ensor | Ensor
+James Montgomery Flagg | Flagg | Montgomery Flagg
+James Nasmyth | Nasmyth
+James Rosenquist | Rosenquist
+James Tissot | Tissot
+Jamini Roy
+Jan Asselyn | Asselyn
+Jan Both | Both
+Jan Brueghel l'Ancien | Brueghel de Velours
+Jan Brueghel le Jeune
+Jan Davidszoon de Heem | Davidszoon de Heem | de Heem | Heem
+Jan de Bray | Bray | de Bray
+Jan Fabre
+Jan Fyt | Fyt
+Jan Kupecký | Kupecký
+Jan Lievens | Lievens
+Jan Mabuse | Mabuse
+Jan Matejko | Matejko
+Jan Matsys | Matsys
+Jan Miense Molenaer | Miense Molenaer | Molenaer
+Jan Mostaert | Mostaert
+Jan Porcellis | Porcellis
+Jan Steen | Steen
+Jan Toorop | Toorop
+Jan van Bijlert | van Bijlert
+Jan van der Heyden | van der Heyden
+Jan van Eyck | van Eyck
+Jan van Goyen | van Goyen
+Jan van Huysum | van Huysum
+Jan van Kessel | van Kessel
+Jan van Scorel | van Scorel
+Jan Wildens | Wildens
+Janis Rozentāls | Rozentāls
+Jankel Adler | Adler
+Jannis Kounellis | Kounellis
+Janvier Suchodolski | Suchodolski
+Jasper Francis Cropsey | Cropsey | Francis Cropsey
+Jasper Johns
+Jean-Achille Benouville
+Jean Alaux | Alaux
+Jean-André Rixens | Rixens
+Jean Arp | Arp | Hans Arp
+Jean-Auguste-Dominique Ingres | Ingres
+Jean-Baptiste Bertrand | Bertrand
+Jean-Baptiste Carpeaux | Carpeaux
+Jean-Baptiste de Champaigne
+Jean-Baptiste Debret | Debret
+Jean-Baptiste Descamps | Descamps
+Jean-Baptiste Deshays de Colleville | Colleville | de Colleville | Deshays de Colleville
+Jean-Baptiste Greuze | Greuze
+Jean-Baptiste Huet
+Jean-Baptiste Isabey | Isabey
+Jean-Baptiste Jacques Augustin | Augustin | Jacques Augustin
+Jean-Baptiste Jouvenet | Jouvenet
+Jean-Baptiste Le Prince
+Jean-Baptiste Louis Gros | Louis Gros
+Jean-Baptiste Marie Pierre | Marie Pierre
+Jean-Baptiste Monnoyer | Monnoyer
+Jean-Baptiste Oudry | Oudry
+Jean-Baptiste Pater
+Jean-Baptiste Perronneau | Perronneau
+Jean-Baptiste Regnault | Regnault
+Jean-Baptiste Santerre | Santerre
+Jean-Baptiste van Loo
+Jean-Baptiste Wicar | Wicar
+Jean Bardin | Bardin
+Jean Bazaine | Bazaine
+Jean Béraud | Béraud
+Jean Broc
+Jean Carzou | Carzou
+Jean-Charles Cazin | Cazin
+Jean Clouet
+Jean Cousin l'Ancien
+Jean de Beaumetz | Beaumetz | de Beaumetz
+Jean-Denis Attiret | Attiret
+Jean Dewasne | Dewasne
+Jean Dubuffet | Dubuffet
+Jean Dunand | Dunand
+Jean-Étienne Liotard | Liotard
+Jean Fautrier | Fautrier
+Jean Fouquet | Fouquet
+Jean-François de Troy | de Troy | Troy
+Jean-François Millet | Millet
+Jean-François Raffaëlli | Raffaëlli
+Jean-Frédéric Waldeck | Waldeck
+Jean-Georges Vibert | Vibert
+Jean-Germain Drouais
+Jean Gigoux | Gigoux
+Jean Hélion | Hélion
+Jean Hey | Hey
+Jean-Honoré Fragonard | Fragonard
+Jean-Jacques Audubon | Audubon
+Jean-Jacques Bachelier | Bachelier
+Jean-Jacques Henner | Henner
+Jean-Jacques Lagrenée
+Jean Jansem | Jansem
+Jean-Joseph Benjamin-Constant | Benjamin-Constant
+Jean-Joseph Crotti | Crotti
+Jean-Jules-Antoine Lecomte du Nouÿ | Lecomte du Nouÿ | du Nouÿ
+Jean Le Moal | Le Moal
+Jean-Léon Gérôme | Gérôme
+Jean-Louis Forain | Forain
+Jean-Louis Hamon | Hamon
+Jean Lurçat | Lurçat
+Jean Malouel | Malouel
+Jean-Marc Nattier | Nattier
+Jean Metzinger | Metzinger
+Jean-Michel Atlan | Atlan
+Jean-Michel Basquiat | Basquiat
+Jean-Michel Folon | Folon
+Jean-Michel Moreau
+Jean Nocret | Nocret
+Jean-Paul Laurens | Laurens
+Jean-Paul Riopelle | Riopelle
+Jean-Pierre Houël | Houël
+Jean-Pierre Norblin de La Gourdaine | de La Gourdaine | Norblin de La Gourdaine
+Jean-Pierre Saint-Ours | Saint-Ours
+Jean Pillement | Pillement
+Jean Pougny | Pougny
+Jean Puy | Puy
+Jean Ranc | Ranc
+Jean Restout | Restout
+Jean Siméon Chardin | Chardin | Jean-Baptiste Siméon Chardin | Siméon Chardin
+Jean Simon Berthélemy | Berthélemy | Simon Berthélemy
+Jean-Victor Bertin | Bertin
+Jean Victor Schnetz | Schnetz | Victor Schnetz
+Jeanne-Élisabeth Chaudet | Chaudet
+Jeanne Hébuterne | Hébuterne
+Jeanne-Philiberte Ledoux | Ledoux
+Jeff Koons | Koons
+Jens Juel | Juel
+Jenny Holzer | Holzer
+Jenny Nyström | Nyström
+Jenny Saville | Saville
+Jenny Zillhardt | Zillhardt
+Jérôme Bosch | Bosch | Bosh | Hieronymus Bosch
+Jérôme-Martin Langlois | Langlois
+Jesús-Rafael Soto | Soto
+Jim Dine
+Jiří Kolář | Kolář
+Joachim Bueckelaer | Bueckelaer
+Joachim Patinier | Patinier
+Joachim von Sandrart | von Sandrart
+Joachim Wtewael | Wtewael
+Joan Miró | Miró
+Joan Mitchell | Mitchell
+Joaquín Sorolla | Sorolla
+Joaquín Torres García | Torres García
+Jocelyn Barbara Hepworth | Barbara Hepworth | Hepworth
+Johan Barthold Jongkind | Barthold Jongkind | Jongkind
+Johan Christian Dahl | Christian Dahl | Dahl
+Johan Joseph Zoffany | Joseph Zoffany | Zoffany
+Johann Baptist Zimmermann | Baptist Zimmermann | Zimmermann
+Johann Friedrich Overbeck | Friedrich Overbeck | Overbeck
+Johann Heinrich Füssli | Füssli | Heinrich Füssli
+Johann Heinrich Wilhelm Tischbein | Heinrich Wilhelm Tischbein | Tischbein
+Johann Köler | Köler
+Johannes Itten | Itten
+Jóhannes Sveinsson Kjarval | Kjarval | Sveinsson Kjarval
+Johannes Vermeer | Jan Vermeer | Vermeer
+John Atkinson Grimshaw | Atkinson Grimshaw | Grimshaw
+John Baldessari | Baldessari
+John Bauer | Bauer
+John Butler Yeats
+John Collier
+John Constable | Constable
+John Everett Millais | Everett Millais | Millais
+John Frederick Kensett | Frederick Kensett | Kensett
+John French Sloan | French Sloan | Sloan
+John La Farge | La Farge
+John Marin
+John Martin
+John Michael Wright | Michael Wright | Wright
+John Opie | Opie
+John Peter Russell | Peter Russell
+John Sell Cotman | Cotman | Sell Cotman
+John Singer Sargent | Sargent | Singer Sargent
+John Singleton Copley | Copley | Singleton Copley
+John Trumbull | Trumbull
+John William Godward | Godward | William Godward
+John William Waterhouse | Waterhouse | William Waterhouse
+Jonathan Eastman Johnson | Eastman Johnson | Johnson
+Joos de Momper | de Momper | Momper
+Joos van Cleve | van Cleve
+Joos van Wassenhove | van Wassenhove
+Jörg Immendorff | Immendorff
+José Clemente Orozco | Clemente Orozco | Orozco
+José de Madrazo y Agudo | Agudo | y Agudo
+José de Ribera | de Ribera | Ribera
+José Ferraz de Almeida Júnior | Ferraz de Almeida Júnior
+Josef Albers | Albers
+Josef Čapek | Čapek
+Josef Kriehuber | Kriehuber
+Josef Mánes
+Josefa de Óbidos | de Óbidos | Óbidos
+Joseph Anton Koch | Anton Koch | Koch
+Joseph Aved | Aved
+Joseph-Benoît Suvée | Suvée
+Joseph Beuys | Beuys
+Joseph Boze | Boze
+Joseph Christian Leyendecker | Christian Leyendecker | Leyendecker
+Joseph Cornell | Cornell
+Joseph-Denis Odevaere | Odevaere
+Joseph-Désiré Court
+Joseph Ducreux | Ducreux
+Joseph Glasco | Glasco
+Joseph Karl Stieler | Karl Stieler | Stieler
+Joseph Kosuth | Kosuth
+Joseph-Marie Vien
+Joseph-Nicolas Robert-Fleury
+Joseph Paelinck | Paelinck
+Joseph Parrocel | Parrocel
+Joseph-Siffred Duplessis | Duplessis
+Joseph Sima | Sima
+Joseph Vernet
+Joseph Wright of Derby | Wright of Derby
+Joshua Reynolds | Reynolds
+Josse Lieferinxe | Lieferinxe
+Jost Amman | Amman
+Józef Brandt | Brandt
+Józef Chełmoński | Chełmoński
+Józef Czapski | Czapski
+Jozef Israëls | Israëls
+Józef Pankiewicz | Pankiewicz
+József Rippl-Rónai | Rippl-Rónai
+Juan Carreño de Miranda | Carreño de Miranda | de Miranda | Miranda
+Juan de Borgoña | Borgoña | de Borgoña
+Juan de Flandes | de Flandes | Flandes
+Juan de Valdés Leal | Leal
+Juan Gris
+Juan Luna | Luna
+Juan O'Gorman | O'Gorman
+Judit Reigl | Reigl
+Judith Leyster | Leyster
+Jules Adler
+Jules-Alexis Muenier | Muenier
+Jules Bastien-Lepage | Bastien-Lepage
+Jules Breton
+Jules Chéret | Chéret
+Jules Coignet | Coignet
+Jules Dupré | Dupré
+Jules-Élie Delaunay
+Jules-Eugène Lenepveu | Lenepveu
+Jules Girardet | Girardet
+Jules Grün | Grün
+Jules Laurens
+Jules Lefebvre | Lefebvre
+Jules Pascin | Pascin
+Jules-Robert Auguste
+Jules Worms | Worms
+Julia Beck | Beck
+Julian Fałat | Fałat
+Julian Schnabel | Schnabel
+Julie Manet
+Julie Mehretu | Mehretu
+Julie Wilhelmine Hagen-Schwarz | Hagen-Schwarz | Wilhelmine Hagen-Schwarz
+Julien Dupré
+Julien Léopold Boilly | Léopold Boilly
+Julio González | González
+Julio Le Parc
+Julius Schnorr von Carolsfeld | Schnorr von Carolsfeld | von Carolsfeld
+Juliusz Kossak | Kossak
+Justus Sustermans | Sustermans
+Kamal-ol-molk
+Kanō Eitoku
+Kanō Tannyū
+Karel Appel
+Karel Dujardin | Dujardin
+Karl Bodmer | Bodmer
+Karl Brioullov | Brioullov
+Karl Friedrich Schinkel | Friedrich Schinkel | Schinkel
+Karl Girardet
+Karl Hofer | Hofer
+Karl Schmidt-Rottluff | Schmidt-Rottluff
+Karl von Piloty | von Piloty
+Károly Lotz | Lotz
+Kasimir Malevitch | Malevich | Malevitch
+Katarina Ivanović | Ivanović
+Katherine Dreier | Dreier
+Kay Sage
+Kees van Dongen | van Dongen
+Kehinde Wiley | Wiley
+Keisai Eisen
+Keith Haring | Haring
+Kenneth Noland | Noland
+Kenyon Cox | Cox
+Ker-Xavier Roussel | Roussel
+Kiki Kogelnik | Kogelnik
+Kitty Lange Kielland | Kielland | Lange Kielland
+Kiyonaga
+Koloman Moser | Moser
+Konrad Mägi | Mägi
+Konrad Witz | Witz
+Kouzma Petrov-Vodkine | Petrov-Vodkine
+Kristjan Raud | Raud
+Kuroda Seiki
+Kurt Schwitters | Schwitters
+Lado Gudiašvili | Gudiašvili
+Lajos Kassák | Kassák
+Lajos Tihanyi | Tihanyi
+Lambert Lombard | Lombard
+László Mednyánszky | Mednyánszky
+László Moholy-Nagy | Moholy-Nagy
+László Paál | Paál
+Laura Knight | Knight
+Laura Theresa Alma-Tadema | Theresa Alma-Tadema
+Laurence Stephen Lowry | Lowry | Stephen Lowry
+Laurent de La Hyre | de La Hyre
+Laurits Tuxen | Tuxen
+Lavinia Fontana
+Lawrence Alma-Tadema | Alma-Tadema
+Lazar Lissitzky | Lissitzky
+Lee Krasner | Krasner
+Lemuel Francis Abbott | Abbott | Francis Abbott
+Leo von Klenze | von Klenze
+Léon Augustin Lhermitte | Augustin Lhermitte | Lhermitte
+Léon Bakst | Bakst
+Léon Belly | Belly
+Léon Bonnat | Bonnat
+Léon Carré
+Léon Cogniet | Cogniet
+Leon Dabo | Dabo
+Léon-François Comerre | Comerre
+Léon Germain Pelouse | Germain Pelouse
+Leon Kossoff | Kossoff
+Léon Perrault | Perrault
+Léon Spilliaert | Spilliaert
+Leon Wyczółkowski | Wyczółkowski
+Leonard Bramer | Bramer
+Léonard de Vinci | de Vinci | Léonard | Leonardo da Vinci | Vinci
+Léonard Limosin | Limosin
+Leonetto Cappiello | Cappiello
+Leonid Pasternak | Pasternak
+Leonor Fini
+Leonora Carrington | Carrington
+Léopold Gottlieb
+Léopold Survage | Survage
+Levina Teerlinc | Teerlinc
+Li Tang
+Liang Kai
+Lilla Cabot Perry | Cabot Perry | Perry
+Lionel Royer | Royer
+Lioubov Popova | Popova
+Lippo Memmi | Memmi
+Lodovico Carracci
+Lodovico Cigoli | Cigoli
+Lorenz Frølich | Frølich
+Lorenzo Costa | Costa
+Lorenzo di Credi | Credi | di Credi
+Lorenzo Lippi
+Lorenzo Lotto | Lotto
+Lorenzo Monaco | Monaco
+Lou Albert-Lasard | Albert-Lasard
+Louis Abel-Truchet | Abel-Truchet
+Louis Anquetin | Anquetin
+Louis Béroud | Béroud
+Louis Boulanger
+Louis Boullogne
+Louis Comfort Tiffany | Comfort Tiffany | Tiffany
+Louis de Boullogne | Boullogne | de Boullogne
+Louis de Silvestre | de Silvestre | Silvestre
+Louis Dupré
+Louis Étienne Watelet | Étienne Watelet | Watelet
+Louis-François Lejeune | Lejeune
+Louis Frédéric Schützenberger | Frédéric Schützenberger
+Louis Hersent | Hersent
+Louis Janmot | Janmot
+Louis-Jean Desprez | Desprez
+Louis Jean François Lagrenée | Jean François Lagrenée | Lagrenée
+Louis Joseph César Ducornet | Ducornet | Joseph César Ducornet
+Louis Le Nain | Antoine Le Nain | Les frères Le Nain | Mathieu Le Nain | Le Nain
+Louis-Léopold Boilly | Boilly
+Louis Marcoussis | Marcoussis
+Louis-Maurice Boutet de Monvel | Boutet de Monvel | de Monvel | Monvel
+Louis-Michel van Loo | van Loo
+Louis-Nicolas Cabat | Cabat
+Louis-Philippe Crépin | Crépin
+Louis-Robert Carrier-Belleuse | Carrier-Belleuse
+Louis Tocqué | Tocqué
+Louis Valtat | Valtat
+Louis Vivin | Vivin
+Louis Wain | Wain
+Louis Welden Hawkins | Hawkins | Welden Hawkins
+Louise Abbéma | Abbéma
+Louise-Adéone Drölling
+Louise Bourgeois
+Louise Catherine Breslau | Breslau | Catherine Breslau
+Louise-Joséphine Sarazin de Belmont | Belmont | de Belmont | Sarazin de Belmont
+Louise Moillon | Moillon
+Louise Nevelson | Nevelson
+Louise Rayner | Rayner
+Lovis Corinth | Corinth
+Lubin Baugin | Baugin
+Luc-Olivier Merson | Merson
+Luca Cambiaso | Cambiaso
+Lucas Cranach l'Ancien | Cranach | Cranach l'Ancien
+Lucas Cranach le Jeune
+Luca Giordano | Giordano
+Luca Signorelli | Signorelli
+Lucas van Leyden | van Leyden
+Lucia Anguissola
+Lucian Freud | Freud
+Lucie Cousturier | Cousturier
+Lucien Lévy-Dhurmer | Lévy-Dhurmer
+Lucien Pissarro
+Lucien Simon
+Lucio Fontana | Fontana
+Ludolf Bakhuizen | Bakhuizen
+Ludovic-Napoléon Lepic | Lepic
+Ludovico Brea | Brea
+Ludwig Bemelmans | Bemelmans
+Ludwig Deutsch | Deutsch
+Luis de Morales | de Morales
+Luis Ricardo Falero | Falero | Ricardo Falero
+Luigi Loir
+Luigi Russolo | Russolo
+Luke Fildes | Fildes
+Lygia Clark | Clark
+Lyonel Feininger | Feininger
+Ma Yuan
+Maarten de Vos
+Maarten van Heemskerck | van Heemskerck
+Madeleine Boullogne
+Madeleine Carpentier | Carpentier
+Madeleine Lemaire | Lemaire
+Maggie Laubser | Laubser
+Maître de Saint Gilles
+Maître Théodoric
+Man Ray | Ray
+Maqbool Fida Husain | Fida Husain | Husain
+Marc Chagall | Chagall
+Marcel Duchamp | Duchamp
+Marcel Gromaire | Gromaire
+Marcel Janco | Janco
+Marcel Vertès
+Marcelle Cahn | Cahn
+Marcellin Desboutin | Desboutin
+Marcello Bacciarelli | Bacciarelli
+Marco Basaiti | Basaiti
+Margaret MacDonald Mackintosh | MacDonald Mackintosh
+Marguerite Gérard
+María Blanchard | Blanchard
+Maria Cosway | Cosway
+Marià Fortuny | Fortuny
+Maria Helena Vieira da Silva | da Silva | Helena Vieira da Silva | Silva
+Maria Lassnig | Lassnig
+Maria van Oosterwijk | van Oosterwijk
+Maria Wiik | Wiik
+Mariam Aslamazian | Aslamazian
+Marianne Loir | Loir
+Marianne North | North
+Marianne Stokes | Stokes
+Marianne von Werefkin | von Werefkin
+Marie-Anne Fragonard
+Marie Bashkirtseff | Bashkirtseff
+Marie Bracquemond | Bracquemond
+Marie Cazin
+Marie-Denise Villers | Villers
+Marie-Éléonore Godefroid | Godefroid
+Marie-Gabrielle Capet | Capet
+Marie-Geneviève Bouliard | Bouliard
+Marie-Guillemine Benoist | Benoist
+Marie Krøyer
+Marie Laurencin | Laurencin
+Marie Petiet | Petiet
+Marie Spartali Stillman | Spartali Stillman | Stillman
+Marie-Suzanne Roslin
+Marie Vassilieff | Vassilieff
+Marie-Victoire Jaquotot | Jaquotot
+Marie-Victoire Lemoine | Lemoine
+Marino Marini | Marini
+Mario Merz | Merz
+Mariotto Albertinelli | Albertinelli
+Mark Rothko | Rothko
+Mark Tobey | Tobey
+Marlene Dumas | Dumas
+Marsden Hartley | Hartley
+Mårten Eskil Winge | Eskil Winge | Winge
+Martial Raysse | Raysse
+Martin Desjardins | Desjardins
+Martin Johnson Heade | Heade | Johnson Heade
+Martin Kippenberger | Kippenberger
+Martin Schongauer | Schongauer
+Martiros Sarian | Sarian
+Mary Beale | Beale
+Mary Cassatt | Cassatt
+Mary Moser
+Masaccio
+Masolino da Panicale | da Panicale
+Mathurin Méheut | Méheut
+Matthias Grünewald | Grünewald
+Mattia Preti | Preti
+Maurice de Vlaminck | de Vlaminck | Vlaminck
+Maurice Denis
+Maurice Estève | Estève
+Maurice-Quentin de La Tour | Quentin de La Tour
+Maurice Sand | Sand
+Maurice Utrillo | Utrillo
+Maurits Cornelis Escher | Cornelis Escher | Escher | M. C. Escher
+Maurycy Gottlieb
+Max Beckmann | Beckmann
+Max Bill | Bill
+Max Ernst | Ernst
+Max Klinger | Klinger
+Max Liebermann | Liebermann
+Max Pechstein | Pechstein
+Max Slevogt | Slevogt
+Max Švabinský | Švabinský
+Max Weber | Weber
+Maxfield Parrish | Parrish
+Maxime Maufra | Maufra
+Maximilien Luce | Luce
+Meindert Hobbema | Hobbema
+Mela Muter
+Melchior Broederlam | Broederlam
+Melchior de Hondecoeter | de Hondecoeter | Hondecoeter
+Melozzo de Forlì | de Forlì
+Meret Oppenheim | Oppenheim
+Merry-Joseph Blondel | Blondel
+Mervyn Peake | Peake
+Meyer de Haan | de Haan | Haan
+Mi Fu
+Michael Pacher | Pacher
+Michael Peter Ancher | Peter Ancher
+Michael Wolgemut | Wolgemut
+Michel-Ange | Buonarroti | Michel-Ange Buonarroti | Michel-Ange Buronarroti | Michelangelo
+Michel-Ange Houasse | Houasse
+Michel Kikoine | Kikoine
+Michel Larionov | Larionov
+Michel Martin Drolling | Drolling | Martin Drolling
+Michel Sittow | Sittow
+Michiel Coxcie | Coxcie
+Mickalene Thomas
+Mihály Munkácsy | Munkácsy
+Mihály Zichy | Zichy
+Mikalojus Konstantinas Čiurlionis | Čiurlionis | Konstantinas Čiurlionis
+Mikayil Abdullayev | Abdullayev
+Mikhaïl Nesterov | Nesterov
+Mikhaïl Vroubel | Vroubel
+Mikoláš Aleš
+Milena Pavlović-Barili | Pavlović-Barili
+Minas Avétissian | Avétissian
+Miquel Barceló | Barceló
+Miroslav Tichý | Tichý
+Miss.Tic
+Moïse Kisling | Kisling
+Mór Than | Than
+Moritz von Schwind | von Schwind
+Morris Louis Bernstein | Bernstein | Louis Bernstein
+Mykola Pymonenko | Pymonenko
+Nadeschda Oudaltsova | Oudaltsova
+Nalini Malani | Malani
+Narcisse Díaz de la Peña | Díaz de la Peña | la Peña
+Nathalie Gontcharova | Gontcharova
+Nathan Altman | Altman
+Nélie Jacquemart | Jacquemart
+Neo Rauch | Rauch
+Newell Convers Wyeth | Convers Wyeth
+Ni Zan
+Nicholas Hilliard | Hilliard
+Nicolas Antoine Taunay | Antoine Taunay | Taunay
+Nicolas-Bernard Lépicié | Lépicié
+Nicolas Bertin
+Nicolas de Largillierre | de Largillierre | Largillierre
+Nicolas de Staël | de Staël | Staël
+Nicolas Lancret | Lancret
+Nicolas Maes | Maes
+Nicolas Mignard
+Nicolas Poussin | Poussin
+Nicolas Roerich | Roerich
+Nicolas Tournier | Tournier
+Nicolas-Toussaint Charlet | Charlet
+Nicolaes Berchem | Berchem
+Nicolae Grigorescu | Grigorescu
+Nicolai Abraham Abildgaard | Abildgaard | Abraham Abildgaard
+Nicole Eisenman | Eisenman
+Nicolò dell'Abbate | dell'Abbate
+Niki de Saint Phalle | de Saint Phalle | Saint Phalle
+Niko Pirosmani | Pirosmani
+Nikolaï Bogdanov-Belski | Bogdanov-Belski
+Nikolaï Gay
+Nikolaï Iarochenko | Iarochenko
+Nikolaï Kassatkine | Kassatkine
+Nikólaos Gýzis | Gýzis
+Noël Coypel
+Noël Hallé
+Noël Nicolas Coypel | Nicolas Coypel
+Norbert Gœneutte | Gœneutte
+Norman Rockwell | Rockwell
+Nuno Gonçalves | Gonçalves
+Octave Tassaert | Tassaert
+Oda Krohg
+Odd Nerdrum | Nerdrum
+Odilon Redon | Redon
+Ogata Kenzan
+Ogata Kōrin
+Olga Boznańska | Boznańska
+Olga Rozanova | Rozanova
+Olga Wisinger-Florian | Wisinger-Florian
+Olivier Debré | Debré
+Orazio Gentileschi
+Oreste Kiprensky | Kiprensky
+Óscar Domínguez | Domínguez
+Oskar Fischinger | Fischinger
+Oskar Kokoschka | Kokoschka
+Oskar Schlemmer | Schlemmer
+Osman Hamdi Bey | Hamdi Bey
+Ossip Braz | Braz
+Oswald Achenbach
+Oswaldo Guayasamin | Guayasamin
+Othon Coubine | Coubine
+Othon Friesz | Friesz
+Otto Dix
+Otto Freundlich | Freundlich
+Otto Mueller | Mueller
+Otto van Veen | van Veen
+Pablo Picasso | Picasso
+Pacita Abad | Abad
+Paja Jovanović | Jovanović
+Pál Szinyei Merse | Merse | Szinyei Merse
+Palma le Jeune
+Palma le Vieux
+Paolo Salvati | Salvati
+Paolo Uccello | Uccello
+Pâris Bordone | Bordone
+Parmigianino | Parmesan
+Pascal Dagnan-Bouveret | Dagnan-Bouveret
+Paul Baudry | Baudry
+Paul Bril | Bril
+Paul César Helleu | César Helleu | Helleu
+Paul Cézanne | Cézanne
+Paul Chabas | Chabas
+Paul Chenavard | Chenavard
+Paul Delaroche | Delaroche
+Paul Delvaux | Delvaux
+Paul Désiré Trouillebert | Désiré Trouillebert | Trouillebert
+Paul Dubois | Dubois
+Paul-Élie Ranson | Ranson
+Paul Gauguin | Gauguin
+Paul Gavarni | Gavarni
+Paul Gervais | Gervais
+Paul Gustav Fischer | Fischer | Gustav Fischer
+Paul Huet | Huet
+Paul Klee | Klee
+Paul Nash | Nash
+Paul Rebeyrolle | Rebeyrolle
+Paul Sandby | Sandby
+Paul Sébillot | Sébillot
+Paul Sérusier | Sérusier
+Paul Signac | Signac
+Paul Troubetzkoy | Troubetzkoy
+Paul Véronèse | Véronèse
+Paula Modersohn-Becker | Modersohn-Becker
+Paula Rego | Rego
+Paulin Guérin
+Pauline Auzou | Auzou
+Paulus Moreelse | Moreelse
+Paulus Potter | Potter
+Pavel Fedotov | Fedotov
+Pavel Filonov | Filonov
+Peder Severin Krøyer | Krøyer | Severin Krøyer
+Pedro Américo | Américo
+Pedro Berruguete
+Peeter Snayers | Snayers
+Pekka Halonen | Halonen
+Per Kirkeby | Kirkeby
+Perin del Vaga | del Vaga | Vaga
+Le Pérugin | Perugino
+Peter Blake
+Peter Blume | Blume
+Peter Doig | Doig
+Peter Fendi | Fendi
+Peter Johannes Brandl | Brandl | Johannes Brandl
+Peter Klashorst | Klashorst
+Peter Lely | Lely
+Peter Nicolai Arbo | Arbo | Nicolai Arbo
+Peter von Cornelius | von Cornelius
+Petrus Christus | Christus
+Philibert-Louis Debucourt | Debucourt
+Philip Alexius de László | Alexius de László | de László | László
+Philip Guston | Guston
+Philips Koninck | Koninck
+Philips Wouwerman | Wouwerman
+Philipp Otto Runge | Otto Runge | Runge
+Philipp Veit | Veit
+Philippe de Champaigne | Champaigne | de Champaigne
+Philippe-Jacques de Loutherbourg | de Loutherbourg | Loutherbourg
+Philippe Mercier | Mercier
+Philippe Rousseau
+Piero della Francesca | della Francesca | Francesca
+Piero di Cosimo | Cosimo | di Cosimo
+Piero Manzoni | Manzoni
+Piero Pollaiuolo
+Pierre Adolphe Hall | Adolphe Hall
+Pierre Alechinsky | Alechinsky
+Pierre Auguste Cot | Auguste Cot | Cot
+Pierre Bonnard | Bonnard
+Pierre Carrier-Belleuse
+Pierre Claude François Delorme | Claude François Delorme | Delorme
+Pierre de Cortone | de Cortone
+Pierre Dumont | Dumont
+Pierre-Édouard Frère
+Pierre Georges Jeanniot | Georges Jeanniot | Jeanniot
+Pierre Gobert | Gobert
+Pierre-Henri de Valenciennes | de Valenciennes | Valenciennes
+Pierre-Jacques Cazes | Cazes
+Pierre Jean François Turpin | Jean François Turpin | Turpin
+Pierre Mignard | Mignard
+Pierre Molinier | Molinier
+Pierre-Narcisse Guérin | Guérin
+Pierre-Nolasque Bergeret | Bergeret
+Pierre Patel | Patel
+Pierre-Paul Prud'hon | Prud'hon
+Pierre Paul Rubens | Paul Rubens | Rubens
+Pierre Peyron | Peyron
+Pierre Puget | Puget
+Pierre Puvis de Chavannes | Chavannes | de Chavannes | Puvis de Chavannes
+Pierre Révoil | Révoil
+Pierre Roy
+Pierre Soulages | Soulages
+Pierre Subleyras | Subleyras
+Piet Mondrian | Mondrian
+Pieter Aertsen | Aertsen
+Pieter Brueghel l'Ancien | Bruegel | Bruegel l'Ancien | Brueghel | Brueghel l'Ancien | Pieter Bruegel
+Pieter Brueghel le Jeune | Bruegel le Jeune | Brueghel le Jeune
+Pieter Claesz | Claesz
+Pieter Coecke van Aelst | Coecke van Aelst
+Pieter de Hooch | de Hooch | Hooch
+Pieter de Molyn | de Molyn | Molyn
+Pieter Jansz Saenredam | Jansz Saenredam | Saenredam
+Pieter Lastman | Lastman
+Pieter Post | Post
+Pieter van Laer | van Laer
+Pietro Longhi | Longhi
+Pietro Lorenzetti
+Pinchus Krémègne | Krémègne
+Pinturicchio
+Pisanello
+Plautilla Nelli | Nelli
+Pol Bury | Bury
+Pola Gauguin
+Pompeo Batoni | Batoni
+Pontormo
+Le Pordenone
+Le Primatice
+Prospero Fontana
+Qi Baishi
+Quentin Metsys | Metsys | Quentin Matsys
+Rachel Ruysch | Ruysch
+Raden Saleh | Saleh
+Raimundo de Madrazo y Garreta | Garreta | y Garreta
+Ramon Casas
+Randolph Caldecott | Caldecott
+Raoul Dufy | Dufy
+Raoul Hausmann | Hausmann
+Raoul Ubac | Ubac
+Raphaël | Raffaello | Raphaël Sanzio
+Raphaël Collin | Collin
+Ravi Varmâ | Varmâ
+Raymond Quinsac Monvoisin | Monvoisin | Quinsac Monvoisin
+Rembrandt | Rembrandt van Rijn
+Rembrandt Peale
+Remedios Varo Uranga | Uranga | Varo Uranga
+Renato Guttuso | Guttuso
+René-Antoine Houasse
+René Magritte | Magritte
+René Ménard | Ménard
+René Schützenberger | Schützenberger
+Reza Abbassi | Abbassi
+Richard Anuszkiewicz | Anuszkiewicz
+Richard Bergh | Bergh
+Richard Estes | Estes
+Richard Gerstl | Gerstl
+Richard Hamilton | Hamilton
+Richard Long
+Richard Parkes Bonington | Bonington | Parkes Bonington
+Richard Serra
+Richard Wilson | Wilson
+Ridolfo del Ghirlandaio | del Ghirlandaio
+Robert Antoine Pinchon | Antoine Pinchon | Pinchon
+Robert Campin | Campin
+Robert Combas | Combas
+Robert Delaunay | Delaunay
+Robert Guénine | Guénine
+Robert Henri
+Robert Indiana | Indiana
+Robert Ker Porter | Ker Porter
+Robert Lefèvre | Lefèvre
+Robert Lewis Reid | Lewis Reid | Reid
+Robert Morris
+Robert Motherwell | Motherwell
+Robert Nanteuil | Nanteuil
+Robert Rauschenberg | Rauschenberg
+Robert Scott Duncanson | Duncanson | Scott Duncanson
+Roberto Matta | Matta
+Rockwell Kent
+Roelant Savery | Savery
+Roger Bissière | Bissière
+Roger de La Fresnaye | La Fresnaye
+Roger Fry | Fry
+Rogier van der Weyden | van der Weyden
+Roland Topor | Topor
+Romaine Brooks | Brooks
+Roman Opałka | Opałka
+Rosa Bonheur
+Rosalba Carriera | Carriera
+Rosalie Filleul
+Rose-Adélaïde Ducreux
+Rosemarie Trockel | Trockel
+Rosso Fiorentino | Fiorentino
+Roy Lichtenstein | Lichtenstein
+Rudolf von Alt | von Alt
+Rufino Tamayo | Tamayo
+Salomon de Bray
+Salomon van Ruysdael | van Ruysdael
+Salvador Dalí | Dalí
+Salvator Rosa
+Salvatore Garau | Garau
+Sam Francis
+Samuel Colman | Colman
+Samuel Palmer | Palmer
+Samuel van Hoogstraten | van Hoogstraten
+Sandro Botticelli | Boticelli | Botticeli | Botticelli
+Sanford Robinson Gifford | Gifford | Robinson Gifford
+Santiago Rusiñol | Rusiñol
+Sarah Goodridge | Goodridge
+Sarkis Diranian | Diranian
+Sassetta
+Sättar Bählulzadä | Bählulzadä
+Saul Steinberg | Steinberg
+Sebastiano del Piombo | del Piombo | Piombo
+Sebastiano Ricci | Ricci
+Sébastien Bourdon
+Sébastien Vrancx | Vrancx
+Séraphine Louis | Séraphine | Séraphine de Senlis
+Serge Poliakoff | Poliakoff
+Sesshū
+Sharaku
+Shen Zhou
+Shitao
+Sidney Nolan | Nolan
+Sidney Paget | Paget
+Sigmar Polke | Polke
+Sigrid Hjertén | Hjertén
+Silvestro Lega | Lega
+Simon de Vlieger | de Vlieger | Vlieger
+Simon Hantaï | Hantaï
+Simon Hollósy | Hollósy
+Simon Marmion | Marmion
+Simon Ouchakov | Ouchakov
+Simon Vouet | Vouet
+Simone Martini | Simone Memmi de Sienne
+Le Sodoma
+Sofonisba Anguissola | Anguissola
+Sohrab Sepehri
+Sol LeWitt | LeWitt
+Song Huizong
+Sonia Delaunay
+Sonia Lewitska | Lewitska
+Sophie Albertine Adlersparre | Adlersparre | Albertine Adlersparre
+Sophie Gengembre Anderson | Anderson | Gengembre Anderson
+Sophie Rude
+Sophie Taeuber-Arp | Taeuber-Arp
+Spinello Aretino | Aretino
+Stanisław Ignacy Witkiewicz | Ignacy Witkiewicz | Witkiewicz
+Stanisław Witkiewicz
+Stanisław Wyspiański | Wyspiański
+Stanislas Lépine | Lépine
+Stanley Spencer | Spencer
+Stefan Lochner | Lochner
+Ștefan Luchian | Luchian
+Stefano da Verona | da Verona
+Stuart Davis
+Suzanne Duchamp
+Suzanne Valadon | Valadon
+Taddeo Gaddi | Gaddi
+Taddeo Zuccari
+Tadeusz Ajdukiewicz | Ajdukiewicz
+Tadeusz Kantor | Kantor
+Tahir Salahov | Salahov
+Takashi Murakami
+Tamara de Lempicka | de Lempicka | Lempicka
+Tang Yin
+Taras Chevtchenko | Chevtchenko
+Tarō Okamoto
+Tarsila do Amaral | Amaral | do Amaral
+Tatiana Iablonskaïa | Iablonskaïa
+Teodor Axentowicz | Axentowicz
+Theo van Doesburg | van Doesburg
+Théo Van Rysselberghe | Van Rysselberghe
+Théobald Chartran | Chartran
+Theodor Aman | Aman
+Theodor Kittelsen | Kittelsen
+Theodor Philipsen | Philipsen
+Théodore Chassériau | Chassériau
+Théodore Géricault | Géricault
+Théodore Gudin | Gudin
+Théodore Rousseau
+Théophile Alexandre Steinlen | Alexandre Steinlen | Steinlen
+Théophile Deyrolle | Deyrolle
+Thérèse Schwartze | Schwartze
+Thomas Baines | Baines
+Thomas Cole | Cole
+Thomas Couture
+Thomas de Keyser | de Keyser | Keyser
+Thomas Doughty | Doughty
+Thomas Eakins | Eakins
+Thomas Gainsborough | Gainsborough
+Thomas Girtin | Girtin
+Thomas Hart Benton | Benton | Hart Benton
+Thomas Hudson | Hudson
+Thomas Lawrence
+Thomas Moran | Moran
+Thomas Phillips | Phillips
+Tina Blau | Blau
+Le Tintoret | Tintoretto
+Titian Ramsay Peale | Ramsay Peale
+Titien | Tiziano
+Tivadar Kosztka Csontváry | Csontváry | Kosztka Csontváry
+Tobeen
+Tobias Stimmer | Stimmer
+Togroul Narimanbekov | Narimanbekov
+Tom Roberts
+Tom Thomson | Thomson
+Tom Wesselmann | Wesselmann
+Tomaso da Modena | da Modena
+Tony Robert-Fleury | Robert-Fleury
+Toriyama Sekien
+Toussaint Dubreuil | Dubreuil
+Toyen
+Trophime Bigot | Bigot
+Tsugouharu Foujita | Léonard Foujita | Tsuguharu Foujita
+Uemura Shōen
+Umberto Boccioni | Boccioni
+Uroš Predić | Predić
+Utagawa Kunisada
+Utagawa Kuniyoshi
+Utagawa Toyokuni I
+Utamaro
+Václav Brožík | Brožík
+Valentin de Boulogne | de Boulogne
+Valentin Serov | Serov
+Valentine Hugo
+Vanessa Bell
+Varvara Stepanova | Stepanova
+Vassili Perov | Perov
+Vassili Polenov | Polenov
+Vassili Sourikov | Sourikov
+Vassili Tropinine | Tropinine
+Vassili Verechtchaguine | Verechtchaguine
+Vassily Kandinsky | Kandinsky | Wassily Kandinsky
+Vera Molnar | Molnar
+Vicente López Portaña | López Portaña | Portaña
+Victor Adam
+Victor Borissov-Moussatov | Borissov-Moussatov
+Victor Brauner | Brauner
+Victor Gilbert
+Victor Mottez | Mottez
+Victor Prouvé
+Victor Vasarely | Vasarely
+Victor Vignon | Vignon
+Victoria Dubourg | Dubourg
+Victorine Meurent
+Vija Celmins | Celmins
+Viktor Madarász | Madarász
+Viktor Vasnetsov | Vasnetsov
+Vilhelm Hammershøi | Hammershøi
+Vilhelms Purvītis | Purvītis
+Vilho Lampi | Lampi
+Vilmos Aba-Novák | Aba-Novák
+Vincent van Gogh | van Gogh
+Vincenzo Catena | Catena
+Virginie Demont-Breton | Demont-Breton
+Vittore Carpaccio | Carpaccio
+Vladimir Baranov-Rossiné | Baranov-Rossiné
+Vladimir Borovikovski | Borovikovski
+Vladimir Makovski
+Vladimir Tatline | Tatline
+Vladimir Veličković | Veličković
+Vladimir Yankilevsky | Yankilevsky
+Vlaho Bukovac | Bukovac
+Władysław Podkowiński | Podkowiński
+Władysław Strzemiński | Strzemiński
+Wäinö Aaltonen | Aaltonen
+Walter Crane
+Walter Sickert | Sickert
+Washington Allston | Allston
+Wayne Thiebaud | Thiebaud
+Wen Zhengming
+Wenceslas Hollar | Hollar
+Wifredo Lam | Lam
+Wilhelm Busch
+Wilhelm Lehmbruck | Lehmbruck
+Wilhelm Leibl | Leibl
+Wilhelm Marstrand | Marstrand
+Wilhelm von Kaulbach | von Kaulbach
+Wilhelm von Schadow | von Schadow
+Willard Leroy Metcalf | Leroy Metcalf | Metcalf
+Willem Claesz. Heda | Claesz. Heda | Heda
+Willem de Kooning | de Kooning | Kooning
+Willem Drost | Drost
+Willem Kalf | Kalf
+Willem Roelofs | Roelofs
+Willem van Aelst | van Aelst
+Willem Van de Velde l'Ancien
+Willem Van de Velde le Jeune
+Willi Baumeister | Baumeister
+William Beechey | Beechey
+William Blake | Blake
+William Bouguereau | Bouguereau
+William Dobson | Dobson
+William Etty | Etty
+William Fox | Fox
+William Hogarth | Hogarth
+William Holman Hunt | Holman Hunt | Hunt
+William James Glackens | Glackens | James Glackens
+William Kent | Kent
+William Kentridge | Kentridge
+William Merritt Chase | Chase | Merritt Chase
+William Morris
+William Nicholson
+William Orpen | Orpen
+William Powell Frith | Frith | Powell Frith
+William Turner | Joseph Mallord William Turner | Turner
+Winslow Homer
+Wojciech Gerson | Gerson
+Wojciech Kossak
+Wols
+Wolf Huber | Huber
+Wolf Vostell | Vostell
+Wyndham Lewis
+Xia Gui
+Xu Beihong
+Yaacov Agam | Agam
+Yan Liben
+Yayoi Kusama
+Yosa Buson
+Yoshitomo Nara
+Yoshitoshi
+Yves Brayer | Brayer
+Yves Klein | Klein
+Yves Tanguy | Tanguy
+Zacharie Astruc | Astruc
+Zao Wou-Ki | Zao Wouki
+Zdenka Braunerová | Braunerová
+Zdzisław Beksiński | Beksiński
+Zeuxis
+Zhang Zeduan
+Zhao Mengfu
+Zhu Da
+Zinaïda Serebriakova | Serebriakova
+Zoé Laure de Chatillon | Chatillon | de Chatillon | Laure de Chatillon
+Zofia Stryjeńska | Stryjeńska

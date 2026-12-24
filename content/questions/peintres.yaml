@@ -1,0 +1,25 @@
+id: peintres
+prompt: "Cite un peintre"
+categorie: peinture
+sources:
+  - type: liste_manuelle
+    fichier: extras/peintres.txt
+  - type: wikidata_sparql
+    enrichir_seulement: true
+    query: |
+      # alias FR des peintres (≥ 20 sitelinks) ; la liste manuelle fait foi
+      SELECT ?item ?label ?alias WHERE {
+        ?item wdt:P106 wd:Q1028181 ; wikibase:sitelinks ?sitelinks .
+        FILTER(?sitelinks >= 20)
+        ?item skos:altLabel ?alias . FILTER(LANG(?alias) IN ("fr", "mul"))
+        OPTIONAL { ?item rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
+        OPTIONAL { ?item rdfs:label ?mul . FILTER(LANG(?mul) = "mul") }
+        BIND(COALESCE(?fr, ?mul) AS ?label)
+        FILTER(BOUND(?label))
+      }
+rarete: llm  # les sitelinks mesurent la notoriété mondiale (Tagore, Goethe…), pas ce qu'un Français cite
+pepite: "Séraphine Louis"  # à valider : femme de ménage de Senlis devenue peintre, révélée par le film « Séraphine » (7 César en 2009)
+# alias Wikidata parasites (mots courants)
+exclure:
+  - Maria
+  - Parmesan

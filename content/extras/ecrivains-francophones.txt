@@ -1,0 +1,1676 @@
+# Écrivains de langue française : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Générée depuis Wikidata (romancier, poète, dramaturge, essayiste, philosophe… ; libellé fr ou mul) puis relue à la main :
+#   - nationalité française (ou royaume de France) dès 12 sitelinks, ou francophone (Belgique, Suisse, Québec,
+#     Afrique, Caraïbes, Liban…) parlant français dès 8 sitelinks, ou langue d'écriture française (P6886) ;
+#   - langues : le français doit être la langue d'écriture (on écarte Joyce, Bounine, Kadaré, Tolstoï, les troubadours
+#     occitans, les clercs qui écrivaient en latin) ;
+#   - métier littéraire attesté et au moins une œuvre dans Wikidata : on écarte acteurs, chanteurs, cinéastes,
+#     savants, hommes politiques qui ont « écrit un livre ».
+# Philosophes-écrivains acceptés (Descartes, Pascal, Sartre, Foucault…) ; auteurs-compositeurs refusés (Brel, Brassens,
+# Ferré, Aznavour) ; auteurs de bande dessinée refusés (Hergé, Uderzo), scénaristes-romanciers gardés (Goscinny).
+# Alias : nom seul (« Hugo », « Zola », « La Fontaine ») ; pseudonymes et vrais noms (Poquelin, Arouet, Beyle, Ajar…).
+Abbé Prévost | Antoine François Prévost | Prévost
+Abdelfattah Kilito | Kilito
+Abdellah Laroui | Laroui
+Abdellah Taïa | Taïa
+Abdellatif Laâbi | Laâbi
+Abdelwahab Meddeb | Meddeb
+Abdourahman A. Waberi | A. Waberi | Waberi
+Abel Bonnard | Bonnard
+Abel Hermant | Hermant
+Achille Essebac | Essebac
+Achille Mbembe | Mbembe
+Achille Millien | Millien
+Adam de la Halle
+Adamou Idé | Idé
+Adélaïde de Souza | de Souza | Souza
+Adélaïde-Gillette Dufrénoy | Dufrénoy
+Adenet le Roi
+Adolphe-Basile Routhier | Routhier
+Adolphe Belot | Belot
+Adolphe d'Ennery | d'Ennery
+Adolphe d’Espie | d’Espie
+Adolphe Retté | Retté
+Adrien Bertrand
+Adrien Decourcelle
+Adrienne Monnier
+Agnès Martin-Lugand | Martin-Lugand
+Agota Kristof | Kristof
+Ahmadou Kourouma | Kourouma
+Ahmed Sefrioui | Sefrioui
+Aimé Césaire | Césaire
+Aki Shimazaki | Shimazaki
+Alain | Émile Chartier
+Alain Badiou | Badiou
+Alain Bosquet
+Alain Chartier | Chartier
+Alain de Benoist | Benoist | de Benoist
+Alain Finkielkraut | Finkielkraut
+Alain-Fournier | Henri Alban-Fournier
+Alain Grandbois | Grandbois
+Alain Mabanckou | Mabanckou
+Alain-René Lesage | Lesage | Le Sage
+Alain Robbe-Grillet | Robbe-Grillet
+Albert Camus | Camus
+Albert Caraco | Caraco
+Albert Cohen | Cohen
+Albert Cossery | Cossery
+Albert Giraud
+Albert Londres | Londres
+Albert Memmi | Memmi
+Albert Mockel | Mockel
+Albert Robida | Robida
+Albert Samain | Samain
+Albertine Sarrazin | Sarrazin
+Alexandra David-Néel | David-Néel
+Alexandre Arnoux | Arnoux
+Alexandre Bisson | Bisson
+Alexandre Chatrian | Chatrian
+Alexandre de Bernay | Bernay | de Bernay
+Alexandre Dumas | Alexandre Dumas père | Dumas | Dumas père
+Alexandre Dumas fils
+Alexandre Guiraud | Guiraud
+Alexandre Hardy | Hardy
+Alexandre Jardin
+Alexandre Najjar | Najjar
+Alexandre Soumet
+Alexis Bouvier
+Alexis de Tocqueville | de Tocqueville | Tocqueville
+Alexis Jenni | Jenni
+Alexis Michalik | Michalik
+Alexis Piron | Piron
+Alfred Assollant | Assollant
+Alfred Capus | Capus
+Alfred de Musset | de Musset | Musset
+Alfred de Vigny | de Vigny | Vigny
+Alfred Hennequin
+Alfred Jarry | Jarry
+Alice de Chambrier | Chambrier | de Chambrier
+Aloysius Bertrand | Bertrand
+Alphonse Allais | Allais
+Alphonse Daudet | Daudet
+Alphonse de Lamartine | de Lamartine | Lamartine
+Alphonse Esquiros | Esquiros
+Alphonse Karr | Karr
+Alphonse Royer | Royer
+Amable Tastu | Tastu
+Amadou Hampâté Bâ | Hampâté Bâ
+Amanda Sthers | Sthers
+Amédée Achard
+Amélie Gex | Gex
+Amélie Nothomb | Nothomb
+Amin Maalouf | Maalouf
+Aminata Sow Fall | Fall | Sow Fall
+Anaïs Barbeau-Lavalette | Barbeau-Lavalette
+Anaïs Ségalas | Ségalas
+Ananda Devi
+Anatole France | Anatole François Thibault
+Anatole Le Braz | Le Braz
+André Baillon
+André Bellessort | Bellessort
+André Billy | Billy
+André Breton | Breton
+André Chamson | Chamson
+André Chénier | Chénier
+André Comte-Sponville | Comte-Sponville
+André Corthis | Corthis
+André Dhôtel | Dhôtel
+André-Ferdinand Hérold | Hérold
+André Fontainas
+André Gide | Gide
+André Glucksmann | Glucksmann
+André Gorz | Gorz
+André Léo
+André Lichtenberger | Lichtenberger
+André Malraux | Malraux
+André Maurois | Maurois
+André Obey | Obey
+André-Paul Duchâteau | Duchâteau
+André Pieyre de Mandiargues | de Mandiargues | Mandiargues | Pieyre de Mandiargues
+André-Robert Andréa de Nerciat | Andréa de Nerciat | de Nerciat | Nerciat
+André Roussin | Roussin
+André Salmon | Salmon
+André Schwarz-Bart | Schwarz-Bart
+André Spire | Spire
+André Suarès | Suarès
+André Theuriet | Theuriet
+André Van Hasselt | Van Hasselt
+Andrée A. Michaud | Andrée Michaud
+Andrée Chedid | Chedid
+Andreï Makine | Makine
+Angèle Bassolé-Ouédraogo | Bassolé-Ouédraogo
+Angelo Rinaldi | Rinaldi
+Ann Scott | Scott
+Anna de Noailles | de Noailles | Noailles
+Anna Gavalda | Gavalda
+Anna Karina | Karina
+Anna Langfus | Langfus
+Anne Cuneo | Cuneo
+Anne de Graville | de Graville | Graville
+Anne de Rochechouart de Mortemart | de Mortemart | Mortemart
+Anne Golon | Golon
+Anne Hébert | Hébert
+Anne-Marie Alonzo | Alonzo
+Anne-Marie du Boccage | du Boccage
+Anne-Marie Garat | Garat
+Anne-Thérèse de Marguenat de Courcelles | Courcelles | de Courcelles
+Anne Wiazemsky | Wiazemsky
+Annie Ernaux | Ernaux
+Anthony Phelps | Phelps
+Antoine Arnauld | Arnauld
+Antoine Blondin | Blondin
+Antoine Bret | Bret
+Antoine Compagnon
+Antoine de La Sale
+Antoine de Montchrestien | de Montchrestien | Montchrestien
+Antoine de Rivarol | de Rivarol | Rivarol
+Antoine de Saint-Exupéry | de Saint-Exupéry | Saint-Ex | Saint-Exupéry
+Antoine Fabre d'Olivet | d'Olivet | Fabre d'Olivet
+Antoine Furetière | Furetière
+Antoine Galland | Galland
+Antoine Godeau | Godeau
+Antoine Hamilton | Hamilton
+Antoine Houdar de La Motte | Houdar de La Motte
+Antoine Léonard Thomas | Léonard Thomas
+Antoine-Vincent Arnault | Arnault
+Antoine Vitez | Vitez
+Antoine Volodine | Volodine
+Antoinette Des Houlières | Des Houlières
+Antonin Artaud | Artaud
+Antonine Maillet
+Antony Deschamps
+Armand Gatti | Gatti
+Armand Lanoux | Lanoux
+Armand Renaud
+Armand Robin
+Armand Salacrou | Salacrou
+Armand Silvestre | Silvestre
+Armen Lubin | Lubin
+Arnaud Berquin | Berquin
+Arnoul Gréban | Gréban
+Arsène Houssaye | Houssaye
+Arthur Adamov | Adamov
+Arthur Bernède | Bernède
+Arthur Cravan | Cravan
+Arthur de Gobineau | de Gobineau | Gobineau
+Arthur Rimbaud | Rimbaud
+Assia Djebar | Djebar
+Astolphe de Custine | Custine | de Custine
+Auguste Angellier | Angellier
+Auguste Anicet-Bourgeois | Anicet-Bourgeois
+Auguste Barbier
+Auguste Brizeux | Brizeux
+Auguste Comte
+Auguste de Châtillon | Châtillon | de Châtillon
+Auguste de Forbin | de Forbin | Forbin
+Auguste de Villiers de L'Isle-Adam | de L'Isle-Adam | L'Isle-Adam
+Auguste Lacaussade | Lacaussade
+Auguste Maquet | Maquet
+Auguste Vacquerie | Vacquerie
+Augustine-Malvina Blanchecotte | Blanchecotte
+Azouz Begag | Begag
+Barbara Cassin | Cassin
+Barbara Juliane von Krüdener | Juliane von Krüdener | von Krüdener
+Barthélémy Aneau | Aneau
+Béatrice Lalinon Gbado | Gbado | Lalinon Gbado
+Béatrix Beck | Beck
+Benjamin Constant | Constant
+Benjamin Fondane | Fondane
+Benjamin Péret
+Benoît de Sainte-Maure | de Sainte-Maure | Sainte-Maure
+Benoît Peeters | Peeters
+Benoîte Groult | Groult
+Bernard Clavel | Clavel
+Bernard Dadié | Dadié
+Bernard de La Monnoye | La Monnoye
+Bernard-Henri Lévy | BHL
+Bernard-Joseph Saurin | Saurin
+Bernard Lazare | Lazare
+Bernard Le Bouyer de Fontenelle | de Fontenelle | Fontenelle
+Bernard-Marie Koltès | Koltès
+Bernard Minier | Minier
+Bernard Noël
+Bernard Werber | Werber
+Béroul
+Bertrand de Bar-sur-Aube | Bar-sur-Aube | de Bar-sur-Aube
+Bertrand Poirot-Delpech | Poirot-Delpech
+Birago Diop
+Blaise Cendrars | Cendrars | Frédéric Sauser
+Blaise de Monluc | de Monluc | Monluc | Montluc
+Blaise Pascal | Pascal
+Blondel de Nesle | de Nesle | Nesle
+Bonaventure Des Périers | Des Périers
+Boris Vian | Vernon Sullivan | Vian
+Boualem Sansal | Sansal
+Boubacar Boris Diop | Boris Diop
+Brantôme | Pierre de Bourdeille
+Brigitte Aubert | Aubert
+Brigitte Giraud | Giraud
+Calixthe Beyala | Beyala
+Camara Nangala | Nangala
+Camille Flammarion | Flammarion
+Camille Laurens | Laurens
+Camille Lemonnier | Lemonnier
+Camille Mauclair | Mauclair
+Cardinal de Retz | Jean-François Paul de Gondi | Paul de Gondi | Retz
+Carmontelle
+Carole Fréchette
+Caroline Lamarche | Lamarche
+Casimir Delavigne | Delavigne
+Catherine Bernard
+Catherine Clément
+Catherine Colomb | Colomb
+Catherine de Parthenay | de Parthenay | Parthenay
+Catherine Pozzi | Pozzi
+Catulle Mendès | Mendès
+Cécile Aubry | Aubry
+Cédric Marshall Kissy | Kissy | Marshall Kissy
+César Vichard de Saint-Réal | de Saint-Réal | Saint-Réal | Vichard de Saint-Réal
+Chantal Delsol | Delsol
+Chantal Thomas
+Charles-Augustin Sainte-Beuve | Sainte-Beuve
+Charles Baudelaire | Baudelaire
+Charles Collé
+Charles Coypeau d'Assoucy | Coypeau d'Assoucy | d'Assoucy
+Charles Cros | Cros
+Charles d'Orléans
+Charles Dantzig | Dantzig
+Charles de Bernard | de Bernard
+Charles de Brosses | de Brosses
+Charles De Coster | Coster | De Coster
+Charles de Mazade | de Mazade | Mazade
+Charles de Rémusat | de Rémusat | Rémusat
+Charles de Saint-Évremond | de Saint-Évremond | Saint-Évremond
+Charles Derennes | Derennes
+Charles Didier
+Charles Dufresny | Dufresny
+Charles Exbrayat | Exbrayat
+Charles Ferdinand Ramuz | C. F. Ramuz | Ferdinand Ramuz | Ramuz
+Charles Fourier | Fourier
+Charles-François Tiphaigne de La Roche | Tiphaigne de La Roche
+Charles Grandmougin | Grandmougin
+Charles Guérin
+Charles-Guillaume Étienne
+Charles Hubert Millevoye | Hubert Millevoye | Millevoye
+Charles-Irénée Castel de Saint-Pierre | Castel de Saint-Pierre | de Saint-Pierre | Saint-Pierre
+Charles-Joseph de Ligne | de Ligne | Prince de Ligne
+Charles-Julien Lioult de Chênedollé | Chênedollé | de Chênedollé | Lioult de Chênedollé
+Charles Le Goffic | Le Goffic
+Charles-Louis Philippe
+Charles Maurras | Maurras
+Charles Monselet | Monselet
+Charles Nodier | Nodier
+Charles Nokan | Nokan
+Charles Nuitter | Nuitter
+Charles Palissot de Montenoy | de Montenoy | Montenoy | Palissot de Montenoy
+Charles Péguy | Péguy
+Charles Perrault | Perrault
+Charles Pinot Duclos | Duclos | Pinot Duclos
+Charles Plisnier | Plisnier
+Charles-Simon Favart | Favart
+Charles Sorel | Sorel
+Charles Van Lerberghe | Van Lerberghe
+Charles Vildrac | Vildrac
+Charlotte Aïssé | Aïssé
+Charlotte Delbo | Delbo
+Charlotte-Rose de Caumont La Force
+Le Châtelain de Coucy
+Cheikh Hamidou Kane | Hamidou Kane | Kane
+Chloé Delaume | Delaume
+Chrétien de Troyes
+Christian Bobin | Bobin
+Christian Dotremont | Dotremont
+Christian Jacq | Jacq
+Christian Palustran | Palustran
+Christiane Rochefort | Rochefort
+Christine Angot | Angot
+Christine Arnothy | Arnothy
+Christine Beaulieu | Beaulieu
+Christine de Pizan | Christine de Pisan | de Pizan | Pizan
+Christine de Rivoyre | de Rivoyre | Rivoyre
+Claire de Duras | de Duras
+Claire Etcherelli | Etcherelli
+Claire Martin
+Clairville
+Claude-Adrien Helvétius | Helvétius
+Claude Aveline | Aveline
+Claude Carloman de Rulhière | Carloman de Rulhière | de Rulhière | Rulhière
+Claude Esteban | Esteban
+Claude Farrère | Farrère
+Claude-Henri de Fusée de Voisenon | de Voisenon | Voisenon
+Claude-Joseph Dorat | Dorat
+Claude Ollier | Ollier
+Claude-Prosper Jolyot de Crébillon | Crébillon | Crébillon fils | de Crébillon | Jolyot de Crébillon
+Claude Roy
+Claude Simon
+Claude Tillier | Tillier
+Claudine Guérin de Tencin | de Tencin | Guérin de Tencin | Tencin
+Clément Marot | Marot
+Clément Pansaers | Pansaers
+Clotilde de Surville | de Surville | Surville
+Clovis Hugues
+Colette | Sidonie-Gabrielle Colette
+Comtesse de Ségur | de Ségur | Ségur | Sophie de Ségur | Sophie Rostopchine
+Conon de Béthune
+Conrad Detrez | Detrez
+Constance de Théis | de Théis | Théis
+Copi
+Cornelius Castoriadis | Castoriadis
+Dan Franck
+Daniel Boulanger
+Daniel de Roulet | de Roulet | Roulet
+Daniel Pennac | Pennac
+Daniel-Rops
+Danièle Sallenave | Sallenave
+Dany Laferrière | Laferrière
+David Diop | Diop
+David Foenkinos | Foenkinos
+Déborah Heissler | Heissler
+Delphine de Girardin | de Girardin | Girardin
+Delphine de Vigan | de Vigan | Vigan
+Delphine Horvilleur | Horvilleur
+Denis de Rougemont | de Rougemont | Rougemont
+Denis Diderot | Diderot
+Denis Guedj | Guedj
+Didier Daeninckx | Daeninckx
+Didier Decoin | Decoin
+Didier Eribon | Eribon
+Didier van Cauwelaert | van Cauwelaert
+Djaïli Amadou Amal | Amadou Amal | Amal
+Djibril Tamsir Niane | Niane | Tamsir Niane
+Dominique Aury | Aury
+Dominique Bona | Bona
+Dominique Fernandez | Fernandez
+Dominique Fortier | Fortier
+Dominique Rolin
+Driss Chraibi | Chraibi
+Dumanoir
+Édélestand du Méril | du Méril
+Edgar Morin | Morin
+Edgar Quinet | Quinet
+Édith Thomas
+Edme Boursault | Boursault
+Edmond About
+Edmond Amran El Maleh | Amran El Maleh | Maleh
+Edmond de Goncourt | de Goncourt | Goncourt
+Edmond Fleg | Fleg
+Edmond Gondinet | Gondinet
+Edmond Haraucourt | Haraucourt
+Edmond Jabès | Jabès
+Edmond Jaloux
+Edmond Lepelletier | Lepelletier
+Edmond Picard | Picard
+Edmond Rostand | Rostand
+Édouard Brisebarre | Brisebarre
+Édouard Dujardin | Dujardin
+Édouard Fournier
+Édouard Glissant | Glissant
+Édouard Grenier
+Édouard Lefebvre de Laboulaye | de Laboulaye | Laboulaye | Lefebvre de Laboulaye
+Édouard Louis
+Édouard Pailleron | Pailleron
+Édouard Rod | Rod
+Édouard Schuré | Schuré
+Élie Berthet | Berthet
+Élisa Mercœur | Mercœur
+Élisabeth Badinter | Badinter
+Élisabeth de Gramont | de Gramont | Gramont
+Élisabeth-Sophie Chéron | Chéron
+Élisabeth Vonarburg | Vonarburg
+Éloy d'Amerval | d'Amerval
+Elsa Triolet | Triolet
+Emil Cioran | Cioran
+Émile Augier | Augier
+Émile Bergerat | Bergerat
+Émile de Kératry | de Kératry | Kératry
+Émile de Najac | de Najac | Najac
+Émile Deschamps
+Émile Gaboriau | Gaboriau
+Émile Guillaumin | Guillaumin
+Émile Henriot | Henriot
+Émile Littré | Littré
+Émile Moreau
+Émile Moselly | Moselly
+Émile Nelligan | Nelligan
+Émile Ollivier | Ollivier
+Émile Souvestre | Souvestre
+Emile Verhaeren | Verhaeren
+Émile Zola | Zola
+Emmanuel Bove | Bove
+Emmanuel Carrère | Carrère
+Emmanuel Levinas | Levinas
+Emmanuel Mounier | Mounier
+Emmanuel Roblès | Roblès
+Emmanuèle Bernheim | Bernheim
+Emmelie Prophète
+Éric-Emmanuel Schmitt | Schmitt
+Éric Vuillard | Vuillard
+Erik L'Homme
+Erik Orsenna | Orsenna
+Ernest d'Hervilly | d'Hervilly
+Ernest Feydeau
+Ernest Hello
+Ernest Legouvé | Legouvé
+Ernest Pérochon | Pérochon
+Ernest Psichari | Psichari
+Ernest Renan | Renan
+Ernest Roze
+Etel Adnan | Adnan
+Étienne Arago
+Étienne Bonnot de Condillac | Bonnot de Condillac | Condillac | de Condillac
+Étienne de Jouy | de Jouy | Jouy
+Étienne de La Boétie | de La Boétie
+Étienne Dolet | Dolet
+Étienne Gilson | Gilson
+Étienne Jodelle | Jodelle
+Étienne Pasquier | Pasquier
+Étienne Pivert de Senancour | de Senancour | Pivert de Senancour | Senancour
+Eugène Brieux | Brieux
+Eugène Cormon | Cormon
+Eugène Dabit | Dabit
+Eugène de Mirecourt | de Mirecourt | Mirecourt
+Eugène Demolder | Demolder
+Eugène Grangé
+Eugène Guillevic | Guillevic
+Eugène Ionesco | Ionesco
+Eugène Labiche | Labiche
+Eugène Le Roy
+Eugène Lefébure | Lefébure
+Eugène Manuel
+Eugène Pelletan | Pelletan
+Eugène Pottier | Pottier
+Eugène Rambert | Rambert
+Eugène Savitzkaya | Savitzkaya
+Eugène Scribe | Scribe
+Eugène Sue | Sue
+Eugénie Foa | Foa
+Eugénie Niboyet | Niboyet
+Eustache Deschamps | Deschamps
+Évariste de Parny | de Parny | Parny
+Évelyne Trouillot
+Fabre d'Églantine | d'Églantine
+Fabrice Colin | Colin
+Fabrice Hadjadj | Hadjadj
+Fadhma Aït Mansour Amrouche | Aït Mansour Amrouche
+Fanny Clar | Clar
+Fanny de Beauharnais | Beauharnais | de Beauharnais
+Fatima Gallaire | Gallaire
+Fatou Diome | Diome
+Fatou Keïta | Keïta
+Félicien Marceau | Marceau
+Félicité de Genlis | de Genlis | Genlis | Madame de Genlis
+Félicité de La Mennais | de La Mennais
+Félix Arvers | Arvers
+Félix Couchoro | Couchoro
+Félix Guattari | Guattari
+Félix Pyat | Pyat
+Fénelon | François de Salignac de La Mothe-Fénelon
+Fernand Crommelynck | Crommelynck
+Fernand Gregh | Gregh
+Fernand Hibbert | Hibbert
+Fernando Arrabal | Arrabal
+Flora Tristan
+Flore Hazoumé | Hazoumé
+Florent Carton dit Dancourt | Carton dit Dancourt | Dancourt
+Florian Zeller | Zeller
+Fortuné du Boisgobey | Boisgobey
+Fouad Laroui
+Franc-Nohain
+Francis Carco | Carco
+Francis de Croisset | Croisset | de Croisset
+Francis de Miomandre | de Miomandre | Miomandre
+Francis Jammes | Jammes
+Francis Picabia | Picabia
+Francis Ponge | Ponge
+Francis Vielé-Griffin | Vielé-Griffin
+Francis Walder | Walder
+Franck Thilliez | Thilliez
+François Andrieux | Andrieux
+François Augiéras | Augiéras
+François-Augustin de Paradis de Moncrif | de Moncrif | Moncrif
+François Béroalde de Verville | Béroalde de Verville | de Verville | Verville
+François Billetdoux | Billetdoux
+François Bon
+François Cavanna | Cavanna
+François-Charles Panard | Panard
+François Cheng
+François Coppée | Coppée
+François de Belleforest | Belleforest | de Belleforest
+François de Curel | Curel | de Curel
+François de La Mothe Le Vayer | Le Vayer
+François de La Rochefoucauld | La Rochefoucauld
+François de Malherbe | de Malherbe | Malherbe
+François de Sales
+François Emmanuel
+François Guillaume Ducray-Duminil | Ducray-Duminil | Guillaume Ducray-Duminil
+François Hédelin | Hédelin
+François Jean de Chastellux | Chastellux | de Chastellux | Jean de Chastellux
+François-Joachim de Pierre de Bernis | Bernis | de Bernis
+François Just Marie Raynouard | Just Marie Raynouard | Raynouard
+François Le Métel de Boisrobert | Boisrobert | de Boisrobert
+François-Marie Luzel | Luzel
+François Maspero | Maspero
+François Mauriac | Mauriac
+François Maynard | Maynard
+François Nourissier | Nourissier
+François-Paul Alibert | Alibert
+François Ponsard
+François Rabelais | Rabelais
+François-René de Chateaubriand | Chateaubriand | de Chateaubriand
+François-Thomas-Marie de Baculard d'Arnaud | d'Arnaud
+François Villon | Villon
+Françoise d'Eaubonne | d'Eaubonne
+Françoise de Graffigny | de Graffigny | Graffigny
+Françoise Mallet-Joris | Mallet-Joris
+Françoise Pascal
+Françoise Sagan | Sagan
+Frankétienne
+Frantz Fanon | Fanon
+Franz Hellens | Hellens
+Fred Vargas | Vargas
+Frédéric Beigbeder | Beigbeder
+Frédéric Dard | Dard | San-Antonio
+Frédéric Mistral | Mistral
+Frédéric Soulié | Soulié
+Frédéric Titinga Pacéré | Pacéré | Titinga Pacéré
+Frédéric Vitoux | Vitoux
+Frédérick Tristan
+Frieda Ekotto | Ekotto
+G. Bruno
+Gabriel-Albert Aurier | Aurier
+Gabriel Chevallier | Chevallier
+Gabriel Faure | Faure
+Gabriel Ferry
+Gabriel Marcel
+Gabriel-Marie Legouvé
+Gabriel Matzneff | Matzneff
+Gabrielle Roy
+Gabrielle-Suzanne de Villeneuve | de Villeneuve | Villeneuve
+Gabrielle Wittkop | Wittkop
+Gaël Faye | Faye
+Gaétan Soucy | Soucy
+Gary Victor
+Gaspard Abeille
+Gaston Arman de Caillavet | Arman de Caillavet | Caillavet | de Caillavet
+Gaston Bachelard | Bachelard
+Gaston Couté
+Gaston Leroux | Leroux
+Gaston Miron | Miron
+Gatien de Courtilz de Sandras | de Sandras | Sandras
+Gautier de Coinci | Coinci | de Coinci
+Gautier de Costes de La Calprenède | La Calprenède
+Gédéon Tallemant des Réaux | Réaux | Tallemant des Réaux
+Geneviève Dormann | Dormann
+Gentil-Bernard
+Geoffroi de Charny | Charny | de Charny
+Geoffroi de La Tour Landry | Landry
+Geoffroi de Villehardouin | de Villehardouin | Villehardouin
+Georges Anglade | Anglade
+Georges Arnaud
+Georges Bataille | Bataille
+Georges Bernanos | Bernanos
+Georges Chastelain | Chastelain
+Georges Colomb | Christophe
+Georges Courteline | Courteline
+Georges Darien | Darien
+Georges de Peyrebrune | de Peyrebrune | Peyrebrune
+Georges de Porto-Riche | de Porto-Riche | Porto-Riche
+Georges de Scudéry
+Georges Didi-Huberman | Didi-Huberman
+Georges Duhamel | Duhamel
+Georges Eekhoud | Eekhoud
+Georges-Emmanuel Clancier | Clancier
+Georges Feydeau | Feydeau
+Georges Lafenestre | Lafenestre
+George Langelaan | Langelaan
+Georges Lecomte | Lecomte
+Georges-Louis Leclerc de Buffon | Buffon | de Buffon | Leclerc de Buffon
+Georges Ohnet | Ohnet
+Georges Perec | Perec
+Georges Ribemont-Dessaignes | Ribemont-Dessaignes
+Georges Rodenbach | Rodenbach
+George Sand | Aurore Dupin | Sand
+Georges Schéhadé | Schéhadé
+Georges Simenon | Simenon
+Gérard Chaliand | Chaliand
+Gérard de Nerval | de Nerval | Gérard Labrunie | Nerval
+Gérard de Villiers | de Villiers | Villiers
+Gérard Genette | Genette
+Gérard Klein | Klein
+Germain Delavigne
+Germain-François Poullain de Saint-Foix | de Saint-Foix | Poullain de Saint-Foix | Saint-Foix
+Germain Nouveau
+Germaine de Staël | de Staël | Madame de Staël | Staël
+Gilbert Cesbron | Cesbron
+Gilbert Delahaye | Delahaye
+Gilles Archambault | Archambault
+Gilles Corrozet | Corrozet
+Gilles Deleuze | Deleuze
+Gilles Leroy
+Gilles Perrault
+Gisèle Pineau | Pineau
+Gonzague Saint-Bris | Saint-Bris
+Gossuin de Metz | de Metz
+Gratien Gélinas | Gélinas
+Grégoire Delacourt | Delacourt
+Grégoire Le Roy
+Guillaume Amfrye de Chaulieu | Amfrye de Chaulieu | Chaulieu | de Chaulieu
+Guillaume Apollinaire | Apollinaire | Wilhelm de Kostrowitzky
+Guillaume Bouchet | Bouchet
+Guillaume Colletet | Colletet
+Guillaume de Lorris | de Lorris
+Guillaume de Machaut | de Machaut | Machaut
+Guillaume de Saluste Du Bartas | Bartas
+Guillaume Joseph Gabriel de La Landelle | Joseph Gabriel de La Landelle | La Landelle
+Guillaume Musso | Musso
+Gustave Aimard | Aimard
+Gustave Flaubert | Flaubert
+Gustave Kahn | Kahn
+Gustave Le Rouge
+Gustave Roud | Roud
+Guy Chantepleure | Chantepleure
+Guy de Maupassant | de Maupassant | Maupassant
+Guy de Pourtalès | de Pourtalès | Pourtalès
+Guy Debord | Debord
+Guy du Faur de Pibrac | de Pibrac | Pibrac
+Guy Goffette | Goffette
+Guy Hocquenghem | Hocquenghem
+Guy Mazeline | Mazeline
+Gwenaëlle Aubry
+Han Ryner | Ryner
+Hassan Aourid | Aourid
+Hector Bianciotti | Bianciotti
+Hector Crémieux | Crémieux
+Hector de Saint-Denys Garneau | Garneau
+Hector Malot | Malot
+Hégésippe Moreau
+Hélène Cixous | Cixous
+Hélène Dorion | Dorion
+Hélène Grémillon | Grémillon
+Hélène Vacaresco | Vacaresco
+Hélinand de Froidmont | de Froidmont | Froidmont
+Hélisenne de Crenne | Crenne | de Crenne
+Hemley Boum
+Henri Ardel | Ardel
+Henri Bachelin | Bachelin
+Henri Barbusse | Barbusse
+Henri Béraud | Béraud
+Henri Bergson | Bergson
+Henri Bernstein | Bernstein
+Henri Blaze de Bury | Blaze de Bury | Bury | de Bury
+Henri Bosco | Bosco
+Henri Cazalis | Cazalis
+Henri Chantavoine | Chantavoine
+Henri Charrière | Charrière | Papillon
+Henri de Bornier | Bornier | de Bornier
+Henri de Régnier | de Régnier | Régnier
+Henri de Valenciennes | de Valenciennes
+Henri Duvernois | Duvernois
+Henri Fauconnier | Fauconnier
+Henri-Frédéric Amiel | Amiel
+Henri Ghéon | Ghéon
+Henri Jeanson | Jeanson
+Henri-Joseph Dulaurens | Dulaurens
+Henri Lavedan | Lavedan
+Henri Lopes | Lopes
+Henri Meilhac | Meilhac
+Henri Meschonnic | Meschonnic
+Henri Michaux | Michaux
+Henri Pourrat | Pourrat
+Henri Queffélec | Queffélec
+Henri-René Lenormand | Lenormand
+Henri Rivière
+Henri Rochefort
+Henri Thomas
+Henri Troyat | Troyat
+Henri Vernes
+Henriette-Julie de Castelnau de Murat | de Murat | Murat
+Henry Bataille
+Henry Bauchau | Bauchau
+Henry Becque | Becque
+Henry Bordeaux
+Henry Céard | Céard
+Henry de Montherlant | de Montherlant | Montherlant
+Henry Gréville | Gréville
+Henry Monnier | Monnier
+Henry Murger | Murger
+Hermine Lecomte du Nouÿ | Lecomte du Nouÿ | du Nouÿ
+Hervé Bazin | Bazin
+Hervé Guibert | Guibert
+Hervé Le Tellier | Le Tellier
+Hilaire d'Orléans | d'Orléans
+Hippolyte Bis
+Hippolyte Fierens-Gevaert | Fierens-Gevaert
+Hippolyte Taine | Taine
+Honorat de Bueil de Racan | de Racan | Racan
+Honoré d'Urfé | d'Urfé
+Honoré de Balzac | Balzac | de Balzac
+Hortense Allart | Allart
+Hubert Aquin | Aquin
+Hue de Rotelande | de Rotelande | Rotelande
+Ilarie Voronca | Voronca
+Irène Némirovsky | Némirovsky
+Isaac de Benserade | Benserade | de Benserade
+Isabelle de Charrière | de Charrière
+Isabelle de Montolieu | de Montolieu | Montolieu
+Isabelle Eberhardt | Eberhardt
+Isabelle Kaiser | Kaiser
+Isidore Taylor | Taylor
+Iwan Gilkin | Gilkin
+J.-H. Rosny aîné | Rosny aîné
+J. M. G. Le Clézio | Le Clézio | Jean-Marie Gustave Le Clézio | Jean-Marie Le Clézio
+Jacques-Antoine de Révéroni Saint-Cyr | Saint-Cyr
+Jacques Arago
+Jacques Audiberti | Audiberti
+Jacques-Bénigne Bossuet | Bossuet
+Jacques Bergier | Bergier
+Jacques Bouveresse | Bouveresse
+Jacques Brault | Brault
+Jacques Cazotte | Cazotte
+Jacques Chardonne | Chardonne
+Jacques Chessex | Chessex
+Jacques Collin de Plancy | Collin de Plancy | de Plancy | Plancy
+Jacques Copeau
+Jacques d’Adelswärd-Fersen | d’Adelswärd-Fersen
+Jacques de Lacretelle | de Lacretelle | Lacretelle
+Jacques Delille | Delille
+Jacques Derrida | Derrida
+Jacques Deval | Deval
+Jacques Dupin | Dupin
+Jacques Ellul | Ellul
+Jacques Ferron | Ferron
+Jacques-François Ancelot
+Jacques Godbout | Godbout
+Jacques Grévin | Grévin
+Jacques-Henri Bernardin de Saint-Pierre | Bernardin de Saint-Pierre
+Jacques Jouet
+Jacques Lacarrière | Lacarrière
+Jacques Laurent
+Jacques Maritain | Maritain
+Jacques Normand
+Jacques Peletier du Mans
+Jacques-Pierre Amette | Amette
+Jacques Poulin | Poulin
+Jacques Pradon | Pradon
+Jacques Prévert | Prévert
+Jacques Rancière | Rancière
+Jacques Rigaut | Rigaut
+Jacques Rivière
+Jacques Roubaud | Roubaud
+Jacques Roumain
+Jacques Stephen Alexis | Stephen Alexis
+Jacques Sternberg | Sternberg
+Jacques Vaché
+Jacqueline Harpman | Harpman
+Jacqueline Pascal
+James Darmesteter | Darmesteter
+Jan Potocki | Potocki
+Jane de la Vaudère | de la Vaudère
+Jane Dieulafoy | Dieulafoy
+Jean Aicard | Aicard
+Jean Ajalbert | Ajalbert
+Jean Amrouche
+Jean Anouilh | Anouilh
+Jean-Antoine de Baïf | Baïf | de Baïf
+Jean-Antoine Roucher | Roucher
+Jean-Baptiste Andrea | Andrea
+Jean-Baptiste Boyer d'Argens | Boyer d'Argens | d'Argens
+Jean Baptiste Clément | Baptiste Clément
+Jean-Baptiste Del Amo | Amo | Del Amo
+Jean-Baptiste Gresset | Gresset
+Jean-Baptiste Louvet de Couvray | Couvray | de Couvray | Louvet de Couvray
+Jean-Baptiste Rousseau
+Jean Baudrillard | Baudrillard
+Jean Bertaut | Bertaut
+Jean Bertheroy | Bertheroy
+Jean Bodel | Bodel
+Jean Bodin | Bodin
+Jean Calvin | Calvin
+Jean Carrière
+Jean Cassou | Cassou
+Jean Cau | Cau
+Jean Cayrol | Cayrol
+Jean Chapelain | Chapelain
+Jean-Christophe Grangé | Grangé
+Jean-Christophe Rufin | Rufin
+Jean-Claude Carrière
+Jean-Claude Germain
+Jean-Claude Izzo | Izzo
+Jean-Claude Michéa | Michéa
+Jean Cocteau | Cocteau
+Jean d'Ormesson | d'Ormesson
+Jean de Brunhoff | Brunhoff | de Brunhoff
+Jean de Joinville | de Joinville | Joinville
+Jean de La Bruyère | de La Bruyère
+Jean de La Fontaine | de La Fontaine | Lafontaine
+Jean de La Taille
+Jean de La Varende | La Varende
+Jean de Meung | de Meung | Jean de Meun | Meung
+Jean de Nostredame | de Nostredame | Nostredame
+Jean de Rotrou | de Rotrou | Rotrou
+Jean de Sponde | de Sponde | Sponde
+Jean Desmarets de Saint-Sorlin | de Saint-Sorlin | Desmarets de Saint-Sorlin | Saint-Sorlin
+Jean Dutourd | Dutourd
+Jean Echenoz | Echenoz
+Jean-François de La Harpe
+Jean-François de Saint-Lambert | de Saint-Lambert | Saint-Lambert
+Jean-François Ducis | Ducis
+Jean-François Lyotard | Lyotard
+Jean-François Marmontel | Marmontel
+Jean-François Regnard | Regnard
+Jean-François Revel | Revel
+Jean Froissart | Froissart
+Jean Genet | Genet
+Jean Giono | Giono
+Jean Giraudoux | Giraudoux
+Jean Grenier
+Jean Guéhenno | Guéhenno
+Jean Guitton | Guitton
+Jean Hatzfeld | Hatzfeld
+Jean-Henri Fabre | Fabre
+Jean II Jouvenel des Ursins | II Jouvenel des Ursins | des Ursins
+Jean-Jacques Boissard | Boissard
+Jean-Jacques Lefranc de Pompignan | de Pompignan | Lefranc de Pompignan | Pompignan
+Jean-Jacques Rousseau | Rousseau
+Jean-Joseph Rabearivelo | Rabearivelo
+Jean-Joseph Renaud
+Jean-Joseph Vadé | Vadé
+Jean Le Rond d'Alembert | d'Alembert
+Jean Lemaire de Belges
+Jean Lombard | Lombard
+Jean Lorrain | Lorrain
+Jean-Louis Curtis | Curtis
+Jean-Louis Fournier | Fournier
+Jean-Louis Vaudoyer | Vaudoyer
+Jean-Luc Benoziglio | Benoziglio
+Jean-Luc Lagarce | Lagarce
+Jean-Luc Nancy | Nancy
+Jean Macé | Macé
+Jean Mairet | Mairet
+Jean Malaquais | Malaquais
+Jean-Marie Adiaffi | Adiaffi
+Jean-Marie Guyau | Guyau
+Jean-Marie Perrot | Perrot
+Jean-Marie Rouart | Rouart
+Jean Marot
+Jean Métellus | Métellus
+Jean-Michel Guenassia | Guenassia
+Jean-Michel Ribes | Ribes
+Jean Molinet | Molinet
+Jean Moréas | Moréas
+Jean-Nicolas Bouilly | Bouilly
+Jean Passerat | Passerat
+Jean-Patrick Manchette
+Jean-Paul Didierlaurent | Didierlaurent
+Jean-Paul Dubois | Dubois
+Jean-Paul Sartre | Sartre
+Jean Paulhan | Paulhan
+Jean-Philippe Toussaint | Toussaint
+Jean-Pierre Chabrol | Chabrol
+Jean-Pierre Claris de Florian | Claris de Florian | de Florian | Florian
+Jean-Pierre Duprey | Duprey
+Jean-Pierre Faye
+Jean-Pierre Vernant | Vernant
+Jean Pliya | Pliya
+Jean Poiret | Poiret
+Jean-Pons-Guillaume Viennet | Viennet
+Jean Portante | Portante
+Jean Prévost
+Jean Racine | Racine
+Jean Raspail | Raspail
+Jean Ray | Ray
+Jean Reboul | Reboul
+Jean Regnault de Segrais | de Segrais | Regnault de Segrais | Segrais
+Jean-Richard Bloch | Bloch
+Jean Richepin | Richepin
+Jean Rostand
+Jean Rouaud | Rouaud
+Jean Sénac | Sénac
+Jean Sirmond | Sirmond
+Jean Tardieu | Tardieu
+Jean Teulé | Teulé
+Jean Van Hamme | Van Hamme
+Jean Vautrin | Vautrin
+Jeanne Galzy | Galzy
+Jeanne Hersch | Hersch
+Jeanne Loiseau | Loiseau
+Jeanne-Marie Bouvier de La Motte, madame Guyon | Bouvier de La Motte, madame Guyon | Guyon
+Jeanne-Marie Leprince de Beaumont | Leprince de Beaumont | Madame Leprince de Beaumont
+Jehan d'Authon | d'Authon
+Jehan-Rictus
+Jérôme Ferrari | Ferrari
+Jérôme Tharaud | Tharaud
+Joachim du Bellay | du Bellay
+Joachim Gasquet | Gasquet
+Jocelyne Saucier | Saucier
+Joë Bousquet | Bousquet
+Joël Dicker | Dicker
+John-Antoine Nau | Nau
+Jonathan Littell | Littell
+Jorge Semprún | Semprún
+Joris-Karl Huysmans | Huysmans
+José Giovanni | Giovanni
+José-Maria de Heredia | de Heredia | Heredia
+Joseph Autran | Autran
+Joseph Bédier | Bédier
+Joseph Bouchardy | Bouchardy
+Joseph-Charles Mardrus | Mardrus
+Joseph d'Arbaud | d'Arbaud
+Joseph de Maistre | de Maistre | Maistre
+Joseph Déjacque | Déjacque
+Joseph Delteil | Delteil
+Joseph Fiévée | Fiévée
+Joseph Joffo | Joffo
+Joseph Joubert | Joubert
+Joseph Kessel | Kessel
+Joseph Malègue | Malègue
+Joseph Méry | Méry
+Joseph Roumanille | Roumanille
+Joséphin Péladan | Péladan
+Joséphin Soulary | Soulary
+Joséphine Bacon
+Joséphine-Blanche Bouchet
+Josué Guébo | Guébo
+Judith Gautier
+Jules Barbey d’Aurevilly | Barbey d’Aurevilly | d’Aurevilly
+Jules Barbier
+Jules Bois
+Jules Champfleury | Champfleury
+Jules Claretie | Claretie
+Jules de Goncourt
+Jules-Henri Vernoy de Saint-Georges | de Saint-Georges | Saint-Georges | Vernoy de Saint-Georges
+Jules Janin | Janin
+Jules Laforgue | Laforgue
+Jules Lefèvre-Deumier | Lefèvre-Deumier
+Jules Lemaître
+Jules Lermina | Lermina
+Jules Mary
+Jules Michelet | Michelet
+Jules Renard | Renard
+Jules Romains | Romains
+Jules Roy
+Jules Sandeau | Sandeau
+Jules Supervielle | Supervielle
+Jules Vallès | Vallès
+Jules Verne | Verne
+Julia Daudet
+Julia Kristeva | Kristeva
+Julie Candeille | Candeille
+Julie de Lespinasse | de Lespinasse | Lespinasse
+Julien Benda | Benda
+Julien Gracq | Gracq
+Julien Green | Green
+Julien Offray de La Mettrie | La Mettrie | Offray de La Mettrie
+Juliette Adam
+Juliette Benzoni | Benzoni
+Justin Lhérisson | Lhérisson
+Justine Favart
+Justine Lévy
+Kama Sywor Kamanda | Kamanda | Sywor Kamanda
+Kamel Daoud | Daoud
+Kaouther Adimi | Adimi
+Karine Tuil | Tuil
+Kateb Yacine | Kateb
+Katherine Pancol | Pancol
+Ken Bugul | Bugul
+Kenizé Mourad | Mourad
+Kettly Mars
+Khadi Hane | Hane
+Kim Thúy | Thúy
+Kossi Efoui | Efoui
+Lanza del Vasto | del Vasto | Vasto
+Laure Adler | Adler
+Laure Conan | Conan
+Laure Junot d’Abrantès | d’Abrantès | Junot d’Abrantès
+Laurence Cossé | Cossé
+Laurent Binet | Binet
+Laurent Gaudé | Gaudé
+Laurent Mauvignier | Mauvignier
+Laurent Tailhade | Tailhade
+Lautréamont | Comte de Lautréamont | Isidore Ducasse
+Leconte de Lisle
+Leïla Slimani | Slimani
+Léo Malet | Malet
+Léon Bloy | Bloy
+Léon Cladel
+Léon Daudet
+Léon Dierx | Dierx
+Léon Frapié | Frapié
+Léon-Gontran Damas | Damas
+Léon Gozlan | Gozlan
+Léon Halévy
+Léon Hennique | Hennique
+Léon-Paul Fargue | Fargue
+Léon Werth | Werth
+Léonie d’Aunet | d’Aunet
+Léonora Miano | Miano
+Léopold Sédar Senghor | Sédar Senghor | Senghor
+Leslie Kaplan | Kaplan
+Liane de Pougy | de Pougy | Pougy
+Linda Lê
+Linda Maria Baros | Baros | Maria Baros
+Louis Althusser | Althusser
+Louis Aragon | Aragon
+Louis Archambault Dorvigny | Archambault Dorvigny | Dorvigny
+Louis-Benoît Picard
+Louis Bertrand
+Louis-Claude de Saint-Martin | de Saint-Martin | Saint-Martin
+Louis de Cahusac | Cahusac | de Cahusac
+Louis de Fontanes
+Louis de Jaucourt | de Jaucourt | Jaucourt
+Louis-Élisabeth de La Vergne de Tressan | de Tressan | Tressan
+Louis-Ferdinand Céline | Céline | Louis-Ferdinand Destouches
+Louis-François Jauffret | Jauffret
+Louis Gallet | Gallet
+Louis Guilloux | Guilloux
+Louis Hémon | Hémon
+Louis-Henri Boussenard | Boussenard
+Louis-Honoré Fréchette | Fréchette
+Louis-Hyacinthe Bouilhet | Bouilhet
+Louis-Jules Mancini-Mazarini | Mancini-Mazarini
+Louis Leroy
+Louis Ménard
+Louis Pauwels | Pauwels
+Louis Pergaud | Pergaud
+Louis Racine
+Louis Ratisbonne | Ratisbonne
+Louis-René des Forêts
+Louis-Sébastien Mercier | Mercier
+Louis Ulbach | Ulbach
+Louis Veuillot | Veuillot
+Louis-Xavier de Ricard | de Ricard | Ricard
+Louisa Siefert | Siefert
+Louise Colet | Colet
+Louise d'Épinay | d'Épinay
+Louise de Vilmorin | de Vilmorin | Vilmorin
+Louise Dupré | Dupré
+Louise Labé | Labé
+Louise Michel
+Louise-Victorine Ackermann | Ackermann
+Luc Ferry | Ferry
+Lucie Delarue-Mardrus | Delarue-Mardrus
+Lucie Faure-Goyau | Faure-Goyau
+Lucien-Anatole Prévost-Paradol | Prévost-Paradol
+Lucien Descaves | Descaves
+Lucien Fabre
+Lucien Rebatet | Rebatet
+Ludovic Halévy | Halévy
+Ludovic Vitet | Vitet
+Lydie Salvayre | Salvayre
+Lyonel Trouillot | Trouillot
+Madame de La Fayette | La Fayette | Lafayette | Madame de Lafayette
+Madame de Montesson | de Montesson | Montesson
+Madeleine-Angélique de Gomez | de Gomez | Gomez
+Madeleine de Scudéry | de Scudéry | Mademoiselle de Scudéry | Scudéry
+Madeleine de Souvré | de Souvré | Souvré
+Madeleine Ouellette-Michalska | Ouellette-Michalska
+Madeleine Riffaud | Riffaud
+Madeleine Vernet
+Malcolm de Chazal | Chazal | de Chazal
+Mamani Abdoulaye | Abdoulaye
+Marc-Antoine Girard de Saint-Amant | de Saint-Amant | Girard de Saint-Amant | Saint-Amant
+Marc-Antoine-Madeleine Désaugiers | Désaugiers
+Marc Bernard
+Marc Camoletti | Camoletti
+Marc Dugain | Dugain
+Marc Lambron | Lambron
+Marc Levy | Levy
+Marc-Michel
+Marc Monnier
+Marcel Achard | Achard
+Marcel Allain | Allain
+Marcel Arland | Arland
+Marcel Aymé | Aymé
+Marcel Dubé | Dubé
+Marcel Jouhandeau | Jouhandeau
+Marcel Moreau
+Marcel Pagnol | Pagnol
+Marcel Prévost
+Marcel Proust | Proust
+Marcel Schwob | Schwob
+Marcela Iacub | Iacub
+Marceline Desbordes-Valmore | Desbordes-Valmore
+Marcelle Tinayre | Tinayre
+Marga d’Andurain | d’Andurain
+Marguerite Abouet | Abouet
+Marguerite Andersen | Andersen
+Marguerite Audoux | Audoux
+Marguerite Burnat-Provins | Burnat-Provins
+Marguerite de Navarre | Marguerite d'Angoulême | Marguerite de Valois-Angoulême
+Marguerite Duras | Duras
+Marguerite Porete | Porete
+Marguerite Yourcenar | Yourcenar
+Mariama Bâ
+Marianne Dubuc | Dubuc
+Marie-Anne Barbier
+Marie Anne de Vichy-Chamrond, marquise du Deffand | Anne de Vichy-Chamrond, marquise du Deffand | du Deffand
+Marie-Aude Murail | Murail
+Marie Brassard
+Marie Cardinal
+Marie-Catherine d'Aulnoy | d'Aulnoy | Madame d'Aulnoy
+Marie-Catherine de Villedieu | de Villedieu | Villedieu
+Marie-Célie Agnant | Agnant
+Marie-Christine Koundja | Koundja
+Marie-Claire Blais | Blais
+Marie d’Agoult | d’Agoult
+Marie Darrieussecq | Darrieussecq
+Marie de France
+Marie de Gournay | de Gournay | Gournay
+Marie de Régnier
+Marie-Geneviève-Charlotte Thiroux d’Arconville | d’Arconville | Thiroux d’Arconville
+Marie-Hélène Lafon | Lafon
+Marie-Jeanne L’Héritier de Villandon | de Villandon | L’Héritier de Villandon | Villandon
+Marie-Jeanne Riccoboni | Riccoboni
+Marie-Joseph Chénier
+Marie-Lætitia Bonaparte-Wyse | Bonaparte-Wyse
+Marie Lenéru | Lenéru
+Marie NDiaye | NDiaye
+Marie Noël
+Marie-Sœurette Mathieu
+Marie Vieux-Chauvet | Vieux-Chauvet
+Marin Le Roy de Gomberville | de Gomberville | Gomberville
+Marius Grout | Grout
+Marivaux | Pierre Carlet de Chamblain de Marivaux | Pierre de Marivaux
+Marquis de Sade | de Sade | Donatien Alphonse François de Sade | Sade
+Marquise de Sévigné | de Sévigné | Madame de Sévigné | Sévigné
+Marthe Bibesco | Bibesco
+Martial d’Auvergne | d’Auvergne
+Martin Le Franc
+Martin Page
+Maryse Condé
+Massa Makan Diabaté | Diabaté | Makan Diabaté
+Matei Vișniec | Vișniec
+Mathias Énard | Énard
+Mathilde Alanic | Alanic
+Maurice Bandaman | Bandaman
+Maurice Barrès | Barrès
+Maurice Bedel | Bedel
+Maurice Blanchot | Blanchot
+Maurice Bouchor | Bouchor
+Maurice Carême | Carême
+Maurice Constantin-Weyer | Constantin-Weyer
+Maurice de Guérin | de Guérin | Guérin
+Maurice Dekobra | Dekobra
+Maurice Donnay | Donnay
+Maurice Druon | Druon
+Maurice Fombeure | Fombeure
+Maurice G. Dantec | Dantec | G. Dantec
+Maurice Genevoix | Genevoix
+Maurice Hennequin | Hennequin
+Maurice Leblanc | Leblanc
+Maurice Maeterlinck | Maeterlinck
+Maurice Merleau-Ponty | Merleau-Ponty
+Maurice Nadeau | Nadeau
+Maurice Renard
+Maurice Rollinat | Rollinat
+Maurice Rostand
+Maurice Scève | Scève
+Max Elskamp | Elskamp
+Max Gallo | Gallo
+Max Jacob | Jacob
+Max Rouquette
+Max Waller | Waller
+Maxime Chattam | Chattam
+Maxime Du Camp
+Maylis de Kerangal | de Kerangal | Kerangal
+Mélesville
+Mellin de Saint-Gelais | de Saint-Gelais | Saint-Gelais
+Michel Bampély | Bampély
+Michel Bussi | Bussi
+Michel Butor | Butor
+Michel Carré
+Michel de Ghelderode | de Ghelderode | Ghelderode
+Michel de Montaigne | de Montaigne | Montaigne
+Michel Deguy
+Michel del Castillo | Castillo | del Castillo
+Michel Déon | Déon
+Michel Foucault | Foucault
+Michel Henry
+Michel Houellebecq | Houellebecq
+Michel-Jean Sedaine | Sedaine
+Michel Jeury | Jeury
+Michel Leiris | Leiris
+Michel Marc Bouchard | Bouchard | Marc Bouchard
+Michel Onfray | Onfray
+Michel Paul Guy de Chabanon | Chabanon | de Chabanon | Paul Guy de Chabanon
+Michel Quoist | Quoist
+Michel Serres | Serres
+Michel Tournier | Tournier
+Michel Tremblay | Tremblay
+Michel Verne
+Michel Zévaco | Zévaco
+Michèle Causse | Causse
+Micheline Coulibaly | Coulibaly
+Milan Kundera | Kundera
+Mimi Barthélémy | Barthélémy
+Minou Drouet | Drouet
+Mireille Havet | Havet
+Mohamed Aziz Lahbabi | Aziz Lahbabi | Lahbabi
+Mohamed Mbougar Sarr | Mbougar Sarr | Sarr
+Mohammed Dib | Dib
+Mohammed Khaïr-Eddine | Khaïr-Eddine
+Molière | Jean-Baptiste Poquelin | Poquelin
+Mongo Beti | Beti
+Monique Wittig | Wittig
+Montesquieu | Charles de Montesquieu | Charles-Louis de Secondat
+Mouloud Feraoun | Feraoun
+Mouloud Mammeri | Mammeri
+Moussa Konaté | Konaté
+Muriel Barbery | Barbery
+Myriam Harry
+Nafissatou Niang Diallo | Diallo | Niang Diallo
+Naïm Kattan | Kattan
+Nancy Huston | Huston
+Narcisse Quellien | Quellien
+Natalie Clifford Barney | Barney | Clifford Barney
+Natasha Kanapé Fontaine | Kanapé Fontaine
+Nathacha Appanah | Appanah
+Nathalie Sarraute | Sarraute
+Neel Doff | Doff
+Neige Sinno | Sinno
+Nelly Arcan | Arcan
+Népomucène Lemercier | Lemercier
+Nicolas Bedos | Bedos
+Nicolas Boileau | Boileau | Boileau-Despréaux
+Nicolas Bouvier | Bouvier
+Nicolas Brazier | Brazier
+Nicolas de Condorcet | Condorcet | de Condorcet
+Nicolas Edme Restif de La Bretonne | Edme Restif de La Bretonne | Restif de La Bretonne | Rétif de La Bretonne
+Nicolas Faret | Faret
+Nicolas François de Neufchâteau | de Neufchâteau | François de Neufchâteau | Neufchâteau
+Nicolas Gilbert
+Nicolas Grenier
+Nicolas Malebranche | Malebranche
+Nicolas Mathieu
+Nicolas Rapin
+Nicole Brossard | Brossard
+Nicole Oresme | Oresme
+Nina Bouraoui | Bouraoui
+Nina de Callias | Callias | de Callias
+Noëlle Roger
+Nourredine Aba | Aba
+Octave Crémazie | Crémazie
+Octave Feuillet
+Octave Mirbeau | Mirbeau
+Octavien de Saint-Gelais
+Olivier Adam
+Olivier de La Marche
+Olivier Guez | Guez
+Olivier Py
+Olivier Rolin | Rolin
+Olympe Bhêly-Quenum | Bhêly-Quenum
+Olympe de Gouges | de Gouges | Gouges
+Oscar Venceslas de Lubicz-Milosz | de Lubicz-Milosz | Lubicz-Milosz | Venceslas de Lubicz-Milosz
+Oswald Durand
+Ousmane Sembène | Sembène
+Panaït Istrati | Istrati
+Pascal Bruckner | Bruckner
+Pascal Lainé
+Pascal Quignard | Quignard
+Pascale Roze | Roze
+Paschal Grousset | Grousset
+Patrick Besson
+Patrick Chamoiseau | Chamoiseau
+Patrick Deville | Deville
+Patrick Grainville | Grainville
+Patrick Modiano | Modiano
+Patrick Rambaud
+Paul Adam
+Paul Alexis | Alexis
+Paul Arène
+Paul Bourget | Bourget
+Paul Claudel | Claudel
+Paul d'Ivoi | d'Ivoi
+Paul de Kock | de Kock | Kock
+Paul de Musset
+Paul Déroulède | Déroulède
+Paul Éluard | Éluard
+Paul Ferrier | Ferrier
+Paul Féval | Féval
+Paul Féval fils
+Paul Fort
+Paul Foucher | Foucher
+Paul Gadenne | Gadenne
+Paul Géraldy | Géraldy
+Paul Guimard | Guimard
+Paul Guth | Guth
+Paul Hazard | Hazard
+Paul Henri Thiry d’Holbach | Baron d'Holbach | d'Holbach | Henri Thiry d’Holbach
+Paul Hervieu | Hervieu
+Paul-Jean Toulet | Toulet
+Paul Lacroix | Lacroix
+Paul Lafargue | Lafargue
+Paul Léautaud | Léautaud
+Paul-Louis Courier | Courier
+Paul Louis Landois | Landois | Louis Landois
+Paul Margueritte | Margueritte
+Paul Meurice | Meurice
+Paul Morand | Morand
+Paul Nizan | Nizan
+Paul Reboux | Reboux
+Paul Ricœur | Ricœur
+Paul Scarron | Scarron
+Paul Sébillot | Sébillot
+Paul Spaak | Spaak
+Paul Valéry | Valéry
+Paul Verlaine | Verlaine
+Paul Vialar | Vialar
+Paule Constant
+Pauline de La Ferronnays | La Ferronnays
+Pauline de Meulan | de Meulan | Meulan
+Pernette du Guillet | du Guillet
+Pétrus Borel | Borel
+Philarète Chasles | Chasles
+Philip Blommaert | Blommaert
+Philippe Aubert de Gaspé | Aubert de Gaspé | de Gaspé | Gaspé
+Philippe Besson | Besson
+Philippe Blasband | Blasband
+Philippe Claudel
+Philippe de Commynes | Commynes | de Commynes | Philippe de Commines
+Philippe de Rémi père | de Rémi
+Philippe de Thaon | de Thaon | Thaon
+Philippe Delerm | Delerm
+Philippe Desportes | Desportes
+Philippe Djian | Djian
+Philippe Ébly | Ébly
+Philippe Gille
+Philippe Hériat | Hériat
+Philippe Jaccottet | Jaccottet
+Philippe Néricault Destouches | Destouches | Néricault Destouches
+Philippe Quinault | Quinault
+Philippe Sollers | Sollers
+Philippe Soupault | Soupault
+Philothée O'Neddy | O'Neddy
+Pierre Albert-Birot | Albert-Birot
+Pierre Alexis de Ponson du Terrail | Alexis de Ponson du Terrail | Ponson du Terrail | du Terrail
+Pierre-Antoine Lebrun | Lebrun
+Pierre Assouline | Assouline
+Pierre-Augustin Caron de Beaumarchais | Beaumarchais | Caron de Beaumarchais | de Beaumarchais
+Pierre Baour-Lormian | Baour-Lormian
+Pierre Bayle | Bayle
+Pierre Benoit
+Pierre Bottero | Bottero
+Pierre Boulle | Boulle
+Pierre Bourgeade | Bourgeade
+Pierre Choderlos de Laclos | Choderlos de Laclos | de Laclos | Laclos
+Pierre-Claude Nivelle de La Chaussée | Nivelle de La Chaussée
+Pierre Combescot | Combescot
+Pierre Corneille | Corneille
+Pierre Daninos | Daninos
+Pierre de Nolhac | de Nolhac | Nolhac
+Pierre de Ronsard | de Ronsard | Ronsard
+Pierre Decourcelle | Decourcelle
+Pierre Drieu la Rochelle | Drieu la Rochelle | la Rochelle
+Pierre Du Ryer | Du Ryer
+Pierre Dupont | Dupont
+Pierre Dupont de l'Étang | de l'Étang | Dupont de l'Étang
+Pierre Emmanuel | Emmanuel
+Pierre François Lacenaire | François Lacenaire | Lacenaire
+Pierre-François Tissot | Tissot
+Pierre Gamarra | Gamarra
+Pierre Gringore | Gringore
+Pierre Gripari | Gripari
+Pierre Guyotat | Guyotat
+Pierre Hadot | Hadot
+Pierre-Jakez Hélias | Hélias
+Pierre-Jean de Béranger | Béranger | de Béranger
+Pierre Jean Jouve | Jean Jouve | Jouve
+Pierre-Joseph Proudhon | Proudhon
+Pierre-Jules Hetzel | Hetzel
+Pierre Klossowski | Klossowski
+Pierre Lachambeaudie | Lachambeaudie
+Pierre Laurent Buirette de Belloy
+Pierre Lemaitre | Lemaitre
+Pierre Leroux
+Pierre Loti | Julien Viaud | Loti
+Pierre-Louis Ginguené | Ginguené
+Pierre-Louis Moreau de Maupertuis | de Maupertuis | Maupertuis | Moreau de Maupertuis
+Pierre-Louis Rœderer | Rœderer
+Pierre Louÿs | Louÿs
+Pierre Mac Orlan | Mac Orlan | Orlan
+Pierre Matthieu | Matthieu
+Pierre Mertens | Mertens
+Pierre Michon | Michon
+Pierre Moinot | Moinot
+Pierre Quillard | Quillard
+Pierre Reverdy | Reverdy
+Pierre Schœndœrffer | Schœndœrffer
+Pierre Seghers | Seghers
+Pierre-Simon Ballanche | Ballanche
+Pierre Souvestre
+Pierre Teilhard de Chardin | Chardin | de Chardin | Teilhard de Chardin
+Pierre Véry | Véry
+Pierre Wolff | Wolff
+Pierre Zaccone | Zaccone
+Pigault-Lebrun
+Ponce-Denis Écouchard-Lebrun | Écouchard-Lebrun
+Pontus de Tyard | de Tyard | Tyard
+Prosper Duvergier de Hauranne | de Hauranne | Duvergier de Hauranne | Hauranne
+Prosper Jolyot de Crébillon | Crébillon père
+Prosper Mérimée | Mérimée
+Rachid Boudjedra | Boudjedra
+Rachilde
+Raïssa Maritain
+Raoul de Houdenc | de Houdenc | Houdenc
+Raoul Vaneigem | Vaneigem
+Raphaël Aubert
+Raphaël Confiant
+Raymond Aron | Aron
+Raymond Queneau | Queneau
+Raymond Radiguet | Radiguet
+Raymond Roussel | Roussel
+Régis Debray | Debray
+Réjean Ducharme | Ducharme
+Rémi Brague | Brague
+Rémy Belleau | Belleau
+Remy de Gourmont | de Gourmont | Gourmont
+René Barjavel | Barjavel
+René Bazin
+René Benjamin
+René Berger
+René Boylesve | Boylesve
+René Castel | Castel
+René Char | Char
+René-Charles Guilbert de Pixerécourt | de Pixerécourt | Guilbert de Pixerécourt | Pixerécourt
+René Crevel | Crevel
+René d'Anjou | Le Roi René
+René Daumal | Daumal
+René de Chazet | Chazet | de Chazet
+René de Obaldia | de Obaldia | Obaldia
+René Depestre | Depestre
+René Descartes | Descartes
+René Fallet | Fallet
+René Fauchois | Fauchois
+René Ghil | Ghil
+René Girard | Girard
+René Goscinny | Goscinny
+René Guénon | Guénon
+René Guillot | Guillot
+René Maran | Maran
+René Nelli | Nelli
+René Philoctète | Philoctète
+René Rapin | Rapin
+René Schickele | Schickele
+René-Victor Pilhes | Pilhes
+Renée Dunan | Dunan
+Renée Vivien
+Richard de Fournival | de Fournival | Fournival
+Richard Millet | Millet
+Robert Antelme | Antelme
+Robert Brasillach | Brasillach
+Robert Briffault | Briffault
+Robert de Boron | Boron | de Boron
+Robert de Clari | Clari | de Clari
+Robert de Flers | de Flers | Flers
+Robert de Montesquiou
+Robert Desnos | Desnos
+Robert Garnier | Garnier
+Robert Goffin | Goffin
+Robert Lafont | Lafont
+Robert Lalonde | Lalonde
+Robert Merle | Merle
+Robert Pinget | Pinget
+Robert Sabatier | Sabatier
+Robert Thomas
+Rodolphe Töpffer | Töpffer
+Roger Caillois | Caillois
+Roger de Bussy-Rabutin | Bussy-Rabutin | de Bussy-Rabutin
+Roger Dorsinville | Dorsinville
+Roger Garaudy | Garaudy
+Roger Gilbert-Lecomte | Gilbert-Lecomte
+Roger Grenier
+Roger Martin du Gard | Gard | Martin du Gard
+Roger Nimier | Nimier
+Roger Peyrefitte | Peyrefitte
+Roger Planchon | Planchon
+Roger-Pol Droit
+Roger Vailland | Vailland
+Roger Vercel | Vercel
+Roger Vitrac | Vitrac
+Roland Barthes | Barthes
+Roland Dorgelès | Dorgelès
+Roland Topor | Topor
+Romain Gary | Ajar | Émile Ajar | Gary
+Romain Puértolas | Puértolas
+Romain Rolland | Rolland
+Rosemonde Gérard
+Rouget de Lisle | Claude Joseph Rouget de Lisle
+Rutebeuf
+Sacha Guitry | Guitry
+Saint-John Perse | Alexis Leger | Perse
+Saint-Loup
+Saint-Pol-Roux
+Saint-René Taillandier | Taillandier
+Saint-Simon | Duc de Saint-Simon | Louis de Rouvroy de Saint-Simon
+Salah Stétié | Stétié
+Salim Bachi | Bachi
+Samuel Beckett | Beckett
+Samuel Elisée Bridel-Brideri | Bridel-Brideri | Elisée Bridel-Brideri
+Sarah Kofman | Kofman
+Savinien Cyrano de Bergerac | Cyrano | Cyrano de Bergerac
+Scholastique Mukasonga | Mukasonga
+Sébastien Japrisot | Japrisot
+Sébastien Mamerot | Mamerot
+Sébastien-Roch Nicolas de Chamfort | Chamfort | de Chamfort | Nicolas de Chamfort
+Serge Brussolo | Brussolo
+Serge Doubrovsky | Doubrovsky
+Seydou Badian Kouyaté | Badian Kouyaté | Kouyaté
+Shan Sa
+Sibylle Gabrielle Riquetti de Mirabeau | Gyp
+Simon Leys | Leys
+Simone de Beauvoir | Beauvoir | de Beauvoir
+Simone Schwarz-Bart
+Simone Weil | Weil
+Sokhna Benga | Benga
+Sony Labou Tansi | Labou Tansi | Tansi
+Sophie Cottin | Cottin
+Sophie d’Arbouville | d’Arbouville
+Sophie Gay
+Sorj Chalandon | Chalandon
+Souleymane Bachir Diagne | Bachir Diagne | Diagne
+Stanislas-André Steeman | Steeman
+Stanislas de Boufflers | Boufflers | de Boufflers
+Stanislas de Guaita | de Guaita | Guaita
+Stefan Wul | Wul
+Stendhal | Beyle | Henri Beyle
+Stéphane Audeguy | Audeguy
+Stéphane Mallarmé | Mallarmé
+Stuart Merrill | Merrill
+Sully Prudhomme | Prudhomme
+Sylvain Maréchal
+Sylvain Tesson | Tesson
+Sylvie Germain
+Tahar Ben Jelloun | Ben Jelloun | Jelloun
+Tahar Djaout | Djaout
+Tanella Boni | Boni
+Taos Amrouche | Amrouche
+Tatiana de Rosnay | de Rosnay | Rosnay
+Tchicaya U Tam'si | Tam'si | U Tam'si
+Théodore Agrippa d'Aubigné | Agrippa d'Aubigné | d'Aubigné
+Théodore Aubanel | Aubanel
+Théodore Barrière
+Théodore de Banville | Banville | de Banville
+Théodore de Bèze | Bèze | de Bèze
+Théodore Hersart de La Villemarqué | Hersart de La Villemarqué | La Villemarqué
+Théodore Monod | Monod
+Théophile Conrad Pfeffel | Conrad Pfeffel | Pfeffel
+Théophile de Viau | de Viau | Viau
+Théophile Gautier | Gautier
+Théophile Marion Dumersan | Dumersan | Marion Dumersan
+Thérèse Bentzon | Bentzon
+Thibaut de Champagne | Thibaut Ier de Navarre | Thibaut IV de Champagne
+Thierry Jonquet | Jonquet
+Thierry Sandre | Sandre
+Thomas Corneille
+Thomas d'Angleterre
+Thomas Owen | Owen
+Tierno Monénembo | Monénembo
+Tomi Ungerer | Ungerer
+Tonino Benacquista | Benacquista
+Tony Duvert | Duvert
+Tristan Bernard
+Tristan Corbière | Corbière
+Tristan Derème | Derème
+Tristan L'Hermite | L'Hermite
+Tristan Tzara | Tzara
+Turold
+Tzvetan Todorov | Todorov
+Valentin-Yves Mudimbe | Mudimbe
+Valentine de Saint-Point | de Saint-Point | Saint-Point
+Valentine Penrose | Penrose
+Valère Gille
+Valère Novarina | Novarina
+Valérie Perrin | Perrin
+Valery Larbaud | Larbaud
+Vanessa Springora | Springora
+Vauvenargues | Luc de Clapiers
+Vénus Khoury-Ghata | Khoury-Ghata
+Vercors | Jean Bruller
+Véronique Tadjo | Tadjo
+Victor Cherbuliez | Cherbuliez
+Victor Cousin
+Victor de Laprade | de Laprade | Laprade
+Victor Henri-Joseph Brahain Ducange | Ducange | Henri-Joseph Brahain Ducange
+Victor Hugo | Hugo
+Victor Margueritte
+Victor Segalen | Segalen
+Victor Serge
+Victorien Sardou | Sardou
+Vincent Voiture
+Vinciane Despret | Despret
+Vintila Horia | Horia
+Violette Leduc | Leduc
+Virgil Gheorghiu | Gheorghiu
+Virginie Ancelot | Ancelot
+Virginie Despentes | Despentes
+Virginie Grimaldi | Grimaldi
+Vladimir Jankélévitch | Jankélévitch
+Vladimir Volkoff | Volkoff
+Volney
+Voltaire | Arouet | François-Marie Arouet
+Wace
+Wajdi Mouawad | Mouawad
+Watriquet de Couvin | Couvin | de Couvin
+Werewere Liking | Liking
+William Chapman | Chapman
+Williams Sassine | Sassine
+Xavier Boniface Saintine | Boniface Saintine | Saintine
+Xavier de Maistre
+Xavier de Montépin | de Montépin | Montépin
+Xavier Forneret | Forneret
+Xavier Marmier | Marmier
+Yambo Ouologuem | Ouologuem
+Yanick Lahens | Lahens
+Yann Moix | Moix
+Yann Queffélec
+Yasmina Khadra | Khadra
+Yasmina Reza | Reza
+Ying Chen | Chen
+Yvan Goll | Goll
+Yves Beauchemin | Beauchemin
+Yves Bonnefoy | Bonnefoy
+Yves Navarre
+Yves Rouquette | Rouquette
+Yves Thériault | Thériault
+Zénaïde Fleuriot | Fleuriot
+Zulma Carraud | Carraud

@@ -1,0 +1,792 @@
+# Compositeurs de musique classique : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Générée depuis Wikidata (occupation P106 = compositeur, ≥ 20 sitelinks, libellé fr ou mul) puis relue à la main :
+#   - au moins 3 œuvres dont la personne est compositeur dans Wikidata (P86) ;
+#   - nés avant 1880 : gardés sauf intrus (souverains, poètes, chansonniers) ;
+#   - nés après 1880 : genre classique, lyrique, contemporain ou musique de film (P136), puis tri à la main
+#     (pop, rock, jazz, variété et interprètes écartés).
+# Les grands compositeurs de musique de film (Morricone, Williams, Zimmer…) et le néo-classique (Einaudi, Tiersen) sont
+# acceptés : beaucoup de joueurs les citent pour « musique classique ».
+# Alias : nom de famille seul (« Mozart », « Beethoven ») ; partagé, il va au plus connu (« Bach » -> Jean-Sébastien,
+# « Strauss » -> Johann II, « Scarlatti » -> Domenico, « Schumann » -> Robert).
+Aaron Copland | Copland
+Adalbert Gyrowetz | Gyrowetz
+Adam de la Halle
+Adolphe Adam
+Adrien Willaert | Willaert
+Agathe Backer Grøndahl | Backer Grøndahl | Grøndahl
+Agostino Steffani | Steffani
+Ahmet Adnan Saygun | Adnan Saygun | Saygun
+Airat Ichmouratov | Ichmouratov
+Akira Ifukube
+Alan Hovhaness | Hovhaness
+Alan Menken | Menken
+Alban Berg | Berg
+Albéric Magnard | Magnard
+Albert Ketèlbey | Ketèlbey
+Albert Lortzing | Lortzing
+Albert Roussel | Roussel
+Alberto Ginastera | Ginastera
+Alberto Savinio | Savinio
+Alessandro Marcello
+Alessandro Scarlatti
+Alessandro Stradella | Stradella
+Alexander Glazounov | Glazounov
+Alexander von Zemlinsky | von Zemlinsky | Zemlinsky
+Alexandre Agricola | Agricola
+Alexandre Aliabiev | Aliabiev
+Alexandre Aroutiounian | Aroutiounian
+Alexandre Borodine | Borodine
+Alexandre Dargomyjski | Dargomyjski
+Alexandre Desplat | Desplat
+Alexandre Gretchaninov | Gretchaninov
+Alexandre Guilmant | Guilmant
+Alexandre Scriabine | Scriabin | Scriabine
+Alexandre Serov | Serov
+Alexandre Spendarian | Spendarian
+Alexandre Tansman | Tansman
+Alexandre Tcherepnine
+Alfred Bruneau | Bruneau
+Alfred Newman | Newman
+Alfred Schnittke | Schnittke
+Alfredo Casella | Casella
+Alfredo Catalani | Catalani
+Alla Zahaïkevytch | Zahaïkevytch
+Allan Pettersson | Pettersson
+Alois Hába | Hába
+Ambroise Thomas
+Amilcare Ponchielli | Ponchielli
+Amy Beach | Beach
+Anatoli Liadov | Liadov
+André Campra | Campra
+André Caplet | Caplet
+André Grétry | Grétry
+André Jolivet | Jolivet
+André Messager
+André Previn | Previn
+Andrea Gabrieli
+Andrei Eshpai | Eshpai
+Andreï Petrov | Petrov
+Andrzej Panufnik | Panufnik
+Angelo Badalamenti | Badalamenti
+Anne Dudley | Dudley
+Antoine Busnois | Busnois
+Antoine Reicha | Reicha
+Anton Arenski | Arenski
+Anton Bruckner | Bruckner
+Anton Diabelli | Diabelli
+Anton Rubinstein | Rubinstein
+Anton Webern | Webern
+Antonín Dvořák | Dvořák
+Antonio Caldara | Caldara
+Antônio Carlos Gomes | Carlos Gomes | Gomes
+Antonio Cesti | Cesti
+Antonio Lotti | Lotti
+Antonio Sacchini | Sacchini
+Antonio Salieri | Salieri
+Antonio Vivaldi | Vivaldi
+Aram Khatchatourian | Khatchatourian | Khatchaturian
+Arcangelo Corelli | Corelli
+Aribert Reimann | Reimann
+Arif Məlikov | Məlikov
+Armando Trovajoli | Trovajoli
+Arno Babadjanian | Babadjanian
+Arnold Bax | Bax
+Arnold Schönberg | Arnold Schoenberg | Schoenberg | Schönberg
+Arrigo Boito | Boito
+Arthur Benjamin
+Arthur Bliss | Bliss
+Arthur Honegger | Honegger
+Arthur Sullivan | Sullivan
+Arvo Pärt | Pärt
+Astor Piazzolla | Piazzolla
+Augusta Holmès | Holmès
+Baldassare Galuppi | Galuppi
+Barbara Strozzi | Strozzi
+Bear McCreary | McCreary
+Bedřich Smetana | Smetana
+Béla Bartók | Bartók
+Benedetto Giacomo Marcello | Giacomo Marcello | Marcello
+Benjamin Britten | Britten
+Benjamin Godard | Godard
+Bernard de Ventadour | de Ventadour | Ventadour
+Bernard Herrmann | Herrmann
+Bernd Alois Zimmermann | Alois Zimmermann | Zimmermann
+Bernhard Henrik Crusell | Crusell | Henrik Crusell
+Betsy Jolas | Jolas
+Bill Conti | Conti
+Bohuslav Martinů | Martinů
+Boris Assafiev | Assafiev
+Boris Blacher | Blacher
+Boris Liatochinski | Liatochinski
+Brian Ferneyhough | Ferneyhough
+Brian Tyler | Tyler
+Bruno Coulais | Coulais
+Bruno Maderna | Maderna
+Bruno Mantovani | Mantovani
+Camille Saint-Saëns | Saint-Saëns
+Carl Czerny | Czerny
+Carl Friedrich Zelter | Friedrich Zelter | Zelter
+Carl Heinrich Graun | Graun | Heinrich Graun
+Carl Loewe | Loewe
+Carl Maria von Weber | Maria von Weber | von Weber | Weber
+Carl Michael Ziehrer | Michael Ziehrer | Ziehrer
+Carl Millöcker | Millöcker
+Carl Nielsen | Nielsen
+Carl Orff | Orff
+Carl Philipp Emanuel Bach | C. P. E. Bach | Philipp Emanuel Bach
+Carl Reinecke | Reinecke
+Carl Stamitz | Stamitz
+Carl Zeller | Zeller
+Carlos Chávez | Chávez
+Carlo Gesualdo | Gesualdo
+Carmine Coppola | Coppola
+Cécile Chaminade | Chaminade
+César Cui | Cui
+César Franck | Franck
+Charles Gounod | Gounod
+Charles Ives | Ives
+Charles Koechlin | Koechlin
+Charles Lecocq | Lecocq
+Charles-Marie Widor | Widor
+Charles Tournemire | Tournemire
+Charles-Valentin Alkan | Alkan
+Charles Villiers Stanford | Stanford | Villiers Stanford
+Charles Wuorinen | Wuorinen
+Christian Sinding | Sinding
+Christoph Graupner | Graupner
+Christoph Willibald Gluck | Gluck | Willibald Gluck
+Christopher Tin
+Christopher Young | Young
+Ciprian Porumbescu | Porumbescu
+Clara Schumann
+Claude Debussy | Debussy
+Claudio Monteverdi | Monteverdi
+Clément Janequin | Janequin
+Clint Mansell | Mansell
+Conlon Nancarrow | Nancarrow
+Conradin Kreutzer
+Constant Lambert
+Cyprien de Rore | de Rore | Rore
+Cyril Scott | Scott
+Daniel François Esprit Auber | Auber | François Esprit Auber
+Danny Elfman | Elfman
+Darius Milhaud | Milhaud
+David Diamond | Diamond
+David Popper | Popper
+Déodat de Séverac | de Séverac | Séverac
+Dietrich Buxtehude | Buxtehude
+Dikran Tchouhadjian | Tchouhadjian
+Dimitri Tiomkin | Tiomkin
+Dmitri Chostakovitch | Chostakovitch | Shostakovich
+Dmitri Kabalevski | Kabalevski
+Dmitro Bortnianski | Bortnianski
+Domenico Cimarosa | Cimarosa
+Domenico Scarlatti | Scarlatti
+Edgard Varèse | Varèse
+Edison Denisov | Denisov
+Edmond Audran | Audran
+Edmund Rubbra | Rubbra
+Edouard Artemiev | Artemiev
+Édouard Lalo | Lalo
+Eduard Künneke | Künneke
+Eduard Nápravník | Nápravník
+Eduard Strauss
+Eduard Tubin | Tubin
+Edvard Grieg | Grieg
+Edward Elgar | Elgar
+Edward MacDowell | MacDowell
+Egon Wellesz | Wellesz
+Eino Tamberg | Tamberg
+Einojuhani Rautavaara | Rautavaara
+Eléni Karaḯndrou | Karaḯndrou
+Elfrida Andrée | Andrée
+Élisabeth Jacquet de La Guerre | Jacquet de La Guerre
+Elliot Goldenthal | Goldenthal
+Elliott Carter | Carter
+Elmer Bernstein
+Emil František Burian | Burian | František Burian
+Emil von Řezníček | Řezníček | von Řezníček
+Emil von Sauer | Sauer | von Sauer
+Émile Waldteufel | Waldteufel
+Emilio de' Cavalieri | Cavalieri | de' Cavalieri
+Emmanuel Chabrier | Chabrier
+Emmerich Kálmán | Kálmán
+Engelbert Humperdinck | Humperdinck
+Ennio Morricone | Morricone
+Enrique Granados | Granados
+Éric Serra | Serra
+Erich Wolfgang Korngold | Korngold | Wolfgang Korngold
+Erik Gustaf Geijer | Geijer | Gustaf Geijer
+Erik Satie | Éric Satie | Satie
+Erkki Melartin | Melartin
+Erkki-Sven Tüür | Tüür
+Ermanno Wolf-Ferrari | Wolf-Ferrari
+Ernest Bloch | Bloch
+Ernest Chausson
+Ernest Guiraud | Guiraud
+Ernesto Lecuona | Lecuona
+Ernő Dohnányi | Dohnányi
+Ernst Křenek | Křenek
+Ernst Theodor Amadeus Hoffmann | E. T. A. Hoffmann
+Ernst Toch | Toch
+Erwin Schulhoff | Schulhoff
+Esa-Pekka Salonen | Salonen
+Ethel Smyth | Smyth
+Étienne-Nicolas Méhul | Méhul
+Eugen d'Albert | d'Albert
+Eugen Doga | Doga
+Eugen Suchoň | Suchoň
+Eugène Ysaÿe | Ysaÿe
+Fanny Mendelssohn
+Fartein Valen | Valen
+Federico Mompou | Mompou
+Felip Pedrell | Pedrell
+Félix Mendelssohn Bartholdy | Felix Mendelssohn | Mendelssohn | Mendelssohn Bartholdy
+Felix von Weingartner | von Weingartner | Weingartner
+Ferdinand Hérold | Hérold
+Ferdinand Hiller | Hiller
+Ferdinand Ries | Ries
+Ferdinando Paër | Paër
+Ferenc Erkel | Erkel
+Fernando Sor
+Ferruccio Busoni | Busoni
+Fikret Amirov | Amirov
+Florence Price | Price
+Florent Schmitt | Schmitt
+Francesca Caccini
+Francesco Cavalli | Cavalli
+Francesco Cilea | Cilea
+Francesco Durante | Durante
+Francesco Feo | Feo
+Francesco Gasparini | Gasparini
+Francesco Landini | Landini
+Francesco Paolo Tosti | Paolo Tosti | Tosti
+Francis Lai | Lai
+Francis Poulenc | Poulenc
+Francisco Tárrega | Tárrega
+Franco Alfano | Alfano
+François-Adrien Boieldieu | Boieldieu
+François-André Danican Philidor | Danican Philidor | Philidor
+François Couperin | Couperin
+François-Joseph Gossec | Gossec
+Frank Bridge
+Frank Martin
+František Brixi | Brixi
+Franz Abt | Abt
+Franz Berwald | Berwald
+Franz Danzi | Danzi
+Franz Lehár | Lehár
+Franz Liszt | Ferenc Liszt | Liszt
+Franz Schmidt | Schmidt
+Franz Schreker | Schreker
+Franz Schubert | Schubert
+Franz von Suppé | Suppé | von Suppé
+Franz Waxman | Waxman
+Franz Xaver Gruber | Gruber | Xaver Gruber
+Franz Xaver Süßmayr | Süßmayr | Sussmayr | Xaver Süßmayr
+Frédéric Chopin | Chopin | Fryderyk Chopin
+Frederic Rzewski | Rzewski
+Frederick Delius | Delius
+Frederik Magle | Magle
+Fredrik Pacius | Pacius
+Friedrich Burgmüller | Burgmüller
+Friedrich Kuhlau | Kuhlau
+Friedrich Silcher | Silcher
+Friedrich von Flotow | Flotow | von Flotow
+Fritz Kreisler | Kreisler
+Fromental Halévy | Halévy
+Gabriel Fauré | Fauré
+Gabriel Pierné | Pierné
+Gabriel Yared | Yared
+Gaetano Donizetti | Donizetti
+Galina Oustvolskaïa | Oustvolskaïa
+Gaspare Spontini | Spontini
+Georg Böhm | Böhm
+Georg Friedrich Haendel | Friedrich Haendel | Georg Friedrich Händel | Haendel | Handel
+Georg Joseph Vogler | Joseph Vogler | Vogler
+Georg Muffat | Muffat
+Georg Philipp Telemann | Philipp Telemann | Telemann
+George Alexander Macfarren | Alexander Macfarren | Macfarren
+George Antheil | Antheil
+Georges Auric | Auric
+Georges Bizet | Bizet
+George Crumb | Crumb
+Georges Delerue | Delerue
+Georges Enesco | Enesco | George Enescu
+George Gershwin | Gershwin
+George Onslow | Onslow
+Gérard Grisey | Grisey
+Germaine Tailleferre | Tailleferre
+Giacomo Antonio Perti | Antonio Perti | Perti
+Giacomo Carissimi | Carissimi
+Giacomo Meyerbeer | Meyerbeer
+Giacomo Puccini | Puccini
+Gian Carlo Menotti | Carlo Menotti | Menotti
+Gian Francesco Malipiero | Francesco Malipiero | Malipiero
+Gilles Binchois | Binchois
+Gioachino Rossini | Gioacchino Rossini | Rossini
+Giovanni Battista Pergolesi | Battista Pergolesi | Pergolèse | Pergolesi
+Giovanni Battista Sammartini | Battista Sammartini | Sammartini
+Giovanni Battista Viotti | Battista Viotti | Viotti
+Giovanni Bononcini | Bononcini
+Giovanni Bottesini | Bottesini
+Giovanni Gabrieli | Gabrieli
+Giovanni Legrenzi | Legrenzi
+Giovanni Pacini | Pacini
+Giovanni Paisiello | Paisiello
+Giovanni Pierluigi da Palestrina | da Palestrina | Palestrina | Pierluigi da Palestrina
+Giovanni Sgambati | Sgambati
+Girolamo Frescobaldi | Frescobaldi
+Giulio Caccini | Caccini
+Giuseppe Sarti | Sarti
+Giuseppe Tartini | Tartini
+Giuseppe Torelli
+Giuseppe Verdi | Verdi
+Goffredo Petrassi | Petrassi
+Gottfried von Einem | Einem | von Einem
+Granville Bantock | Bantock
+Grażyna Bacewicz | Bacewicz
+Gregorio Allegri | Allegri
+Gueorgui Sviridov | Sviridov
+Guia Kantcheli | Kantcheli
+Guillaume Connesson | Connesson
+Guillaume de Machaut | de Machaut | Machaut
+Guillaume Dufay | Dufay
+Guillaume Lekeu | Lekeu
+Gustav Holst | Holst
+Gustav Mahler | Mahler
+Gustave Charpentier
+Guy Ropartz | Ropartz
+György Kurtág | Kurtág
+György Ligeti | Ligeti
+Hans Christian Lumbye | Christian Lumbye | Lumbye
+Hans Krása | Krása
+Hans Leo Hassler | Hassler | Leo Hassler
+Hans Pfitzner | Pfitzner
+Hans Werner Henze | Henze | Werner Henze
+Hans Zimmer | Zimmer
+Hanns Eisler | Eisler
+Harald Sæverud | Sæverud
+Harrison Birtwistle | Birtwistle
+Havergal Brian | Brian
+Hector Berlioz | Berlioz
+Heinrich August Marschner | August Marschner | Marschner
+Heinrich Biber | Biber
+Heinrich Isaac | Isaac
+Heinrich Schütz | Schütz
+Heinrich Sutermeister | Sutermeister
+Heinz Holliger | Holliger
+Heitor Villa-Lobos | Villa-Lobos
+Helmut Lachenmann | Lachenmann
+Henri Duparc | Duparc
+Henri Dutilleux | Dutilleux
+Henri Rabaud | Rabaud
+Henri Sauguet | Sauguet
+Henri Tomasi | Tomasi
+Henri Vieuxtemps | Vieuxtemps
+Henri Wieniawski | Wieniawski
+Henry Cowell | Cowell
+Henry Jackman | Jackman
+Henry Mancini | Mancini
+Henry Purcell | Purcell
+Henryk Mikolaj Górecki | Górecki | Mikolaj Górecki
+Hervé
+Hildegarde de Bingen | Hildegard von Bingen | Hildegarde von Bingen
+Howard Hanson | Hanson
+Howard Shore | Shore
+Hubert Parry | Parry
+Hugo Alfvén | Alfvén
+Hugo Wolf | Wolf
+Iannis Xenakis | Xenakis
+Ignace Joseph Pleyel | Joseph Pleyel | Pleyel
+Ignacy Paderewski | Paderewski
+Ignaz Moscheles | Moscheles
+Igor Stravinsky | Stravinski | Stravinsky
+Ildebrando Pizzetti | Pizzetti
+Iosif Ivanovici | Ivanovici
+Iouri Chaporine | Chaporine
+Isaac Albéniz | Albéniz
+Isaac Dounaïevski | Dounaïevski
+Italo Montemezzi | Montemezzi
+Ivan Zajc | Zajc
+Jacob Clemens non Papa | Clemens non Papa
+Jacob Obrecht | Obrecht
+Jacopo Peri
+Jacques Arcadelt | Arcadelt
+Jacques Ibert | Ibert
+Jacques Offenbach | Offenbach
+James Horner | Horner
+James MacMillan | MacMillan
+James Newton Howard | Howard | Newton Howard
+Ján Cikker | Cikker
+Jan Dismas Zelenka | Dismas Zelenka | Zelenka
+Jan Ladislav Dussek | Dussek | Ladislav Dussek
+Jan Pieterszoon Sweelinck | Pieterszoon Sweelinck | Sweelinck
+Jaromír Weinberger | Weinberger
+Jean Absil | Absil
+Jean-Baptiste Lœillet | Loeillet
+Jean-Baptiste Lully | Lulli | Lully
+Jean-Baptiste Vanhal | Vanhal
+Jean-Féry Rebel | Rebel
+Jean Françaix | Françaix
+Jean-François Le Sueur
+Jean-Jacques Rousseau
+Jean-Joseph Cassanéa de Mondonville | Cassanéa de Mondonville | de Mondonville | Mondonville
+Jean-Marie Leclair | Leclair
+Jean Martinon | Martinon
+Jean-Philippe Rameau | Rameau
+Jean-Sébastien Bach | Bach | J.-S. Bach | Johann Sebastian Bach
+Jean Sibelius | Sibelius
+Jehan Alain | Alain
+Jeremiah Clarke | Clarke
+Jerry Goldsmith | Goldsmith
+Jiří Antonín Benda | Antonín Benda | Benda
+Joachim Raff | Raff
+Joaquín Rodrigo | Rodrigo
+Joaquin Turina | Turina
+Joe Hisaishi
+Johan Agrell | Agrell
+Johan Halvorsen | Halvorsen
+Johan Helmich Roman | Helmich Roman
+Johan Svendsen | Svendsen
+Johann Adam Hiller | Adam Hiller
+Johann Adolf Hasse | Adolf Hasse | Hasse
+Johann Christian Bach | Christian Bach
+Johann Christoph Friedrich Bach | Christoph Friedrich Bach
+Johann Crüger | Crüger
+Johann Friedrich Agricola | Friedrich Agricola
+Johann Friedrich Fasch | Fasch | Friedrich Fasch
+Johann Friedrich Reichardt | Friedrich Reichardt | Reichardt
+Johann Gottfried Walther | Gottfried Walther | Walther
+Johann Gottlieb Naumann | Gottlieb Naumann | Naumann
+Johann Jakob Froberger | Froberger | Jakob Froberger
+Johann Joachim Quantz | Joachim Quantz | Quantz
+Jóhann Jóhannsson | Jóhannsson
+Johann Joseph Fux | Fux | Joseph Fux
+Johann Kuhnau | Kuhnau
+Johann Ludwig Bach | Ludwig Bach
+Johann Ludwig Krebs | Krebs | Ludwig Krebs
+Johann Mattheson | Mattheson
+Johann Nepomuk Hummel | Hummel | Nepomuk Hummel
+Johann Pachelbel | Pachelbel
+Johann Peter Emilius Hartmann | Peter Emilius Hartmann
+Johann Philipp Kirnberger | Kirnberger | Philipp Kirnberger
+Johann Schobert
+Johann Simon Mayr | Mayr | Simon Mayr
+Johann Stamitz
+Johann Strauss II | Johann Strauss | Johann Strauss fils | Strauss
+Johann Strauss père | Johann Strauss I
+Johannes Brahms | Brahms
+Johannes de Okeghem | de Okeghem | Ockeghem | Okeghem
+Johannes Tinctoris | Tinctoris
+John Adams
+John Barry | Barry
+John Blow | Blow
+John Cage
+John Corigliano | Corigliano
+John Dowland | Dowland
+John Dunstaple | Dunstable | Dunstaple
+John Field | Field
+John Ireland | Ireland
+John Philip Sousa | Philip Sousa | Sousa
+John Powell | Powell
+John Tavener | Tavener
+John Taverner | Taverner
+John Williams | Williams
+Josef Bohuslav Foerster | Bohuslav Foerster | Foerster
+Josef Mysliveček | Mysliveček
+Josef Rheinberger | Rheinberger
+Josef Suk | Suk
+Joseph Bodin de Boismortier | Bodin de Boismortier | Boismortier | de Boismortier
+Joseph Bologne de Saint-George | Bologne de Saint-George | Chevalier de Saint-George | de Saint-George | Saint-George
+Joseph Canteloube | Canteloube
+Joseph Haydn | Franz Joseph Haydn | Haydn
+Joseph Jongen | Jongen
+Joseph Lanner | Lanner
+Joseph Martin Kraus | Kraus | Martin Kraus
+Joseph Strauss
+Joseph Weigl
+Josquin des Prés | Josquin Desprez
+Juan Crisóstomo de Arriaga | Arriaga | Crisóstomo de Arriaga | de Arriaga
+Jules Massenet | Massenet
+Julius Fucik | Fucik
+Kaija Saariaho | Saariaho
+Kaikhosru Shapurji Sorabji | Shapurji Sorabji | Sorabji
+Kara Karaïev | Karaïev
+Karl Amadeus Hartmann | Amadeus Hartmann | Hartmann
+Karl-Birger Blomdahl | Blomdahl
+Karl Ditters von Dittersdorf | Ditters von Dittersdorf | Dittersdorf | von Dittersdorf
+Karl Friedrich Abel | Abel | Friedrich Abel
+Karl Jenkins | Jenkins
+Karlheinz Stockhausen | Stockhausen
+Karol Beffa | Beffa
+Karol Kurpiński | Kurpiński
+Karol Szymanowski | Szymanowski
+Károly Goldmark | Goldmark
+Komitas
+Krzysztof Penderecki | Penderecki
+Kurt Atterberg | Atterberg
+Kurt Weill | Weill
+Lalo Schifrin | Schifrin
+Lars-Erik Larsson | Larsson
+Leif Segerstam | Segerstam
+Leo Brouwer | Brouwer
+Léo Delibes | Delibes
+Leo Fall
+Leoš Janáček | Janáček
+Leonard Bernstein | Bernstein
+Leonardo Leo
+Leonardo Vinci | Vinci
+Léonin | Leoninus
+Leopold Godowsky | Godowsky
+Leopold Mozart
+Lera Auerbach | Auerbach
+Lili Boulanger
+Louis Andriessen | Andriessen
+Louis-Claude Daquin | Daquin
+Louis Couperin
+Louis Durey | Durey
+Louis Moreau Gottschalk | Gottschalk | Moreau Gottschalk
+Louis Spohr | Spohr
+Louis Vierne | Vierne
+Louise Bertin | Bertin
+Louise Farrenc | Farrenc
+Luca Marenzio | Marenzio
+Luciano Berio | Berio
+Ludovico Einaudi | Einaudi
+Ludwig Minkus | Minkus
+Ludwig Thuille | Thuille
+Ludwig van Beethoven | Beethoven | van Beethoven
+Luis Bacalov | Bacalov
+Luis de Pablo | de Pablo | Pablo
+Luigi Boccherini | Boccherini
+Luigi Cherubini | Cherubini
+Luigi Dallapiccola | Dallapiccola
+Luigi Nono | Nono
+Lukas Foss | Foss
+Magnus Lindberg | Lindberg
+Malcolm Arnold | Arnold
+Mános Hadjidákis | Hadjidákis
+Manólis Kalomíris | Kalomíris
+Manuel de Falla | de Falla | Falla
+Manuel Garcia | Garcia
+Manuel María Ponce | María Ponce | Ponce
+Marc-Antoine Charpentier | Charpentier
+Marcel Dupré | Dupré
+Marcel Landowski | Landowski
+Marin Marais
+Mark Mancina
+Maurice Duruflé | Duruflé
+Maurice Emmanuel | Emmanuel
+Maurice Jarre
+Maurice Ohana | Ohana
+Maurice Ravel | Ravel
+Mauricio Kagel | Kagel
+Mauro Giuliani | Giuliani
+Max Bruch | Bruch
+Max Reger | Reger
+Max Richter | Richter
+Max Steiner | Steiner
+Mel Bonis | Bonis
+Meliton Balantchivadze | Balantchivadze
+Meredith Monk | Monk
+Michał Kleofas Ogiński | Kleofas Ogiński | Ogiński
+Michael Giacchino | Giacchino
+Michael Glinka | Glinka | Mikhaïl Glinka
+Michael Haydn
+Michael Kamen | Kamen
+Michael Nyman | Nyman
+Michael Praetorius | Praetorius
+Michael Tippett | Tippett
+Michael William Balfe | Balfe | William Balfe
+Michel Legrand | Legrand
+Michel-Richard de Lalande | de Lalande | Delalande | Lalande
+Mieczysław Karłowicz | Karłowicz
+Mieczyslaw Weinberg | Weinberg
+Mikaël Tariverdiev | Tariverdiev
+Mikalojus Konstantinas Čiurlionis | Čiurlionis | Konstantinas Čiurlionis
+Mikhaïl Ippolitov-Ivanov | Ippolitov-Ivanov
+Míkis Theodorákis | Theodorákis
+Miklós Rózsa | Rózsa
+Milton Babbitt | Babbitt
+Mily Alexeyevich Balakirev | Alexeyevich Balakirev | Balakirev
+Modeste Moussorgski | Moussorgski | Moussorgsky | Mussorgsky
+Moritz Hauptmann | Hauptmann
+Moritz Moszkowski | Moszkowski
+Morton Feldman | Feldman
+Morton Gould | Gould
+Muzio Clementi | Clementi
+Mykola Lyssenko | Lyssenko
+Myroslav Skoryk | Skoryk
+Näcip Cihanov | Cihanov
+Nadia Boulanger
+Ned Rorem | Rorem
+Niccolò Antonio Zingarelli | Antonio Zingarelli | Zingarelli
+Niccolò Jommelli | Jommelli
+Niccolò Paganini | Paganini
+Niccolò Vito Piccinni | Piccinni | Vito Piccinni
+Nicolas Isouard | Isouard
+Nicola Piovani | Piovani
+Nicola Porpora | Porpora
+Nicolas Tcherepnine | Tcherepnine
+Niels Wilhelm Gade | Gade | Wilhelm Gade
+Nikolaï Medtner | Medtner
+Nikolaï Miaskovski | Miaskovski
+Nikolaï Rimski-Korsakov | Rimski-Korsakov | Rimsky-Korsakov
+Nino Rota | Rota
+Oliver Knussen | Knussen
+Olivier Messiaen | Messiaen
+Orlando Gibbons | Gibbons
+Oscar Straus | Straus
+Oskar Merikanto | Merikanto
+Oskar Nedbal | Nedbal
+Otto Nicolai | Nicolai
+Ottorino Respighi | Respighi
+Pablo de Sarasate | de Sarasate | Sarasate
+Pascal Dusapin | Dusapin
+Pasquale Anfossi | Anfossi
+Patrick Doyle | Doyle
+Pau Casals | Casals
+Paul Abraham | Abraham
+Paul Ben-Haim | Ben-Haim
+Paul Dessau | Dessau
+Paul Dukas | Dukas
+Paul Hindemith | Hindemith
+Paul Lincke | Lincke
+Pauline Viardot | Viardot
+Pavel Haas | Haas
+Per Nørgård | Nørgård
+Percy Grainger | Grainger
+Pérotin | Perotinus
+Peter Benoit
+Peter Cornelius | Cornelius
+Péter Eötvös | Eötvös
+Peter Maxwell Davies | Davies | Maxwell Davies
+Peter Schickele | Schickele
+Peteris Vasks | Vasks
+Petr Eben | Eben
+Philip Glass | Glass
+Philipp Nicolai
+Philippe de Vitry | de Vitry | Vitry
+Philippe Hersant | Hersant
+Philippe Sarde | Sarde
+Pierre Boulez | Boulez
+Pierre de La Rue
+Pierre Degeyter | Degeyter
+Pierre Gaveaux | Gaveaux
+Pierre Henry
+Pierre Schaeffer | Schaeffer
+Pietro Filippo Scarlatti | Filippo Scarlatti
+Pietro Locatelli | Locatelli
+Pietro Mascagni | Mascagni
+Piotr Ilitch Tchaïkovski | Ilitch Tchaïkovski | Piotr Tchaïkovski | Tchaïkovski | Tchaïkovsky
+Ralph Vaughan Williams | Vaughan Williams
+Ramin Djawadi | Djawadi
+Randy Edelman | Edelman
+Reinhard Keiser | Keiser
+Reinhold Glière | Glière
+Remo Giazotto | Giazotto
+Reynaldo Hahn | Hahn
+Riccardo Broschi | Broschi
+Riccardo Drigo | Drigo
+Riccardo Zandonai | Zandonai
+Richard Rodney Bennett | Bennett | Rodney Bennett
+Richard Strauss
+Richard Wagner | Wagner
+Rikard Nordraak | Nordraak
+Riz Ortolani | Ortolani
+Robert Planquette | Planquette
+Robert Russell Bennett | Russell Bennett
+Robert Schumann | Schumann
+Robert Stolz | Stolz
+Rodion Shchedrin | Shchedrin
+Rodolphe Kreutzer | Kreutzer
+Roger Sessions
+Roland de Lassus | de Lassus | Lassus
+Roman Vlad | Vlad
+Rouget de Lisle | Claude Joseph Rouget de Lisle | de Lisle | Lisle
+Roy Harris | Harris
+Rued Langgaard | Langgaard
+Ruggero Leoncavallo | Leoncavallo
+Ruperto Chapí | Chapí
+Salvatore Sciarrino | Sciarrino
+Samuel Arnold
+Samuel Barber | Barber
+Saverio Mercadante | Mercadante
+Scott Joplin | Joplin
+Selim Palmgren | Palmgren
+Serge Koussevitzky | Koussevitzky
+Serge Prokofiev | Prokofiev | Sergueï Prokofiev
+Sergueï Liapounov | Liapounov
+Sergueï Rachmaninov | Rachmaninoff | Rachmaninov | Serge Rachmaninov | Sergei Rachmaninoff
+Sergueï Taneïev | Taneïev
+Sergueï Vassilenko | Vassilenko
+Shirley Walker | Walker
+Siegfried Wagner
+Sigfrid Karg-Elert | Karg-Elert
+Sigismund Thalberg | Thalberg
+Sigmund Romberg | Romberg
+Silvestre Revueltas | Revueltas
+Sofia Goubaïdoulina | Goubaïdoulina
+Spiro Samara | Samara
+Stanisław Moniuszko | Moniuszko
+Stefano Landi | Landi
+Stephen Heller | Heller
+Steve Reich
+Tadeusz Baird | Baird
+Tan Dun
+Terry Riley | Riley
+Théodore Dubois | Dubois
+Thierry Escaich | Escaich
+Thoinot Arbeau | Arbeau
+Thomas Adès | Adès
+Thomas Augustine Arne | Arne | Augustine Arne
+Thomas Morley | Morley
+Thomas Tallis | Tallis
+Tikhon Khrennikov | Khrennikov
+Tofik Kouliyev | Kouliyev
+Toivo Kuula | Kuula
+Tomás Bretón
+Tomás Luis de Victoria | de Victoria | Luis de Victoria | Victoria
+Tomaso Albinoni | Albinoni
+Tommaso Traetta | Traetta
+Tōru Takemitsu
+Tristan Murail | Murail
+Umberto Giordano | Giordano
+Uzeir Hadjibeyov | Hadjibeyov
+Valentin Silvestrov | Silvestrov
+Vangelis
+Vano Muradeli | Muradeli
+Veljo Tormis | Tormis
+Vicente Martín y Soler | Martín y Soler | Soler | y Soler
+Victor Herbert | Herbert
+Viktor Ullmann | Ullmann
+Vincent d'Indy | d'Indy
+Vincenzo Bellini | Bellini
+Virgil Thomson | Thomson
+Vissarion Chebaline | Chebaline
+Vítězslav Novák | Novák
+Vítězslava Kaprálová | Kaprálová
+Vittorio Monti | Monti
+Vladimir Cosma | Cosma
+Władysław Szpilman | Szpilman
+Walter Piston
+Werner Egk | Egk
+Wilhelm Friedemann Bach | Friedemann Bach
+Wilhelm Friedrich Ernst Bach | Friedrich Ernst Bach
+Wilhelm Kienzl | Kienzl
+Wilhelm Peterson-Berger | Peterson-Berger
+Wilhelm Stenhammar | Stenhammar
+William Bolcom | Bolcom
+William Boyce | Boyce
+William Byrd | Byrd
+William Walton | Walton
+Witold Lutosławski | Lutosławski
+Wojciech Kilar | Kilar
+Wolfgang Amadeus Mozart | Amadeus | Amadeus Mozart | Mozart
+Wolfgang Rihm | Rihm
+Yann Tiersen | Tiersen
+Zakaria Paliashvili | Paliashvili
+Zbigniew Preisner | Preisner
+Zdeněk Fibich | Fibich
+Zoltán Kodály | Kodály

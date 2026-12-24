@@ -1,0 +1,14088 @@
+{
+ "id": "mythologie-grecque",
+ "prompt": "Cite un dieu, un héros ou une créature de la mythologie grecque",
+ "categorie": "mythologie",
+ "built_at": "2026-12-24T22:35:34+00:00",
+ "answers": [
+  {
+   "display": "Abas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aba",
+    "aba fil de lyncee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abarbarée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abarbaree"
+   ],
+   "exact": [
+    "abarbaree"
+   ]
+  },
+  {
+   "display": "Abaris le Scythe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abari",
+    "abari hyperboreo",
+    "abari l hyperboreen",
+    "abari le scythe"
+   ],
+   "exact": [
+    "abari"
+   ]
+  },
+  {
+   "display": "Abdère",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abdere",
+    "abdero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abrota",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abrota"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Absyrte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "absyrte",
+    "absyrto",
+    "absyrtu",
+    "apsyrte",
+    "apsyrto",
+    "apsyrtu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acacallis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acacalli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acacos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acaco",
+    "acacu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Académos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "academo",
+    "academu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acama"
+   ],
+   "exact": [
+    "acama"
+   ]
+  },
+  {
+   "display": "Acanthis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acanthi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acarnan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acarnan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acaste",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acaste",
+    "acasto"
+   ],
+   "exact": [
+    "acaste"
+   ]
+  },
+  {
+   "display": "Acéso",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aceso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aceste",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "aceste"
+   ],
+   "exact": [
+    "aceste"
+   ]
+  },
+  {
+   "display": "Acète",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acete"
+   ],
+   "exact": [
+    "acete"
+   ]
+  },
+  {
+   "display": "Achaïos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "achaio"
+   ],
+   "exact": [
+    "achaio"
+   ]
+  },
+  {
+   "display": "Achate",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "achate"
+   ],
+   "exact": [
+    "achate"
+   ]
+  },
+  {
+   "display": "Achéloos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acheloo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Achéménide",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "achemenide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Achéron",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "acheron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Achille",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "achille",
+    "akhilleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Achlys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "achly"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acis",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "aci",
+    "aki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acontios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acontio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acratopote",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acratopote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Acréa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acrea"
+   ],
+   "exact": [
+    "acrea"
+   ]
+  },
+  {
+   "display": "Acrisios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acrisio",
+    "acrisiu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Actée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "actaio",
+    "actee",
+    "aktaio"
+   ],
+   "exact": [
+    "actaio",
+    "actee"
+   ]
+  },
+  {
+   "display": "Actéon",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "acteo",
+    "acteon"
+   ],
+   "exact": [
+    "acteo",
+    "acteon"
+   ]
+  },
+  {
+   "display": "Actis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Actor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "actor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adama"
+   ],
+   "exact": [
+    "adama"
+   ]
+  },
+  {
+   "display": "Adamanthéa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adamanthea"
+   ],
+   "exact": [
+    "adamanthea"
+   ]
+  },
+  {
+   "display": "Adéphagie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adephagie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adicie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adicie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Admète",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "admete"
+   ],
+   "exact": [
+    "admete"
+   ]
+  },
+  {
+   "display": "Adonis",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "adoni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adranos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adrano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adraste",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adraste",
+    "adraste fil de talao"
+   ],
+   "exact": [
+    "adraste"
+   ]
+  },
+  {
+   "display": "Adrastée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adrastee"
+   ],
+   "exact": [
+    "adrastee"
+   ]
+  },
+  {
+   "display": "Adrastéia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adrasteia"
+   ],
+   "exact": [
+    "adrasteia"
+   ]
+  },
+  {
+   "display": "Aédé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aella",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aella"
+   ],
+   "exact": [
+    "aella"
+   ]
+  },
+  {
+   "display": "Aergie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aergie"
+   ],
+   "exact": [
+    "aergie"
+   ]
+  },
+  {
+   "display": "Aéthylla",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aethylla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agamède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agamede",
+    "agamede fille d augia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agamemnon",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "agamemnon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aganippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aganippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agapénor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agapenor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agasthène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agasthene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agastrophe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agastrophe"
+   ],
+   "exact": [
+    "agastrophe"
+   ]
+  },
+  {
+   "display": "Agathyrse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agathyrse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agavé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agave"
+   ],
+   "exact": [
+    "agave"
+   ]
+  },
+  {
+   "display": "Agdistis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agdisti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agénor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agenor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aglaé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aglae",
+    "aglaia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aglaure",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aglaure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agrios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agrio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agron"
+   ],
+   "exact": [
+    "agron"
+   ]
+  },
+  {
+   "display": "Ajax",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ajax",
+    "ajax fil de telamon",
+    "ajax le grand"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ajax le petit",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ajax fil d oilee",
+    "ajax le petit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alabande",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alabande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alala",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alala"
+   ],
+   "exact": [
+    "alala"
+   ]
+  },
+  {
+   "display": "Alalcoménée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alalcomenee",
+    "alalcomenia"
+   ],
+   "exact": [
+    "alalcomenee",
+    "alalcomenia"
+   ]
+  },
+  {
+   "display": "Alalcoménie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alalcomenie"
+   ],
+   "exact": [
+    "alalcomenie"
+   ]
+  },
+  {
+   "display": "Alastor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alastor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcamène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcamene"
+   ],
+   "exact": [
+    "alcamene"
+   ]
+  },
+  {
+   "display": "Alcathoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcathoo",
+    "alcathou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcee"
+   ],
+   "exact": [
+    "alcee"
+   ]
+  },
+  {
+   "display": "Alceste",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "alceste"
+   ],
+   "exact": [
+    "alceste"
+   ]
+  },
+  {
+   "display": "Alcidice",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcidice"
+   ],
+   "exact": [
+    "alcidice"
+   ]
+  },
+  {
+   "display": "Alcimédé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcimede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcinoe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcinoe"
+   ],
+   "exact": [
+    "alcinoe"
+   ]
+  },
+  {
+   "display": "Alcinoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcinoo",
+    "alcinou",
+    "alkinoo"
+   ],
+   "exact": [
+    "alcinoo",
+    "alcinou"
+   ]
+  },
+  {
+   "display": "Alcippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcmène",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "alcmene"
+   ],
+   "exact": [
+    "alcmene"
+   ]
+  },
+  {
+   "display": "Alcméon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcmeon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alcyoné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcyone"
+   ],
+   "exact": [
+    "alcyone"
+   ]
+  },
+  {
+   "display": "Alcyonée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alcyonee"
+   ],
+   "exact": [
+    "alcyonee"
+   ]
+  },
+  {
+   "display": "Alébion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alebion",
+    "ialebion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alecto",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "alecto"
+   ],
+   "exact": [
+    "alecto"
+   ]
+  },
+  {
+   "display": "Alector",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alector"
+   ],
+   "exact": [
+    "alector"
+   ]
+  },
+  {
+   "display": "Alectryon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alectryon"
+   ],
+   "exact": [
+    "alectryon"
+   ]
+  },
+  {
+   "display": "Aléos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aleo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alétès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alete"
+   ],
+   "exact": [
+    "alete"
+   ]
+  },
+  {
+   "display": "Aléthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alethee"
+   ],
+   "exact": [
+    "alethee"
+   ]
+  },
+  {
+   "display": "Alexanor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexanor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexiare",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexiare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexirrhoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexirrhoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Algos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "algo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Almos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "almo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aloée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aloee"
+   ],
+   "exact": [
+    "aloee"
+   ]
+  },
+  {
+   "display": "Alopé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alope"
+   ],
+   "exact": [
+    "alope"
+   ]
+  },
+  {
+   "display": "Alphée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alphee"
+   ],
+   "exact": [
+    "alphee"
+   ]
+  },
+  {
+   "display": "Alphito",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alphito"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alpos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alpo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Altès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alte"
+   ],
+   "exact": [
+    "alte"
+   ]
+  },
+  {
+   "display": "Althée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "althee"
+   ],
+   "exact": [
+    "althee"
+   ]
+  },
+  {
+   "display": "Althémène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "althemene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alyzée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alyzee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amalthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amalthee"
+   ],
+   "exact": [
+    "amalthee"
+   ]
+  },
+  {
+   "display": "Amaryncée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amaryncee",
+    "amarynceu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amathée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amathee"
+   ],
+   "exact": [
+    "amathee"
+   ]
+  },
+  {
+   "display": "Amazone",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "amazone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Améchanie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amechanie"
+   ],
+   "exact": [
+    "amechanie"
+   ]
+  },
+  {
+   "display": "Ameinias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ameinia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amisodare",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amisodare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ampelos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ampelo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphiaraos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphiarao"
+   ],
+   "exact": [
+    "amphiarao"
+   ]
+  },
+  {
+   "display": "Amphictyon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphictyon"
+   ],
+   "exact": [
+    "amphictyon"
+   ]
+  },
+  {
+   "display": "Amphiloque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphiloque"
+   ],
+   "exact": [
+    "amphiloque"
+   ]
+  },
+  {
+   "display": "Amphimaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphimaque"
+   ],
+   "exact": [
+    "amphimaque"
+   ]
+  },
+  {
+   "display": "Amphimédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphimedon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphinomos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphinomo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphiro",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphiro"
+   ],
+   "exact": [
+    "amphiro"
+   ]
+  },
+  {
+   "display": "Amphissa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphissa"
+   ],
+   "exact": [
+    "amphissa"
+   ]
+  },
+  {
+   "display": "Amphissos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphisso"
+   ],
+   "exact": [
+    "amphisso"
+   ]
+  },
+  {
+   "display": "Amphithéa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphithea"
+   ],
+   "exact": [
+    "amphithea"
+   ]
+  },
+  {
+   "display": "Amphithoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphithoe"
+   ],
+   "exact": [
+    "amphithoe"
+   ]
+  },
+  {
+   "display": "Amphitrite",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "amphitrite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amphitryon",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "amphitryon"
+   ],
+   "exact": [
+    "amphitryon"
+   ]
+  },
+  {
+   "display": "Amphotéros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amphotero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amyclas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amycla",
+    "amycla fil de lacedemon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amycos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amyco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amymone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amymone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amyntor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amyntor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amythaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amythaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anaideia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anaideia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ananké",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ananke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anapos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anapo"
+   ],
+   "exact": [
+    "anapo"
+   ]
+  },
+  {
+   "display": "Anax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anax"
+   ],
+   "exact": [
+    "anax"
+   ]
+  },
+  {
+   "display": "Anaxarète",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anaxarete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anaxibie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anaxibie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anaxo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anaxo"
+   ],
+   "exact": [
+    "anaxo"
+   ]
+  },
+  {
+   "display": "Ancée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ancaio",
+    "ancee",
+    "anthee"
+   ],
+   "exact": [
+    "ancee",
+    "anthee"
+   ]
+  },
+  {
+   "display": "Anchiale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anchiale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anchinoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anchinoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anchise",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "anchise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anchouros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anchouro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Androclos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "androclo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Androgée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "androgee"
+   ],
+   "exact": [
+    "androgee"
+   ]
+  },
+  {
+   "display": "Andromaque",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "andromaque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Andromède",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "andromede"
+   ],
+   "exact": [
+    "andromede"
+   ]
+  },
+  {
+   "display": "Andropompe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andropompe",
+    "andropompo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Angélia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "angelia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Angélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "angelo"
+   ],
+   "exact": [
+    "angelo"
+   ]
+  },
+  {
+   "display": "Anicète",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anicete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antee"
+   ],
+   "exact": [
+    "antee"
+   ]
+  },
+  {
+   "display": "Antéias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anteia"
+   ],
+   "exact": [
+    "anteia"
+   ]
+  },
+  {
+   "display": "Anténor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antenor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antéros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anthas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anthéia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antheia"
+   ],
+   "exact": [
+    "antheia"
+   ]
+  },
+  {
+   "display": "Anthousai",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anthousai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antianire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antianire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anticlée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anticlee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anticlos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anticlo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antigone",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "antigone",
+    "antigone fille d eurytion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antiloque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antiloque"
+   ],
+   "exact": [
+    "antiloque"
+   ]
+  },
+  {
+   "display": "Antimaché",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antimache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antinoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antinoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antiochos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antiocho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antion"
+   ],
+   "exact": [
+    "antion"
+   ]
+  },
+  {
+   "display": "Antiope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antiope"
+   ],
+   "exact": [
+    "antiope"
+   ]
+  },
+  {
+   "display": "Antiphatès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antiphate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antiphos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antipho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anytos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anyto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apaté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "apate"
+   ],
+   "exact": [
+    "apate"
+   ]
+  },
+  {
+   "display": "Apéliote",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "apeliote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apémosyne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "apemosyne",
+    "aremosyne"
+   ],
+   "exact": [
+    "apemosyne",
+    "aremosyne"
+   ]
+  },
+  {
+   "display": "Aphaïa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aphaia",
+    "aphea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apharée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "apharee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aphéidas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "apheida",
+    "apheida athene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aphrodite",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "aphrodite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "api"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apollon",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "apollo",
+    "apollon",
+    "epicourio",
+    "loxia",
+    "paian",
+    "paion",
+    "phebu",
+    "phebu apollon",
+    "phoebu",
+    "phoebu apollon",
+    "phoibo"
+   ],
+   "exact": [
+    "paian",
+    "paion",
+    "phebu",
+    "phoebu",
+    "phoibo"
+   ]
+  },
+  {
+   "display": "Apseudès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "apseude"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arachné",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "arachne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arcas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arcé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arcéophron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arceophron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arcésilaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arcesila",
+    "arcesilao"
+   ],
+   "exact": [
+    "arcesilao"
+   ]
+  },
+  {
+   "display": "Arcésios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arcesio"
+   ],
+   "exact": [
+    "arcesio"
+   ]
+  },
+  {
+   "display": "Archélaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "archelao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Archéloque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "archelocho",
+    "archeloque"
+   ],
+   "exact": [
+    "archeloque"
+   ]
+  },
+  {
+   "display": "Archémore",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "archemore",
+    "archemoro",
+    "archemoru",
+    "ophelte",
+    "ophite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ardalos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ardalo"
+   ],
+   "exact": [
+    "ardalo"
+   ]
+  },
+  {
+   "display": "Ardescos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ardesco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arès",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "are"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aréithoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "areithoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aréné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arene"
+   ],
+   "exact": [
+    "arene"
+   ]
+  },
+  {
+   "display": "Arété",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arete",
+    "areti"
+   ],
+   "exact": [
+    "arete"
+   ]
+  },
+  {
+   "display": "Aréthuse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arethuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Argalos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argalo"
+   ],
+   "exact": [
+    "argalo"
+   ]
+  },
+  {
+   "display": "Argès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arge"
+   ],
+   "exact": [
+    "arge"
+   ]
+  },
+  {
+   "display": "Argée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argee"
+   ],
+   "exact": [
+    "argee"
+   ]
+  },
+  {
+   "display": "Argie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argie"
+   ],
+   "exact": [
+    "argie"
+   ]
+  },
+  {
+   "display": "Argos",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "argo",
+    "argo panopte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Argonautes",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "argonaute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Argynnos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argynno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Argyphié",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argyphie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Argyra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argyra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ariane",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "ariane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arisbé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arisbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aristée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aristee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aristodème",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aristodeme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aristomaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aristomacho",
+    "aristomaque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arne",
+    "melanippe fille d eole"
+   ],
+   "exact": [
+    "arne"
+   ]
+  },
+  {
+   "display": "Artémis",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "artemi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asbole",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asbole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ascagne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ascagne",
+    "ascaniu",
+    "iule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ascalabe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ascalabe",
+    "ascalabo"
+   ],
+   "exact": [
+    "ascalabe",
+    "ascalabo"
+   ]
+  },
+  {
+   "display": "Ascalaphe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ascalaphe",
+    "ascalapho"
+   ],
+   "exact": [
+    "ascalaphe",
+    "ascalapho"
+   ]
+  },
+  {
+   "display": "Asclépios",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "asclepio",
+    "asklepio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asopos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asope",
+    "asopo",
+    "asopu"
+   ],
+   "exact": [
+    "asope"
+   ]
+  },
+  {
+   "display": "Aspalis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aspali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Assaracos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "assaraco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astérie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asteria",
+    "asterie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astérion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asterion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astérope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asterope"
+   ],
+   "exact": [
+    "asterope"
+   ]
+  },
+  {
+   "display": "Astéropée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "asteropee"
+   ],
+   "exact": [
+    "asteropee"
+   ]
+  },
+  {
+   "display": "Astrée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astree"
+   ],
+   "exact": [
+    "astree"
+   ]
+  },
+  {
+   "display": "Astréos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astreo"
+   ],
+   "exact": [
+    "astreo"
+   ]
+  },
+  {
+   "display": "Astris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astri"
+   ],
+   "exact": [
+    "astri"
+   ]
+  },
+  {
+   "display": "Astyanassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astyanassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astyanax",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "astyanax",
+    "scamandrio"
+   ],
+   "exact": [
+    "scamandrio"
+   ]
+  },
+  {
+   "display": "Astydamie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astydamie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astyméduse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astymeduse"
+   ],
+   "exact": [
+    "astymeduse"
+   ]
+  },
+  {
+   "display": "Astyoché",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astyoche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astypaléa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "astypalaea",
+    "astypalaia",
+    "astypalea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atalante",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "atalante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Até",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Athamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "athama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Athéna",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "athena",
+    "athena nike",
+    "athena palla",
+    "athene",
+    "palla athena"
+   ],
+   "exact": [
+    "athene"
+   ]
+  },
+  {
+   "display": "Athis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "athi"
+   ],
+   "exact": [
+    "athi"
+   ]
+  },
+  {
+   "display": "Atlas",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "atla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atlantie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "atlantie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atrax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "atrax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atrée",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "atree"
+   ],
+   "exact": [
+    "atree"
+   ]
+  },
+  {
+   "display": "Atropos",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "atropo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Atthis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "atthi"
+   ],
+   "exact": [
+    "atthi"
+   ]
+  },
+  {
+   "display": "Attis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "atti"
+   ],
+   "exact": [
+    "atti"
+   ]
+  },
+  {
+   "display": "Augé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "auge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Augias",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "augia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ausone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ausone"
+   ],
+   "exact": [
+    "ausone"
+   ]
+  },
+  {
+   "display": "Autesion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "autesion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Autolycos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "autolyco",
+    "autolycu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Automaté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "automate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Automédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "automedon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Automéduse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "automeduse"
+   ],
+   "exact": [
+    "automeduse"
+   ]
+  },
+  {
+   "display": "Autonoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "autonoe"
+   ],
+   "exact": [
+    "autonoe"
+   ]
+  },
+  {
+   "display": "Auxo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "auxo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Axioché",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "axioche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Axylos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "axylo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Azan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "azan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bacchis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bacchi"
+   ],
+   "exact": [
+    "bacchi"
+   ]
+  },
+  {
+   "display": "Baïos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "baio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bargyte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bargyte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Batia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "batia"
+   ],
+   "exact": [
+    "batia"
+   ]
+  },
+  {
+   "display": "Battos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "batto",
+    "battu"
+   ],
+   "exact": [
+    "batto",
+    "battu"
+   ]
+  },
+  {
+   "display": "Baubo",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baubo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bébricé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bebrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bellérophon",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "bellerophon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "belo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bendis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bendi"
+   ],
+   "exact": [
+    "bendi"
+   ]
+  },
+  {
+   "display": "Benthésicymé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "benthesicyme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Béotos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "beote",
+    "beoto"
+   ],
+   "exact": [
+    "beote"
+   ]
+  },
+  {
+   "display": "Béroé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "beroe"
+   ],
+   "exact": [
+    "beroe"
+   ]
+  },
+  {
+   "display": "Bia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Biche de Cérynie",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "biche de cerynie",
+    "cerynie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bolbé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bolbe"
+   ],
+   "exact": [
+    "bolbe"
+   ]
+  },
+  {
+   "display": "Bolina",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bolina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Borée",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "boree"
+   ],
+   "exact": [
+    "boree"
+   ]
+  },
+  {
+   "display": "Botrès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "botre"
+   ],
+   "exact": [
+    "botre"
+   ]
+  },
+  {
+   "display": "Boucolion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boucolion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bounos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bouno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bousiris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bousiri",
+    "busiri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boutès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boute",
+    "boute fil de pandion"
+   ],
+   "exact": [
+    "boute"
+   ]
+  },
+  {
+   "display": "Bouzyges",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bouzyge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Branchos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brancho"
+   ],
+   "exact": [
+    "brancho"
+   ]
+  },
+  {
+   "display": "Brésia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bresia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Briarée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "briaree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brisès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brise",
+    "brisee",
+    "briseu"
+   ],
+   "exact": [
+    "brise",
+    "brisee",
+    "briseu"
+   ]
+  },
+  {
+   "display": "Briséis",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "brisei"
+   ],
+   "exact": [
+    "brisei"
+   ]
+  },
+  {
+   "display": "Britomartis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "britomarti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brizo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brizo"
+   ],
+   "exact": [
+    "brizo"
+   ]
+  },
+  {
+   "display": "Brontès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bronte"
+   ],
+   "exact": [
+    "bronte"
+   ]
+  },
+  {
+   "display": "Brotéas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brotea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Byblis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bybli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bysse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bysse"
+   ],
+   "exact": [
+    "bysse"
+   ]
+  },
+  {
+   "display": "Byzas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "byza"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caanthe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caanthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cabeiro",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cabeiro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cadmos",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "cadmo",
+    "cadmu",
+    "kadmo"
+   ],
+   "exact": [
+    "cadmo"
+   ]
+  },
+  {
+   "display": "Calaïs",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "calai"
+   ],
+   "exact": [
+    "calai"
+   ]
+  },
+  {
+   "display": "Calamos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "calamo"
+   ],
+   "exact": [
+    "calamo"
+   ]
+  },
+  {
+   "display": "Calchas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "calcha"
+   ],
+   "exact": [
+    "calcha"
+   ]
+  },
+  {
+   "display": "Caliadne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caliadne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Callianassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "callianassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Callidicé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "callidice"
+   ],
+   "exact": [
+    "callidice"
+   ]
+  },
+  {
+   "display": "Calliope",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "calliope",
+    "calyope"
+   ],
+   "exact": [
+    "calliope"
+   ]
+  },
+  {
+   "display": "Callirrhoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "callirhoe",
+    "callirrhoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Callisto",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "calixta",
+    "callisto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Calycé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "calyce"
+   ],
+   "exact": [
+    "calyce"
+   ]
+  },
+  {
+   "display": "Calydnos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "calydno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Calypso",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "calypso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Campé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "campe"
+   ],
+   "exact": [
+    "campe"
+   ]
+  },
+  {
+   "display": "Canacé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "canace"
+   ],
+   "exact": [
+    "canace"
+   ]
+  },
+  {
+   "display": "Candale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "candale",
+    "candalo"
+   ],
+   "exact": [
+    "candale"
+   ]
+  },
+  {
+   "display": "Capanée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "capanee",
+    "capaneo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caphira",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caphira"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Capys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "capy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carmanor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carmanor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carme",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carme"
+   ],
+   "exact": [
+    "carme"
+   ]
+  },
+  {
+   "display": "Carpo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carpo"
+   ],
+   "exact": [
+    "carpo"
+   ]
+  },
+  {
+   "display": "Cassandre",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "cassandra",
+    "cassandre",
+    "othrynee"
+   ],
+   "exact": [
+    "othrynee"
+   ]
+  },
+  {
+   "display": "Cassiopée",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "cassiopee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cassiphoné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cassiphone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Castalie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "castalie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Castor",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "castor",
+    "dioscure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Catrée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "catree"
+   ],
+   "exact": [
+    "catree"
+   ]
+  },
+  {
+   "display": "Caunos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cauno"
+   ],
+   "exact": [
+    "cauno"
+   ]
+  },
+  {
+   "display": "Caÿstros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caystro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cébren",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cebren"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cébrion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cebrion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cécrops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cecrop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cédalion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cedalion"
+   ],
+   "exact": [
+    "cedalion"
+   ]
+  },
+  {
+   "display": "Céléno",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "celeno"
+   ],
+   "exact": [
+    "celeno"
+   ]
+  },
+  {
+   "display": "Céléos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "celeo"
+   ],
+   "exact": [
+    "celeo"
+   ]
+  },
+  {
+   "display": "Cénée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caenee",
+    "caineu",
+    "cenee",
+    "ceni",
+    "kaineu"
+   ],
+   "exact": [
+    "caenee",
+    "caineu",
+    "cenee",
+    "kaineu"
+   ]
+  },
+  {
+   "display": "Centaure",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "centaure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Céphale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cephale",
+    "proci"
+   ],
+   "exact": [
+    "proci"
+   ]
+  },
+  {
+   "display": "Céphée",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "cephee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Céphise",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cephise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cérambos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cerambo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cerbère",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "cerbere",
+    "chien a troi tete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cercyon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cercyon",
+    "kerkyon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Céroessa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ceroessa",
+    "keroessa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Céryx",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ceryx"
+   ],
+   "exact": [
+    "ceryx"
+   ]
+  },
+  {
+   "display": "Cestrinos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cestrino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Céto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ceto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Céyx",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ceyx"
+   ],
+   "exact": [
+    "ceyx"
+   ]
+  },
+  {
+   "display": "Chalciope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chalciope",
+    "chalciope fille d aeete",
+    "chalciope fille d eete",
+    "iophossa"
+   ],
+   "exact": [
+    "chalciope"
+   ]
+  },
+  {
+   "display": "Chalcodon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chalcodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chalcoméduse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chalcomeduse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chaos",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chari"
+   ],
+   "exact": [
+    "chari"
+   ]
+  },
+  {
+   "display": "Chariclo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chariclo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charilaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charilao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charon",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "caron",
+    "charon"
+   ],
+   "exact": [
+    "caron",
+    "charon"
+   ]
+  },
+  {
+   "display": "Charybde",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "charybde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chélone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chelone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chimère",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "chimere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chioné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chione",
+    "chione fille de boree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chiron",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "cheiron",
+    "chiron"
+   ],
+   "exact": [
+    "cheiron",
+    "chiron"
+   ]
+  },
+  {
+   "display": "Chloris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chlori",
+    "flora"
+   ],
+   "exact": [
+    "chlori",
+    "flora"
+   ]
+  },
+  {
+   "display": "Chromia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chromia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chronos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chrono"
+   ],
+   "exact": [
+    "chrono"
+   ]
+  },
+  {
+   "display": "Chrysaor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chrysaor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chrysès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chryse"
+   ],
+   "exact": [
+    "chryse"
+   ]
+  },
+  {
+   "display": "Chryséis",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "astynome",
+    "chrysei"
+   ],
+   "exact": [
+    "chrysei"
+   ]
+  },
+  {
+   "display": "Chrysippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chrysippe",
+    "chrysippo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chrysopéléia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chrysopeleia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chrysothémis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chrysothemi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chthonie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chthonie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cilix",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cilix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cilla",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cilla"
+   ],
+   "exact": [
+    "cilla"
+   ]
+  },
+  {
+   "display": "Cinyras",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cinyra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Circé",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "circe",
+    "kirke"
+   ],
+   "exact": [
+    "circe"
+   ]
+  },
+  {
+   "display": "Cisos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ceiso",
+    "ciso"
+   ],
+   "exact": [
+    "ceiso",
+    "ciso"
+   ]
+  },
+  {
+   "display": "Cissée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cissee"
+   ],
+   "exact": [
+    "cissee"
+   ]
+  },
+  {
+   "display": "Cleite",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cleite"
+   ],
+   "exact": [
+    "cleite"
+   ]
+  },
+  {
+   "display": "Cleito",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cleito"
+   ],
+   "exact": [
+    "cleito"
+   ]
+  },
+  {
+   "display": "Cléocharie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cleocharie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cléodaios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cleodaio",
+    "cleodee",
+    "cleodeo",
+    "kleodaio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cléodore",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cleodore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clésonyme",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clesonyme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clio",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "clio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clonios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clonio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clotho",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "clotho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clyméné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clymene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clytemnestre",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "clytemnestre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clytie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clytia",
+    "clytie"
+   ],
+   "exact": [
+    "clytia",
+    "clytie"
+   ]
+  },
+  {
+   "display": "Clytios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clytio"
+   ],
+   "exact": [
+    "clytio"
+   ]
+  },
+  {
+   "display": "Coalémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coalemo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cocalos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cocalo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Codros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "codro",
+    "codru"
+   ],
+   "exact": [
+    "codru"
+   ]
+  },
+  {
+   "display": "Coéos",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coeo",
+    "polu"
+   ],
+   "exact": [
+    "polu"
+   ]
+  },
+  {
+   "display": "Combé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "combe"
+   ],
+   "exact": [
+    "combe"
+   ]
+  },
+  {
+   "display": "Comus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "comu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coprée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "copree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corèbe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corebe",
+    "corebo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coroïbos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coroibo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coronis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coroni",
+    "koroni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corycie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corycie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corythos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corytho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cottos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cotto"
+   ],
+   "exact": [
+    "cotto"
+   ]
+  },
+  {
+   "display": "Cotys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coty"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cragaleus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cragaleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cranaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cranao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cratéis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cratei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cratos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "crato",
+    "krato"
+   ],
+   "exact": [
+    "crato",
+    "krato"
+   ]
+  },
+  {
+   "display": "Créon",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "creon",
+    "kreon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cresphontès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cresphonte",
+    "kresphonte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Créthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "crethee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Créthon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "crethon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Créuse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "creuse"
+   ],
+   "exact": [
+    "creuse"
+   ]
+  },
+  {
+   "display": "Crinisos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "criniso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crios",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "crio"
+   ],
+   "exact": [
+    "crio"
+   ]
+  },
+  {
+   "display": "Crisos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "criso"
+   ],
+   "exact": [
+    "criso"
+   ]
+  },
+  {
+   "display": "Crocon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "crocon"
+   ],
+   "exact": [
+    "crocon"
+   ]
+  },
+  {
+   "display": "Cronos",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "crono",
+    "krono"
+   ],
+   "exact": [
+    "crono"
+   ]
+  },
+  {
+   "display": "Ctéate",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cteate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ctésylla",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ctesylla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ctimène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ctimene"
+   ],
+   "exact": [
+    "ctimene"
+   ]
+  },
+  {
+   "display": "Cyamitès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyamite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyané",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyane"
+   ],
+   "exact": [
+    "cyane"
+   ]
+  },
+  {
+   "display": "Cyanippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyanippe",
+    "cyanippo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cybèle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "berecynthienne",
+    "berecyntienne",
+    "culte de cybele",
+    "cybele",
+    "ideenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cychrée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cychree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyclope",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "cyclope"
+   ],
+   "exact": [
+    "cyclope"
+   ]
+  },
+  {
+   "display": "Cycnos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cycno",
+    "cycno fil de sthenelo",
+    "cycnu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cydippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cydippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cydon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cydon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cylarabès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cylarabe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyllare",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyllare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyllène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyllene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cymatolège",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cymatolege"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cymo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cymo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cymodocé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cymodoce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cymopolée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cymopolee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cymothoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cymothoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cynortas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cynorta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyparisse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyparisse",
+    "cyparisso",
+    "cyparissu",
+    "cyparitto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cypsélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cypselo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyrène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyrene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cytissoros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cytissoro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyzicos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyzico"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daïra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "daira"
+   ],
+   "exact": [
+    "daira"
+   ]
+  },
+  {
+   "display": "Damasène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "damasene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Damia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "damia"
+   ],
+   "exact": [
+    "damia"
+   ]
+  },
+  {
+   "display": "Damysos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "damyso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Danaé",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "danae"
+   ],
+   "exact": [
+    "danae"
+   ]
+  },
+  {
+   "display": "Danaïdes",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "danaide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Danaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danao",
+    "danau"
+   ],
+   "exact": [
+    "danao",
+    "danau"
+   ]
+  },
+  {
+   "display": "Daphné",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "daphne"
+   ],
+   "exact": [
+    "daphne"
+   ]
+  },
+  {
+   "display": "Daphnis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "daphni"
+   ],
+   "exact": [
+    "daphni"
+   ]
+  },
+  {
+   "display": "Dardanos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dardano",
+    "dardanu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daunos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dauno",
+    "daunu"
+   ],
+   "exact": [
+    "dauno"
+   ]
+  },
+  {
+   "display": "Dédale",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "dedale"
+   ],
+   "exact": [
+    "dedale"
+   ]
+  },
+  {
+   "display": "Dédalion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "daedalion",
+    "dedalion"
+   ],
+   "exact": [
+    "daedalion",
+    "dedalion"
+   ]
+  },
+  {
+   "display": "Déidamie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "deidamie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Déimaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "deimaque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Déimos",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "deimo",
+    "fraterie phobo ero antero harmonie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Déion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "deion",
+    "deionee"
+   ],
+   "exact": [
+    "deion",
+    "deionee"
+   ]
+  },
+  {
+   "display": "Déiphobe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "deiphobe",
+    "deiphobe fil de priam"
+   ],
+   "exact": [
+    "deiphobe"
+   ]
+  },
+  {
+   "display": "Déiphontès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "deiphonte"
+   ],
+   "exact": [
+    "deiphonte"
+   ]
+  },
+  {
+   "display": "Déipylé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "deipyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Déjanire",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "dejanire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Déméter",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "demeter"
+   ],
+   "exact": [
+    "demeter"
+   ]
+  },
+  {
+   "display": "Démocoon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "democoon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Démodocos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "demodoco",
+    "demodoque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Démoléon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "demoleon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Démonassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "demonassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Démonicé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "demonice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Démophon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "demophon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Démoptolème",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "demoptoleme"
+   ],
+   "exact": [
+    "demoptoleme"
+   ]
+  },
+  {
+   "display": "Despina",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "despina",
+    "despoena",
+    "despoina"
+   ],
+   "exact": [
+    "despina"
+   ]
+  },
+  {
+   "display": "Deucalion",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "deucalion",
+    "deucalion fil de promethee"
+   ],
+   "exact": [
+    "deucalion"
+   ]
+  },
+  {
+   "display": "Déxamène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dexamene"
+   ],
+   "exact": [
+    "dexamene"
+   ]
+  },
+  {
+   "display": "Dexaménos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dexameno"
+   ],
+   "exact": [
+    "dexameno"
+   ]
+  },
+  {
+   "display": "Dicé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dice",
+    "dike"
+   ],
+   "exact": [
+    "dice"
+   ]
+  },
+  {
+   "display": "Dictys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dicty"
+   ],
+   "exact": [
+    "dicty"
+   ]
+  },
+  {
+   "display": "Didon",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "didon",
+    "elisha",
+    "elissa",
+    "elyssa",
+    "elyssa didon"
+   ],
+   "exact": [
+    "didon",
+    "elissa",
+    "elyssa"
+   ]
+  },
+  {
+   "display": "Dioclès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "diocle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Diomède",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "diomede",
+    "diomede d argo",
+    "diomede de thrace",
+    "tydeide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dioné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dione"
+   ],
+   "exact": [
+    "dione"
+   ]
+  },
+  {
+   "display": "Dionysos",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "baccho",
+    "dionysiu",
+    "dionyso",
+    "dionysu",
+    "dyoniso"
+   ],
+   "exact": [
+    "baccho"
+   ]
+  },
+  {
+   "display": "Dircé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dirce"
+   ],
+   "exact": [
+    "dirce"
+   ]
+  },
+  {
+   "display": "Dolios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dolio"
+   ],
+   "exact": [
+    "dolio"
+   ]
+  },
+  {
+   "display": "Dolos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dolo"
+   ],
+   "exact": [
+    "dolo"
+   ]
+  },
+  {
+   "display": "Dolon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dolon"
+   ],
+   "exact": [
+    "dolon"
+   ]
+  },
+  {
+   "display": "Doris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dori"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Doros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "doro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dotadas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dotada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Doto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "doto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dryade",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dryade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dryops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dryop"
+   ],
+   "exact": [
+    "dryop"
+   ]
+  },
+  {
+   "display": "Dryopé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dryope",
+    "dryope mere d amphisso",
+    "dryope oechalie"
+   ],
+   "exact": [
+    "dryope"
+   ]
+  },
+  {
+   "display": "Dymas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dyma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dynamène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dynamene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dysaules",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dysaule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dysnomie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dysnomie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dyssebeia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dyssebeia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eaque"
+   ],
+   "exact": [
+    "eaque"
+   ]
+  },
+  {
+   "display": "Ecbasos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ecbaso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Echemmon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "echemmon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Échémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "echemo"
+   ],
+   "exact": [
+    "echemo"
+   ]
+  },
+  {
+   "display": "Échétos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "echeto"
+   ],
+   "exact": [
+    "echeto"
+   ]
+  },
+  {
+   "display": "Échidna",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "delphyne",
+    "echidna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Échion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "echion",
+    "echion sparte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Écho",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "echo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Édos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Édon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edon"
+   ],
+   "exact": [
+    "edon"
+   ]
+  },
+  {
+   "display": "Éétès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aeete",
+    "aete",
+    "aiete",
+    "eete"
+   ],
+   "exact": [
+    "aeete",
+    "aete",
+    "aiete"
+   ]
+  },
+  {
+   "display": "Éétion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eetion"
+   ],
+   "exact": [
+    "eetion"
+   ]
+  },
+  {
+   "display": "Égée",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "egee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Égéon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egeon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Égialée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adrastine",
+    "adrestine",
+    "aegiale",
+    "aegialee",
+    "egialee"
+   ],
+   "exact": [
+    "adrastine",
+    "adrestine"
+   ]
+  },
+  {
+   "display": "Égimios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egimio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Égine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egine"
+   ],
+   "exact": [
+    "egine"
+   ]
+  },
+  {
+   "display": "Égipan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aegipan",
+    "aegypan",
+    "egipan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Égisthe",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "egisthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Églé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Égyptios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egyptio"
+   ],
+   "exact": [
+    "egyptio"
+   ]
+  },
+  {
+   "display": "Égyptos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aegypto",
+    "aegyptu",
+    "egypto",
+    "egyptu"
+   ],
+   "exact": [
+    "egypto"
+   ]
+  },
+  {
+   "display": "Égyre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egyre"
+   ],
+   "exact": [
+    "egyre"
+   ]
+  },
+  {
+   "display": "Éioné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eione"
+   ],
+   "exact": [
+    "eione"
+   ]
+  },
+  {
+   "display": "Éionée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eionee"
+   ],
+   "exact": [
+    "eionee"
+   ]
+  },
+  {
+   "display": "Eiréné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eirene"
+   ],
+   "exact": [
+    "eirene"
+   ]
+  },
+  {
+   "display": "Ekecheiria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ekecheiria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Élara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Élate",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elate"
+   ],
+   "exact": [
+    "elate"
+   ]
+  },
+  {
+   "display": "Élatos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elato"
+   ],
+   "exact": [
+    "elato"
+   ]
+  },
+  {
+   "display": "Électre",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "electre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Électryon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "electryon"
+   ],
+   "exact": [
+    "electryon"
+   ]
+  },
+  {
+   "display": "Électryone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "electryone"
+   ],
+   "exact": [
+    "electryone"
+   ]
+  },
+  {
+   "display": "Eleius",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eleiu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éléos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eleo"
+   ],
+   "exact": [
+    "eleo"
+   ]
+  },
+  {
+   "display": "Élephantis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elephanti"
+   ],
+   "exact": [
+    "elephanti"
+   ]
+  },
+  {
+   "display": "Éléphénor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elephenor"
+   ],
+   "exact": [
+    "elephenor"
+   ]
+  },
+  {
+   "display": "Éleusinos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eleusino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elpénor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elpenor"
+   ],
+   "exact": [
+    "elpenor"
+   ]
+  },
+  {
+   "display": "Elpis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elpi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Élyme",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elyme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Émathion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "emathion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Empuse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "empousa",
+    "empuse"
+   ],
+   "exact": [
+    "empousa"
+   ]
+  },
+  {
+   "display": "Énarété",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "enarete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Encelade",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "encelade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Endéis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "endei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Endymion",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "endymion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Énée",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "aenee",
+    "enee"
+   ],
+   "exact": [
+    "aenee",
+    "enee"
+   ]
+  },
+  {
+   "display": "Énipée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "enipee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ennodia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ennodia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Enyalius",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "enyaliu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ényo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "enyo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éole",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "eole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éolia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eolia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aion",
+    "eon"
+   ],
+   "exact": [
+    "aion"
+   ]
+  },
+  {
+   "display": "Éos",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "eos"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épaphos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epapho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épéios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epeio",
+    "epeio fil de panopee",
+    "epeu"
+   ],
+   "exact": [
+    "epeio"
+   ]
+  },
+  {
+   "display": "Éphialtès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ephialte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épicasté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epicaste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épidauros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epidauro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épigée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epigee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épiméthée",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "epimethee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épione",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epione"
+   ],
+   "exact": [
+    "epione"
+   ]
+  },
+  {
+   "display": "Épiphron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epiphron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Epipóle de Carystos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epipole de carysto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épopée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epopee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Épytos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aipyto",
+    "epyto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érato",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "erato"
+   ],
+   "exact": [
+    "erato"
+   ]
+  },
+  {
+   "display": "Érèbe",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "erebe",
+    "erebo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érechthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erechthee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erginos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ergino",
+    "erginu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éris",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "eri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érichthonios",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "erichthonio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éridan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eridan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érigone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erigone"
+   ],
+   "exact": [
+    "erigone"
+   ]
+  },
+  {
+   "display": "Érinomé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erinome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érinyes",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "erinye",
+    "eumenide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ériphyle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eriphyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éros",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "ero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aerope",
+    "erope"
+   ],
+   "exact": [
+    "aerope",
+    "erope"
+   ]
+  },
+  {
+   "display": "Ersa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ersa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érysichthon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erysichthon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Érythie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erythie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ésaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aesaco",
+    "esaco",
+    "esaque"
+   ],
+   "exact": [
+    "esaque"
+   ]
+  },
+  {
+   "display": "Éson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aeson",
+    "eson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Étéocle",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "eteocle",
+    "eteoclo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éthalidès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aethalide",
+    "ethalide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éther",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aether",
+    "ether"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éthlios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aethlio",
+    "ethlio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éthra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ethra"
+   ],
+   "exact": [
+    "ethra"
+   ]
+  },
+  {
+   "display": "Éthuse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ethuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Étolos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "etolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eubouleus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eubouleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eucleia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eucleia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eucrante",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eucrante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eudore",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eudore",
+    "eudoro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eumée",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eumee"
+   ],
+   "exact": [
+    "eumee"
+   ]
+  },
+  {
+   "display": "Eumèle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eumele",
+    "eumelo"
+   ],
+   "exact": [
+    "eumele"
+   ]
+  },
+  {
+   "display": "Eumolpos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eumolpo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eunée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eunee"
+   ],
+   "exact": [
+    "eunee"
+   ]
+  },
+  {
+   "display": "Eunice",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eunice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eunomie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eunomie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eunomos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eunomo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eunostos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eunosto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eupalame",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eupalame",
+    "eupalamo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euphémé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eupheme"
+   ],
+   "exact": [
+    "eupheme"
+   ]
+  },
+  {
+   "display": "Euphémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euphemo",
+    "euphemu"
+   ],
+   "exact": [
+    "euphemo",
+    "euphemu"
+   ]
+  },
+  {
+   "display": "Euphorbe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euphorbe",
+    "euphorbo"
+   ],
+   "exact": [
+    "euphorbe",
+    "euphorbo"
+   ]
+  },
+  {
+   "display": "Euphorion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euphorion"
+   ],
+   "exact": [
+    "euphorion"
+   ]
+  },
+  {
+   "display": "Euphrosyne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euphrosyne"
+   ],
+   "exact": [
+    "euphrosyne"
+   ]
+  },
+  {
+   "display": "Eupithès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eupithe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euporie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euporie"
+   ],
+   "exact": [
+    "euporie"
+   ]
+  },
+  {
+   "display": "Eupraxie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eupraxie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euro",
+    "euru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Europe",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "europe",
+    "europe fille d agenor"
+   ],
+   "exact": [
+    "europe"
+   ]
+  },
+  {
+   "display": "Eurotas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurota"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euryale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euryale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euryanassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euryanassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurybatos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurybato"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurybie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurybie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euryclée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euryclee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurycratès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurycrate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurycyde",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurycyde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurydice",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "eurydice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euryloque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euriloque",
+    "euryloque"
+   ],
+   "exact": [
+    "euryloque"
+   ]
+  },
+  {
+   "display": "Eurymaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurymaque"
+   ],
+   "exact": [
+    "eurymaque"
+   ]
+  },
+  {
+   "display": "Eurymédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurymedon"
+   ],
+   "exact": [
+    "eurymedon"
+   ]
+  },
+  {
+   "display": "Eurynomé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurymede",
+    "eurynome"
+   ],
+   "exact": [
+    "eurymede"
+   ]
+  },
+  {
+   "display": "Eurypon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurypon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurypyle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurypyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurysacès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurysace"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eurysthée",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "euristhee",
+    "eurysthee"
+   ],
+   "exact": [
+    "euristhee",
+    "eurysthee"
+   ]
+  },
+  {
+   "display": "Eurysthénès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurysthene"
+   ],
+   "exact": [
+    "eurysthene"
+   ]
+  },
+  {
+   "display": "Euryté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euryte"
+   ],
+   "exact": [
+    "euryte"
+   ]
+  },
+  {
+   "display": "Eurytion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "actorion",
+    "eurytion",
+    "eurytu"
+   ],
+   "exact": [
+    "eurytu"
+   ]
+  },
+  {
+   "display": "Eurytos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euryto"
+   ],
+   "exact": [
+    "euryto"
+   ]
+  },
+  {
+   "display": "Euterpe",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "euterpe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Euthénia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "euthenia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Évadné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "evadne"
+   ],
+   "exact": [
+    "evadne"
+   ]
+  },
+  {
+   "display": "Évandre",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "evandre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Évarné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "evarne"
+   ],
+   "exact": [
+    "evarne"
+   ]
+  },
+  {
+   "display": "Événos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eueno",
+    "eveno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Évippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "evippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gaïa",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "gaea",
+    "gaia",
+    "ge",
+    "terre mere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galanthis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "galanthi",
+    "galinthia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galatée",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "galatee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galaxaure",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "galaxaure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "galene"
+   ],
+   "exact": [
+    "galene"
+   ]
+  },
+  {
+   "display": "Ganymède",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "ganymede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Géant",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "geant",
+    "gigante"
+   ],
+   "exact": [
+    "geant"
+   ]
+  },
+  {
+   "display": "Gélanor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gelanor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gelo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Géras",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gérana",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gerana",
+    "oenoe",
+    "oinoe"
+   ],
+   "exact": [
+    "gerana",
+    "oenoe"
+   ]
+  },
+  {
+   "display": "Géryon",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "geryon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Glaucé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "creuse de thebe",
+    "glauce",
+    "glauce de thebe"
+   ],
+   "exact": [
+    "glauce"
+   ]
+  },
+  {
+   "display": "Glaucos",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "glauco"
+   ],
+   "exact": [
+    "glauco"
+   ]
+  },
+  {
+   "display": "Glauconomé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "glauconome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Glycon",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "glycon",
+    "glykon"
+   ],
+   "exact": [
+    "glycon"
+   ]
+  },
+  {
+   "display": "Gnouros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gnouro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gordias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gordia",
+    "gordio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gorgone",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "gorgone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gorgophoné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gorgophone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gorgythion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gorgythion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Grâces",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "charite",
+    "grace"
+   ],
+   "exact": [
+    "charite",
+    "grace"
+   ]
+  },
+  {
+   "display": "Grées",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "graie",
+    "gree"
+   ],
+   "exact": [
+    "graie"
+   ]
+  },
+  {
+   "display": "Griffon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "griffon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gygès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gyge"
+   ],
+   "exact": [
+    "gyge"
+   ]
+  },
+  {
+   "display": "Hadès",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "ade",
+    "aide",
+    "hade",
+    "polydegmon"
+   ],
+   "exact": [
+    "hade",
+    "polydegmon"
+   ]
+  },
+  {
+   "display": "Hagno",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hagno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Halésos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "haleso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Halie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "halia",
+    "halie"
+   ],
+   "exact": [
+    "halia",
+    "halie"
+   ]
+  },
+  {
+   "display": "Halimède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "halimede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Halirrhotios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "halirrhotio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Halithersès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alitherse",
+    "halitherse"
+   ],
+   "exact": [
+    "alitherse"
+   ]
+  },
+  {
+   "display": "Harmonie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "harmonie"
+   ],
+   "exact": [
+    "harmonie"
+   ]
+  },
+  {
+   "display": "Harpalycé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "harpalyce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Harpie",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "harpie",
+    "harpye"
+   ],
+   "exact": [
+    "harpie",
+    "harpye"
+   ]
+  },
+  {
+   "display": "Harpina",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "harpina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Harpocrate",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "harpocrate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hébé",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hebe"
+   ],
+   "exact": [
+    "hebe"
+   ]
+  },
+  {
+   "display": "Hécalé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hecale"
+   ],
+   "exact": [
+    "hecale"
+   ]
+  },
+  {
+   "display": "Hécamédé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hecamede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hécate",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "hecate",
+    "hekate"
+   ],
+   "exact": [
+    "hecate"
+   ]
+  },
+  {
+   "display": "Hécatéros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hecatero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hécatonchires",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "hecatonchire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hector",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "hector"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hécube",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "hecube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hédoné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hedone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hédylogos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hedylogo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hégémone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hegemone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hélène",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "helene",
+    "helene de sparte",
+    "helene de troie"
+   ],
+   "exact": [
+    "helene"
+   ]
+  },
+  {
+   "display": "Hélénos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heleno",
+    "helenu"
+   ],
+   "exact": [
+    "heleno",
+    "helenu"
+   ]
+  },
+  {
+   "display": "Hélicaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "helicaon",
+    "helikaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hélios",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "helio"
+   ],
+   "exact": [
+    "helio"
+   ]
+  },
+  {
+   "display": "Hellé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "athamanti",
+    "helle"
+   ],
+   "exact": [
+    "helle"
+   ]
+  },
+  {
+   "display": "Hellen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hellen"
+   ],
+   "exact": [
+    "hellen"
+   ]
+  },
+  {
+   "display": "Héméra",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "hemera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "haimo",
+    "hemo"
+   ],
+   "exact": [
+    "hemo"
+   ]
+  },
+  {
+   "display": "Hémon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hemon"
+   ],
+   "exact": [
+    "hemon"
+   ]
+  },
+  {
+   "display": "Héphaïstos",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "hephaesto",
+    "hephaestu",
+    "hephaisto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Héra",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "hera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Héraclès",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "heracle",
+    "herakle",
+    "hercule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hermaphrodite",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "hermaphrodite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hermès",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "herme",
+    "herme psychopompe"
+   ],
+   "exact": [
+    "herme"
+   ]
+  },
+  {
+   "display": "Hermione",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hermione"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hermippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hermippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hérophile",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "herophile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hésione",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hesione"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hespéris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hesperi"
+   ],
+   "exact": [
+    "hesperi"
+   ]
+  },
+  {
+   "display": "Hespérides",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "hesperide"
+   ],
+   "exact": [
+    "hesperide"
+   ]
+  },
+  {
+   "display": "Hespérie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hesperie"
+   ],
+   "exact": [
+    "hesperie"
+   ]
+  },
+  {
+   "display": "Hespéros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eosphoro",
+    "hespero",
+    "hespero fil de japet",
+    "hesperu",
+    "phosphoro"
+   ],
+   "exact": [
+    "hespero",
+    "hesperu",
+    "phosphoro"
+   ]
+  },
+  {
+   "display": "Hestia",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "hestia"
+   ],
+   "exact": [
+    "hestia"
+   ]
+  },
+  {
+   "display": "Heures",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heure",
+    "horai"
+   ],
+   "exact": [
+    "heure",
+    "horai"
+   ]
+  },
+  {
+   "display": "Hicétaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hicetaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hiéromnémé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hieromneme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Himalia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "himalia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Himéros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "himero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hippocampe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hippocampe"
+   ],
+   "exact": [
+    "hippocampe"
+   ]
+  },
+  {
+   "display": "Hippocoon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippocoon"
+   ],
+   "exact": [
+    "hippocoon"
+   ]
+  },
+  {
+   "display": "Hippodamie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippodamia",
+    "hippodamie"
+   ],
+   "exact": [
+    "hippodamie"
+   ]
+  },
+  {
+   "display": "Hippoloque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippoloque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hippolyte",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "hippolyte"
+   ],
+   "exact": [
+    "hippolyte"
+   ]
+  },
+  {
+   "display": "Hippomédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippomedon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hippomène",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "hippomene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hipponoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hipponoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hippotès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippote"
+   ],
+   "exact": [
+    "hippote"
+   ]
+  },
+  {
+   "display": "Hippothoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippothoo"
+   ],
+   "exact": [
+    "hippothoo"
+   ]
+  },
+  {
+   "display": "Hippothoon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hippothoon"
+   ],
+   "exact": [
+    "hippothoon"
+   ]
+  },
+  {
+   "display": "Homonoia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "homonoia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Horkos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "horko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyacinthe",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "hyacinthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyades",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hyade"
+   ],
+   "exact": [
+    "hyade"
+   ]
+  },
+  {
+   "display": "Hybris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hybri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hydaspe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hydaspe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hydre de Lerne",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "hydre",
+    "hydre de lerna",
+    "hydre de lerne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hygie",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hygee",
+    "hygie",
+    "hygiee",
+    "salu"
+   ],
+   "exact": [
+    "hygiee"
+   ]
+  },
+  {
+   "display": "Hylas",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "hyla"
+   ],
+   "exact": [
+    "hyla"
+   ]
+  },
+  {
+   "display": "Hylates",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hylate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyllos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hyllo",
+    "hyllu"
+   ],
+   "exact": [
+    "hyllo"
+   ]
+  },
+  {
+   "display": "Hylonomé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hylonome"
+   ],
+   "exact": [
+    "hylonome"
+   ]
+  },
+  {
+   "display": "Hyménée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hymen",
+    "hymenaeo",
+    "hymenaio",
+    "hymenee",
+    "hymenoe"
+   ],
+   "exact": [
+    "hymen"
+   ]
+  },
+  {
+   "display": "Hypérion",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hyperion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypermnestre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hypermestre",
+    "hypermnestre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypnos",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "hypno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypsée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hypsee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hypsipyle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hipsipila",
+    "hypsipyla",
+    "hypsipyle",
+    "ipsipile",
+    "issipile",
+    "upsipule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyriée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hyriee"
+   ],
+   "exact": [
+    "hyriee"
+   ]
+  },
+  {
+   "display": "Hyrnetho",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hyrnetho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hyrtacos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hyrtaco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iacchos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iaccho"
+   ],
+   "exact": [
+    "iaccho"
+   ]
+  },
+  {
+   "display": "Iaéra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iaera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ialémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ialemo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ialmène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ialmene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iambe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iambe"
+   ],
+   "exact": [
+    "iambe"
+   ]
+  },
+  {
+   "display": "Iamos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iamo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ianassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ianassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iapyx",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iapi",
+    "iapyx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iasion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iasion",
+    "jasion"
+   ],
+   "exact": [
+    "iasion",
+    "jasion"
+   ]
+  },
+  {
+   "display": "Iaso",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iaso"
+   ],
+   "exact": [
+    "iaso"
+   ]
+  },
+  {
+   "display": "Icare",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "icare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Icarios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "icario"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Idéa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "idaia",
+    "idea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Idmon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "idmon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Idoméné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "idomene"
+   ],
+   "exact": [
+    "idomene"
+   ]
+  },
+  {
+   "display": "Idoménée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "idomenee"
+   ],
+   "exact": [
+    "idomenee"
+   ]
+  },
+  {
+   "display": "Idothée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "idothee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Idyie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "idyie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iliona",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iliona"
+   ],
+   "exact": [
+    "iliona"
+   ]
+  },
+  {
+   "display": "Ilithyie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eileithyia",
+    "ilithy",
+    "ilithye",
+    "ilithyie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ilos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ilion",
+    "ilo"
+   ],
+   "exact": [
+    "ilion"
+   ]
+  },
+  {
+   "display": "Imbrios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "imbrio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Immarade",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "immarade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Inachos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "inacho",
+    "inachu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ino",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ino",
+    "leucothea",
+    "leucothee"
+   ],
+   "exact": [
+    "leucothea",
+    "leucothee"
+   ]
+  },
+  {
+   "display": "Io",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "io"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iobatès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iobate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ioké",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ioke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iolaos",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "iolao",
+    "iolau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iole",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iphis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iphianassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphianassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iphiclès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphicle"
+   ],
+   "exact": [
+    "iphicle"
+   ]
+  },
+  {
+   "display": "Iphiclos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphiclo"
+   ],
+   "exact": [
+    "iphiclo"
+   ]
+  },
+  {
+   "display": "Iphidamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphidama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iphigénie",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "iphigenie"
+   ],
+   "exact": [
+    "iphigenie"
+   ]
+  },
+  {
+   "display": "Iphimédie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphimedie"
+   ],
+   "exact": [
+    "iphimedie"
+   ]
+  },
+  {
+   "display": "Iphitos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphito"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iphitos d'Élide",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iphito d elide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iris",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "iri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arnaio",
+    "arnee",
+    "arneo",
+    "iro",
+    "iru"
+   ],
+   "exact": [
+    "arnee",
+    "arneo"
+   ]
+  },
+  {
+   "display": "Ischys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ischy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ismène",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ismene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isthmios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "isthmio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Itonos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "itono"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Itys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ity"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ixion",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "ixion"
+   ],
+   "exact": [
+    "ixion"
+   ]
+  },
+  {
+   "display": "Japet",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "japet"
+   ],
+   "exact": [
+    "japet"
+   ]
+  },
+  {
+   "display": "Jason",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "iason",
+    "jason"
+   ],
+   "exact": [
+    "iason",
+    "jason"
+   ]
+  },
+  {
+   "display": "Jocaste",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "jocaste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jynx",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jynx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kairos",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "kairo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kakia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kakia"
+   ],
+   "exact": [
+    "kakia"
+   ]
+  },
+  {
+   "display": "Kanopos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kanopo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kydoimos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kydoimo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Labdacos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "labdaco",
+    "labdacu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lachésis",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "lachesi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ladon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ladon"
+   ],
+   "exact": [
+    "ladon"
+   ]
+  },
+  {
+   "display": "Laërte",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "laerte"
+   ],
+   "exact": [
+    "laerte"
+   ]
+  },
+  {
+   "display": "Laïos",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "laio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lamédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lamedon"
+   ],
+   "exact": [
+    "lamedon"
+   ]
+  },
+  {
+   "display": "Lamia",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "lamia",
+    "lamie"
+   ],
+   "exact": [
+    "lamia",
+    "lamie"
+   ]
+  },
+  {
+   "display": "Lampédo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lampedo",
+    "lampeto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lampétie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lampetie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laocoon",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "laocoon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laodamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "laodama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laodamie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "laodamie",
+    "laodamie fille de bellerophon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laodicé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "laodice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laomédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "laomedon"
+   ],
+   "exact": [
+    "laomedon"
+   ]
+  },
+  {
+   "display": "Laophonté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "laophonte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lapithe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lapithe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Léanéira",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leaneira"
+   ],
+   "exact": [
+    "leaneira"
+   ]
+  },
+  {
+   "display": "Léarque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "learcho",
+    "learque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Léda",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "leda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Léiode",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leiode"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leipephilène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leipephile hippophile deiphile",
+    "leipephilene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Léitos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leito"
+   ],
+   "exact": [
+    "leito"
+   ]
+  },
+  {
+   "display": "Lélantos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lelanto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lélex",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lelex"
+   ],
+   "exact": [
+    "lelex"
+   ]
+  },
+  {
+   "display": "Léontée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leontee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Léthé",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "lethe"
+   ],
+   "exact": [
+    "lethe"
+   ]
+  },
+  {
+   "display": "Léto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leto"
+   ],
+   "exact": [
+    "leto"
+   ]
+  },
+  {
+   "display": "Leucé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leuce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leucippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leucippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leucon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leucon"
+   ],
+   "exact": [
+    "leucon"
+   ]
+  },
+  {
+   "display": "Leucothoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leucothoe"
+   ],
+   "exact": [
+    "leucothoe"
+   ]
+  },
+  {
+   "display": "Libye",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "libye"
+   ],
+   "exact": [
+    "libye"
+   ]
+  },
+  {
+   "display": "Lichas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "licha"
+   ],
+   "exact": [
+    "licha"
+   ]
+  },
+  {
+   "display": "Licymnios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "licymnio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lilaea",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lilaea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Limnoria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "limnoria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Limos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "limo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Linos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lino",
+    "linu",
+    "oetolino",
+    "oetolinu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lion de Némée",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "lion de nemee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lips",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lip"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liriope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "liriope"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lityersès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "litierse",
+    "lityerse",
+    "lytierse",
+    "lytyerse"
+   ],
+   "exact": [
+    "litierse",
+    "lityerse"
+   ]
+  },
+  {
+   "display": "Locros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "locro"
+   ],
+   "exact": [
+    "locro"
+   ]
+  },
+  {
+   "display": "Lotis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "loti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lycaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lycaon",
+    "lykaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lycos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lyco",
+    "lycu",
+    "lyko"
+   ],
+   "exact": [
+    "lyco"
+   ]
+  },
+  {
+   "display": "Lycomède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lycomede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lycorias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lycoria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lycurgue",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lycurgue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lydos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lydo",
+    "lydu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lyncée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lyncee"
+   ],
+   "exact": [
+    "lyncee"
+   ]
+  },
+  {
+   "display": "Lyncos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lynco"
+   ],
+   "exact": [
+    "lynco"
+   ]
+  },
+  {
+   "display": "Lysimaché",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lysimache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lysithée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lysithee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lyssa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lyssa"
+   ],
+   "exact": [
+    "lyssa"
+   ]
+  },
+  {
+   "display": "Macarée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "macaree",
+    "macareu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Macaria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "macaria"
+   ],
+   "exact": [
+    "macaria"
+   ]
+  },
+  {
+   "display": "Machaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "machaon",
+    "makhaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Macris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "macri"
+   ],
+   "exact": [
+    "macri"
+   ]
+  },
+  {
+   "display": "Magnès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "magne",
+    "magne fil d eole",
+    "magne fil de zeu"
+   ],
+   "exact": [
+    "magne"
+   ]
+  },
+  {
+   "display": "Maïa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mane"
+   ],
+   "exact": [
+    "mane"
+   ]
+  },
+  {
+   "display": "Mantios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mantio"
+   ],
+   "exact": [
+    "mantio"
+   ]
+  },
+  {
+   "display": "Manto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "manto"
+   ],
+   "exact": [
+    "manto"
+   ]
+  },
+  {
+   "display": "Maron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maron"
+   ],
+   "exact": [
+    "maron"
+   ]
+  },
+  {
+   "display": "Marpésia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marpesia",
+    "marthesia"
+   ],
+   "exact": [
+    "marpesia"
+   ]
+  },
+  {
+   "display": "Marpessa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marpessa"
+   ],
+   "exact": [
+    "marpessa"
+   ]
+  },
+  {
+   "display": "Marsyas",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "marsya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Matharmé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "matharme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mécistée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mecistee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Médée",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "medee"
+   ],
+   "exact": [
+    "medee"
+   ]
+  },
+  {
+   "display": "Médos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "medo"
+   ],
+   "exact": [
+    "medo"
+   ]
+  },
+  {
+   "display": "Médon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "medon"
+   ],
+   "exact": [
+    "medon"
+   ]
+  },
+  {
+   "display": "Méduse",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "gorgone meduse",
+    "meduse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mégapenthe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "megapenthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mégara",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "megara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mégarée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "megaree"
+   ],
+   "exact": [
+    "megaree"
+   ]
+  },
+  {
+   "display": "Mégès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mege"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mégère",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "megere"
+   ],
+   "exact": [
+    "megere"
+   ]
+  },
+  {
+   "display": "Mélaïna",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melaina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélampous",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melampou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélanée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melanee"
+   ],
+   "exact": [
+    "melanee"
+   ]
+  },
+  {
+   "display": "Mélanion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melanion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélanippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melanippe"
+   ],
+   "exact": [
+    "melanippe"
+   ]
+  },
+  {
+   "display": "Mélanippos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melanippo"
+   ],
+   "exact": [
+    "melanippo"
+   ]
+  },
+  {
+   "display": "Mélanthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melanthee"
+   ],
+   "exact": [
+    "melanthee"
+   ]
+  },
+  {
+   "display": "Mélanthos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melantho"
+   ],
+   "exact": [
+    "melantho"
+   ]
+  },
+  {
+   "display": "Méléagre",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "meleagre",
+    "meleagro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélété",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melete"
+   ],
+   "exact": [
+    "melete"
+   ]
+  },
+  {
+   "display": "Melia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melia"
+   ],
+   "exact": [
+    "melia"
+   ]
+  },
+  {
+   "display": "Mélibée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melibee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélicerte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melicerte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélinoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melinoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mélissé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melisse"
+   ],
+   "exact": [
+    "melisse"
+   ]
+  },
+  {
+   "display": "Mélité",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "melite"
+   ],
+   "exact": [
+    "melite"
+   ]
+  },
+  {
+   "display": "Melpomène",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "melpomene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Memnon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "memnon"
+   ],
+   "exact": [
+    "memnon"
+   ]
+  },
+  {
+   "display": "Ménades",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bacchante",
+    "menade"
+   ],
+   "exact": [
+    "menade"
+   ]
+  },
+  {
+   "display": "Ménécée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "menecee"
+   ],
+   "exact": [
+    "menecee"
+   ]
+  },
+  {
+   "display": "Ménélas",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "menela"
+   ],
+   "exact": [
+    "menela"
+   ]
+  },
+  {
+   "display": "Ménesthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "menesthee"
+   ],
+   "exact": [
+    "menesthee"
+   ]
+  },
+  {
+   "display": "Ménétios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "menetio",
+    "menoetio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mentès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mente"
+   ],
+   "exact": [
+    "mente"
+   ]
+  },
+  {
+   "display": "Menthé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "menthe",
+    "mentho",
+    "minta",
+    "mintha",
+    "minthe",
+    "mintho"
+   ],
+   "exact": [
+    "menthe",
+    "mentho",
+    "minta"
+   ]
+  },
+  {
+   "display": "Mentor",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "mentor"
+   ],
+   "exact": [
+    "mentor"
+   ]
+  },
+  {
+   "display": "Mérion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "merion"
+   ],
+   "exact": [
+    "merion"
+   ]
+  },
+  {
+   "display": "Merméros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mermero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mérops",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "merop"
+   ],
+   "exact": [
+    "merop"
+   ]
+  },
+  {
+   "display": "Mérope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "merope"
+   ],
+   "exact": [
+    "merope"
+   ]
+  },
+  {
+   "display": "Méropis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "meropi"
+   ],
+   "exact": [
+    "meropi"
+   ]
+  },
+  {
+   "display": "Messapos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "messapo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mestor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mestor"
+   ],
+   "exact": [
+    "mestor"
+   ]
+  },
+  {
+   "display": "Mestra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mestra",
+    "mnestra"
+   ],
+   "exact": [
+    "mestra"
+   ]
+  },
+  {
+   "display": "Métanire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "meganire",
+    "metaneira",
+    "metanira",
+    "metanire"
+   ],
+   "exact": [
+    "metaneira"
+   ]
+  },
+  {
+   "display": "Métis",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "meti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Métion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "metion"
+   ],
+   "exact": [
+    "metion"
+   ]
+  },
+  {
+   "display": "Métope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "metope"
+   ],
+   "exact": [
+    "metope"
+   ]
+  },
+  {
+   "display": "Midas",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "mida"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Milétos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mileto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mimas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mima"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Minos",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Minotaure",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "minotaure",
+    "minotor"
+   ],
+   "exact": [
+    "minotaure"
+   ]
+  },
+  {
+   "display": "Minyas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "minya"
+   ],
+   "exact": [
+    "minya"
+   ]
+  },
+  {
+   "display": "Mnémé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mneme"
+   ],
+   "exact": [
+    "mneme"
+   ]
+  },
+  {
+   "display": "Mnémosyne",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "mnemosyne"
+   ],
+   "exact": [
+    "mnemosyne"
+   ]
+  },
+  {
+   "display": "Mnésimaché",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mnesimache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mnesthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mnesthee"
+   ],
+   "exact": [
+    "mnesthee"
+   ]
+  },
+  {
+   "display": "Moires",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "moire"
+   ],
+   "exact": [
+    "moire"
+   ]
+  },
+  {
+   "display": "Molioné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "molione"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Molorchos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "molorcho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Molossos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "molosso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Molpadia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "molpadia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Momos",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "momo",
+    "momu"
+   ],
+   "exact": [
+    "momo"
+   ]
+  },
+  {
+   "display": "Mopsos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mopso",
+    "mopso fil de manto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mormo",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "mormo"
+   ],
+   "exact": [
+    "mormo"
+   ]
+  },
+  {
+   "display": "Moros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "moro"
+   ],
+   "exact": [
+    "moro"
+   ]
+  },
+  {
+   "display": "Morphée",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "morphee"
+   ],
+   "exact": [
+    "morphee"
+   ]
+  },
+  {
+   "display": "Mounitos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mounito"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Muse",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "muse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mygdon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mygdon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mygdon de Phrygie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mygdon de phrygie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mylès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mynès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Myrina",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myrina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Myrmex",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myrmex"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Myrmidon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "myrmidon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Myrrha",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myrrha"
+   ],
+   "exact": [
+    "myrrha"
+   ]
+  },
+  {
+   "display": "Myrtilos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myrtilo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Myscélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myscelo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Naïade",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "naiade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Narcisse",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "narcisse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nauplios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nauplio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nausicaa",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "nausicaa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nausinoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nausinoo"
+   ],
+   "exact": [
+    "nausinoo"
+   ]
+  },
+  {
+   "display": "Nausithoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nausithoo"
+   ],
+   "exact": [
+    "nausithoo"
+   ]
+  },
+  {
+   "display": "Néère",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "neere"
+   ],
+   "exact": [
+    "neere"
+   ]
+  },
+  {
+   "display": "Neikea",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "neikea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nélée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nelee"
+   ],
+   "exact": [
+    "nelee"
+   ]
+  },
+  {
+   "display": "Némertès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nemerte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Némésis",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "nemesi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Néoptolème",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "neoptoleme",
+    "pyrrhu"
+   ],
+   "exact": [
+    "neoptoleme",
+    "pyrrhu"
+   ]
+  },
+  {
+   "display": "Néphélé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nebula",
+    "nephele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nérée",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "neree"
+   ],
+   "exact": [
+    "neree"
+   ]
+  },
+  {
+   "display": "Néréides",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "nereide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Néritès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nerite"
+   ],
+   "exact": [
+    "nerite"
+   ]
+  },
+  {
+   "display": "Nésée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nesee"
+   ],
+   "exact": [
+    "nesee"
+   ]
+  },
+  {
+   "display": "Nessos",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "nesso",
+    "nessu",
+    "tunique de nesso",
+    "tunique de nessu"
+   ],
+   "exact": [
+    "nessu"
+   ]
+  },
+  {
+   "display": "Nestor",
+   "tier": 5,
+   "score": 0.46,
+   "forms": [
+    "nestor"
+   ],
+   "exact": [
+    "nestor"
+   ]
+  },
+  {
+   "display": "Nicée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicee"
+   ],
+   "exact": [
+    "nicee"
+   ]
+  },
+  {
+   "display": "Nicippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicomachos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicomacho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicostrate",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicostrate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niké",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "nike"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niobé",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "niobe",
+    "niobe fille de tantale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nirée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "niree"
+   ],
+   "exact": [
+    "niree"
+   ]
+  },
+  {
+   "display": "Nisos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "niso",
+    "niso fil de pandion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nomoi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nomoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Notos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "noto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nyctée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nyctee"
+   ],
+   "exact": [
+    "nyctee"
+   ]
+  },
+  {
+   "display": "Nyctéis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nyctei"
+   ],
+   "exact": [
+    "nyctei"
+   ]
+  },
+  {
+   "display": "Nyctime",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nyctime",
+    "nyctimo"
+   ],
+   "exact": [
+    "nyctime"
+   ]
+  },
+  {
+   "display": "Nyctimène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nyctimene"
+   ],
+   "exact": [
+    "nyctimene"
+   ]
+  },
+  {
+   "display": "Nymphe",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "nymphe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nyx",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "nux",
+    "nyx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Océan",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ocean",
+    "oceano",
+    "okeano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Océanides",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "oceanide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ocnos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ocno",
+    "ocnu",
+    "okno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ocyrhoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ocyrhoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œagre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oeagre",
+    "oeagru",
+    "oiagro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oeax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œbale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oebale",
+    "oebalo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œdipe",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "oedipe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œnée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oenee"
+   ],
+   "exact": [
+    "oenee"
+   ]
+  },
+  {
+   "display": "Œnomaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oenomao",
+    "oenomau",
+    "oinomao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œnone",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "oenone"
+   ],
+   "exact": [
+    "oenone"
+   ]
+  },
+  {
+   "display": "Œnopion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oenopion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œnotros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oenotro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oeolyce",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oeolyce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Œonos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hyjon",
+    "oeono"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ogygès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ogyge",
+    "ogygo"
+   ],
+   "exact": [
+    "ogyge"
+   ]
+  },
+  {
+   "display": "Oïclès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oicle"
+   ],
+   "exact": [
+    "oicle"
+   ]
+  },
+  {
+   "display": "Oïlée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oilee"
+   ],
+   "exact": [
+    "oilee"
+   ]
+  },
+  {
+   "display": "Oizys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oize",
+    "oizi",
+    "oizy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Omphale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "omphale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ophion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ophion",
+    "ophioneu"
+   ],
+   "exact": [
+    "ophion"
+   ]
+  },
+  {
+   "display": "Ophiotauros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ophiotauro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Opóra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "opora"
+   ],
+   "exact": [
+    "opora"
+   ]
+  },
+  {
+   "display": "Orchomène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "orchomene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oreste",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "oreste"
+   ],
+   "exact": [
+    "oreste"
+   ]
+  },
+  {
+   "display": "Orion",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "orion"
+   ],
+   "exact": [
+    "orion"
+   ]
+  },
+  {
+   "display": "Orithye",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "orithrie",
+    "orithye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ornée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ornee"
+   ],
+   "exact": [
+    "ornee"
+   ]
+  },
+  {
+   "display": "Ornytion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ornytion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orphée",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "orphee"
+   ],
+   "exact": [
+    "orphee"
+   ]
+  },
+  {
+   "display": "Orséis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "orsei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orthanès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "orthane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orthos",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "ortho",
+    "orthro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Othréis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "othrei"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Othryonée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "othryonee"
+   ],
+   "exact": [
+    "othryonee"
+   ]
+  },
+  {
+   "display": "Otos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Otréré",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "otrere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oucalégon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oucalegon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ouranos",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ourano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ouréa",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "ourea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oxyntès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oxynte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Palamède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "palamede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Palioxis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "palioxi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pallas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "palla",
+    "palla fil d evandre"
+   ],
+   "exact": [
+    "palla"
+   ]
+  },
+  {
+   "display": "Pammon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pammon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pamphylos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pamphyle",
+    "pamphylo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pan",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "dieu pan",
+    "pan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panacée",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "panacee"
+   ],
+   "exact": [
+    "panacee"
+   ]
+  },
+  {
+   "display": "Pandare",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pandare"
+   ],
+   "exact": [
+    "pandare"
+   ]
+  },
+  {
+   "display": "Pandarée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pandaree",
+    "pandareo"
+   ],
+   "exact": [
+    "pandaree",
+    "pandareo"
+   ]
+  },
+  {
+   "display": "Pandia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pandia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pandion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pandion",
+    "pandion fil d erichthonio",
+    "pandion fil d erichtonio",
+    "pandion fil de cecrop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pandore",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "pandora",
+    "pandore"
+   ],
+   "exact": [
+    "pandore"
+   ]
+  },
+  {
+   "display": "Pandrose",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pandrose",
+    "pandroso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Panopea",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "panopae",
+    "panopea"
+   ],
+   "exact": [
+    "panopae",
+    "panopea"
+   ]
+  },
+  {
+   "display": "Panopée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "panopee"
+   ],
+   "exact": [
+    "panopee"
+   ]
+  },
+  {
+   "display": "Panthoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "panthoo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pâris",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "pari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Parthénopée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "parthenopee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pasiphaé",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "pasiphae"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pasithée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pasithea",
+    "pasithee"
+   ],
+   "exact": [
+    "pasithea",
+    "pasithee"
+   ]
+  },
+  {
+   "display": "Patrocle",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "patrocle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Péas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pea",
+    "poea",
+    "poia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pégase",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "pegase"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Péiroos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peiroo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Péitho",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peitho"
+   ],
+   "exact": [
+    "peitho"
+   ]
+  },
+  {
+   "display": "Pélasgos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pelasgo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pélée",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pelee",
+    "peleu"
+   ],
+   "exact": [
+    "pelee",
+    "peleu"
+   ]
+  },
+  {
+   "display": "Pélias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pelia"
+   ],
+   "exact": [
+    "pelia"
+   ]
+  },
+  {
+   "display": "Pélops",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "pelop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pélopia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pelopia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pemphrédo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pemphredo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pénée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "penee"
+   ],
+   "exact": [
+    "penee"
+   ]
+  },
+  {
+   "display": "Pénélée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "penelee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pénélope",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "penelope"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pénia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "penia"
+   ],
+   "exact": [
+    "penia"
+   ]
+  },
+  {
+   "display": "Penthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "penthee"
+   ],
+   "exact": [
+    "penthee"
+   ]
+  },
+  {
+   "display": "Penthésilée",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "penthesilee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Penthile",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "penthile",
+    "penthilo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Penthos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pentho"
+   ],
+   "exact": [
+    "pentho"
+   ]
+  },
+  {
+   "display": "Péon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pératos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perato"
+   ],
+   "exact": [
+    "perato"
+   ]
+  },
+  {
+   "display": "Perdix",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perdix"
+   ],
+   "exact": [
+    "perdix"
+   ]
+  },
+  {
+   "display": "Pereus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pereu"
+   ],
+   "exact": [
+    "pereu"
+   ]
+  },
+  {
+   "display": "Péribée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peribee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Périclymène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "periclymene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Périérès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "periere"
+   ],
+   "exact": [
+    "periere"
+   ]
+  },
+  {
+   "display": "Périgouné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perigoune"
+   ],
+   "exact": [
+    "perigoune"
+   ]
+  },
+  {
+   "display": "Périlaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perilao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Périmédé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perimede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Périphas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peripha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Périphétès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "periphete"
+   ],
+   "exact": [
+    "periphete"
+   ]
+  },
+  {
+   "display": "Pero",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pero"
+   ],
+   "exact": [
+    "pero"
+   ]
+  },
+  {
+   "display": "Persès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perse",
+    "perse fil de persee",
+    "persei"
+   ],
+   "exact": [
+    "perse",
+    "persei"
+   ]
+  },
+  {
+   "display": "Persée",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "persee"
+   ],
+   "exact": [
+    "persee"
+   ]
+  },
+  {
+   "display": "Perséphone",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "core",
+    "kore",
+    "persephone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Perseptolis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "perseptoli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pétéos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peteo"
+   ],
+   "exact": [
+    "peteo"
+   ]
+  },
+  {
+   "display": "Peucètos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peuceto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phaenna",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phaenna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phaéthuse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phaethuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phaéton",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "phaethon",
+    "phaeton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phalanthos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phalantho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phalère",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phalere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phanes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phane"
+   ],
+   "exact": [
+    "phane"
+   ]
+  },
+  {
+   "display": "Phantasos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phantaso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phantes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phante"
+   ],
+   "exact": [
+    "phante"
+   ]
+  },
+  {
+   "display": "Phaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phaon"
+   ],
+   "exact": [
+    "phaon"
+   ]
+  },
+  {
+   "display": "Phébé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phebe",
+    "phoebe"
+   ],
+   "exact": [
+    "phebe",
+    "phoebe"
+   ]
+  },
+  {
+   "display": "Phèdre",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "phedre"
+   ],
+   "exact": [
+    "phedre"
+   ]
+  },
+  {
+   "display": "Phégée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phegee"
+   ],
+   "exact": [
+    "phegee"
+   ]
+  },
+  {
+   "display": "Phémios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phemio",
+    "phemiu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phémonoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phemonoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phénix",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "phenix",
+    "phoenix",
+    "phoinix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phérès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phere"
+   ],
+   "exact": [
+    "phere"
+   ]
+  },
+  {
+   "display": "Phéréclos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phereclo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phidippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phidippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philammon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philammon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philéos d'Athènes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phileo d athene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philétios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philetio",
+    "philoetio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philoctète",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "philoctete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philomèle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philomele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philonomé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philonome"
+   ],
+   "exact": [
+    "philonome"
+   ]
+  },
+  {
+   "display": "Philophrosyne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philophrosyne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philotès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philote"
+   ],
+   "exact": [
+    "philote"
+   ]
+  },
+  {
+   "display": "Philyra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philyra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phinée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phinee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phintas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phinta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phlégéthon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phlegethon",
+    "pyriphlegethon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phlégias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phlegia",
+    "phlegya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phlias",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phlia"
+   ],
+   "exact": [
+    "phlia"
+   ]
+  },
+  {
+   "display": "Phobétor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "icelo",
+    "phobetor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phobos",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "phobo"
+   ],
+   "exact": [
+    "phobo"
+   ]
+  },
+  {
+   "display": "Phocos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phoco",
+    "phocu",
+    "phoko"
+   ],
+   "exact": [
+    "phoco",
+    "phocu",
+    "phoko"
+   ]
+  },
+  {
+   "display": "Pholos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pholo",
+    "pholu"
+   ],
+   "exact": [
+    "pholo",
+    "pholu"
+   ]
+  },
+  {
+   "display": "Phorbas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phorba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phorcys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phorco",
+    "phorcy"
+   ],
+   "exact": [
+    "phorco"
+   ]
+  },
+  {
+   "display": "Phoronée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phoronee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phrixos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phrixo",
+    "phrixu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phrontis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phronti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phtonos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phtono"
+   ],
+   "exact": [
+    "phtono"
+   ]
+  },
+  {
+   "display": "Phylas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phyla"
+   ],
+   "exact": [
+    "phyla"
+   ]
+  },
+  {
+   "display": "Phylacos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phylaco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phylée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phylee",
+    "phyleo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phyllis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phylli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Phylonoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phylonoe"
+   ],
+   "exact": [
+    "phylonoe"
+   ]
+  },
+  {
+   "display": "Phytalos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "phytalo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Piéria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pieria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pieros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "piero"
+   ],
+   "exact": [
+    "piero"
+   ]
+  },
+  {
+   "display": "Piras",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peira",
+    "pira"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pirithoos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pirithoo",
+    "pirithou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pisidicé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pisidice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pistis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pisti"
+   ],
+   "exact": [
+    "pisti"
+   ]
+  },
+  {
+   "display": "Pitthée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pitthee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pitys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pity"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pléiades",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pleiade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pléione",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pleione"
+   ],
+   "exact": [
+    "pleione"
+   ]
+  },
+  {
+   "display": "Pleuron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pleuron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plexippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "plexippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plisthène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "plisthene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ploutos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "plouto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Podalire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "podalire",
+    "podalyre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Podarcès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "podarce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Poïné",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poine"
+   ],
+   "exact": [
+    "poine"
+   ]
+  },
+  {
+   "display": "Polémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polemo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Poliporthe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poliporthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Politès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polite"
+   ],
+   "exact": [
+    "polite"
+   ]
+  },
+  {
+   "display": "Pollux",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "pollux",
+    "polydeuke"
+   ],
+   "exact": [
+    "polydeuke"
+   ]
+  },
+  {
+   "display": "Polybe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polybe",
+    "polybo"
+   ],
+   "exact": [
+    "polybo"
+   ]
+  },
+  {
+   "display": "Polybotès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polybote"
+   ],
+   "exact": [
+    "polybote"
+   ]
+  },
+  {
+   "display": "Polycaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polycaon",
+    "polykaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polycaste",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polycaste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polydamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polydama"
+   ],
+   "exact": [
+    "polydama"
+   ]
+  },
+  {
+   "display": "Polydamna",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polydamna"
+   ],
+   "exact": [
+    "polydamna"
+   ]
+  },
+  {
+   "display": "Polydecte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polydecte"
+   ],
+   "exact": [
+    "polydecte"
+   ]
+  },
+  {
+   "display": "Polydora",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polydora"
+   ],
+   "exact": [
+    "polydora"
+   ]
+  },
+  {
+   "display": "Polydore",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polydore",
+    "polydoro",
+    "polydoru"
+   ],
+   "exact": [
+    "polydore",
+    "polydoro",
+    "polydoru"
+   ]
+  },
+  {
+   "display": "Polyide",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polyide",
+    "polyido"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polymède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polymede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polymnestor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polymestor",
+    "polymnestor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polymnie",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "polhymnie",
+    "polyhymnie",
+    "polymnie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polynice",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "polynice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polynomé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polynome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Polyphème",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "polypheme",
+    "polyphemo"
+   ],
+   "exact": [
+    "polypheme",
+    "polyphemo"
+   ]
+  },
+  {
+   "display": "Polyphonte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polyphonte"
+   ],
+   "exact": [
+    "polyphonte"
+   ]
+  },
+  {
+   "display": "Polypoitès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polypete",
+    "polypoete",
+    "polypoite"
+   ],
+   "exact": [
+    "polypete",
+    "polypoete",
+    "polypoite"
+   ]
+  },
+  {
+   "display": "Polyxène",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "polixene",
+    "polyxene"
+   ],
+   "exact": [
+    "polyxene"
+   ]
+  },
+  {
+   "display": "Polyxénos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polyxeno"
+   ],
+   "exact": [
+    "polyxeno"
+   ]
+  },
+  {
+   "display": "Polyxo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "polyxo"
+   ],
+   "exact": [
+    "polyxo"
+   ]
+  },
+  {
+   "display": "Ponos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pono"
+   ],
+   "exact": [
+    "pono"
+   ]
+  },
+  {
+   "display": "Pontos",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "ponto"
+   ],
+   "exact": [
+    "ponto"
+   ]
+  },
+  {
+   "display": "Pontoméduse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pontomeduse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Poros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porphyrion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porphyrion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porthaon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porthaon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Poséidon",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "poseidon",
+    "posseidon"
+   ],
+   "exact": [
+    "posseidon"
+   ]
+  },
+  {
+   "display": "Potamon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "potamon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pothos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "potho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Potnia Theron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maitresse des animal",
+    "potnia theron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Praxidicé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "praxidice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Praxithée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "praxithea",
+    "praxithee"
+   ],
+   "exact": [
+    "praxithea",
+    "praxithee"
+   ]
+  },
+  {
+   "display": "Priam",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "priam"
+   ],
+   "exact": [
+    "priam"
+   ]
+  },
+  {
+   "display": "Priape",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "priape"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Proclès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "procle"
+   ],
+   "exact": [
+    "procle"
+   ]
+  },
+  {
+   "display": "Procléia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "procleia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Procné",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "procne"
+   ],
+   "exact": [
+    "procne"
+   ]
+  },
+  {
+   "display": "Procris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "procri"
+   ],
+   "exact": [
+    "procri"
+   ]
+  },
+  {
+   "display": "Procuste",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "damaste",
+    "polypemon",
+    "procruste",
+    "procuste"
+   ],
+   "exact": [
+    "polypemon"
+   ]
+  },
+  {
+   "display": "Proétos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "proeto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Proioxis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "proioxi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Promaque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "promaque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prométhée",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "promethe",
+    "promethee",
+    "promethee lucifer"
+   ],
+   "exact": [
+    "promethee"
+   ]
+  },
+  {
+   "display": "Pronax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pronax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pronoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pronoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prosymnos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "prosymno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Protée",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "protee"
+   ],
+   "exact": [
+    "protee"
+   ]
+  },
+  {
+   "display": "Protésilas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "protesila"
+   ],
+   "exact": [
+    "protesila"
+   ]
+  },
+  {
+   "display": "Prothoénor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "prothoenor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Protogénie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "protogeneia",
+    "protogenie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prymno",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "prymno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prytanis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "prytani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Psamathée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "psamathee"
+   ],
+   "exact": [
+    "psamathee"
+   ]
+  },
+  {
+   "display": "Psyché",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "psyche"
+   ],
+   "exact": [
+    "psyche"
+   ]
+  },
+  {
+   "display": "Ptérélaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pterelao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ptochéia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ptocheia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pygmalion",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "pygmalion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pylas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pyla"
+   ],
+   "exact": [
+    "pyla"
+   ]
+  },
+  {
+   "display": "Pylade",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "pylade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pylémène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pylemene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyrame",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pyrame"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyrechmès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pyraechme",
+    "pyraichme",
+    "pyrechme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyrrha",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pyrrha"
+   ],
+   "exact": [
+    "pyrrha"
+   ]
+  },
+  {
+   "display": "Python",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "python"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhadamanthe",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "radamanthe",
+    "rhadamante",
+    "rhadamanthe"
+   ],
+   "exact": [
+    "radamanthe"
+   ]
+  },
+  {
+   "display": "Rhapso",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rhapso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhéa",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "rhea",
+    "rhea cybele",
+    "rhee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhéo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rheo",
+    "rhoeo"
+   ],
+   "exact": [
+    "rheo"
+   ]
+  },
+  {
+   "display": "Rhésos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rheso",
+    "rhesu"
+   ],
+   "exact": [
+    "rheso"
+   ]
+  },
+  {
+   "display": "Rhode",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rhode"
+   ],
+   "exact": [
+    "rhode"
+   ]
+  },
+  {
+   "display": "Rhodope",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rhodope"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riphée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "riphee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sabazios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sabazio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saisara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saisara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Salmacis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "salmaci"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Salmonée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "salmonee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sangarios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sangario"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sanglier d'Érymanthe",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "sanglier d erymanthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sarapis",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "osiri api",
+    "sarapi",
+    "serapi"
+   ],
+   "exact": [
+    "serapi"
+   ]
+  },
+  {
+   "display": "Sarpédon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sarpedon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Satyre",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "satyre"
+   ],
+   "exact": [
+    "satyre"
+   ]
+  },
+  {
+   "display": "Scamandre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "karamendere",
+    "scamandre"
+   ],
+   "exact": [
+    "scamandre"
+   ]
+  },
+  {
+   "display": "Schénéus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "scheneu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sciron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sciron",
+    "scyron",
+    "skiron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scylla",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "scylla",
+    "scylle",
+    "skulla"
+   ],
+   "exact": [
+    "scylle"
+   ]
+  },
+  {
+   "display": "Séléné",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "selene"
+   ],
+   "exact": [
+    "selene"
+   ]
+  },
+  {
+   "display": "Sémélé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "semele"
+   ],
+   "exact": [
+    "semele"
+   ]
+  },
+  {
+   "display": "sibylle d'Érythres",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sibylle d erythre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sibylle de Cumes",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "sibylle de cume"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sibylle de Delphes",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "pythie",
+    "sibylle de delphe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sidéro",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sidero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Silène",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "silene"
+   ],
+   "exact": [
+    "silene"
+   ]
+  },
+  {
+   "display": "Simoïs",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "simoi"
+   ],
+   "exact": [
+    "simoi"
+   ]
+  },
+  {
+   "display": "Sinis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sini",
+    "sinni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sinon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sinon"
+   ],
+   "exact": [
+    "sinon"
+   ]
+  },
+  {
+   "display": "Sinopé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sinope"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sirène",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "sirene"
+   ],
+   "exact": [
+    "sirene"
+   ]
+  },
+  {
+   "display": "Sisyphe",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "sesepho",
+    "sisiphe",
+    "sisyphe",
+    "sysiphe",
+    "sysyphe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Soos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "soo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sophax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sophax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sophrosyne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sophrosyne",
+    "sophrosyne philosophie"
+   ],
+   "exact": [
+    "sophrosyne"
+   ]
+  },
+  {
+   "display": "Sosipolis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sosipoli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spéio",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "speio"
+   ],
+   "exact": [
+    "speio"
+   ]
+  },
+  {
+   "display": "Sperchios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sperchio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sphinx",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "sphinx",
+    "sphinx de thebe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Staphylos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "staphylo",
+    "straphylo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stentor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stentor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Steropès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sterope"
+   ],
+   "exact": [
+    "sterope"
+   ]
+  },
+  {
+   "display": "Sthénébée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sthenebee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sthénélas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sthenela"
+   ],
+   "exact": [
+    "sthenela"
+   ]
+  },
+  {
+   "display": "Sthénélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sthenelo",
+    "sthenelo fil de persee"
+   ],
+   "exact": [
+    "sthenelo"
+   ]
+  },
+  {
+   "display": "Sthéno",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stheno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stilbe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stilbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stratios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stratio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Strophios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "strophio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Strymo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "strymo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stymphalos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stymphalo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Styx",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "styx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sychée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "acherba",
+    "sicharba",
+    "sychee"
+   ],
+   "exact": [
+    "sychee"
+   ]
+  },
+  {
+   "display": "Sylée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sylee"
+   ],
+   "exact": [
+    "sylee"
+   ]
+  },
+  {
+   "display": "Syrinx",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "syrinx"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Talaos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "talao"
+   ],
+   "exact": [
+    "talao"
+   ]
+  },
+  {
+   "display": "Talos",
+   "tier": 6,
+   "score": 0.4,
+   "forms": [
+    "calo",
+    "talo"
+   ],
+   "exact": [
+    "talo"
+   ]
+  },
+  {
+   "display": "Talthybios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "talthybio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tantale",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tantale",
+    "tantale fil de zeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taphios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "taphio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taras",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taraxippos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "taraxippo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tartare",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "tartare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taygète",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "taygete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tecmesse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tecmesse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tégéate",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tegeate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télamon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telamon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Telchin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telchi",
+    "telchin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télècle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telecle"
+   ],
+   "exact": [
+    "telecle"
+   ]
+  },
+  {
+   "display": "Télécléia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telecleia"
+   ],
+   "exact": [
+    "telecleia"
+   ]
+  },
+  {
+   "display": "Télédice",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "teledice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télégonos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telegono"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télémaque",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "telemaque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télémos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eurymide",
+    "telemo",
+    "telemu"
+   ],
+   "exact": [
+    "eurymide"
+   ]
+  },
+  {
+   "display": "Téléphassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telephaassa",
+    "telephassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télèphe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telephe",
+    "telepho",
+    "telephu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télesphore",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telesphore"
+   ],
+   "exact": [
+    "telesphore"
+   ]
+  },
+  {
+   "display": "Télestès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "teleste"
+   ],
+   "exact": [
+    "teleste"
+   ]
+  },
+  {
+   "display": "Télesto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telesto"
+   ],
+   "exact": [
+    "telesto"
+   ]
+  },
+  {
+   "display": "Teléte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telete"
+   ],
+   "exact": [
+    "telete"
+   ]
+  },
+  {
+   "display": "Téménos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "temeno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ténès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Térée",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "teree"
+   ],
+   "exact": [
+    "teree"
+   ]
+  },
+  {
+   "display": "Terpsichore",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "terpsichore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Téthys",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tethy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Teucros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "teucer",
+    "teucro",
+    "teukro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Teuthras",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "teuthra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thalassa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thalassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thalatte",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thalatie",
+    "thalatte",
+    "thallo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thalestris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thalestri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thalie",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "thalia",
+    "thalie"
+   ],
+   "exact": [
+    "thalia",
+    "thalie"
+   ]
+  },
+  {
+   "display": "Thalpios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thalpio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thamyris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thamyri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thanatos",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "tanato",
+    "thanato",
+    "thanatu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thaumas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thauma"
+   ],
+   "exact": [
+    "thauma"
+   ]
+  },
+  {
+   "display": "Théano",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "theano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Théia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "basilee",
+    "euryphaessa",
+    "theia"
+   ],
+   "exact": [
+    "theia"
+   ]
+  },
+  {
+   "display": "Théiodamas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "theiodama",
+    "theodama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thelpusa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thelpusa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thelxion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thelxion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thémis",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "themi"
+   ],
+   "exact": [
+    "themi"
+   ]
+  },
+  {
+   "display": "Thémisté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "themiste"
+   ],
+   "exact": [
+    "themiste"
+   ]
+  },
+  {
+   "display": "Thémisto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "themisto"
+   ],
+   "exact": [
+    "themisto"
+   ]
+  },
+  {
+   "display": "Théoclymène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "theoclymene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Théophané",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "theophane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thersandre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thersandre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thersite",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thersite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thésée",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "these",
+    "thesee"
+   ],
+   "exact": [
+    "these"
+   ]
+  },
+  {
+   "display": "Thespia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thespia"
+   ],
+   "exact": [
+    "thespia"
+   ]
+  },
+  {
+   "display": "Thespios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thespio"
+   ],
+   "exact": [
+    "thespio"
+   ]
+  },
+  {
+   "display": "Thessalos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thessalo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thestios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thestio"
+   ],
+   "exact": [
+    "thestio"
+   ]
+  },
+  {
+   "display": "Thestor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thestor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thétis",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "theti"
+   ],
+   "exact": [
+    "theti"
+   ]
+  },
+  {
+   "display": "Thisbé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thisbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thoas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thoa",
+    "thoa fil d andremon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thoé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thoe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thoosa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thoosa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thrasymède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thrasymede"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thyeste",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "thyeste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thyia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thyia"
+   ],
+   "exact": [
+    "thyia"
+   ]
+  },
+  {
+   "display": "Thymétès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thymete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Timandra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "timandra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tiphys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tiphy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tirésias",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "tiresia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tisamène",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tisamene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tisiphone",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "tisiphone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Titan",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "titan"
+   ],
+   "exact": [
+    "titan"
+   ]
+  },
+  {
+   "display": "Tithon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tithon",
+    "tithono"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tityos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "titye",
+    "tityo"
+   ],
+   "exact": [
+    "titye"
+   ]
+  },
+  {
+   "display": "Tlépolème",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tlepoleme",
+    "tlepolemo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tmolos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tmole",
+    "tmolo",
+    "tmolu"
+   ],
+   "exact": [
+    "tmole"
+   ]
+  },
+  {
+   "display": "Trambélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "trambelo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Triopas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "triopa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Triptolème",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "triptoleme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Triton",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "triton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tros",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Troïlos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "troilo",
+    "troilu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trophonios",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "trophonio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tyché",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "tyche",
+    "tykhe"
+   ],
+   "exact": [
+    "tyche"
+   ]
+  },
+  {
+   "display": "Tydée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tydee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tyndare",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tyndare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Typhon",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "typhee",
+    "typhon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tyro",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tyro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tyrrhenus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tyrrheno",
+    "tyrrhenu",
+    "tyrseno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ulysse",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "odysseu",
+    "ulysse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Uranie",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "uranie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vieillard de la Mer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "vieillard de la mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xanthippe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "xanthippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xanthos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "xantho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Xouthos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "xoutho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zagreus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zagreu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zélos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zelo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zéphyr",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "zephyr",
+    "zephyro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zétès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zéthos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zetho",
+    "zetu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zeus",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "zeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zeuxippé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zeuxippe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zeuxo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zeuxo"
+   ],
+   "exact": []
+  }
+ ]
+}

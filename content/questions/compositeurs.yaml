@@ -1,0 +1,24 @@
+id: compositeurs
+prompt: "Cite un compositeur de musique classique"
+categorie: musique
+sources:
+  - type: liste_manuelle
+    fichier: extras/compositeurs.txt
+  - type: wikidata_sparql
+    enrichir_seulement: true
+    query: |
+      # alias FR des compositeurs (≥ 20 sitelinks) ; la liste manuelle fait foi
+      SELECT ?item ?label ?alias WHERE {
+        ?item wdt:P106 wd:Q36834 ; wikibase:sitelinks ?sitelinks .
+        FILTER(?sitelinks >= 20)
+        ?item skos:altLabel ?alias . FILTER(LANG(?alias) IN ("fr", "mul"))
+        OPTIONAL { ?item rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
+        OPTIONAL { ?item rdfs:label ?mul . FILTER(LANG(?mul) = "mul") }
+        BIND(COALESCE(?fr, ?mul) AS ?label)
+        FILTER(BOUND(?label))
+      }
+rarete: llm  # les sitelinks surcotent les compositeurs nationaux (hymnes, chansons) et les figures connues pour autre chose
+pepite: "Joseph Bologne de Saint-George"  # à valider : le « Mozart noir », escrimeur et violoniste virtuose, colonel sous la Révolution
+# alias Wikidata erroné (Maria d'Avalos est l'épouse assassinée de Gesualdo)
+exclure:
+  - Maria d'Avalos
