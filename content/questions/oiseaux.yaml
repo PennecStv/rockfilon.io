@@ -1,0 +1,9 @@
+id: oiseaux
+prompt: "Cite un oiseau"
+categorie: animaux
+sources:
+  - type: liste_manuelle  # noms usuels ; « oiseau + qualificatif » (mésange bleue, aigle royal) = alias
+    fichier: extras/oiseaux.txt
+rarete: llm  # aucune source automatique ne mesure ce qu'on cite spontanément
+pepite: "oiseau-lyre"  # à valider : imite à la perfection les autres oiseaux, mais aussi les tronçonneuses et les appareils photo
+exclure: [oiseau, rapace, passereau, volaille, échassier, oiseau de proie, phénix, griffon]

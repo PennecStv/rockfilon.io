@@ -1,0 +1,5936 @@
+{
+ "id": "langues-du-monde",
+ "prompt": "Cite une langue",
+ "categorie": "société",
+ "built_at": "2026-12-24T21:21:11+00:00",
+ "answers": [
+  {
+   "display": "abaza",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "abaza"
+   ],
+   "exact": []
+  },
+  {
+   "display": "abkhaze",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "abkhaze"
+   ],
+   "exact": []
+  },
+  {
+   "display": "acehnais",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "acehnai",
+    "achinai",
+    "langue acehnaise",
+    "langue achinaise"
+   ],
+   "exact": [
+    "langue achinaise"
+   ]
+  },
+  {
+   "display": "adyguéen",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "adighe",
+    "adygueen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "afar",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "afar",
+    "lang aa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "afrikaans",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "afrikaan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agul",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "aghoul",
+    "agul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aïnou",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "ainou"
+   ],
+   "exact": [
+    "ainou"
+   ]
+  },
+  {
+   "display": "ajië",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ajie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "akan",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "akan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "akkadien",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "accadien",
+    "agadeen",
+    "akkadien",
+    "akkadienne",
+    "babylonien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "albanais",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "albanai",
+    "albanai guegue",
+    "guegue",
+    "tosque"
+   ],
+   "exact": [
+    "tosque"
+   ]
+  },
+  {
+   "display": "alémanique",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "alemanique",
+    "alemannisch",
+    "schwytzertutsch",
+    "schwyzerdutsch",
+    "suisse alemanique",
+    "suisse allemand"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aléoute",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "aleoute",
+    "langue aleoute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "allemand",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "allemand",
+    "allemand de pennsylvanie",
+    "allemand pennsylvanien",
+    "haut allemand",
+    "langue allemande",
+    "langue de goethe",
+    "vieil haut allemand",
+    "vieu haut allemand"
+   ],
+   "exact": [
+    "allemand"
+   ]
+  },
+  {
+   "display": "alsacien",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "alemanique alsacien",
+    "alemanique d alsace",
+    "alsacien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "altaï",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "altai",
+    "altaien"
+   ],
+   "exact": [
+    "altai"
+   ]
+  },
+  {
+   "display": "amharique",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "abyssin",
+    "am",
+    "amharique"
+   ],
+   "exact": [
+    "amharique"
+   ]
+  },
+  {
+   "display": "angika",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "angika"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anglais",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "ancien anglai",
+    "anglai",
+    "anglai americain",
+    "anglai ancien",
+    "anglai australien",
+    "anglai britannique",
+    "anglai canadien",
+    "anglai des e u",
+    "anglai des etat uni",
+    "anglai moyen",
+    "anglo saxon",
+    "langue anglaise",
+    "langue anglo saxone",
+    "langue anglo saxonne",
+    "langue de shakespeare",
+    "moyen anglai",
+    "vieil anglai",
+    "viel anglai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "apache",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "apache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arabe",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "algerien",
+    "algerien moderne",
+    "algeriophone",
+    "arabe",
+    "arabe algerien",
+    "arabe dialectal",
+    "arabe dialectal marocain",
+    "arabe du golfe",
+    "arabe egyptien",
+    "arabe levantin",
+    "arabe libanai",
+    "arabe litteraire",
+    "arabe marocain",
+    "arabe mesopotamien",
+    "arabe syrien",
+    "arabe tunisien",
+    "assanya",
+    "darija",
+    "darija algerienne",
+    "darija marocain",
+    "darija marocaine",
+    "djazairia",
+    "dzairiya",
+    "grammaire algerienne",
+    "hassani",
+    "hassania",
+    "hassaniya",
+    "hassaniyya",
+    "hassanya",
+    "iso 639 3 afb",
+    "jazairia",
+    "jazayriya",
+    "langue arabe",
+    "mauritanien"
+   ],
+   "exact": [
+    "arabe"
+   ]
+  },
+  {
+   "display": "aragonais",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "aragonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "araméen",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "arameen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arménien",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "armenien",
+    "armenien occidental"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aroumain",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "aroumain",
+    "roa rup"
+   ],
+   "exact": [
+    "aroumain"
+   ]
+  },
+  {
+   "display": "assamais",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "assamai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "asturien",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "astur leonai",
+    "asturien",
+    "asturleonai",
+    "asturo leonai",
+    "asturoleonai",
+    "langue astur leonaise",
+    "langue asturleonaise",
+    "parler astur leonai",
+    "parler asturleonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "auvergnat",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "auvergnat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "avar",
+   "tier": 5,
+   "score": 0.27,
+   "forms": [
+    "avar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "avestique",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "avestique",
+    "zend"
+   ],
+   "exact": []
+  },
+  {
+   "display": "awadhi",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "awadhi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aymara",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "aimara",
+    "ay",
+    "aymara",
+    "qolla"
+   ],
+   "exact": [
+    "aimara",
+    "qolla"
+   ]
+  },
+  {
+   "display": "azéri",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "azerbaidjanai",
+    "azeri",
+    "turc azerbaidjanai",
+    "turc azeri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bachkir",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bachkir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bactrien",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "bactrien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "balinais",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "balinai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baloutche",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baloutche",
+    "baloutchi"
+   ],
+   "exact": [
+    "baloutche"
+   ]
+  },
+  {
+   "display": "balti",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "balti"
+   ],
+   "exact": [
+    "balti"
+   ]
+  },
+  {
+   "display": "bambara",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "bamanan",
+    "bambara",
+    "bm",
+    "mandenkan"
+   ],
+   "exact": [
+    "mandenkan"
+   ]
+  },
+  {
+   "display": "banjar",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "banjar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baoulé",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "baoule"
+   ],
+   "exact": [
+    "baoule"
+   ]
+  },
+  {
+   "display": "bas allemand",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bas allemand",
+    "bas saxon",
+    "plattdeutsch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "basque",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "basque",
+    "euskara",
+    "euskarien",
+    "langue basque"
+   ],
+   "exact": [
+    "basque"
+   ]
+  },
+  {
+   "display": "bavarois",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "bavaroi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "béarnais",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "bearnai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bemba",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "bemba",
+    "ichibemba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bengali",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "bangla",
+    "bengali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "berbère",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "amazighe",
+    "berbere",
+    "langue berbere",
+    "tamazight",
+    "tamazight du maroc central"
+   ],
+   "exact": [
+    "berbere"
+   ]
+  },
+  {
+   "display": "bhili",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "bhili"
+   ],
+   "exact": [
+    "bhili"
+   ]
+  },
+  {
+   "display": "bhodjpouri",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bhodjpouri",
+    "bhojpuri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bichelamar",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bi",
+    "bichelamar",
+    "bichlamar",
+    "bishlama",
+    "bishlamar",
+    "bislama",
+    "bislaman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bicol",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "bicol",
+    "bicolano",
+    "bikol",
+    "bikolano",
+    "langue bicol",
+    "langue bikol"
+   ],
+   "exact": [
+    "bicol"
+   ]
+  },
+  {
+   "display": "biélorusse",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "bielorusse",
+    "bielorussien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "birman",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "birman"
+   ],
+   "exact": [
+    "birman"
+   ]
+  },
+  {
+   "display": "bodo",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "bodo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "borok",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "borok",
+    "kokborok",
+    "tripuri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bosnien",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "bosniaque",
+    "bosnien"
+   ],
+   "exact": [
+    "bosniaque"
+   ]
+  },
+  {
+   "display": "bouguinais",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "bouguinai",
+    "bug",
+    "bugi",
+    "buginai",
+    "langue bouguinaise",
+    "langue bugi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bourguignon",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bourguignon",
+    "morvandiau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bouriate",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "bouriate",
+    "bua",
+    "buriata",
+    "bxr",
+    "langue bouriate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bourouchaski",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bourouchaski",
+    "bouroushaski",
+    "burushaski",
+    "iso bsk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brahoui",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "brahoui",
+    "brahui",
+    "brh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "braj Bhasha",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "braj bhasha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "breton",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "breton"
+   ],
+   "exact": [
+    "breton"
+   ]
+  },
+  {
+   "display": "bulgare",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "bulgare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cachemiri",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "cachemiri",
+    "kachmiri",
+    "kashmiri"
+   ],
+   "exact": [
+    "cachemiri"
+   ]
+  },
+  {
+   "display": "cachoube",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "cachoube",
+    "kachoub",
+    "kachoube",
+    "kashoub",
+    "pomeranien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cambrien",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "cambrien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cantonais",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "cantonai",
+    "cantonnai",
+    "chinoi cantonai",
+    "dialecte cantonai",
+    "langue cantonaise"
+   ],
+   "exact": [
+    "cantonnai"
+   ]
+  },
+  {
+   "display": "carélien",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "carelien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "catalan",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "catalan",
+    "catalan meridional",
+    "catalan valencien",
+    "catalan valencien baleare",
+    "dialecte valencien",
+    "langue catalane",
+    "langue valencienne",
+    "valencien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cébouano",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cebouano",
+    "cebuano",
+    "langue cebouane",
+    "visayan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chamorro",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "ch",
+    "chamorro",
+    "chamoru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "champenois",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "champenoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chavacano",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "chabacano",
+    "chavacano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cherokee",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "cherokee",
+    "cheroki",
+    "langue cherokee",
+    "tcheroki",
+    "tsalagi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chewa",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "chewa",
+    "chichewa",
+    "chinyanja",
+    "ny",
+    "nyanja"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cheyenne",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cheyenne",
+    "chy",
+    "langue cheyenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chhattisgarhi",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "chhattisgarhi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chinois",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "chinoi",
+    "chinoi classique",
+    "chinoi mandarin",
+    "chinoi standard",
+    "guoyu",
+    "langue chinoise",
+    "langue sinitique",
+    "mandarin",
+    "mandarin standard",
+    "putonghua",
+    "zh classical"
+   ],
+   "exact": [
+    "langue chinoise",
+    "mandarin"
+   ]
+  },
+  {
+   "display": "chleuh",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "chleuh",
+    "tachelhit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "choctaw",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "cho",
+    "choctaw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chor",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "chor",
+    "shor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "comanche",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "comanche"
+   ],
+   "exact": [
+    "comanche"
+   ]
+  },
+  {
+   "display": "comorien",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "comorien",
+    "shikomor",
+    "shikomori",
+    "shimasiwa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "copte",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "copte",
+    "langue copte"
+   ],
+   "exact": [
+    "copte",
+    "langue copte"
+   ]
+  },
+  {
+   "display": "coréen",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "coreen",
+    "langue coreenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cornique",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cornique",
+    "kernewek",
+    "langue cornique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "corse",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "corse",
+    "langue corse"
+   ],
+   "exact": [
+    "corse",
+    "langue corse"
+   ]
+  },
+  {
+   "display": "créole",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "creole",
+    "creole antillai",
+    "creole guadeloupeen",
+    "creole guyanai",
+    "creole haitien",
+    "creole jamaicain",
+    "creole martiniquai",
+    "creole mauricien",
+    "creole reunionnai",
+    "creole seychelloi",
+    "haitien",
+    "jam",
+    "kreyol",
+    "kreyol ayisyen",
+    "patoi jamaicain",
+    "patwa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cri",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cri",
+    "iinuuayimuwin",
+    "iiyiyiuyimuwin",
+    "langue crie"
+   ],
+   "exact": [
+    "langue crie"
+   ]
+  },
+  {
+   "display": "croate",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "croate"
+   ],
+   "exact": [
+    "croate"
+   ]
+  },
+  {
+   "display": "dalmate",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "dalmate",
+    "illyro roman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danois",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "danoi",
+    "langue danoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dargwa",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "darguine",
+    "dargwa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dari",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dari",
+    "langue darie",
+    "yazdi"
+   ],
+   "exact": [
+    "langue darie"
+   ]
+  },
+  {
+   "display": "dinka",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "dinka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "diola",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "diola"
+   ],
+   "exact": [
+    "diola"
+   ]
+  },
+  {
+   "display": "dioula",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "dioula",
+    "dyu"
+   ],
+   "exact": [
+    "dioula"
+   ]
+  },
+  {
+   "display": "dogri",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "dogri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dolgane",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "dolgane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dothraki",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "dothraki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "douala",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "douala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "doungane",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "doungane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "drehu",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "drehu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dzongkha",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "dzongkha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éblaïte",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "eblaite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "écossais",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ecossai",
+    "ecossai d ulster",
+    "langue ecossaise",
+    "langue scot",
+    "scot",
+    "scot d ulster"
+   ],
+   "exact": []
+  },
+  {
+   "display": "édo",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "addo",
+    "benin",
+    "bini",
+    "edo",
+    "ovioba"
+   ],
+   "exact": [
+    "benin"
+   ]
+  },
+  {
+   "display": "égyptien ancien",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "ancien egyptien",
+    "egyptien",
+    "egyptien ancien",
+    "egyptien classique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "élamite",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "elamite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "énètse",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "enetse"
+   ],
+   "exact": [
+    "enetse"
+   ]
+  },
+  {
+   "display": "erzya",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "erzya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "espagnol",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "castillan",
+    "espagnol"
+   ],
+   "exact": [
+    "espagnol"
+   ]
+  },
+  {
+   "display": "espéranto",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "esperanto"
+   ],
+   "exact": [
+    "esperanto"
+   ]
+  },
+  {
+   "display": "estonien",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "estonien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "estrémègne",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "estremegne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "étrusque",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "etrusque",
+    "langue etrusque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "évène",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "evene",
+    "lamoute"
+   ],
+   "exact": [
+    "evene"
+   ]
+  },
+  {
+   "display": "evenki",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "evenki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éwé",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "ee",
+    "ewe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ewondo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ewondo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "eyak",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "eya",
+    "eyak",
+    "langue eyak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fang",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "fang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "féroïen",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "feroien",
+    "langue feroienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fidjien",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "fidjien",
+    "fj",
+    "langue fidjienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "finnois",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "finlandai",
+    "finnoi",
+    "langue finnoise",
+    "suomi"
+   ],
+   "exact": [
+    "finlandai",
+    "suomi"
+   ]
+  },
+  {
+   "display": "flamand",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "flamand",
+    "flamand de france",
+    "flamand de l ouest",
+    "flamand occidental",
+    "neerlandai flamand",
+    "west vlam",
+    "west vloam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fon-gbe",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "fon",
+    "fon gbe",
+    "fongbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "franc-comtois",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "franc comtoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "français",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "ancien francai",
+    "francai",
+    "francai ancien",
+    "francai medieval",
+    "fro",
+    "langue d oil",
+    "langue de moliere",
+    "langue francaise",
+    "moyen francai",
+    "vieu francai"
+   ],
+   "exact": [
+    "francai",
+    "langue d oil"
+   ]
+  },
+  {
+   "display": "francique lorrain",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "francique",
+    "francique lorrain",
+    "platt",
+    "platt lorrain"
+   ],
+   "exact": [
+    "francique",
+    "platt"
+   ]
+  },
+  {
+   "display": "francique ripuaire",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "francique ripuaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "francoprovençal",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "arpitan",
+    "franco provencal",
+    "francoprovencal",
+    "francoprovencale",
+    "langue arpitane",
+    "langue franco provencale",
+    "langue francoprovencale",
+    "langue romande",
+    "romand"
+   ],
+   "exact": [
+    "langue romande",
+    "romand"
+   ]
+  },
+  {
+   "display": "frioulan",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "frioulan",
+    "friulano",
+    "fur",
+    "furlan",
+    "langue frioulane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "frison",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "frison",
+    "frison de l ouest",
+    "frison occidental",
+    "frison saterlandai",
+    "frison septentrional",
+    "frysk",
+    "langue frisonne septentrionale",
+    "nordfriisk",
+    "stq",
+    "west frysk"
+   ],
+   "exact": [
+    "frison"
+   ]
+  },
+  {
+   "display": "futunien",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "futunien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gaélique écossais",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "gaelique ecossai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gagaouze",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "gag",
+    "gagaouze"
+   ],
+   "exact": []
+  },
+  {
+   "display": "galate",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "galate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "galicien",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "galicien",
+    "langue galicienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gallo",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "britto roman",
+    "gallo",
+    "gallot",
+    "langue gallese"
+   ],
+   "exact": [
+    "gallo",
+    "gallot"
+   ]
+  },
+  {
+   "display": "gallois",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "galloi"
+   ],
+   "exact": [
+    "galloi"
+   ]
+  },
+  {
+   "display": "gan",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "gan",
+    "kan",
+    "langue gan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garo",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "garo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gascon",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "gascon"
+   ],
+   "exact": [
+    "gascon"
+   ]
+  },
+  {
+   "display": "gaulois",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "gauloi",
+    "gauloi transalpin",
+    "langue gauloise"
+   ],
+   "exact": [
+    "gauloi"
+   ]
+  },
+  {
+   "display": "géorgien",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "georgien",
+    "langue georgienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gilaki",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "gilaki",
+    "gilani",
+    "glk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gilbertin",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "gilbertin",
+    "kiribatien",
+    "langue gilbertine"
+   ],
+   "exact": [
+    "gilbertin"
+   ]
+  },
+  {
+   "display": "gondi",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "gondi"
+   ],
+   "exact": [
+    "gondi"
+   ]
+  },
+  {
+   "display": "gotique",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gothique",
+    "gotique",
+    "gotique de crimee",
+    "langue gothique"
+   ],
+   "exact": [
+    "gotique"
+   ]
+  },
+  {
+   "display": "grec",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "el",
+    "grec",
+    "grec moderne",
+    "grec pontique",
+    "langue grecque",
+    "romaique"
+   ],
+   "exact": [
+    "grec pontique"
+   ]
+  },
+  {
+   "display": "grec ancien",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "ancien grec",
+    "grec ancien",
+    "grec antique",
+    "grec mycenien",
+    "koine",
+    "koine grec",
+    "mycenien"
+   ],
+   "exact": [
+    "grec antique",
+    "koine"
+   ]
+  },
+  {
+   "display": "groenlandais",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "avanersuaq",
+    "groenlandai",
+    "kalaallisut",
+    "kilaamiusut",
+    "langue groenlandaise",
+    "tunumiusut"
+   ],
+   "exact": []
+  },
+  {
+   "display": "guarani",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "guarani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "guèze",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "ge ez",
+    "gueze"
+   ],
+   "exact": [
+    "ge ez",
+    "gueze"
+   ]
+  },
+  {
+   "display": "gujarati",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "goudjarati",
+    "goujarati",
+    "gujarati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hakka",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "hak",
+    "hakka",
+    "kejia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haoussa",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "abakwariga",
+    "habe",
+    "haousa",
+    "haoussa",
+    "hausa",
+    "hausawa",
+    "mgbakpa"
+   ],
+   "exact": [
+    "haoussa",
+    "hausa"
+   ]
+  },
+  {
+   "display": "haryanvi",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "bangaru",
+    "bangru",
+    "haryani",
+    "haryanvi",
+    "langue haryanvi",
+    "rangri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hatti",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "hatti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hawaïen",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "hawaien",
+    "hawaiien",
+    "langue hawaienne",
+    "langue hawaiienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hébreu",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "hebreu",
+    "hebreu biblique",
+    "hebreu moderne",
+    "ivrit",
+    "langue hebreue",
+    "langue hebreuse"
+   ],
+   "exact": [
+    "hebreu"
+   ]
+  },
+  {
+   "display": "héréro",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "herero",
+    "hz"
+   ],
+   "exact": [
+    "herero"
+   ]
+  },
+  {
+   "display": "hiligaïnon",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "hil",
+    "hiligainon",
+    "hiligaynon",
+    "ilonggo",
+    "ilongo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hindi",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "hif",
+    "hindi",
+    "hindi des fidji"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hindko",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "hindko",
+    "langue hindko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hindoustani",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hindoustani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hiri motou",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "hiri motou",
+    "hiri motu",
+    "police motu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hittite",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "hittite",
+    "langue hittite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hmong",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "hmong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ho",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "ho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hongrois",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "hongroi",
+    "hongroi moderne",
+    "langue hongroise",
+    "langue magyare",
+    "magyar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "iakoute",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "iakoute",
+    "sakha",
+    "yakoute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ido",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "idiste",
+    "ido"
+   ],
+   "exact": [
+    "idiste"
+   ]
+  },
+  {
+   "display": "igbo",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "asusu igbo",
+    "igbo",
+    "langue igbo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "illyrien",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "illyrien",
+    "langue illyrienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ilocano",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ilocano",
+    "ilokano",
+    "iloquen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "indonésien",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "indonesien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ingouche",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "ingouche",
+    "inh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ingrien",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "ingrien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "interlingua",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "interlingua"
+   ],
+   "exact": [
+    "interlingua"
+   ]
+  },
+  {
+   "display": "interlingue",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ie",
+    "interlingue",
+    "occidental",
+    "regle de wahl"
+   ],
+   "exact": [
+    "interlingue",
+    "occidental"
+   ]
+  },
+  {
+   "display": "inuktitut",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "esquimau",
+    "inuit",
+    "inuktitut",
+    "inuktut",
+    "iu"
+   ],
+   "exact": [
+    "inuit",
+    "inuktitut"
+   ]
+  },
+  {
+   "display": "inupiaq",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "alaskien",
+    "inupiak",
+    "inupiaq"
+   ],
+   "exact": []
+  },
+  {
+   "display": "irlandais",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "ancien irlandai",
+    "gaelique",
+    "gaelique irlandai",
+    "irlandai",
+    "irlandai ancien",
+    "langue irlandaise",
+    "vieil irlandai"
+   ],
+   "exact": [
+    "irlandai",
+    "langue irlandaise"
+   ]
+  },
+  {
+   "display": "islandais",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "islandai",
+    "langue islandaise"
+   ],
+   "exact": [
+    "islandai",
+    "langue islandaise"
+   ]
+  },
+  {
+   "display": "istriote",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "istrien",
+    "istriote",
+    "istrioto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "istro-roumain",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "istrio roumain",
+    "istro roumain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "italien",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "italien",
+    "langue italienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "japonais",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "ancien japonai",
+    "ancien japonai tardif",
+    "japonai",
+    "japonai moyen precoce",
+    "japonesien",
+    "langue japonaise",
+    "langue nippone",
+    "nippon",
+    "vieu japonai"
+   ],
+   "exact": [
+    "langue japonaise"
+   ]
+  },
+  {
+   "display": "javanais",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "javanai",
+    "langue javanaise"
+   ],
+   "exact": [
+    "langue javanaise"
+   ]
+  },
+  {
+   "display": "jersiais",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "jerriai",
+    "jersiai",
+    "langue jersiaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "judéo-arabe",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "judeo arabe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "judéo-espagnol",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "djudezmo",
+    "judeo espagnol",
+    "ladino"
+   ],
+   "exact": [
+    "ladino"
+   ]
+  },
+  {
+   "display": "kabarde",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "kabarde",
+    "kabardien"
+   ],
+   "exact": [
+    "kabardien"
+   ]
+  },
+  {
+   "display": "kabyle",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "kabyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kachkaï",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "kachkai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kali'na",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "galibi",
+    "kali na"
+   ],
+   "exact": [
+    "galibi"
+   ]
+  },
+  {
+   "display": "kalmouk",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "kalmouk",
+    "kalmyk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kannara",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "kannada",
+    "kannara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kanouri",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "kanouri",
+    "kr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "karaïm",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "caraite",
+    "charaime",
+    "karaim",
+    "karaime",
+    "langue karaim"
+   ],
+   "exact": []
+  },
+  {
+   "display": "karakalpak",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "karakalpak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "karatchaï-balkar",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "balkar",
+    "karatchai",
+    "karatchai balkar",
+    "krc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kawi",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "kavi",
+    "kawi",
+    "langue kavie",
+    "langue kawie",
+    "sinambi"
+   ],
+   "exact": [
+    "langue kavie",
+    "langue kawie"
+   ]
+  },
+  {
+   "display": "kazakh",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "kazakh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kete",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "k t",
+    "ket",
+    "kete",
+    "yenisei ostyak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "khakasse",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "khakasse",
+    "xakasse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "khanty",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "khante",
+    "khanty",
+    "ob ostiak",
+    "ostiak",
+    "xante",
+    "xanty"
+   ],
+   "exact": [
+    "khante",
+    "xante"
+   ]
+  },
+  {
+   "display": "khasi",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "khasi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "khazar",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "khazar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "khmer",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "cambodgien",
+    "khmer",
+    "khmer central"
+   ],
+   "exact": []
+  },
+  {
+   "display": "khoekhoe",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "hottentot",
+    "khoekhoe",
+    "nama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "khowar",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "khowar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kibushi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kibushi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kikongo",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "kikongo",
+    "kongo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kikuyu",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "gikuyu",
+    "kikouyou",
+    "kikuyu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kinyarwanda",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "ikinyarwanda",
+    "kinyarouanda",
+    "kinyaruanda",
+    "kinyarwanda",
+    "rw",
+    "rwandophone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kirghize",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "kirghiz",
+    "kirghize",
+    "qyrghyz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kirundi",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "kirundi",
+    "roundi",
+    "rundi"
+   ],
+   "exact": [
+    "roundi",
+    "rundi"
+   ]
+  },
+  {
+   "display": "klingon",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "klingon",
+    "klingonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "komi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "komi",
+    "kv",
+    "langue komie",
+    "ziryene"
+   ],
+   "exact": [
+    "langue komie"
+   ]
+  },
+  {
+   "display": "komi-permiak",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "komi permiak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "konkani",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "konkani",
+    "langue konkani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "koriak",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "koriak",
+    "koryak",
+    "nymylan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kotava",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "avk",
+    "kotava"
+   ],
+   "exact": []
+  },
+  {
+   "display": "koumyk",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "koumyk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "krymchak",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "krymchak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kurde",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "kurde",
+    "langue kurde"
+   ],
+   "exact": [
+    "langue kurde"
+   ]
+  },
+  {
+   "display": "kurmandji",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "kurmanci",
+    "kurmandji",
+    "kurmanji"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kvène",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "kvene"
+   ],
+   "exact": [
+    "kvene"
+   ]
+  },
+  {
+   "display": "kwanyama",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "cuanhama",
+    "kj",
+    "kwanyama",
+    "kwanyama oshiwanbo",
+    "oshikwanyama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ladakhi",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "ladakhi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ladin",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "ladin",
+    "langue ladine"
+   ],
+   "exact": [
+    "ladin",
+    "langue ladine"
+   ]
+  },
+  {
+   "display": "lak",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "lak",
+    "lakk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "laki",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "laki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lakota",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "lakota",
+    "langue lakota",
+    "siou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "langue des signes",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "asl",
+    "idioma de signo nicaraguense",
+    "langage des signe",
+    "langage des signe neo zelandai",
+    "langue des signe",
+    "langue des signe americaine",
+    "langue des signe britannique",
+    "langue des signe du nicaragua",
+    "langue des signe francaise",
+    "langue des signe italienne",
+    "langue des signe neo zelandaise",
+    "langue des signe nicaraguayenne",
+    "lsa",
+    "lsf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "languedocien",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "languedocien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lao",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "lao",
+    "laotien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "latgalien",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "latgalien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "latin",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "bas latin",
+    "langue latine",
+    "latin",
+    "latin classique",
+    "latin vulgaire"
+   ],
+   "exact": [
+    "langue latine",
+    "latin"
+   ]
+  },
+  {
+   "display": "laze",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "chanouri",
+    "laze",
+    "lzz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "léonais",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "leonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "letton",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "latviesu valoda",
+    "lette",
+    "letton"
+   ],
+   "exact": [
+    "lette",
+    "letton"
+   ]
+  },
+  {
+   "display": "lezghien",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "lesghien",
+    "lez",
+    "lezghien",
+    "lezguien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ligure",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "langue ligure",
+    "ligure",
+    "liguria",
+    "ligurien"
+   ],
+   "exact": [
+    "ligure"
+   ]
+  },
+  {
+   "display": "limbourgeois",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "langue limbourgeoise",
+    "limbourgeoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "limbu",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "limbu"
+   ],
+   "exact": [
+    "limbu"
+   ]
+  },
+  {
+   "display": "limousin",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "limousin"
+   ],
+   "exact": [
+    "limousin"
+   ]
+  },
+  {
+   "display": "lingala",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "lingala",
+    "ln",
+    "ngala"
+   ],
+   "exact": [
+    "ngala"
+   ]
+  },
+  {
+   "display": "lingua franca nova",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "elefen",
+    "langue franque nouvelle",
+    "lingua franca nova"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lituanien",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "lituanien"
+   ],
+   "exact": [
+    "lituanien"
+   ]
+  },
+  {
+   "display": "live",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "langue live",
+    "liv",
+    "live",
+    "livo kel",
+    "livonien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lojban",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "lojban"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lombard",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "langue lombarde",
+    "lombard"
+   ],
+   "exact": [
+    "lombard"
+   ]
+  },
+  {
+   "display": "lori",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "lori",
+    "luri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lorrain",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "lorrain",
+    "roman lorrain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "louvite",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "louvite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "luba-kasaï",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "ciluba",
+    "luba kasai",
+    "shiluba",
+    "tchiluba",
+    "tshiluba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "luganda",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ganda",
+    "louganda",
+    "luganda"
+   ],
+   "exact": [
+    "ganda"
+   ]
+  },
+  {
+   "display": "luxembourgeois",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "langue luxembourgeoise",
+    "luxembourgeoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lycien",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "lycien"
+   ],
+   "exact": [
+    "lycien"
+   ]
+  },
+  {
+   "display": "lydien",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "lydien"
+   ],
+   "exact": [
+    "lydien"
+   ]
+  },
+  {
+   "display": "macédonien",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "macedonien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "madourais",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "madourai",
+    "madurai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "magahi",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "magahi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maïthili",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bihari",
+    "mai",
+    "maithili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "malais",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "malai",
+    "malai de malaisie",
+    "malaisien",
+    "malaisien malai"
+   ],
+   "exact": [
+    "malai",
+    "malaisien"
+   ]
+  },
+  {
+   "display": "malayâlam",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "malayalam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maldivien",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "divehi",
+    "divehi bas",
+    "divehli",
+    "dv",
+    "mahl",
+    "maldivien",
+    "malikh",
+    "malki"
+   ],
+   "exact": [
+    "maldivien",
+    "malki"
+   ]
+  },
+  {
+   "display": "malgache",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "malagasy",
+    "malgache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "malinké",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "malinke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maltais",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "il lingwa maltija",
+    "lingwa maltija",
+    "maltai"
+   ],
+   "exact": [
+    "maltai"
+   ]
+  },
+  {
+   "display": "mandchou",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "manchou",
+    "mandchou",
+    "mangue mandchoue"
+   ],
+   "exact": [
+    "manchou"
+   ]
+  },
+  {
+   "display": "mandinka",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "mandengo",
+    "mandinka"
+   ],
+   "exact": [
+    "mandinka"
+   ]
+  },
+  {
+   "display": "manipourî de Bishnupriyay",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "bishnupriya",
+    "bpy",
+    "manipouri de bishnupriyay"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mannois",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "gaelique mannoi",
+    "gaelique manxoi",
+    "mannoi",
+    "manxoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mansi",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "langue mansi",
+    "mansi",
+    "vogoul"
+   ],
+   "exact": [
+    "langue mansi"
+   ]
+  },
+  {
+   "display": "māori",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "langue maori",
+    "langue maorie",
+    "maori",
+    "maori des ile cook",
+    "rarotongan",
+    "rarotongien",
+    "reo maori",
+    "te reo ipukarea"
+   ],
+   "exact": [
+    "langue maori",
+    "langue maorie",
+    "maori"
+   ]
+  },
+  {
+   "display": "mapudungun",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "arn",
+    "mapudungun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marathi",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "marathe",
+    "marathi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mari",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "mari",
+    "mari des montagne",
+    "mari occidental",
+    "tcheremisse"
+   ],
+   "exact": [
+    "mari"
+   ]
+  },
+  {
+   "display": "marquisien",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "marquisien"
+   ],
+   "exact": [
+    "marquisien"
+   ]
+  },
+  {
+   "display": "marshallais",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "marshall",
+    "marshallai",
+    "mh"
+   ],
+   "exact": [
+    "marshall",
+    "marshallai"
+   ]
+  },
+  {
+   "display": "marvari",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "langue marwarie",
+    "marvari",
+    "marwari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maya",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "maya",
+    "maya peninsulaire",
+    "maya yucateque",
+    "yucateque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mazandarani",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "mazandarani",
+    "tabari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "meänkieli",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "finnoi tornedalien",
+    "fit",
+    "meankieli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mégléno-roumain",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "megleno roumain",
+    "vlaseasca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "meitei",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "manipouri",
+    "manipuri",
+    "meitei",
+    "metei"
+   ],
+   "exact": [
+    "metei"
+   ]
+  },
+  {
+   "display": "minangkabau",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "minangkabau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mindong",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "cdo",
+    "min dong",
+    "min oriental",
+    "mindong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mingrélien",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "iverien",
+    "megrelien",
+    "mingrelien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "minnan",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "dialecte du minnan",
+    "hokkien",
+    "min du sud",
+    "min meridional",
+    "min meridionnal",
+    "min nan",
+    "minnan",
+    "minnanai",
+    "sud foukienoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mirandais",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "mirandai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mizo",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "lus",
+    "mizo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mohawk",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "mohawk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moksa",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "mdf",
+    "mokcha",
+    "moksa",
+    "moksha"
+   ],
+   "exact": [
+    "moksa"
+   ]
+  },
+  {
+   "display": "môn",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "mnw",
+    "mon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "monégasque",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "monegasque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mongol",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "mongol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "monténégrin",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "montenegrin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mooré",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "moore",
+    "more"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mozarabe",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "dialecte mozarabe",
+    "langue mozarabe",
+    "mozarabe",
+    "parler mozarabe",
+    "romandalusi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "na'vi",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "langage na vi",
+    "na vi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nahuatl",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "azteque",
+    "langue mexicaine",
+    "langue nahuatl",
+    "nahuatl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nanaï",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "nanai"
+   ],
+   "exact": [
+    "nanai"
+   ]
+  },
+  {
+   "display": "napolitain",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "langue napolitaine",
+    "napolitain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nauruan",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "na",
+    "nauruan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "navajo",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "langue navajo",
+    "navaho",
+    "navajo",
+    "nv"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ndébélé du Sud",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "ndebele du sud",
+    "nr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ndonga",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "ndonga",
+    "ng"
+   ],
+   "exact": []
+  },
+  {
+   "display": "néerlandais",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "hollandai",
+    "ned",
+    "nederland",
+    "neerlandai"
+   ],
+   "exact": [
+    "hollandai"
+   ]
+  },
+  {
+   "display": "nénètse",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "nenetse"
+   ],
+   "exact": [
+    "nenetse"
+   ]
+  },
+  {
+   "display": "nengone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nengone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "népalais",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "gorkhali",
+    "gourkhali",
+    "gurkhali",
+    "nepalai",
+    "nepali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "newari",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "new",
+    "newar",
+    "neware",
+    "newari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nganassane",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "nganasan",
+    "nganassan",
+    "nganassane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "niçois",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "nicoi",
+    "nissart"
+   ],
+   "exact": []
+  },
+  {
+   "display": "niuéen",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "niue",
+    "niueen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nivkhe",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "amourique",
+    "guiliak",
+    "nivkhe",
+    "nivxe"
+   ],
+   "exact": [
+    "amourique"
+   ]
+  },
+  {
+   "display": "nogaï",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "nogai",
+    "nogay"
+   ],
+   "exact": []
+  },
+  {
+   "display": "normand",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "cauchoi",
+    "fr x nrm",
+    "franco normand",
+    "langue normande",
+    "normand",
+    "nrf"
+   ],
+   "exact": [
+    "langue normande",
+    "normand"
+   ]
+  },
+  {
+   "display": "norne",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "norn",
+    "norne"
+   ],
+   "exact": [
+    "norne"
+   ]
+  },
+  {
+   "display": "norvégien",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "bokmal",
+    "langue norvegienne",
+    "norvegien",
+    "norvegien bokmal",
+    "nynorsk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "novial",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "novial"
+   ],
+   "exact": [
+    "novial"
+   ]
+  },
+  {
+   "display": "occitan",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "langue d oc",
+    "langue occitane",
+    "langue romano provencale",
+    "occitain",
+    "occitan",
+    "occitan moderne",
+    "occitanien"
+   ],
+   "exact": [
+    "langue d oc"
+   ]
+  },
+  {
+   "display": "ojibwé",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "anishinaabe",
+    "anishnaabemowin",
+    "langue odjibwee",
+    "langue ojibwee",
+    "odjibwe",
+    "ojibwa",
+    "ojibwe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "okinawaïen",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "okinawai",
+    "okinawaien",
+    "okinawaien moderne",
+    "okinawanai",
+    "ryukyuan",
+    "uchinaguchi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "olonetsien",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "carelien d aunu",
+    "livvi",
+    "livvi carelien",
+    "olonetsien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ombrien",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "ombrien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oriya",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "odia",
+    "oriya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oromo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "afaan borana oromoo",
+    "afaan oromo",
+    "afan oromo",
+    "galla",
+    "om",
+    "oromiffa",
+    "oromiffaa",
+    "oromo"
+   ],
+   "exact": [
+    "galla",
+    "oromo"
+   ]
+  },
+  {
+   "display": "osque",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "osque"
+   ],
+   "exact": [
+    "osque"
+   ]
+  },
+  {
+   "display": "ossète",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "langue ossete",
+    "ossete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oubykh",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "oubykh",
+    "ubykh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oudi",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "oudi",
+    "udi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oudmourte",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "oudmourte",
+    "votiak",
+    "votyak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ougaritique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ougaritique",
+    "ugaritique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ouïghour",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ouighour",
+    "ug"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ourdou",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "ourdou",
+    "ourdu",
+    "urdu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ouzbek",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ouzbek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pachto",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "pachto",
+    "pachtou",
+    "pachtoun",
+    "pashtoun",
+    "poshtou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paicî",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "paici"
+   ],
+   "exact": []
+  },
+  {
+   "display": "palatin",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "palatin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "palau",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "palaoan",
+    "palau",
+    "palauan",
+    "paluan"
+   ],
+   "exact": [
+    "palau"
+   ]
+  },
+  {
+   "display": "pali",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "pali",
+    "pi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pampangue",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "kapampangan",
+    "pampangan",
+    "pampangue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pangassinais",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "langue pangassinaise",
+    "pag",
+    "pangassinai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "papiamento",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "papiamento",
+    "papiamentu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "parthe",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "parthe"
+   ],
+   "exact": [
+    "parthe"
+   ]
+  },
+  {
+   "display": "pendjabi",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "langue panjabi",
+    "pa",
+    "pandjabi",
+    "panjabi",
+    "pendjabi",
+    "penjabi",
+    "penjabi occidental",
+    "punjabi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "persan",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ancien persan",
+    "farsi",
+    "iranien",
+    "langue persane",
+    "langue perse",
+    "moyen persan",
+    "moyen perse",
+    "pahlavi",
+    "parsi",
+    "pehlevi",
+    "pehlvi",
+    "persan",
+    "perse",
+    "persepolitain",
+    "vieu persan",
+    "vieu perse"
+   ],
+   "exact": [
+    "farsi",
+    "langue perse",
+    "parsi",
+    "perse"
+   ]
+  },
+  {
+   "display": "peul",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "foulfoulde",
+    "fufulde",
+    "fulfude",
+    "fulfulde",
+    "langue peuhle",
+    "peuhl",
+    "peul",
+    "peulh",
+    "poular",
+    "pulaar"
+   ],
+   "exact": [
+    "peuhl",
+    "peulh"
+   ]
+  },
+  {
+   "display": "phénicien",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "phenicien",
+    "phenicienne",
+    "phoenicien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "phrygien",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "phrygien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "picard",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "accent picard",
+    "ch ti",
+    "ch timi",
+    "chti",
+    "langue picarde",
+    "picard",
+    "picart",
+    "rouchi"
+   ],
+   "exact": [
+    "picard"
+   ]
+  },
+  {
+   "display": "picte",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "picte"
+   ],
+   "exact": [
+    "picte"
+   ]
+  },
+  {
+   "display": "piémontais",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "piemontai",
+    "pms"
+   ],
+   "exact": [
+    "piemontai"
+   ]
+  },
+  {
+   "display": "pirahã",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "piraha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pitcairnais",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "pih",
+    "pitcairnai",
+    "pitcairnai norfolk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poitevin-saintongeais",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "poitevin",
+    "poitevin saintongeai",
+    "saintongeai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polabe",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "langue polabe",
+    "polabe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polonais",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "polonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "portugais",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "bresilien",
+    "langue portugaise",
+    "lusophone",
+    "portugai",
+    "portugai bresilien",
+    "portugai du bresil"
+   ],
+   "exact": [
+    "bresilien"
+   ]
+  },
+  {
+   "display": "prakrit",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "prakrit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "prekmure",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "prekmure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "provençal",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "provencal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "punique",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "carthaginoi",
+    "langue punique",
+    "phenicien de carthage",
+    "phenico punique",
+    "punique"
+   ],
+   "exact": [
+    "punique"
+   ]
+  },
+  {
+   "display": "quechua",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "qu",
+    "quechua"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quenya",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "elfique",
+    "quenya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quiché",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "k iche",
+    "quiche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rajasthanais",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "langue rajasthanaise",
+    "rajasthanai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rapanui",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "pascuan",
+    "rapanoui",
+    "rapanui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rifain",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "rifain",
+    "tarifit"
+   ],
+   "exact": [
+    "rifain"
+   ]
+  },
+  {
+   "display": "rohingya",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "langue rohingya",
+    "rohingya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "romanche",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "romanche"
+   ],
+   "exact": [
+    "romanche"
+   ]
+  },
+  {
+   "display": "romani",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "manouche",
+    "rmy",
+    "romani",
+    "rromane",
+    "rromani",
+    "tsigane",
+    "tzigane"
+   ],
+   "exact": [
+    "romani"
+   ]
+  },
+  {
+   "display": "roumain",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "langue roumaine",
+    "moldave",
+    "roumain"
+   ],
+   "exact": [
+    "roumain"
+   ]
+  },
+  {
+   "display": "routoul",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "routoul",
+    "rutul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "russe",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "langue de la rus",
+    "langue russe",
+    "russe",
+    "vieu bielorusse",
+    "vieu russe",
+    "vieu russien",
+    "vieu slave oriental",
+    "vieu ukrainien"
+   ],
+   "exact": [
+    "russe",
+    "vieu russien"
+   ]
+  },
+  {
+   "display": "rusyn",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "carpato ruthene",
+    "carpato ruthenien",
+    "rusniaque",
+    "russin",
+    "russinien",
+    "rusyn",
+    "ruthene pannonien"
+   ],
+   "exact": [
+    "rusniaque"
+   ]
+  },
+  {
+   "display": "ruthène",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "ancien bielorusse",
+    "ancien russe occidental",
+    "ancien rusyn",
+    "ancien ukrainien",
+    "ruthene",
+    "ruthene ancien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salar",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "salar"
+   ],
+   "exact": [
+    "salar"
+   ]
+  },
+  {
+   "display": "same",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aarjelsaemien giele",
+    "aarjelsaemiengiele",
+    "lapon",
+    "same",
+    "same d akkala",
+    "same d inari",
+    "same d ume",
+    "same de kildin",
+    "same de lule",
+    "same de pite",
+    "same de ter",
+    "same du nord",
+    "same du sud",
+    "same septentrional",
+    "same skolt",
+    "sami",
+    "sami du nord"
+   ],
+   "exact": [
+    "lapon"
+   ]
+  },
+  {
+   "display": "samoan",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "samoan",
+    "sm"
+   ],
+   "exact": []
+  },
+  {
+   "display": "samogitien",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bat smg",
+    "samogitien",
+    "sgs",
+    "zemaiteska"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sango",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "sangho",
+    "sango",
+    "sg"
+   ],
+   "exact": [
+    "sango"
+   ]
+  },
+  {
+   "display": "sanskrit",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "sanscrit",
+    "sanskrit",
+    "sanskrit vedique",
+    "vedique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "santâlî",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "santali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saraiki",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "saraiki",
+    "seraiki siraiki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sarde",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "langue sarde",
+    "sarde"
+   ],
+   "exact": [
+    "langue sarde",
+    "sarde"
+   ]
+  },
+  {
+   "display": "sariqoli",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "sariqoli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sasak",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "sasak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "savoyard",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "savoyard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "selkoupe",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "selkoup",
+    "selkoupe",
+    "selkup"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sénoufo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "senoufo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "serbe",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "langue serbe",
+    "serbe"
+   ],
+   "exact": [
+    "langue serbe",
+    "serbe"
+   ]
+  },
+  {
+   "display": "serbo-croate",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "croato serbe",
+    "serbo croate",
+    "serbocroate",
+    "yougoslave"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sérère",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "serere"
+   ],
+   "exact": [
+    "serere"
+   ]
+  },
+  {
+   "display": "shan",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "shan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sherpa",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sherpa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shimaoré",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "mahorai",
+    "shimaore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shina",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "langue shina",
+    "shina"
+   ],
+   "exact": [
+    "shina"
+   ]
+  },
+  {
+   "display": "shona",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "shona",
+    "sn"
+   ],
+   "exact": [
+    "shona"
+   ]
+  },
+  {
+   "display": "shughni",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "shughni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sicilien",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "dialecte sicilien",
+    "langue sicilienne",
+    "sicilian language",
+    "sicilien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "silésien",
+   "tier": 5,
+   "score": 0.31,
+   "forms": [
+    "dialecte silesien",
+    "haut silesien",
+    "patoi silesien",
+    "polonai silesien",
+    "silesien",
+    "silesien polonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sindarin",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "gri elfique",
+    "sindarin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sindebele",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "nd",
+    "ndebele du nord",
+    "sindebele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sindhi",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "sindhi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "singhalais",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cingalai",
+    "cinghalai",
+    "singalai",
+    "singhalai",
+    "sinhala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "slovaque",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "slovaque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "slovène",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "slovene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "slovio",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "slovio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sogdien",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "langue sogdienne",
+    "sogdien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "solresol",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "langue musicale universelle",
+    "solresol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "somali",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "so",
+    "somali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soninké",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "soninke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sorabe",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bas sorabe",
+    "haut sorabe",
+    "sorabe",
+    "wende"
+   ],
+   "exact": [
+    "sorabe",
+    "wende"
+   ]
+  },
+  {
+   "display": "sorani",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "sorani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sotho du Nord",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "sepedi",
+    "sotho du nord",
+    "sotho du transvaal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sotho du Sud",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sesotho",
+    "sotho",
+    "sotho du sud",
+    "sotho meridional"
+   ],
+   "exact": []
+  },
+  {
+   "display": "souabe",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "souabe"
+   ],
+   "exact": [
+    "souabe"
+   ]
+  },
+  {
+   "display": "soundanais",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "basa sunda",
+    "langue sundanaise",
+    "sondenai",
+    "soundanai",
+    "sunda",
+    "sundanai",
+    "sundenai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soureth",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "assyrien neo aramaique",
+    "soureth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soussou",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "soussou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sranan",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "creole surinamien",
+    "sranan",
+    "sranan tongo",
+    "sranantongo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "suédois",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "langue suedoise",
+    "suedoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sumérien",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "langue sumerienne",
+    "sumerien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "svane",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "svane"
+   ],
+   "exact": [
+    "svane"
+   ]
+  },
+  {
+   "display": "swahili",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "kiswahili",
+    "swahili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "swati",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "siswati",
+    "ss",
+    "swati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sylheti",
+   "tier": 5,
+   "score": 0.43,
+   "forms": [
+    "langue de silote",
+    "langue de sirote",
+    "sylheti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "syriaque",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "langue syriaque",
+    "syriaque",
+    "syriaque classique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tabassaran",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "tabasaran",
+    "tabassaran"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tadjik",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "tadjik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tagalog",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "filipino",
+    "pilipino",
+    "tagal",
+    "tagalog",
+    "tgl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tahitien",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "reo tahiti",
+    "tahitien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "taïwanais",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "taiwanai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "talysh",
+   "tier": 5,
+   "score": 0.19,
+   "forms": [
+    "talysh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tamoul",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "tamil",
+    "tamoul"
+   ],
+   "exact": [
+    "tamil"
+   ]
+  },
+  {
+   "display": "tat",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "tat",
+    "tat musulman",
+    "tati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tatar",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "langue tatare",
+    "tatar",
+    "tatar crimeen",
+    "tatar de crimee"
+   ],
+   "exact": [
+    "tatar"
+   ]
+  },
+  {
+   "display": "tausug",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "iso tsg",
+    "joloano",
+    "langue soulou",
+    "langue tausug",
+    "soulou",
+    "tausug"
+   ],
+   "exact": [
+    "langue soulou",
+    "soulou"
+   ]
+  },
+  {
+   "display": "tchaghataï",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "langue tchaghatai",
+    "tchaghatai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tchèque",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "tcheque"
+   ],
+   "exact": [
+    "tcheque"
+   ]
+  },
+  {
+   "display": "tchétchène",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "langue tchetchene",
+    "tchechene",
+    "tchetchene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tchouktche",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "tchouktche"
+   ],
+   "exact": [
+    "tchouktche"
+   ]
+  },
+  {
+   "display": "tchoulym",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "tchoulym",
+    "tchoulyme",
+    "tchoulymtse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tchouvache",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "langue tchouvache",
+    "tchouvache"
+   ],
+   "exact": [
+    "tchouvache"
+   ]
+  },
+  {
+   "display": "télougou",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "telougou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tétoum",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "tet",
+    "tetoum",
+    "tetum",
+    "tetun"
+   ],
+   "exact": [
+    "tetum",
+    "tetun"
+   ]
+  },
+  {
+   "display": "thaï",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "siamoi",
+    "thai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "thrace",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "thrace"
+   ],
+   "exact": [
+    "thrace"
+   ]
+  },
+  {
+   "display": "tibétain",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "langue tibetaine",
+    "tibetain",
+    "tibetain central",
+    "tibetain de lhassa",
+    "tibetain standard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tigré",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "tigre"
+   ],
+   "exact": [
+    "tigre"
+   ]
+  },
+  {
+   "display": "tigrigna",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "tigrigna",
+    "tigrinya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tlingit",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "tlingit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tofalar",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "tofalar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tok pisin",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "neo melanesien",
+    "tok pisin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tokelau",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "tokelaoueen",
+    "tokelau",
+    "tokelauan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tokharien",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "agno koutcheen",
+    "langue arsi kuci",
+    "langue tokharienne",
+    "tokharien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "toki pona",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "langue du bien",
+    "toki pona",
+    "tokipona"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tongien",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "to",
+    "tongan",
+    "tongien",
+    "tonguien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "touareg",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "langue touareg",
+    "langue touaregue",
+    "tamachek",
+    "tamacheq",
+    "tamajaq",
+    "tamajeq",
+    "tamasheq",
+    "touareg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "toulou",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "tcy",
+    "toulou"
+   ],
+   "exact": [
+    "toulou"
+   ]
+  },
+  {
+   "display": "touvain",
+   "tier": 5,
+   "score": 0.26,
+   "forms": [
+    "langue touvine",
+    "touvain",
+    "touvinien",
+    "tuvan",
+    "tyv"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tsakhur",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "tsakhur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tsonga",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "tsonga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tswana",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "setswana",
+    "sotho de l ouest",
+    "tn",
+    "tswana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tumbuka",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "tum",
+    "tumbuka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "turc",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "ota",
+    "ottoman",
+    "turc",
+    "turc osmanli",
+    "turc ottoman",
+    "vieu turc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "turkmène",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "turkmene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tuvaluan",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "touvaloueen",
+    "tuvalu",
+    "tuvaluan",
+    "tvl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "twi",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "tchi",
+    "twi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ukrainien",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "langue ukrainienne",
+    "ukrainien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "umbundu",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "oumboundou",
+    "umbundu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "urartéen",
+   "tier": 5,
+   "score": 0.16,
+   "forms": [
+    "urarteen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "urum",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "urum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vandale",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "vandale"
+   ],
+   "exact": [
+    "vandale"
+   ]
+  },
+  {
+   "display": "venda",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "ve",
+    "venda"
+   ],
+   "exact": [
+    "venda"
+   ]
+  },
+  {
+   "display": "vénitien",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "venitien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vepse",
+   "tier": 5,
+   "score": 0.24,
+   "forms": [
+    "vep",
+    "vepse",
+    "vepsien"
+   ],
+   "exact": [
+    "vepse"
+   ]
+  },
+  {
+   "display": "vietnamien",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "annamite",
+    "vietnamien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vieux norrois",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "ancien scandinave",
+    "non",
+    "noroi",
+    "norroi",
+    "vieu noroi",
+    "vieu norroi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vieux-prussien",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "borusse",
+    "langue prussienne",
+    "vieu prussien"
+   ],
+   "exact": [
+    "borusse",
+    "vieu prussien"
+   ]
+  },
+  {
+   "display": "vieux saxon",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "vieu bas allemand",
+    "vieu saxon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vieux-slave",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "langue slavonne liturgique",
+    "slavon",
+    "slavon d eglise",
+    "slavon liturgique",
+    "vieu bulgare",
+    "vieu slave",
+    "vieu slave liturgique"
+   ],
+   "exact": [
+    "slavon"
+   ]
+  },
+  {
+   "display": "vivaro-alpin",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "vivaro alpin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "volapük",
+   "tier": 6,
+   "score": 0.4,
+   "forms": [
+    "volapuk",
+    "volapukien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "võro",
+   "tier": 5,
+   "score": 0.23,
+   "forms": [
+    "fiu vro",
+    "voro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vote",
+   "tier": 5,
+   "score": 0.21,
+   "forms": [
+    "langue vote",
+    "vote",
+    "votique"
+   ],
+   "exact": [
+    "langue vote",
+    "votique"
+   ]
+  },
+  {
+   "display": "wakhi",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "wakhi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wallisien",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "wallisien"
+   ],
+   "exact": [
+    "wallisien"
+   ]
+  },
+  {
+   "display": "wallon",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "langue wallonne",
+    "linguistique wallonne",
+    "wallon",
+    "wln"
+   ],
+   "exact": [
+    "wallon"
+   ]
+  },
+  {
+   "display": "waray-waray",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "langue ouarai",
+    "langue ouarayenne",
+    "ouarai",
+    "ouarayen",
+    "war",
+    "waray waray",
+    "winaray"
+   ],
+   "exact": [
+    "ouarai"
+   ]
+  },
+  {
+   "display": "wilamowicien",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "langue wilamowicienne",
+    "wilamowicien",
+    "wymysojer",
+    "wymysory"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wolof",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "langue wolof",
+    "ouolof",
+    "wo",
+    "wolof"
+   ],
+   "exact": []
+  },
+  {
+   "display": "wu",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "shanghaien",
+    "wu",
+    "wuu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "xhosa",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "xh",
+    "xhosa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yaghnobi",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "yaghnobi",
+    "yai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yiddish",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "idiche",
+    "jidisch",
+    "judeo allemand",
+    "yiddish",
+    "yidich",
+    "yidiche",
+    "yidish"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yoruba",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "dialecte yoruba",
+    "langue yoruba",
+    "yoruba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zarma",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "djerma",
+    "zarma"
+   ],
+   "exact": [
+    "zarma"
+   ]
+  },
+  {
+   "display": "zazaki",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zazaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zélandais",
+   "tier": 5,
+   "score": 0.17,
+   "forms": [
+    "zea",
+    "zelandai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zhuang",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "zhuang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zoulou",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "langue zoulou",
+    "zoulou"
+   ],
+   "exact": [
+    "langue zoulou",
+    "zoulou"
+   ]
+  }
+ ]
+}

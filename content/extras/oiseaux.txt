@@ -1,0 +1,256 @@
+# Oiseaux : liste de référence, elle fait foi. Format : libellé | alias | alias
+# Règle genre/espèce : « oiseau + qualificatif » (mésange bleue, aigle royal, chouette effraie, hibou grand-duc,
+# pigeon ramier) est un alias : accepté, mais pas plus payé. Un nom à part entière (effraie, hulotte, grand-duc,
+# palombe, crécerelle…) est une réponse distincte, payée selon sa propre notoriété.
+# Mâle, femelle et petit sont des alias (coq = poule, cane = canard). Oiseaux disparus acceptés (dodo, moa…).
+# Refusés : oiseaux imaginaires (phénix, griffon), mots génériques (rapace, passereau, volaille, échassier).
+
+# Jardins, villes et campagnes
+moineau | moineau domestique | moineau friquet | friquet | piaf | pierrot
+pigeon | pigeon biset | biset | pigeon ramier | pigeon colombin | colombin | pigeon voyageur | pigeon des villes | pigeonneau
+merle | merle noir | merlette | merle bleu | merle à plastron | merle d'Amérique | merle américain
+mésange | mésange bleue | mésange charbonnière | charbonnière | mésange noire | mésange huppée | mésange nonnette | nonnette | mésange boréale | mésange à longue queue | orite | mésange à moustaches
+rouge-gorge | rougegorge | rouge gorge
+corbeau | grand corbeau | corbeau freux | corbeau noir
+hirondelle | hirondelle rustique | hirondelle de fenêtre | hirondelle de cheminée | hirondelle de rivage | hirondelle des rochers | hirondelle rousseline
+pie | pie bavarde | pie commune | pie noire et blanche
+corneille | corneille noire | corneille mantelée | corneille d'Amérique
+tourterelle | tourterelle turque | tourterelle des bois | tourterelle triste | tourtereau
+étourneau | étourneau sansonnet | sansonnet
+rossignol | rossignol philomèle | rossignol du Japon
+pinson | pinson des arbres | pinson du Nord
+pic | pic vert | pivert | pic-vert | pic épeiche | épeiche | pic noir | pic mar | pic épeichette | épeichette | pic cendré | pic à dos blanc | pic flamboyant | pic-bois
+coucou | coucou gris | coucou geai
+alouette | alouette des champs | alouette lulu | alouette calandrelle | calandre
+chardonneret | chardonneret élégant
+geai | geai des chênes | geai bleu
+martin-pêcheur | martin pêcheur | martin-pêcheur d'Europe
+colombe | colombe diamant | colombe blanche
+grive | grive musicienne | grive draine | draine | grive litorne | litorne | grive mauvis | mauvis
+martinet | martinet noir | martinet à ventre blanc
+fauvette | fauvette à tête noire | fauvette grisette | fauvette des jardins | fauvette mélanocéphale | fauvette pitchou
+huppe | huppe fasciée | huppe de Bourgogne
+roitelet | roitelet huppé | roitelet triple-bandeau
+bouvreuil | bouvreuil pivoine
+bergeronnette | hochequeue | bergeronnette grise | bergeronnette printanière | bergeronnette des ruisseaux | lavandière
+loriot | loriot d'Europe
+palombe | ramier
+linotte | linotte mélodieuse
+verdier | verdier d'Europe
+sittelle | sittelle torchepot | torchepot
+rouge-queue | rougequeue | rouge-queue noir | rouge-queue à front blanc | rossignol des murailles
+troglodyte | troglodyte mignon
+serin | serin cini | cini
+grimpereau | grimpereau des jardins | grimpereau des bois
+bruant | bruant jaune | bruant zizi | bruant proyer | proyer | bruant des roseaux | bruant fou
+ortolan | bruant ortolan
+pie-grièche | pie grièche | pie-grièche écorcheur | écorcheur | pie-grièche grise
+choucas | choucas des tours
+freux
+pouillot | pouillot véloce | pouillot fitis | pouillot siffleur
+tarier | tarier pâtre | tarier des prés | traquet pâtre
+traquet | traquet motteux | motteux
+accenteur | accenteur mouchet | mouchet | traîne-buisson
+rousserolle | rousserolle effarvatte | effarvatte | rousserolle turdoïde
+phragmite | phragmite des joncs
+hypolaïs | hypolaïs polyglotte
+locustelle
+bouscarle | bouscarle de Cetti
+cisticole | cisticole des joncs
+gobemouche | gobe-mouche | gobemouche gris | gobemouche noir
+tarin | tarin des aulnes
+sizerin | sizerin flammé
+bec-croisé | bec croisé | bec-croisé des sapins
+gros-bec | gros bec | grosbec | gros-bec casse-noyaux
+jaseur | jaseur boréal | jaseur de Bohême
+cincle | cincle plongeur | merle d'eau
+pipit | pipit farlouse | farlouse | pipit des arbres
+cochevis | cochevis huppé | alouette huppée
+gorgebleue | gorge-bleue | gorgebleue à miroir
+torcol | torcol fourmilier
+crave | crave à bec rouge
+chocard | chocard à bec jaune
+cassenoix | casse-noix | cassenoix moucheté
+niverolle | niverolle alpine | pinson des neiges
+tichodrome | tichodrome échelette
+panure | panure à moustaches
+rémiz | mésange rémiz | rémiz penduline
+engoulevent | engoulevent d'Europe | crapaud-volant
+guêpier | guêpier d'Europe
+rollier | rollier d'Europe
+
+# Basse-cour, gibier et oiseaux domestiques
+poule | coq | poulet | poussin | poularde | chapon | coquelet | gallinacé | poule domestique | poule naine | poule soie | coq gaulois
+canard | cane | caneton | canard colvert | colvert | canard mandarin | mandarin | canard de Barbarie | canard siffleur | canard souchet | souchet | canard pilet | pilet | canard chipeau | chipeau | canard sauvage | canard coureur | canard carolin | canard branchu | canard musqué
+oie | jars | oison | oie cendrée | oie sauvage | oie des neiges | oie de Toulouse | oie rieuse | oie domestique | oie à tête barrée
+dinde | dindon | dindonneau | dinde sauvage
+paon | paonne | paon bleu | paon blanc | paon du Congo
+faisan | faisane | faisan doré | faisan de Colchide | faisan vénéré | faisan argenté
+perdrix | perdreau | perdrix grise | perdrix rouge | bartavelle
+caille | cailleteau | caille des blés | caille japonaise
+pintade | pintadeau | pintade de Numidie
+canari | serin des Canaries | serin domestique
+tétras | grand tétras | coq de bruyère | grand coq de bruyère | petit tétras | tétras-lyre | tétras lyre | petit coq de bruyère
+gélinotte | gélinotte des bois
+lagopède | lagopède alpin | perdrix des neiges | lagopède des saules
+francolin
+colin de Virginie | colin | colin de Californie
+
+# Rapaces
+aigle | aigle royal | aigle doré | aigle de Bonelli | aigle botté | aigle impérial | aigle ibérique | aigle criard | aigle des steppes | aigle pomarin | aigle ravisseur | aigle pêcheur | aigle martial | aiglon | aigle noir | aigle à tête blanche | aigle harpie
+faucon | faucon pèlerin | pèlerin | faucon crécerelle | faucon hobereau | hobereau | faucon émerillon | émerillon | faucon gerfaut | gerfaut | faucon crécerellette | crécerellette | faucon lanier | faucon d'Éléonore | faucon kobez | faucon sacre
+crécerelle
+vautour | vautour fauve | vautour moine | vautour percnoptère | percnoptère | vautour oricou | vautour charognard | vautour africain | vautour barbu
+buse | buse variable | buse pattue | buse féroce | buse de Harris
+épervier | épervier d'Europe
+hibou | hibou grand-duc | hibou moyen-duc | hibou petit-duc | hibou des marais | hibou ascalaphe
+chouette | chouette effraie | chouette hulotte | chouette chevêche | chouette des neiges | chouette harfang | chouette lapone | chouette de Tengmalm | chouette chevêchette | chouette des terriers | chouette des clochers
+grand-duc | grand duc | grand-duc d'Europe
+effraie | effraie des clochers | dame blanche
+hulotte
+chevêche | chevêchette | chevêche d'Athéna
+harfang | harfang des neiges
+petit-duc | petit duc | scops
+moyen-duc | moyen duc
+condor | condor des Andes | condor de Californie
+milan | milan royal | milan noir
+busard | busard Saint-Martin | busard des roseaux | busard cendré | busard pâle
+autour | autour des palombes
+balbuzard | balbuzard pêcheur
+pygargue | pygargue à tête blanche | pygargue à queue blanche | pygargue de Steller | pygargue vocifère
+gypaète | gypaète barbu | casseur d'os
+circaète | circaète Jean-le-Blanc | Jean-le-Blanc
+bondrée | bondrée apivore
+urubu | urubu à tête rouge | urubu noir
+serpentaire | messager sagittaire | secrétaire | oiseau secrétaire
+harpie | harpie féroce
+caracara
+élanion | élanion blanc
+
+# Eaux, côtes et océans
+mouette | mouette rieuse | mouette tridactyle | mouette mélanocéphale
+goéland | goéland argenté | goéland brun | goéland marin | goéland leucophée | gros goéland
+cygne | cygne tuberculé | cygne noir | cygne chanteur | cygne de Bewick | cygne blanc | cygneau
+cigogne | cigogne blanche | cigogne noire | cigogneau
+héron | héron cendré | héron pourpré | héron bihoreau | héron crabier | héron garde-bœufs | grand héron | héron vert | héron goliath
+pingouin | petit pingouin | grand pingouin | pingouin torda
+manchot | manchot empereur | manchot royal | manchot Adélie | manchot papou | manchot du Cap | manchot de Humboldt | manchot pygmée | manchot à jugulaire | gorfou | gorfou sauteur | manchot de Magellan
+flamant rose | flamant | flamant des Caraïbes | flamant nain
+pélican | pélican blanc | pélican brun | pélican frisé
+albatros | albatros hurleur | albatros à sourcils noirs
+cormoran | grand cormoran | cormoran huppé | cormoran pygmée
+grue | grue cendrée | grue couronnée | grue du Japon | grue blanche | grue demoiselle
+macareux | macareux moine | perroquet de mer
+fou | fou de Bassan | fou à pieds bleus | fou brun | fou masqué | fou à pieds rouges
+aigrette | aigrette garzette | grande aigrette | garzette
+ibis | ibis sacré | ibis rouge | ibis chauve | ibis falcinelle | ibis rouge écarlate
+poule d'eau | gallinule | gallinule poule-d'eau
+sterne | sterne pierregarin | sterne caugek | sterne arctique | sterne naine | hirondelle de mer
+pétrel | pétrel géant | pétrel tempête | pétrel des neiges | océanite | océanite tempête
+foulque | foulque macroule | foulque noire | morelle
+frégate | frégate superbe | frégate du Pacifique | oiseau-frégate
+spatule | spatule blanche | spatule rosée
+grèbe | grèbe huppé | grèbe castagneux | castagneux | grèbe à cou noir
+bernache | bernache du Canada | bernache cravant | bernache nonnette | outarde du Canada
+puffin | puffin des Anglais | puffin cendré | puffin des Baléares
+sarcelle | sarcelle d'hiver | sarcelle d'été
+butor | butor étoilé
+marabout | marabout d'Afrique
+guillemot | guillemot de Troïl | marmette
+tadorne | tadorne de Belon | tadorne casarca
+plongeon | plongeon arctique | plongeon imbrin | huard | plongeon catmarin
+eider | eider à duvet
+garde-bœufs | garde bœufs
+bihoreau | bihoreau gris
+fulmar | fulmar boréal
+râle | râle d'eau | râle des genêts | roi des cailles
+harle | harle bièvre | harle huppé | harle piette
+labbe | grand labbe | labbe parasite
+crabier | crabier chevelu
+blongios | blongios nain | butor blongios
+fuligule | fuligule milouin | milouin | fuligule morillon | morillon
+macreuse | macreuse noire | macreuse brune
+garrot | garrot à œil d'or
+talève | talève sultane | poule sultane | porphyrion
+jabiru | jabiru d'Amérique
+bec-en-sabot | bec en sabot | baleniceps
+phaéton | paille-en-queue | paille en queue | oiseau des tropiques
+tantale | tantale ibis
+anhinga | oiseau-serpent
+
+# Limicoles
+bécasse | bécasse des bois
+bécassine | bécassine des marais
+vanneau | vanneau huppé
+courlis | courlis cendré | courlis corlieu | corlieu
+pluvier | pluvier doré | pluvier argenté | pluvier guignard
+huîtrier | huîtrier pie | pie de mer
+avocette | avocette élégante
+échasse | échasse blanche
+chevalier | chevalier gambette | gambette | chevalier aboyeur | chevalier guignette | guignette | chevalier cul-blanc
+barge | barge à queue noire | barge rousse
+gravelot | grand gravelot | petit gravelot | gravelot à collier interrompu
+bécasseau | bécasseau variable | bécasseau sanderling | sanderling | bécasseau maubèche
+tournepierre | tournepierre à collier
+combattant | combattant varié
+œdicnème | œdicnème criard
+phalarope
+glaréole | glaréole à collier
+outarde | outarde canepetière | canepetière | grande outarde | outarde barbue
+
+# Oiseaux du monde
+autruche | autruchon
+perroquet | perroquet gris | perroquet amazone | perroquet vert
+perruche | perruche ondulée | perruche à collier | perruche calopsitte | perruche de Pennant | perruche omnicolore
+toucan | toucan toco | toco
+colibri | oiseau-mouche | oiseau mouche | colibri d'Hélène
+ara | ara macao | ara bleu | ara hyacinthe | ara chloroptère | ara ararauna | perroquet ara
+cacatoès | cacatoès à huppe jaune | cacatoès rosalbin | cacatois
+dodo | dronte | dronte de Maurice
+kiwi | aptéryx
+émeu | émou
+inséparable
+casoar | casoar à casque
+nandou | nandou d'Amérique
+calopsitte | calopsitte élégante
+gris du Gabon | jaco
+oiseau de paradis | paradisier | oiseau-de-paradis | paradisier grand-émeraude
+calao | calao rhinocéros | calao terrestre | calao bicorne
+mainate | mainate religieux
+quetzal | quetzal resplendissant
+cardinal | cardinal rouge
+kookaburra | martin-chasseur géant | martin-chasseur | martin chasseur
+tisserin | tisserin gendarme | oiseau tisserand | tisserand
+bengali | bengali rouge | cordon-bleu
+diamant mandarin | diamant de Gould | moineau mandarin
+kakapo
+kéa | kea | nestor kéa
+moa | moa géant
+moqueur | oiseau-moqueur | oiseau moqueur | moqueur polyglotte
+lori | loriquet | loriquet arc-en-ciel | lori arc-en-ciel
+géocoucou | grand géocoucou | coucou terrestre | roadrunner
+aepyornis | oiseau-éléphant | oiseau éléphant | épyornis
+amazone | amazone à front bleu
+jacana | jacana d'Afrique
+conure | conure soleil
+hoazin | hoazin huppé
+touraco | touraco violet
+pique-bœuf | pique bœuf | piqueboeuf
+martin triste | merle des Moluques
+bulbul | bulbul orphée
+tourte voyageuse | pigeon voyageur américain | pigeon migrateur
+tinamou
+manakin
+tangara | tangara écarlate
+cotinga
+sucrier | sucrier à ventre jaune
+todier
+couroucou | trogon
+ganga | ganga cata
+pitta
+coq de roche | coq-de-roche | rupicole
+mergule | mergule nain
+bec-en-ciseaux | bec en ciseaux
+guifette | guifette noire
+archéoptéryx | archaeopteryx | archéopteryx | archéoptérix
+oiseau-lyre | oiseau lyre | ménure | ménure superbe

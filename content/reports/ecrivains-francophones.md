@@ -1,0 +1,671 @@
+# Rapport — Cite un écrivain de langue française
+
+- id : `ecrivains-francophones` · rareté : **llm** · généré le 24/12/2026
+- **1665 réponses** valides, 4603 formes acceptées, 488 en correspondance exacte
+- pépite (béryl rouge) : **Jan Potocki**
+- scores relus (CSV) appliqués : 1665
+
+## Répartition par palier
+
+| Palier | Minerai | Réponses | Part |
+|---|---|---|---|
+| 1 | Charbon | 6 | 0% |
+| 2 | Fer | 24 | 1% |
+| 3 | Or | 78 | 5% |
+| 4 | Émeraude | 256 | 15% |
+| 5 | Diamant | 1300 | 78% |
+| 6 | Béryl rouge | 1 | 0% |
+
+## Sans score (palier par défaut : milieu de tableau) (0)
+
+Rien à signaler.
+
+
+## Pièges à fautes de frappe → correspondance exacte exigée (408)
+
+- abdoulaye ↔ laboulaye
+- abouet ↔ arouet
+- aicard ↔ aimard
+- aicard ↔ picard
+- aicard ↔ ricard
+- alain ↔ allain
+- allai ↔ allain
+- andre spire ↔ andre suare
+- arcan ↔ racan
+- arnauld ↔ arnault
+- arouet ↔ drouet
+- aubry ↔ aury
+- augier ↔ augiera
+- augier ↔ aurier
+- bayle ↔ beyle
+- bedel ↔ bodel
+- benda ↔ benga
+- besson ↔ bisson
+- besson ↔ tesson
+- bobin ↔ bodin
+- bodel ↔ borel
+- borel ↔ sorel
+- bouchard ↔ bouchardy
+- brieu ↔ brizeu
+- brieu ↔ drieu
+- candeille ↔ landelle
+- caraco ↔ carco
+- carrere ↔ charriere
+- carrere ↔ farrere
+- chabanon ↔ chalandon
+- chapelain ↔ chastelain
+- charle ↔ chasle
+- charle didier ↔ charle nodier
+- charriere ↔ chartier
+- chen ↔ cohen
+- clar ↔ clari
+- claude ollier ↔ claude tillier
+- colet ↔ dolet
+- colin ↔ rolin
+- courcelle ↔ decourcelle
+- courier ↔ fourier
+- crebillon ↔ gremillon
+- crevel ↔ revel
+- d arbaud ↔ d arnaud
+- d arbouville ↔ d arconville
+- daniel rop ↔ daniel rose
+- de bernard ↔ de bernay
+- de bernay ↔ de berni
+- de charny ↔ de parny
+- de chazal ↔ de chazet
+- de courcelle ↔ decourcelle
+- de crenne ↔ derenne
+- de surville ↔ de verville
+- delille ↔ deville
+- deval ↔ feval
+- dupre ↔ duprey
+- enard ↔ renard
+- fabre ↔ faure
+- fallet ↔ gallet
+- fontaine ↔ montaigne
+- foucher ↔ roucher
+- fourier ↔ fournier
+- fournier ↔ tournier
+- girard ↔ giraud
+- giraud ↔ guiraud
+- goffic ↔ goffin
+- grainville ↔ graville
+- graville ↔ greville
+- groult ↔ grout
+- guillet ↔ guillot
+- guillot ↔ guillou
+- henri beyle ↔ henri neyre
+- j b rousseau ↔ j j rousseau
+- j b rousseau ↔ jj rousseau
+- jean bodel ↔ jean bodin
+- jean mace ↔ jean maure
+- jean mairet ↔ jean marot
+- jean mairet ↔ jean maure
+- jean mairet ↔ jean poiret
+- lacarriere ↔ laferriere
+- lafargue ↔ laforgue
+- lafon ↔ lafont
+- lemercier ↔ mercier
+- lemonnier ↔ monnier
+- maleh ↔ malet
+- malet ↔ malot
+- malot ↔ marot
+- michel carre ↔ michel serre
+- michel henry ↔ michel jeury
+- michel serre ↔ michel verne
+- miron ↔ piron
+- monnier ↔ mounier
+- nizan ↔ pizan
+- paul duval ↔ paul feval
+- picard ↔ ricard
+- pierre loti ↔ pierre louy
+- quillard ↔ vuillard
+- rebou ↔ reboul
+- regnard ↔ renard
+- rene bazin ↔ rene rapin
+- rouaud ↔ roubaud
+- roulet ↔ toulet
+- royer ↔ ryer
+- ryer ↔ ryner
+- sandra ↔ sandre
+- silvestre ↔ souvestre
+- tellier ↔ tillier
+- tillier ↔ villier
+- vian ↔ vigan
+- vitet ↔ vitez
+- walder ↔ waller
+- vacquerie ↔ mot courant « acquerir » (4.8/M)
+- adimi ↔ mot courant « admi » (9.0/M)
+- aisse ↔ mot courant « agisse » (3.7/M)
+- aneau ↔ mot courant « agneau » (9.5/M)
+- taine ↔ mot courant « aine » (8.8/M)
+- allart ↔ mot courant « allait » (251.3/M)
+- adler ↔ mot courant « aller » (592.4/M)
+- ollier ↔ mot courant « allier » (1.0/M)
+- gallo ↔ mot courant « allo » (65.2/M)
+- valle ↔ mot courant « alle » (90.3/M)
+- mende ↔ mot courant « amende » (6.0/M)
+- amiel ↔ mot courant « amie » (83.9/M)
+- marceau ↔ mot courant « arceau » (1.4/M)
+- angot ↔ mot courant « argot » (2.8/M)
+- arver ↔ mot courant « armer » (2.0/M)
+- spire ↔ mot courant « aspire » (4.7/M)
+- assollant ↔ mot courant « assaillant » (1.6/M)
+- bussi ↔ mot courant « aussi » (1381.1/M)
+- brague ↔ mot courant « bague » (21.1/M)
+- bazin ↔ mot courant « bain » (46.8/M)
+- kaiser ↔ mot courant « baiser » (34.8/M)
+- ballanche ↔ mot courant « balance » (10.9/M)
+- sandeau ↔ mot courant « bandeau » (3.5/M)
+- maquet ↔ mot courant « baquet » (2.1/M)
+- barre ↔ mot courant « barbe » (35.5/M)
+- barta ↔ mot courant « barda » (1.5/M)
+- boron ↔ mot courant « baron » (16.9/M)
+- cassin ↔ mot courant « bassin » (12.9/M)
+- sassine ↔ mot courant « bassine » (4.0/M)
+- vasto ↔ mot courant « basto » (1.0/M)
+- sedaine ↔ mot courant « bedaine » (1.2/M)
+- belot ↔ mot courant « belote » (2.1/M)
+- genet ↔ mot courant « benet » (1.1/M)
+- binet ↔ mot courant « benet » (1.1/M)
+- bergier ↔ mot courant « berger » (9.7/M)
+- billy ↔ mot courant « bille » (6.8/M)
+- millet ↔ mot courant « billet » (36.9/M)
+- bloch ↔ mot courant « bloc » (21.3/M)
+- boccage ↔ mot courant « bocage » (1.3/M)
+- bousquet ↔ mot courant « bosquet » (1.8/M)
+- bossuet ↔ mot courant « bosquet » (1.8/M)
+- cosse ↔ mot courant « bosse » (12.3/M)
+- bottero ↔ mot courant « botter » (4.4/M)
+- bouchet ↔ mot courant « bouche » (177.7/M)
+- bouchor ↔ mot courant « boucher » (7.4/M)
+- boulle ↔ mot courant « boucle » (14.4/M)
+- bouffler ↔ mot courant « bouffer » (16.9/M)
+- buffon ↔ mot courant « bouffon » (3.4/M)
+- gouge ↔ mot courant « bouge » (58.2/M)
+- bouilly ↔ mot courant « bouille » (3.3/M)
+- boileau ↔ mot courant « bouleau » (1.8/M)
+- bouvier ↔ mot courant « boulier » (1.0/M)
+- bourgeade ↔ mot courant « bourgade » (1.7/M)
+- brazier ↔ mot courant « brasier » (3.6/M)
+- brossard ↔ mot courant « brassard » (2.2/M)
+- frechette ↔ mot courant « brochette » (1.4/M)
+- trouillot ↔ mot courant « brouillon » (2.2/M)
+- butor ↔ mot courant « buter » (9.4/M)
+- bachi ↔ mot courant « bache » (6.2/M)
+- bedier ↔ mot courant « belier » (2.2/M)
+- berni ↔ mot courant « beni » (7.6/M)
+- breton ↔ mot courant « beton » (10.8/M)
+- nadeau ↔ mot courant « cadeau » (65.4/M)
+- cailloi ↔ mot courant « caillot » (2.1/M)
+- causse ↔ mot courant « caisse » (40.2/M)
+- cazotte ↔ mot courant « calotte » (2.0/M)
+- panard ↔ mot courant « canard » (15.8/M)
+- fanon ↔ mot courant « canon » (21.8/M)
+- garat ↔ mot courant « carat » (1.2/M)
+- chatillon ↔ mot courant « carillon » (3.5/M)
+- castel ↔ mot courant « cartel » (1.2/M)
+- cassou ↔ mot courant « casson » (1.1/M)
+- verne ↔ mot courant « cerne » (3.0/M)
+- rette ↔ mot courant « cette » (2111.5/M)
+- chazal ↔ mot courant « chacal » (1.4/M)
+- chazet ↔ mot courant « chalet » (5.5/M)
+- chambrier ↔ mot courant « chambre » (322.0/M)
+- chamson ↔ mot courant « chanson » (45.3/M)
+- chardonne ↔ mot courant « chantonne » (2.4/M)
+- chardin ↔ mot courant « chardon » (1.2/M)
+- chevallier ↔ mot courant « chevalier » (16.3/M)
+- cheron ↔ mot courant « chevron » (1.2/M)
+- duchateau ↔ mot courant « chateau » (51.9/M)
+- claudel ↔ mot courant « claude » (1.3/M)
+- coinci ↔ mot courant « coince » (16.8/M)
+- soller ↔ mot courant « coller » (11.3/M)
+- colomb ↔ mot courant « colombe » (4.3/M)
+- golon ↔ mot courant « colon » (2.4/M)
+- commyne ↔ mot courant « commune » (17.9/M)
+- … et 208 autres
+
+
+## Réponses absorbées par un alias de confiance (0)
+
+Rien à signaler.
+
+
+## Doublons fusionnés (même forme canonique) (659)
+
+- Jacques Derrida (Q130631) = Jacques Derrida
+- Émile Ollivier (Q286293) = Émile Ollivier
+- Jean Anouilh (Q179025) = Jean Anouilh
+- Alexandra David-Néel (Q230456) = Alexandra David-Néel
+- Émile Souvestre (Q286475) = Émile Souvestre
+- Pierre-Augustin Caron de Beaumarchais (Q70326) = Pierre-Augustin Caron de Beaumarchais
+- Benjamin Péret (Q284769) = Benjamin Péret
+- Madeleine de Scudéry (Q237095) = Madeleine de Scudéry
+- Louise Labé (Q237098) = Louise Labé
+- Guillaume Apollinaire (Q133855) = Guillaume Apollinaire
+- Éric-Emmanuel Schmitt (Q287828) = Éric-Emmanuel Schmitt
+- Saint-John Perse (Q132684) = Saint-John Perse
+- Marcel Pagnol (Q236630) = Marcel Pagnol
+- Adolphe d'Ennery (Q137819) = Adolphe d'Ennery
+- Roland Barthes (Q179109) = Roland Barthes
+- Claude Simon (Q131549) = Claude Simon
+- Étienne Gilson (Q289739) = Étienne Gilson
+- Étienne Jodelle (Q289801) = Étienne Jodelle
+- Marquise de Sévigné (Q237103) = Marquise de Sévigné
+- Valery Larbaud (Q135640) = Valery Larbaud
+- Alfred de Musset (Q179680) = Alfred de Musset
+- Alexis de Tocqueville (Q140694) = Alexis de Tocqueville
+- Émile Littré (Q286107) = Émile Littré
+- Jean Rostand (Q287953) = Jean Rostand
+- Erik Orsenna (Q288562) = Erik Orsenna
+- Étienne Pivert de Senancour (Q290070) = Étienne Pivert de Senancour
+- Paul Éluard (Q152176) = Paul Éluard
+- Camille Flammarion (Q295524) = Camille Flammarion
+- Nancy Huston (Q237684) = Nancy Huston
+- Yves Bonnefoy (Q250136) = Yves Bonnefoy
+- Hippolyte Taine (Q297726) = Hippolyte Taine
+- Charles Fourier (Q181707) = Charles Fourier
+- André Malraux (Q151164) = André Malraux
+- Louis-Ferdinand Céline (Q151820) = Louis-Ferdinand Céline
+- Théophile Gautier (Q183713) = Théophile Gautier
+- Fred Vargas (Q237087) = Fred Vargas
+- Hélène Vacaresco (Q292539) = Hélène Vacaresco
+- Marie d’Agoult (Q253453) = Marie d’Agoult
+- Flora Tristan (Q254068) = Flora Tristan
+- Ken Bugul (Q185636) = Ken Bugul
+- Virginie Despentes (Q295015) = Virginie Despentes
+- Louise-Victorine Ackermann (Q295022) = Louise-Victorine Ackermann
+- Alphonse Karr (Q186221) = Alphonse Karr
+- Lautréamont (Q294181) = Lautréamont
+- Jean Genet (Q184622) = Jean Genet
+- Antonin Artaud (Q187166) = Antonin Artaud
+- André Chénier (Q295548) = André Chénier
+- Gabriel Marcel (Q154145) = Gabriel Marcel
+- Hervé Guibert (Q84153) = Hervé Guibert
+- Marie Anne de Vichy-Chamrond, marquise du Deffand (Q297785) = Marie Anne de Vichy-Chamrond, marquise du Deffand
+- Liane de Pougy (Q242905) = Liane de Pougy
+- Alphonse de Lamartine (Q188697) = Alphonse de Lamartine
+- Jean Baudrillard (Q182847) = Jean Baudrillard
+- Jorge Semprún (Q157004) = Jorge Semprún
+- Ernest Renan (Q157155) = Ernest Renan
+- Émile Augier (Q256991) = Émile Augier
+- Paul Claudel (Q295830) = Paul Claudel
+- Gilles Deleuze (Q184226) = Gilles Deleuze
+- Auguste Anicet-Bourgeois (Q255324) = Auguste Anicet-Bourgeois
+- Nathalie Sarraute (Q297758) = Nathalie Sarraute
+- Béatrix Beck (Q297759) = Béatrix Beck
+- Marthe Bibesco (Q297770) = Marthe Bibesco
+- Milan Kundera (Q93166) = Milan Kundera
+- Marie-Catherine d'Aulnoy (Q260006) = Marie-Catherine d'Aulnoy
+- Julien Gracq (Q298051) = Julien Gracq
+- Nicolas Boileau (Q188857) = Nicolas Boileau
+- Max Jacob (Q156214) = Max Jacob
+- René Guillot (Q94246) = René Guillot
+- Louise d'Épinay (Q264254) = Louise d'Épinay
+- Claude-Adrien Helvétius (Q190302) = Claude-Adrien Helvétius
+- Pierre Teilhard de Chardin (Q189564) = Pierre Teilhard de Chardin
+- Georges Perec (Q157303) = Georges Perec
+- Simone Weil (Q157309) = Simone Weil
+- Léon Daudet (Q92562) = Léon Daudet
+- Marguerite Duras (Q153248) = Marguerite Duras
+- Alain-René Lesage (Q267962) = Alain-René Lesage
+- Laure Junot d’Abrantès (Q272690) = Laure Junot d’Abrantès
+- Adrienne Monnier (Q273043) = Adrienne Monnier
+- Michel Houellebecq (Q103114) = Michel Houellebecq
+- Assia Djebar (Q157313) = Assia Djebar
+- Francis Picabia (Q157321) = Francis Picabia
+- Étienne Bonnot de Condillac (Q272119) = Étienne Bonnot de Condillac
+- Yasmina Reza (Q297794) = Yasmina Reza
+- Sophie Gay (Q273200) = Sophie Gay
+- Valentine de Saint-Point (Q273338) = Valentine de Saint-Point
+- François de La Rochefoucauld (Q273708) = François de La Rochefoucauld
+- Gaston Leroux (Q298827) = Gaston Leroux
+- Emil Cioran (Q193405) = Emil Cioran
+- Alain-Fournier (Q298394) = Alain-Fournier
+- Henri Troyat (Q193674) = Henri Troyat
+- Emile Verhaeren (Q193680) = Emile Verhaeren
+- Monique Wittig (Q263201) = Monique Wittig
+- Anne Golon (Q263213) = Anne Golon
+- Édouard Dujardin (Q274305) = Édouard Dujardin
+- Édouard Lefebvre de Laboulaye (Q274429) = Édouard Lefebvre de Laboulaye
+- Édouard Schuré (Q274447) = Édouard Schuré
+- Han Ryner (Q268322) = Han Ryner
+- Juliette Adam (Q270617) = Juliette Adam
+- Guy Debord (Q298075) = Guy Debord
+- Leconte de Lisle (Q309704) = Leconte de Lisle
+- Abdourahman A. Waberi (Q308454) = Abdourahman A. Waberi
+- Alfred de Vigny (Q309702) = Alfred de Vigny
+- Gaston Bachelard (Q270800) = Gaston Bachelard
+- Isabelle Eberhardt (Q271903) = Isabelle Eberhardt
+- Paul Valéry (Q200639) = Paul Valéry
+- Prosper Mérimée (Q160333) = Prosper Mérimée
+- Abdellah Taïa (Q307988) = Abdellah Taïa
+- Henri Michaux (Q160780) = Henri Michaux
+- Fénelon (Q310002) = Fénelon
+- Bernard Le Bouyer de Fontenelle (Q310309) = Bernard Le Bouyer de Fontenelle
+- André Breton (Q161955) = André Breton
+- Gérard de Nerval (Q191305) = Gérard de Nerval
+- Guillaume de Machaut (Q200580) = Guillaume de Machaut
+- Fernando Arrabal (Q309768) = Fernando Arrabal
+- Nicolas Malebranche (Q309818) = Nicolas Malebranche
+- Frantz Fanon (Q193670) = Frantz Fanon
+- Jacques Arago (Q117913) = Jacques Arago
+- Marie Noël (Q195050) = Marie Noël
+- Raymond Aron (Q160640) = Raymond Aron
+- Edmond Rostand (Q202749) = Edmond Rostand
+- Pierre Klossowski (Q203674) = Pierre Klossowski
+- Joseph de Maistre (Q309854) = Joseph de Maistre
+- Victor Cherbuliez (Q116258) = Victor Cherbuliez
+- Renée Vivien (Q275628) = Renée Vivien
+- Christine Angot (Q276347) = Christine Angot
+- Michel Tournier (Q160783) = Michel Tournier
+- Alain (Q275003) = Alain
+- Pierre Emmanuel (Q164469) = Pierre Emmanuel
+- Abbé Prévost (Q311480) = Abbé Prévost
+- Édouard Rod (Q122356) = Édouard Rod
+- Sébastien Japrisot (Q162917) = Sébastien Japrisot
+- Marguerite Yourcenar (Q163118) = Marguerite Yourcenar
+- Pierre Loti (Q311854) = Pierre Loti
+- Bernard-Henri Lévy (Q313509) = Bernard-Henri Lévy
+- Yasmina Khadra (Q313182) = Yasmina Khadra
+- Joris-Karl Huysmans (Q210798) = Joris-Karl Huysmans
+- Irène Némirovsky (Q168441) = Irène Némirovsky
+- Denis Diderot (Q448) = Denis Diderot
+- Théodore de Banville (Q312630) = Théodore de Banville
+- Olympe de Gouges (Q206972) = Olympe de Gouges
+- Jules Michelet (Q310791) = Jules Michelet
+- Amélie Nothomb (Q168040) = Amélie Nothomb
+- Jean-Henri Fabre (Q313348) = Jean-Henri Fabre
+- Rouget de Lisle (Q207660) = Rouget de Lisle
+- Georges Bataille (Q207359) = Georges Bataille
+- Eugène Pottier (Q312915) = Eugène Pottier
+- Émile Zola (Q504) = Émile Zola
+- Isabelle de Charrière (Q123386) = Isabelle de Charrière
+- Charles Baudelaire (Q501) = Charles Baudelaire
+- Arthur Rimbaud (Q493) = Arthur Rimbaud
+- Charles Ferdinand Ramuz (Q123635) = Charles Ferdinand Ramuz
+- Philippe Néricault Destouches (Q177063) = Philippe Néricault Destouches
+- Marquis de Sade (Q123867) = Marquis de Sade
+- Stendhal (Q502) = Stendhal
+- Robert Pinget (Q123389) = Robert Pinget
+- Tzvetan Todorov (Q313852) = Tzvetan Todorov
+- Savinien Cyrano de Bergerac (Q213614) = Savinien Cyrano de Bergerac
+- Pierre Choderlos de Laclos (Q212476) = Pierre Choderlos de Laclos
+- Blaise Cendrars (Q123080) = Blaise Cendrars
+- Maurice Barrès (Q314957) = Maurice Barrès
+- Colette (Q218679) = Colette
+- Philippe Jaccottet (Q123521) = Philippe Jaccottet
+- Albert Cohen (Q123553) = Albert Cohen
+- Robert Desnos (Q170095) = Robert Desnos
+- Paul Verlaine (Q755) = Paul Verlaine
+- Jean de La Bruyère (Q314975) = Jean de La Bruyère
+- Maurice Leblanc (Q314993) = Maurice Leblanc
+- Charles Perrault (Q128460) = Charles Perrault
+- Georges Simenon (Q128790) = Georges Simenon
+- René Girard (Q129228) = René Girard
+- Georges Bernanos (Q315072) = Georges Bernanos
+- Jean Lorrain (Q127984) = Jean Lorrain
+- Molière (Q687) = Molière
+- Victor Hugo (Q535) = Victor Hugo
+- Jules Renard (Q314987) = Jules Renard
+- Pierre Boulle (Q219910) = Pierre Boulle
+- Jean Giono (Q177411) = Jean Giono
+- Virginie Ancelot (Q177565) = Virginie Ancelot
+- Eugène Scribe (Q319261) = Eugène Scribe
+- Patrick Modiano (Q222944) = Patrick Modiano
+- Maurice Druon (Q223949) = Maurice Druon
+- Alphonse Daudet (Q228546) = Alphonse Daudet
+- Jean Racine (Q742) = Jean Racine
+- Pierre Corneille (Q747) = Pierre Corneille
+- Stéphane Mallarmé (Q767) = Stéphane Mallarmé
+- René Char (Q315015) = René Char
+- Henri Charrière (Q315020) = Henri Charrière
+- Aimé Césaire (Q223955) = Aimé Césaire
+- Catherine de Parthenay (Q2942125) = Catherine de Parthenay
+- Élie Berthet (Q3056188) = Élie Berthet
+- Eugène Le Roy (Q3059988) = Eugène Le Roy
+- Abel Hermant (Q318440) = Abel Hermant
+- Francis de Miomandre (Q3081769) = Francis de Miomandre
+- Edgar Morin (Q317880) = Edgar Morin
+- René Bazin (Q127539) = René Bazin
+- André Maurois (Q224029) = André Maurois
+- Joël Dicker (Q3187395) = Joël Dicker
+- Jules Barbey d’Aurevilly (Q314963) = Jules Barbey d’Aurevilly
+- Frédéric Beigbeder (Q314972) = Frédéric Beigbeder
+- Abel Bonnard (Q318391) = Abel Bonnard
+- … et 459 autres
+
+
+## Alias Wikidata ignorés (déjà pris) (0)
+
+Rien à signaler.
+
+
+## Écartées : source d'enrichissement, absentes de la liste de référence (1123)
+
+- Abel-François Villemain
+- Abraham Hyacinthe Anquetil-Duperron
+- Académie des sciences morales et politiques
+- Achille Baraguey d'Hilliers
+- Achille Guénée
+- Achille Luchaire
+- Adam Mickiewicz
+- Adhémar Barré de Saint-Venant
+- Adolphe Adam
+- Adolphe Alphand
+- Adolphe Appia
+- Adolphe Blanqui
+- Adolphe Brongniart
+- Adolphe Quetelet
+- Adolphe Thiers
+- Adolphe d’Archiac
+- Adrien Duport
+- Adrien de Gerlache de Gomery
+- Adrien-Marie Legendre
+- Adrienne Bolland
+- Adrienne Clarkson
+- Adrienne Lecouvreur
+- Adélaïde d'Orléans
+- Alain Daniélou
+- Alain Delon
+- Alain Prost
+- Albert Claude
+- Albert Gaudry
+- Albert Girard
+- Albert Goblet d'Alviella
+- Albert Ier
+- Albert Ier de Belgique
+- Albert Kazimirski de Biberstein
+- Albert Lavignac
+- Albert Mathiez
+- Albert Schweitzer
+- Albert Thomas
+- Albert de Broglie
+- Albert de Lapparent
+- Alberto Moravia
+- Alberto Santos-Dumont
+- Aleksander Borejko Chodźko
+- Alessandro Manzoni
+- Alexander von Humboldt
+- Alexandre Brongniart
+- Alexandre Duval
+- Alexandre Lacassagne
+- Alexandre Macédonski
+- Alexandre Millerand
+- Alexandre Pouchkine
+- Alexandre Ribot
+- Alexandre Vinet
+- Alexandre del Valle
+- Alexandre-Louis Andrault de Langeron
+- Alexandre-Olivier Exquemelin
+- Alexis Nikolaïevitch de Russie
+- Alfred Bruneau
+- Alfred Cornu
+- Alfred Fouillée
+- Alfred Lacroix
+- Alfred Nicolas Rambaud
+- Alfred Nobel
+- Alfred Sisley
+- Alfred des Cloizeaux
+- Allan Kardec
+- Alphonse Aulard
+- Alphonse Milne-Edwards
+- Alphonse Pyrame de Candolle
+- Alphonse Pénaud
+- Alysson Paradis
+- Amanda Lear
+- Amaury-Duval
+- Ambroise Marie François Joseph Palisot de Beauvois
+- Ambroise Vollard
+- Ami Boué
+- Amédée Guillemin
+- Andrea Casiraghi
+- André Dacier
+- André Derain
+- André Gill
+- André Grétry
+- André Hercule de Fleury
+- André Marie Constant Duméril
+- André Masson
+- André Michaux
+- André Parrot
+- André Stil
+- André Tardieu
+- André Thouin
+- André-Marie Ampère
+- Angelica Balabanova
+- Angélique du Coudray
+- Anne Claude de Caylus
+- Anne Dacier
+- Anne Hilarion de Costentin de Tourville
+- Anne Robert Jacques Turgot
+- Anselme Bellegarrigue
+- Antero de Quental
+- Antoine Barnave
+- Antoine Bourdelle
+- Antoine Bussy
+- Antoine Court de Gébelin
+- Antoine Destutt de Tracy
+- Antoine Lavoisier
+- Antoine Marmontel
+- Antoine Meillet
+- Antoine Nicolas Duchesne
+- Antoine Parmentier
+- Antoine d'Abbadie d'Arrast
+- Antoine de Jomini
+- Antoine-Augustin Cournot
+- Antoine-Isaac Silvestre de Sacy
+- Antoine-Léonard Chézy
+- Anton Dénikine
+- Antonin-Gilbert Sertillanges
+- Antonio Sacchini
+- Archag Tchobanian
+- Arcisse de Caumont
+- Arielle Dombasle
+- Aristide Briand
+- Aristide Bruant
+- Armand Augustin Louis de Caulaincourt
+- Armand Jean du Plessis de Richelieu
+- Armand de Quatrefages de Bréau
+- Armen Ohanian
+- Arnauld Michel d’Abbadie d’Arrast
+- Aubin-Louis Millin de Grandmaison
+- August Strindberg
+- Augusta Holmès
+- Auguste Blanqui
+- Auguste Chevalier
+- Auguste Duméril
+- Auguste Escoffier
+- Auguste Kerckhoffs
+- Auguste Renoir
+- Auguste Rodin
+- Auguste Schlegel
+- Auguste de Saint-Hilaire
+- Augustin Barruel
+- Augustin Dubail
+- Augustin Fresnel
+- Augustin Thierry
+- Augustin-Pyramus de Candolle
+- Aurélien Lugné-Poe
+- Avédis Aharonian
+- Banine
+- Barbara
+- Barthélemy Boganda
+- Barthélemy d'Herbelot de Molainville
+- Baruch Spinoza
+- Benjamin Delessert
+- Benjamin Godard
+- Benjamin Rabier
+- Benoît Constant Coquelin
+- Benoît Malon
+- Bernadette Sanou Dao
+- Bernard Picart
+- Bernard Stiegler
+- Bernard-Germain de Lacépède
+- Bertrand Barère
+- Boris Souvarine
+- Bruno Retailleau
+- Bénédict Morel
+- Calouste Gulbenkian
+- Camille Corot
+- Camille Desmoulins
+- Camille Jordan
+- Camille Pissarro
+- Camille Saint-Saëns
+- Camillo Cavour
+- Carl Vogt
+- Carlo Giuseppe Guglielmo Botta
+- Carlo Goldoni
+- Caroline de Monaco
+- Catherine de Médicis
+- Cecilia Böhl de Faber y Larrea
+- Charles Adolphe Wurtz
+- Charles Alexandre Dupuy
+- Charles Aznavour
+- Charles Bally
+- Charles Blanc
+- Charles Delescluze
+- Charles Diehl
+- Charles Dupin
+- Charles Ernest Beulé
+- Charles Garnier
+- Charles Gide
+- Charles Gounod
+- Charles IV de Luxembourg
+- Charles Ier de Lorraine
+- Charles Journet
+- Charles Koechlin
+- Charles Lanrezac
+- Charles Lavigerie
+- Charles Lemaire
+- Charles Lenormant
+- Charles Longuet
+- Charles Léon
+- Charles Marie de La Condamine
+- Charles Percier
+- … et 923 autres
+
+
+## Scores CSV sans réponse correspondante (0)
+
+Rien à signaler.
+
+
+## Exclues (0)
+
+Rien à signaler.
+
+
+## Exemples par palier (30 au plus, du plus connu au plus rare)
+
+**1. Charbon** — Victor Hugo (1.00), Molière (0.99), Émile Zola (0.98), Albert Camus (0.97), Jean de La Fontaine (0.97), Voltaire (0.97)
+
+**2. Fer** — Guy de Maupassant (0.96), Honoré de Balzac (0.96), Charles Baudelaire (0.95), Jules Verne (0.95), Marcel Proust (0.95), Alexandre Dumas (0.94), Arthur Rimbaud (0.94), Gustave Flaubert (0.94), Jean-Jacques Rousseau (0.93), Jean Racine (0.93), Pierre Corneille (0.93), Antoine de Saint-Exupéry (0.92), Jean-Paul Sartre (0.92), François Rabelais (0.91), Michel de Montaigne (0.91), Paul Verlaine (0.91), Stendhal (0.91), Charles Perrault (0.90), Denis Diderot (0.90), François-René de Chateaubriand (0.90), Guillaume Apollinaire (0.90), Jacques Prévert (0.90), Marcel Pagnol (0.90), Montesquieu (0.90)
+
+**3. Or** — Alfred de Musset (0.88), Louis-Ferdinand Céline (0.88), Colette (0.87), Alphonse Daudet (0.86), Boris Vian (0.85), René Descartes (0.85), André Gide (0.84), Guillaume Musso (0.84), Joachim du Bellay (0.84), Michel Houellebecq (0.84), Jean Cocteau (0.83), Alfred de Vigny (0.82), Eugène Ionesco (0.82), Gérard de Nerval (0.82), Marquis de Sade (0.82), Théophile Gautier (0.82), Chrétien de Troyes (0.80), François de La Rochefoucauld (0.80), Georges Perec (0.80), Madame de La Fayette (0.80), Patrick Modiano (0.80), Paul Valéry (0.80), Aimé Césaire (0.78), Bernard Werber (0.78), J. M. G. Le Clézio (0.78), Milan Kundera (0.78), Anatole France (0.76), Jacques-Bénigne Bossuet (0.76), Joseph Kessel (0.76), Savinien Cyrano de Bergerac (0.76)
+
+**4. Émeraude** — Clément Marot (0.74), Étienne de La Boétie (0.72), Alexandre Dumas fils (0.70), René Barjavel (0.70), André Chénier (0.66), Frédéric Beigbeder (0.66), José-Maria de Heredia (0.66), Sully Prudhomme (0.66), David Foenkinos (0.62), Henry de Montherlant (0.62), Maurice Barrès (0.62), Roger Martin du Gard (0.62), Assia Djebar (0.60), Julien Gracq (0.60), Agota Kristof (0.58), Jorge Semprún (0.58), Alain Finkielkraut (0.55), Emmanuel Carrère (0.55), Jean-Pierre Claris de Florian (0.55), Maurice Carême (0.55), Sébastien-Roch Nicolas de Chamfort (0.55), Jules Laforgue (0.52), Muriel Barbery (0.52), Tatiana de Rosnay (0.52), Antoine de Rivarol (0.50), Élisabeth Badinter (0.50), Henri Charrière (0.50), Michel Leiris (0.50), Paul Féval (0.50), Régis Debray (0.50)
+
+**5. Diamant** — David Diop (0.48), Mathias Énard (0.45), Isabelle de Charrière (0.40), Joseph Delteil (0.35), Agnès Martin-Lugand (0.30), André Corthis (0.30), Antoine Volodine (0.30), Bonaventure Des Périers (0.30), Charles Le Goffic (0.30), Cornelius Castoriadis (0.30), Élisa Mercœur (0.30), Eugène Manuel (0.30), François de Curel (0.30), Gatien de Courtilz de Sandras (0.30), Guy Chantepleure (0.30), Henri Thomas (0.30), Jacques Grévin (0.30), Jean de Nostredame (0.30), Jean-Pierre Faye (0.30), Jules Champfleury (0.30), Léon Halévy (0.30), Ludovic Vitet (0.30), Marie-Jeanne Riccoboni (0.30), Michel Jeury (0.30), Olivier Py (0.30), Pétrus Borel (0.30), Pierre Mertens (0.30), René Schickele (0.30), Sokhna Benga (0.30), Victor Henri-Joseph Brahain Ducange (0.30)
+
+**6. Béryl rouge** — Jan Potocki (0.45)

@@ -1,0 +1,3183 @@
+{
+ "id": "stations-du-metro-parisien",
+ "prompt": "Cite une station du métro parisien",
+ "categorie": "géographie",
+ "built_at": "2026-12-24T21:16:47+00:00",
+ "answers": [
+  {
+   "display": "Abbesses",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "abbesse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aéroport d'Orly",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "aeroport d orly",
+    "orly",
+    "orly aeroport"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Les Agnettes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agnette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aimé Césaire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aime cesaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alésia",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "alesia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Dumas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexandre duma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alma - Marceau",
+   "tier": 3,
+   "score": 0.81,
+   "forms": [
+    "alma",
+    "alma marceau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anatole France",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anatole france"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anvers",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "anver"
+   ],
+   "exact": [
+    "anver"
+   ]
+  },
+  {
+   "display": "Argentine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "argentine"
+   ],
+   "exact": [
+    "argentine"
+   ]
+  },
+  {
+   "display": "Arsenal",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "arsenal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arts et Métiers",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "art et metier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Assemblée nationale",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "assemblee nationale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aubervilliers - Pantin - Quatre Chemins",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aubervillier pantin quatre chemin",
+    "quatre chemin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Avenue Émile Zola",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "avenue emile zola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Avron",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "avron"
+   ],
+   "exact": [
+    "avron"
+   ]
+  },
+  {
+   "display": "Bagneux - Lucie Aubrac",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bagneu lucie aubrac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Balard",
+   "tier": 4,
+   "score": 0.71,
+   "forms": [
+    "balard"
+   ],
+   "exact": [
+    "balard"
+   ]
+  },
+  {
+   "display": "Barbara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "barbara"
+   ],
+   "exact": [
+    "barbara"
+   ]
+  },
+  {
+   "display": "Barbès - Rochechouart",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "barbe",
+    "barbe rochechouart"
+   ],
+   "exact": [
+    "barbe"
+   ]
+  },
+  {
+   "display": "Basilique de Saint-Denis",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "basilique de saint deni",
+    "saint deni basilique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bastille",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "bastille",
+    "place de la bastille"
+   ],
+   "exact": [
+    "bastille"
+   ]
+  },
+  {
+   "display": "Bel-Air",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "bel air"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Belleville",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "belleville"
+   ],
+   "exact": [
+    "belleville"
+   ]
+  },
+  {
+   "display": "Bérault",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "berault"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bercy",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bercy"
+   ],
+   "exact": [
+    "bercy"
+   ]
+  },
+  {
+   "display": "Bibliothèque François-Mitterrand",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "bibliotheque",
+    "bibliotheque francoi mitterrand",
+    "bibliotheque nationale de france",
+    "bnf",
+    "francoi mitterrand"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Billancourt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "billancourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bir-Hakeim",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bir hakeim",
+    "bir hakeim tour eiffel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Blanche",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "blanche"
+   ],
+   "exact": [
+    "blanche"
+   ]
+  },
+  {
+   "display": "Bobigny - Pablo Picasso",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "bobigny",
+    "bobigny pablo picasso",
+    "pablo picasso"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bobigny - Pantin - Raymond Queneau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bobigny pantin raymond queneau",
+    "raymond queneau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boissière",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boissiere"
+   ],
+   "exact": [
+    "boissiere"
+   ]
+  },
+  {
+   "display": "Bolivar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bolivar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bonne Nouvelle",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "bonne nouvelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Botzaris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "botzari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boucicaut",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boucicaut"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boulogne - Jean Jaurès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boulogne jean jaure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boulogne - Pont de Saint-Cloud",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "boulogne pont de saint cloud",
+    "pont de saint cloud"
+   ],
+   "exact": [
+    "pont de saint cloud"
+   ]
+  },
+  {
+   "display": "Bourse",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "bourse"
+   ],
+   "exact": [
+    "bourse"
+   ]
+  },
+  {
+   "display": "Bréguet - Sabin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "breguet sabin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brochant",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brochant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Buttes Chaumont",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "butte chaumont"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Buzenval",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "buzenval"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cadet",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "cadet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cambronne",
+   "tier": 4,
+   "score": 0.57,
+   "forms": [
+    "cambronne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Campo-Formio",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "campo formio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cardinal Lemoine",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "cardinal lemoine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carrefour Pleyel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carrefour pleyel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Censier - Daubenton",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "censier",
+    "censier daubenton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Champ de Mars",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "champ de mar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Champs-Élysées - Clemenceau",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "champ elysee",
+    "champ elysee clemenceau",
+    "clemenceau"
+   ],
+   "exact": [
+    "clemenceau"
+   ]
+  },
+  {
+   "display": "La Chapelle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chapelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chardon-Lagache",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chardon lagache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charenton - Écoles",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charenton",
+    "charenton ecole"
+   ],
+   "exact": [
+    "charenton"
+   ]
+  },
+  {
+   "display": "Charles de Gaulle - Étoile",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "charle de gaulle",
+    "charle de gaulle etoile",
+    "etoile"
+   ],
+   "exact": [
+    "etoile"
+   ]
+  },
+  {
+   "display": "Charles Michels",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charle michel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charonne",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "charonne"
+   ],
+   "exact": [
+    "charonne"
+   ]
+  },
+  {
+   "display": "Château d'Eau",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "chateau d eau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Château de Vincennes",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "chateau de vincenne",
+    "vincenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Château-Landon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chateau landon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Château Rouge",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "chateau rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Châtelet",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "chatelet",
+    "chatelet les halle"
+   ],
+   "exact": [
+    "chatelet"
+   ]
+  },
+  {
+   "display": "Châtillon - Montrouge",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "chatillon",
+    "chatillon montrouge"
+   ],
+   "exact": [
+    "chatillon"
+   ]
+  },
+  {
+   "display": "Chaussée d'Antin - La Fayette",
+   "tier": 4,
+   "score": 0.59,
+   "forms": [
+    "chaussee d antin",
+    "chaussee d antin la fayette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chemin Vert",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "chemin vert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chevaleret",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chevaleret"
+   ],
+   "exact": [
+    "chevaleret"
+   ]
+  },
+  {
+   "display": "Chevilly-Larue",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chevilly larue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cité",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "cite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cluny - La Sorbonne",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cluny",
+    "cluny la sorbonne",
+    "sorbonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Colonel Fabien",
+   "tier": 4,
+   "score": 0.63,
+   "forms": [
+    "colonel fabien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Commerce",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "commerce"
+   ],
+   "exact": [
+    "commerce"
+   ]
+  },
+  {
+   "display": "Concorde",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "concorde",
+    "place de la concorde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Convention",
+   "tier": 4,
+   "score": 0.71,
+   "forms": [
+    "convention"
+   ],
+   "exact": [
+    "convention"
+   ]
+  },
+  {
+   "display": "Corentin Cariou",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corentin cariou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corentin Celton",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corentin celton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corvisart",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corvisart"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coteaux Beauclair",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coteau beauclair"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cour Saint-Émilion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cour saint emilion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Courcelles",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "courcelle"
+   ],
+   "exact": [
+    "courcelle"
+   ]
+  },
+  {
+   "display": "La Courneuve - 8 Mai 1945",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "8 mai 1945",
+    "courneuve",
+    "courneuve 8 mai 1945"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Couronnes",
+   "tier": 4,
+   "score": 0.63,
+   "forms": [
+    "couronne"
+   ],
+   "exact": [
+    "couronne"
+   ]
+  },
+  {
+   "display": "Les Courtilles",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "courtille"
+   ],
+   "exact": [
+    "courtille"
+   ]
+  },
+  {
+   "display": "Créteil - L'Échat",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "creteil l echat",
+    "echat"
+   ],
+   "exact": [
+    "echat"
+   ]
+  },
+  {
+   "display": "Créteil - Préfecture",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "creteil prefecture"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Créteil - Université",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "creteil universite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crimée",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "crimee"
+   ],
+   "exact": [
+    "crimee"
+   ]
+  },
+  {
+   "display": "Croix de Chavaux",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "croix de chaval"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Croix-Rouge",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "croix rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Danube",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Daumesnil",
+   "tier": 4,
+   "score": 0.67,
+   "forms": [
+    "daumesnil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Défense",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "defense",
+    "defense grande arche",
+    "grande arche"
+   ],
+   "exact": [
+    "defense"
+   ]
+  },
+  {
+   "display": "Denfert-Rochereau",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "denfert",
+    "denfert rochereau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Dhuys",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dhuy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dugommier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dugommier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dupleix",
+   "tier": 4,
+   "score": 0.57,
+   "forms": [
+    "dupleix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Duroc",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "duroc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "École Militaire",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ecole militaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "École vétérinaire de Maisons-Alfort",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ecole veterinaire de maison alfort"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edgar Quinet",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "edgar quinet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Église d'Auteuil",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eglise d auteuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Église de Pantin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eglise de pantin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Esplanade de La Défense",
+   "tier": 4,
+   "score": 0.53,
+   "forms": [
+    "esplanade",
+    "esplanade de la defense"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Étienne Marcel",
+   "tier": 4,
+   "score": 0.73,
+   "forms": [
+    "etienne marcel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Europe",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "europe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Exelmans",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "exelman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Faidherbe - Chaligny",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "faidherbe",
+    "faidherbe chaligny"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Falguière",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "falguiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Félix Faure",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "felix faure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Filles du Calvaire",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "fille du calvaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fort d'Aubervilliers",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fort d aubervillier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Fourche",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fourche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franklin D. Roosevelt",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "fdr",
+    "franklin d roosevelt",
+    "franklin delano roosevelt",
+    "franklin roosevelt",
+    "roosevelt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Front Populaire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "front populaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gabriel Péri",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gabriel peri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gaîté",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "gaite",
+    "gaite josephine baker"
+   ],
+   "exact": [
+    "gaite"
+   ]
+  },
+  {
+   "display": "Gallieni",
+   "tier": 4,
+   "score": 0.61,
+   "forms": [
+    "gallieni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gambetta",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "gambetta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gare d'Austerlitz",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "austerlitz",
+    "gare d austerlitz"
+   ],
+   "exact": [
+    "austerlitz"
+   ]
+  },
+  {
+   "display": "Gare de l'Est",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "gare de l est"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gare de Lyon",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "gare de lyon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gare du Nord",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "gare du nord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Garibaldi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "garibaldi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "George V",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "george v"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Glacière",
+   "tier": 4,
+   "score": 0.67,
+   "forms": [
+    "glaciere"
+   ],
+   "exact": [
+    "glaciere"
+   ]
+  },
+  {
+   "display": "Les Gobelins",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "gobelin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Goncourt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "goncourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Grands Boulevards",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "grand boulevard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guy Môquet",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "guy moquet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Les Halles",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "halle"
+   ],
+   "exact": [
+    "halle"
+   ]
+  },
+  {
+   "display": "Havre - Caumartin",
+   "tier": 4,
+   "score": 0.59,
+   "forms": [
+    "caumartin",
+    "havre caumartin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haxo",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "haxo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "L'Haÿ-les-Roses",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hay les rose"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hoche",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hoche"
+   ],
+   "exact": [
+    "hoche"
+   ]
+  },
+  {
+   "display": "Hôpital Bicêtre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hopital bicetre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hôtel de Ville",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "hotel de ville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iéna",
+   "tier": 3,
+   "score": 0.81,
+   "forms": [
+    "iena"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Invalides",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "invalide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacques Bonsergent",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jacque bonsergent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jasmin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jasmin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jaurès",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "jaure"
+   ],
+   "exact": [
+    "jaure"
+   ]
+  },
+  {
+   "display": "Javel - André Citroën",
+   "tier": 4,
+   "score": 0.71,
+   "forms": [
+    "andre citroen",
+    "javel",
+    "javel andre citroen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jourdain",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jourdain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jules Joffrin",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "jule joffrin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jussieu",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "jussieu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kléber",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "kleber"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Le Kremlin-Bicêtre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kremlin bicetre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lamarck - Caulaincourt",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "lamarck",
+    "lamarck caulaincourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Laumière",
+   "tier": 4,
+   "score": 0.51,
+   "forms": [
+    "laumiere"
+   ],
+   "exact": [
+    "laumiere"
+   ]
+  },
+  {
+   "display": "Ledru-Rollin",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "ledru rollin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Liberté",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "liberte"
+   ],
+   "exact": [
+    "liberte"
+   ]
+  },
+  {
+   "display": "Liège",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "liege"
+   ],
+   "exact": [
+    "liege"
+   ]
+  },
+  {
+   "display": "Louis Blanc",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "loui blanc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louise Michel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "louise michel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lourmel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lourmel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louvre - Rivoli",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "louvre",
+    "louvre rivoli"
+   ],
+   "exact": [
+    "louvre"
+   ]
+  },
+  {
+   "display": "Mabillon",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "mabillon"
+   ],
+   "exact": [
+    "mabillon"
+   ]
+  },
+  {
+   "display": "Madeleine",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "madeleine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mairie d'Aubervilliers",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mairie d aubervillier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mairie d'Issy",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "mairie d issy"
+   ],
+   "exact": [
+    "mairie d issy"
+   ]
+  },
+  {
+   "display": "Mairie d'Ivry",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mairie d ivry"
+   ],
+   "exact": [
+    "mairie d ivry"
+   ]
+  },
+  {
+   "display": "Mairie de Clichy",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "mairie de clichy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mairie de Montreuil",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "mairie de montreuil",
+    "montreuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mairie de Montrouge",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mairie de montrouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mairie de Saint-Ouen",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "mairie de saint ouen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mairie des Lilas",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "mairie des lila"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maisons-Alfort - Les Juilliottes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maison alfort les juilliotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maisons-Alfort - Stade",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maison alfort stade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maison Blanche",
+   "tier": 4,
+   "score": 0.54,
+   "forms": [
+    "maison blanche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malakoff - Plateau de Vanves",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "malakoff plateau de vanve",
+    "plateau de vanve"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malakoff – Rue Étienne-Dolet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "etienne dolet",
+    "malakoff rue etienne dolet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malesherbes",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "malesherbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maraîchers",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maraicher"
+   ],
+   "exact": [
+    "maraicher"
+   ]
+  },
+  {
+   "display": "Marcadet - Poissonniers",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "marcadet",
+    "marcadet poissonnier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Marcel Sembat",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marcel sembat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Martin Nadaud",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "martin nadaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Marx Dormoy",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marx dormoy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maubert - Mutualité",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "maubert",
+    "maubert mutualite",
+    "mutualite"
+   ],
+   "exact": [
+    "mutualite"
+   ]
+  },
+  {
+   "display": "Ménilmontant",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "menilmontant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michel-Ange - Auteuil",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "michel ange auteuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michel-Ange - Molitor",
+   "tier": 4,
+   "score": 0.53,
+   "forms": [
+    "michel ange molitor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michel Bizot",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "michel bizot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mirabeau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mirabeau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Miromesnil",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "miromesnil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monceau",
+   "tier": 4,
+   "score": 0.69,
+   "forms": [
+    "monceau"
+   ],
+   "exact": [
+    "monceau"
+   ]
+  },
+  {
+   "display": "Montgallet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "montgallet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Montparnasse - Bienvenüe",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "bienvenue",
+    "gare montparnasse",
+    "montparnasse",
+    "montparnasse bienvenue"
+   ],
+   "exact": [
+    "bienvenue"
+   ]
+  },
+  {
+   "display": "Montreuil - Hôpital",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "montreuil hopital"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Motte-Picquet - Grenelle",
+   "tier": 3,
+   "score": 0.81,
+   "forms": [
+    "grenelle",
+    "motte picquet",
+    "motte picquet grenelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mouton-Duvernet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mouton duvernet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Muette",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "muette"
+   ],
+   "exact": [
+    "muette"
+   ]
+  },
+  {
+   "display": "Nation",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "nation",
+    "place de la nation"
+   ],
+   "exact": [
+    "nation"
+   ]
+  },
+  {
+   "display": "Nationale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nationale"
+   ],
+   "exact": [
+    "nationale"
+   ]
+  },
+  {
+   "display": "Notre-Dame-de-Lorette",
+   "tier": 4,
+   "score": 0.59,
+   "forms": [
+    "notre dame de lorette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Notre-Dame-des-Champs",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "notre dame des champ"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oberkampf",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "oberkampf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Odéon",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "odeon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Olympiades",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "olympiade"
+   ],
+   "exact": [
+    "olympiade"
+   ]
+  },
+  {
+   "display": "Opéra",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "opera",
+    "opera garnier"
+   ],
+   "exact": [
+    "opera"
+   ]
+  },
+  {
+   "display": "Ourcq",
+   "tier": 4,
+   "score": 0.51,
+   "forms": [
+    "ourcq"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Palais Royal - Musée du Louvre",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "musee du louvre",
+    "palai royal",
+    "palai royal musee du louvre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Parmentier",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "parmentier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Passy",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "passy"
+   ],
+   "exact": [
+    "passy"
+   ]
+  },
+  {
+   "display": "Pasteur",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "pasteur"
+   ],
+   "exact": [
+    "pasteur"
+   ]
+  },
+  {
+   "display": "Le Peletier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peletier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pelleport",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pelleport"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Père Lachaise",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "pere lachaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pereire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pereire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pernety",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pernety"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philippe Auguste",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philippe auguste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Picpus",
+   "tier": 4,
+   "score": 0.51,
+   "forms": [
+    "picpu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierre et Marie Curie",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marie curie",
+    "pierre curie",
+    "pierre et marie curie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pigalle",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "pigalle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Place d'Italie",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "place d italie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Place de Clichy",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "place de clichy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Place des Fêtes",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "place des fete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Place Monge",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "place monge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plaisance",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "plaisance"
+   ],
+   "exact": [
+    "plaisance"
+   ]
+  },
+  {
+   "display": "Pointe du Lac",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pointe du lac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Poissonnière",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poissonniere"
+   ],
+   "exact": [
+    "poissonniere"
+   ]
+  },
+  {
+   "display": "Pont Cardinet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pont cardinet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pont de Levallois - Bécon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "levalloi",
+    "pont de levalloi",
+    "pont de levalloi becon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pont de Neuilly",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "pont de neuilly"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pont de Sèvres",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pont de sevre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pont Marie",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "pont marie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pont-Neuf",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "pont neuf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte d'Auteuil",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "porte d auteuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte d'Italie",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "porte d italie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte d'Ivry",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porte d ivry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte d'Orléans",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "porte d orlean"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte Dauphine",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "porte dauphine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Bagnolet",
+   "tier": 4,
+   "score": 0.61,
+   "forms": [
+    "porte de bagnolet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Champerret",
+   "tier": 4,
+   "score": 0.53,
+   "forms": [
+    "porte de champerret"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Charenton",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porte de charenton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Choisy",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porte de choisy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Clichy",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "porte de clichy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Clignancourt",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "clignancourt",
+    "porte de clignancourt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de la Chapelle",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "porte de la chapelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de la Villette",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "porte de la villette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Montreuil",
+   "tier": 4,
+   "score": 0.61,
+   "forms": [
+    "porte de montreuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Pantin",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "porte de pantin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Saint-Cloud",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "porte de saint cloud"
+   ],
+   "exact": [
+    "porte de saint cloud"
+   ]
+  },
+  {
+   "display": "Porte de Saint-Ouen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porte de saint ouen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Vanves",
+   "tier": 4,
+   "score": 0.54,
+   "forms": [
+    "porte de vanve"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Versailles",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "porte de versaille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte de Vincennes",
+   "tier": 4,
+   "score": 0.61,
+   "forms": [
+    "porte de vincenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte des Lilas",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "porte des lila"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte Dorée",
+   "tier": 4,
+   "score": 0.67,
+   "forms": [
+    "porte doree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte Maillot",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "porte maillot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Porte Molitor",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "porte molitor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pré-Saint-Gervais",
+   "tier": 4,
+   "score": 0.54,
+   "forms": [
+    "pre saint gervai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyramides",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "pyramide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyrénées",
+   "tier": 4,
+   "score": 0.63,
+   "forms": [
+    "pyrenee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quai de la Gare",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "quai de la gare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quai de la Rapée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "quai de la rapee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quatre-Septembre",
+   "tier": 4,
+   "score": 0.73,
+   "forms": [
+    "quatre septembre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rambuteau",
+   "tier": 4,
+   "score": 0.73,
+   "forms": [
+    "rambuteau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ranelagh",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ranelagh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Raspail",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "raspail"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Réaumur - Sébastopol",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "reaumur",
+    "reaumur sebastopol",
+    "sebastopol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rennes",
+   "tier": 4,
+   "score": 0.57,
+   "forms": [
+    "renne"
+   ],
+   "exact": [
+    "renne"
+   ]
+  },
+  {
+   "display": "République",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "place de la republique",
+    "republique"
+   ],
+   "exact": [
+    "republique"
+   ]
+  },
+  {
+   "display": "Reuilly - Diderot",
+   "tier": 4,
+   "score": 0.67,
+   "forms": [
+    "reuilly",
+    "reuilly diderot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Richard-Lenoir",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "richard lenoir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Richelieu - Drouot",
+   "tier": 4,
+   "score": 0.73,
+   "forms": [
+    "drouot",
+    "richelieu",
+    "richelieu drouot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riquet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "riquet"
+   ],
+   "exact": [
+    "riquet"
+   ]
+  },
+  {
+   "display": "Robespierre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "robespierre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Romainville - Carnot",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "romainville carnot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rome",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rosny-Bois-Perrier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rosny boi perrier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rue de la Pompe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rue de la pompe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rue des Boulets",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rue des boulet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rue du Bac",
+   "tier": 4,
+   "score": 0.71,
+   "forms": [
+    "rue du bac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rue Saint-Maur",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rue saint maur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Les Sablons",
+   "tier": 4,
+   "score": 0.53,
+   "forms": [
+    "sablon"
+   ],
+   "exact": [
+    "sablon"
+   ]
+  },
+  {
+   "display": "Saint-Ambroise",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saint ambroise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Augustin",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "saint augustin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Denis Pleyel",
+   "tier": 4,
+   "score": 0.63,
+   "forms": [
+    "saint deni pleyel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Denis - Porte de Paris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "porte de pari",
+    "saint deni porte de pari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Denis - Université",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "saint deni universite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Fargeau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saint fargeau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-François-Xavier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saint francoi xavier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Georges",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "saint george"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Germain-des-Prés",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "saint germain",
+    "saint germain des pre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Jacques",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saint jacque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Lazare",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "gare saint lazare",
+    "haussmann saint lazare",
+    "saint lazare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Mandé",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "saint mande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Marcel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saint marcel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Martin",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "saint martin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Michel",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "saint michel",
+    "saint michel notre dame"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Ouen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saint ouen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Paul",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "saint paul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Philippe du Roule",
+   "tier": 4,
+   "score": 0.53,
+   "forms": [
+    "saint philippe du roule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Placide",
+   "tier": 4,
+   "score": 0.54,
+   "forms": [
+    "saint placide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Sébastien - Froissart",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "froissart",
+    "saint sebastien",
+    "saint sebastien froissart"
+   ],
+   "exact": [
+    "froissart"
+   ]
+  },
+  {
+   "display": "Saint-Sulpice",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "saint sulpice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ségur",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "segur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sentier",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "sentier"
+   ],
+   "exact": [
+    "sentier"
+   ]
+  },
+  {
+   "display": "Serge Gainsbourg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "serge gainsbourg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sèvres - Babylone",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "babylone",
+    "sevre babylone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sèvres - Lecourbe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lecourbe",
+    "sevre lecourbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Simplon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "simplon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Solférino",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "solferino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stalingrad",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "stalingrad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Strasbourg - Saint-Denis",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "strasbourg saint deni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sully - Morland",
+   "tier": 4,
+   "score": 0.57,
+   "forms": [
+    "morland",
+    "sully",
+    "sully morland"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Télégraphe",
+   "tier": 4,
+   "score": 0.51,
+   "forms": [
+    "telegraphe"
+   ],
+   "exact": [
+    "telegraphe"
+   ]
+  },
+  {
+   "display": "Temple",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "temple"
+   ],
+   "exact": [
+    "temple"
+   ]
+  },
+  {
+   "display": "Ternes",
+   "tier": 4,
+   "score": 0.69,
+   "forms": [
+    "terne"
+   ],
+   "exact": [
+    "terne"
+   ]
+  },
+  {
+   "display": "Thiais - Orly",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pont de rungi",
+    "thiai orly"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tolbiac",
+   "tier": 4,
+   "score": 0.67,
+   "forms": [
+    "tolbiac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Tour-Maubourg",
+   "tier": 4,
+   "score": 0.57,
+   "forms": [
+    "tour maubourg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trinité - d'Estienne d'Orves",
+   "tier": 4,
+   "score": 0.59,
+   "forms": [
+    "trinite",
+    "trinite d estienne d orve"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trocadéro",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "trocadero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tuileries",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "tuilerie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vaneau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "vaneau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Varenne",
+   "tier": 4,
+   "score": 0.71,
+   "forms": [
+    "varenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vaugirard",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "vaugirard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vavin",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "vavin"
+   ],
+   "exact": [
+    "vavin"
+   ]
+  },
+  {
+   "display": "Victor Hugo",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "victor hugo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Villejuif - Gustave Roussy",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "villejuif gustave roussy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Villejuif - Léo Lagrange",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "villejuif leo lagrange"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Villejuif - Louis Aragon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "villejuif loui aragon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Villejuif - Paul Vaillant-Couturier",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "villejuif paul vaillant couturier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Villiers",
+   "tier": 4,
+   "score": 0.69,
+   "forms": [
+    "villier"
+   ],
+   "exact": [
+    "villier"
+   ]
+  },
+  {
+   "display": "Volontaires",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "volontaire"
+   ],
+   "exact": [
+    "volontaire"
+   ]
+  },
+  {
+   "display": "Voltaire",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "voltaire"
+   ],
+   "exact": [
+    "voltaire"
+   ]
+  },
+  {
+   "display": "Wagram",
+   "tier": 4,
+   "score": 0.69,
+   "forms": [
+    "wagram"
+   ],
+   "exact": []
+  }
+ ]
+}

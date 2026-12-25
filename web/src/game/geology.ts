@@ -37,3 +37,35 @@ export const ORE_NAMES: Record<Tier, string> = {
 export function wave(x: number, seed: number, amplitude: number) {
   return amplitude * (Math.sin(x / 140 + seed * 1.7) * 0.6 + Math.sin(x / 53 + seed * 3.1) * 0.4);
 }
+
+/** Couleur d'accent de chaque minerai (textes, lignes de palier, éclats). */
+export const TIER_COLOR: Record<Tier, string> = {
+  1: "#a29cad",
+  2: "#eba574",
+  3: "#f7d44c",
+  4: "#2fd07e",
+  5: "#bdeeff",
+  6: "#ff3f76",
+};
+
+/** Repères réels le long du puits (vérifiés ; à tenir à jour si un record change). */
+export const FACTS: { m: number; text: string }[] = [
+  { m: 20, text: "les catacombes de Paris" },
+  { m: 36, text: "les quais d'Abbesses, parmi les plus profonds du métro parisien" },
+  { m: 50, text: "l'Arc de triomphe, posé à l'envers" },
+  { m: 103, text: "la rivière souterraine du gouffre de Padirac" },
+  { m: 175, text: "le point le plus profond du LHC, au CERN" },
+  { m: 210, text: "la tour Montparnasse, à l'envers" },
+  { m: 310, text: "le fond du lac Léman" },
+  { m: 330, text: "la tour Eiffel, à l'envers" },
+  { m: 490, text: "les galeries du laboratoire de Bure, dans la Meuse" },
+  { m: 828, text: "le Burj Khalifa, à l'envers" },
+  { m: 1000, text: "le gouffre Berger, premier exploré au-delà de 1 000 m (1956)" },
+  { m: 1500, text: "la roche avoisine ici 55 °C" },
+  { m: 1642, text: "le fond du lac Baïkal, le plus profond du monde" },
+  { m: 1700, text: "sous autant de roche : le laboratoire souterrain de Modane" },
+  { m: 2209, text: "le fond du gouffre Veryovkina, l'une des grottes les plus profondes connues" },
+  { m: 2300, text: "sous autant de roche : le tunnel de base du Saint-Gothard" },
+  { m: 2480, text: "sous autant de roche : le tunnel du Mont-Blanc" },
+  { m: 2800, text: "le fond d'une plongée parfaite : sept béryls rouges" },
+];

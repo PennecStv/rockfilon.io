@@ -1,0 +1,10 @@
+id: stations-du-metro-parisien
+prompt: "Cite une station du métro parisien"
+categorie: géographie
+sources:
+  # liste extraite de Wikidata (stations reliées par P81 à une ligne de Q50716, état « en service ») puis
+  # figée à la main : les alias Wikidata mêlent anciens noms (« Commerce », « Alma ») qui volent d'autres stations
+  - type: liste_manuelle
+    fichier: extras/stations-du-metro-parisien.txt
+rarete: llm  # les vues Wikipédia ne disent pas quelles stations les Français ont en tête
+pepite: "Liège"  # à valider : s'appelait « Berlin » jusqu'en 1914, rebaptisée après la résistance de Liège face aux Allemands

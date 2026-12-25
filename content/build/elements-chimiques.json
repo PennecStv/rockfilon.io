@@ -1,0 +1,1165 @@
+{
+ "id": "elements-chimiques",
+ "prompt": "Cite un élément chimique",
+ "categorie": "sciences",
+ "built_at": "2026-12-24T21:23:55+00:00",
+ "answers": [
+  {
+   "display": "actinium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "actinium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aluminium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "aluminium",
+    "aluminum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "américium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "americium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "antimoine",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "antimoine",
+    "stibium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "argent",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "argent"
+   ],
+   "exact": [
+    "argent"
+   ]
+  },
+  {
+   "display": "argon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "argon"
+   ],
+   "exact": [
+    "argon"
+   ]
+  },
+  {
+   "display": "arsenic",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "arsenic"
+   ],
+   "exact": []
+  },
+  {
+   "display": "astate",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "astate",
+    "astatine"
+   ],
+   "exact": [
+    "astate"
+   ]
+  },
+  {
+   "display": "azote",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "azote",
+    "nitrogene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baryum",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "baryum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "berkélium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "berkelium"
+   ],
+   "exact": [
+    "berkelium"
+   ]
+  },
+  {
+   "display": "béryllium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "beryllium"
+   ],
+   "exact": [
+    "beryllium"
+   ]
+  },
+  {
+   "display": "bismuth",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bismuth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bohrium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bohrium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bore",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brome",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "brome"
+   ],
+   "exact": [
+    "brome"
+   ]
+  },
+  {
+   "display": "cadmium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cadmium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "calcium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "calcium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "californium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "californium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carbone",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "carbone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cérium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cerium"
+   ],
+   "exact": [
+    "cerium"
+   ]
+  },
+  {
+   "display": "césium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "caesium",
+    "cesium"
+   ],
+   "exact": [
+    "cesium"
+   ]
+  },
+  {
+   "display": "chlore",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chlore"
+   ],
+   "exact": [
+    "chlore"
+   ]
+  },
+  {
+   "display": "chrome",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "chrome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cobalt",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "cobalt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "copernicium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "copernicium",
+    "ununbium"
+   ],
+   "exact": [
+    "ununbium"
+   ]
+  },
+  {
+   "display": "cuivre",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "cuivre"
+   ],
+   "exact": [
+    "cuivre"
+   ]
+  },
+  {
+   "display": "curium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "curium"
+   ],
+   "exact": [
+    "curium"
+   ]
+  },
+  {
+   "display": "darmstadtium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "darmstadtium",
+    "ununnilium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dubnium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dubnium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dysprosium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dysprosium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "einsteinium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "einsteinium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "erbium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "erbium"
+   ],
+   "exact": [
+    "erbium"
+   ]
+  },
+  {
+   "display": "étain",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "etain"
+   ],
+   "exact": [
+    "etain"
+   ]
+  },
+  {
+   "display": "europium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "europium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fer",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "fer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fermium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "fermium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flérovium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "flerovium",
+    "ununquadium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fluor",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "fluor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "francium",
+   "tier": 6,
+   "score": 0.62,
+   "forms": [
+    "francium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gadolinium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gadolinium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gallium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gallium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "germanium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "germanium"
+   ],
+   "exact": [
+    "germanium"
+   ]
+  },
+  {
+   "display": "hafnium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "hafnium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hassium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hassium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hélium",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "helium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "holmium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "holmium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hydrogène",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "hydrogene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "indium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "indium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "iode",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "iode"
+   ],
+   "exact": []
+  },
+  {
+   "display": "iridium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "iridium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "krypton",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "krypton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lanthane",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "lanthane",
+    "lanthanum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lawrencium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lawrencium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lithium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "lithium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "livermorium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "livermorium",
+    "ununhexium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lutécium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cassiopeium",
+    "lutecium",
+    "lutetium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "magnésium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "magnesium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manganèse",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "manganese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "meitnérium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "meitnerium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mendélévium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mendelevium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mercure",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "hydrargyre",
+    "mercure",
+    "vif argent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "molybdène",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "molybdene",
+    "molybdenum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moscovium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "moscovium",
+    "ununpentium"
+   ],
+   "exact": [
+    "ununpentium"
+   ]
+  },
+  {
+   "display": "néodyme",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "neodyme",
+    "neodymium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "néon",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "neon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "neptunium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "neptunium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nickel",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "nickel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nihonium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "nihonium",
+    "ununtrium"
+   ],
+   "exact": [
+    "ununtrium"
+   ]
+  },
+  {
+   "display": "niobium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "columbium",
+    "niobium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nobélium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "nobelium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oganesson",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "oganesson",
+    "ununoctium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "or",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "or"
+   ],
+   "exact": []
+  },
+  {
+   "display": "osmium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "osmium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oxygène",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "oxygene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "palladium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "palladium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "phosphore",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "phosphore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "platine",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "platine"
+   ],
+   "exact": [
+    "platine"
+   ]
+  },
+  {
+   "display": "plomb",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "plomb"
+   ],
+   "exact": [
+    "plomb"
+   ]
+  },
+  {
+   "display": "plutonium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "plutonium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polonium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "polonium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "potassium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "kalium",
+    "potassium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "praséodyme",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "praseodyme",
+    "praseodymium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "prométhium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "promethium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "protactinium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "protactinium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "radium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "radium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "radon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "radon"
+   ],
+   "exact": [
+    "radon"
+   ]
+  },
+  {
+   "display": "rhénium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rhenium"
+   ],
+   "exact": [
+    "rhenium"
+   ]
+  },
+  {
+   "display": "rhodium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rhodium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "roentgenium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "roentgenium",
+    "unununium"
+   ],
+   "exact": [
+    "unununium"
+   ]
+  },
+  {
+   "display": "rubidium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rubidium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ruthénium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ruthenium"
+   ],
+   "exact": [
+    "ruthenium"
+   ]
+  },
+  {
+   "display": "rutherfordium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "kurchatovium",
+    "rutherfordium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "samarium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "samarium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scandium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "scandium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "seaborgium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "seaborgium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sélénium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "selenium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "silicium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "silicium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sodium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "natrium",
+    "sodium"
+   ],
+   "exact": [
+    "sodium"
+   ]
+  },
+  {
+   "display": "soufre",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "souffre",
+    "soufre",
+    "sulfur"
+   ],
+   "exact": [
+    "souffre"
+   ]
+  },
+  {
+   "display": "strontium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "strontium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tantale",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tantale",
+    "tantalum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "technétium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "technetium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tellure",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tellure",
+    "tellurium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tennesse",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tennesse",
+    "tennessine",
+    "ununseptium"
+   ],
+   "exact": [
+    "ununseptium"
+   ]
+  },
+  {
+   "display": "terbium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "terbium"
+   ],
+   "exact": [
+    "terbium"
+   ]
+  },
+  {
+   "display": "thallium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "thallium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "thorium",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "thorium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "thulium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "thulium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "titane",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "titane",
+    "titanium"
+   ],
+   "exact": [
+    "titane"
+   ]
+  },
+  {
+   "display": "tungstène",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tungstene",
+    "wolfram"
+   ],
+   "exact": []
+  },
+  {
+   "display": "uranium",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "uranium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vanadium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "vanadium"
+   ],
+   "exact": []
+  },
+  {
+   "display": "xénon",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "xenon"
+   ],
+   "exact": [
+    "xenon"
+   ]
+  },
+  {
+   "display": "ytterbium",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ytterbium"
+   ],
+   "exact": [
+    "ytterbium"
+   ]
+  },
+  {
+   "display": "yttrium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "yttrium"
+   ],
+   "exact": [
+    "yttrium"
+   ]
+  },
+  {
+   "display": "zinc",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "zinc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zirconium",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "zirconium"
+   ],
+   "exact": []
+  }
+ ]
+}

@@ -1,0 +1,1018 @@
+{
+ "id": "departements-francais",
+ "prompt": "Cite un département français",
+ "categorie": "géographie",
+ "built_at": "2026-12-24T21:14:33+00:00",
+ "answers": [
+  {
+   "display": "Ain",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "ain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aisne",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "aisne"
+   ],
+   "exact": [
+    "aisne"
+   ]
+  },
+  {
+   "display": "Allier",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "allier"
+   ],
+   "exact": [
+    "allier"
+   ]
+  },
+  {
+   "display": "Alpes-de-Haute-Provence",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alpe de haute provence",
+    "basse alpe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alpes-Maritimes",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "alpe maritime"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alsace",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "alsace",
+    "collectivite europeenne d alsace"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ardèche",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "ardeche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ardennes",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "ardenne"
+   ],
+   "exact": [
+    "ardenne"
+   ]
+  },
+  {
+   "display": "Ariège",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "ariege"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aube",
+   "tier": 4,
+   "score": 0.54,
+   "forms": [
+    "aube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aude",
+   "tier": 4,
+   "score": 0.73,
+   "forms": [
+    "aude"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aveyron",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "aveyron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bas-Rhin",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "bas rhin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bouches-du-Rhône",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "bouche du rhone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Calvados",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "calvado"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cantal",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "cantal"
+   ],
+   "exact": [
+    "cantal"
+   ]
+  },
+  {
+   "display": "Charente",
+   "tier": 4,
+   "score": 0.67,
+   "forms": [
+    "charente"
+   ],
+   "exact": [
+    "charente"
+   ]
+  },
+  {
+   "display": "Charente-Maritime",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "charente inferieure",
+    "charente maritime"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cher",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cher"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corrèze",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "correze"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Corse",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "collectivite de corse",
+    "corse"
+   ],
+   "exact": [
+    "corse"
+   ]
+  },
+  {
+   "display": "Corse-du-Sud",
+   "tier": 4,
+   "score": 0.61,
+   "forms": [
+    "corse du sud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Côtes-d'Armor",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "cote d armor",
+    "cote du nord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Côte-d'Or",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cote d or"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Creuse",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "creuse"
+   ],
+   "exact": [
+    "creuse"
+   ]
+  },
+  {
+   "display": "Deux-Sèvres",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "deu sevre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dordogne",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "dordogne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Doubs",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "doub"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Drôme",
+   "tier": 3,
+   "score": 0.77,
+   "forms": [
+    "drome"
+   ],
+   "exact": [
+    "drome"
+   ]
+  },
+  {
+   "display": "Essonne",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "essonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eure",
+   "tier": 4,
+   "score": 0.63,
+   "forms": [
+    "eure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eure-et-Loir",
+   "tier": 5,
+   "score": 0.34,
+   "forms": [
+    "eure et loir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Finistère",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "finistere"
+   ],
+   "exact": [
+    "finistere"
+   ]
+  },
+  {
+   "display": "Gard",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "gard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gers",
+   "tier": 4,
+   "score": 0.69,
+   "forms": [
+    "ger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gironde",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "gironde"
+   ],
+   "exact": [
+    "gironde"
+   ]
+  },
+  {
+   "display": "Guadeloupe",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "guadeloupe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guyane",
+   "tier": 3,
+   "score": 0.81,
+   "forms": [
+    "guyane",
+    "guyane francaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hauts-de-Seine",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "haut de seine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haut-Rhin",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "haut rhin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hautes-Alpes",
+   "tier": 4,
+   "score": 0.59,
+   "forms": [
+    "haute alpe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haute-Corse",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "haute corse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haute-Garonne",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "haute garonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haute-Loire",
+   "tier": 4,
+   "score": 0.51,
+   "forms": [
+    "haute loire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haute-Marne",
+   "tier": 5,
+   "score": 0.29,
+   "forms": [
+    "haute marne"
+   ],
+   "exact": [
+    "haute marne"
+   ]
+  },
+  {
+   "display": "Hautes-Pyrénées",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "haute pyrenee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Haute-Saône",
+   "tier": 5,
+   "score": 0.27,
+   "forms": [
+    "haute saone"
+   ],
+   "exact": [
+    "haute saone"
+   ]
+  },
+  {
+   "display": "Haute-Savoie",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "haute savoie"
+   ],
+   "exact": [
+    "haute savoie"
+   ]
+  },
+  {
+   "display": "Haute-Vienne",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "haute vienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hérault",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "herault"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ille-et-Vilaine",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "ille et vilaine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Indre",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "indre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Indre-et-Loire",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "indre et loire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isère",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "isere"
+   ],
+   "exact": [
+    "isere"
+   ]
+  },
+  {
+   "display": "Jura",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "jura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Landes",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "lande"
+   ],
+   "exact": [
+    "lande"
+   ]
+  },
+  {
+   "display": "Loir-et-Cher",
+   "tier": 5,
+   "score": 0.31,
+   "forms": [
+    "loir et cher"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Loire",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "loire"
+   ],
+   "exact": [
+    "loire"
+   ]
+  },
+  {
+   "display": "Loire-Atlantique",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "loire atlantique",
+    "loire inferieure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Loiret",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "loiret"
+   ],
+   "exact": [
+    "loiret"
+   ]
+  },
+  {
+   "display": "Lot",
+   "tier": 4,
+   "score": 0.71,
+   "forms": [
+    "lot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lot-et-Garonne",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "lot et garonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lozère",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "lozere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maine-et-Loire",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "maine et loire"
+   ],
+   "exact": [
+    "maine et loire"
+   ]
+  },
+  {
+   "display": "Manche",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "manche"
+   ],
+   "exact": [
+    "manche"
+   ]
+  },
+  {
+   "display": "Marne",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "marne"
+   ],
+   "exact": [
+    "marne"
+   ]
+  },
+  {
+   "display": "Martinique",
+   "tier": 3,
+   "score": 0.81,
+   "forms": [
+    "martinique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mayenne",
+   "tier": 4,
+   "score": 0.57,
+   "forms": [
+    "mayenne"
+   ],
+   "exact": [
+    "mayenne"
+   ]
+  },
+  {
+   "display": "Mayotte",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "mayotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Métropole de Lyon",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "grand lyon",
+    "metropole de lyon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Meurthe-et-Moselle",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "meurthe et moselle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Meuse",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "meuse"
+   ],
+   "exact": [
+    "meuse"
+   ]
+  },
+  {
+   "display": "Morbihan",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "morbihan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Moselle",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "moselle"
+   ],
+   "exact": [
+    "moselle"
+   ]
+  },
+  {
+   "display": "Nièvre",
+   "tier": 5,
+   "score": 0.43,
+   "forms": [
+    "nievre"
+   ],
+   "exact": [
+    "nievre"
+   ]
+  },
+  {
+   "display": "Nord",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "nord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oise",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "oise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orne",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "orne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paris",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "pari",
+    "ville de pari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pas-de-Calais",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "pas de calai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Puy-de-Dôme",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "puy de dome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyrénées-Atlantiques",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "basse pyrenee",
+    "pyrenee atlantique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pyrénées-Orientales",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "pyrenee orientale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Réunion",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "ile de la reunion",
+    "reunion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rhône",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "rhone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saône-et-Loire",
+   "tier": 4,
+   "score": 0.53,
+   "forms": [
+    "saone et loire"
+   ],
+   "exact": [
+    "saone et loire"
+   ]
+  },
+  {
+   "display": "Sarthe",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "sarthe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Savoie",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "savoie"
+   ],
+   "exact": [
+    "savoie"
+   ]
+  },
+  {
+   "display": "Seine-et-Marne",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "seine et marne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Seine-Maritime",
+   "tier": 3,
+   "score": 0.83,
+   "forms": [
+    "seine inferieure",
+    "seine maritime"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Seine-Saint-Denis",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "neuf troi",
+    "seine saint deni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Somme",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "somme"
+   ],
+   "exact": [
+    "somme"
+   ]
+  },
+  {
+   "display": "Tarn",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tarn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tarn-et-Garonne",
+   "tier": 5,
+   "score": 0.36,
+   "forms": [
+    "tarn et garonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Territoire de Belfort",
+   "tier": 6,
+   "score": 0.22,
+   "forms": [
+    "belfort",
+    "territoire de belfort"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Val-d'Oise",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "val d oise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Val-de-Marne",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "val de marne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Var",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "var"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vaucluse",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "vaucluse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vendée",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "vendee"
+   ],
+   "exact": [
+    "vendee"
+   ]
+  },
+  {
+   "display": "Vienne",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "vienne"
+   ],
+   "exact": [
+    "vienne"
+   ]
+  },
+  {
+   "display": "Vosges",
+   "tier": 3,
+   "score": 0.79,
+   "forms": [
+    "vosge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yonne",
+   "tier": 4,
+   "score": 0.56,
+   "forms": [
+    "yonne"
+   ],
+   "exact": [
+    "yonne"
+   ]
+  },
+  {
+   "display": "Yvelines",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "yveline"
+   ],
+   "exact": []
+  }
+ ]
+}

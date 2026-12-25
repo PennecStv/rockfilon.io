@@ -1,0 +1,216 @@
+reponse;score;justification
+Paris;100;réflexe absolu
+Londres;99;réflexe
+Rome;99;réflexe
+Berlin;99;réflexe
+Madrid;98;réflexe
+Moscou;97;très souvent cité
+Washington;97;très souvent cité
+Tokyo;97;très souvent cité
+Bruxelles;96;voisin francophone
+Lisbonne;95;Europe de l'Ouest
+Pékin;95;grande puissance
+Athènes;94;Europe, Antiquité
+Amsterdam;94;Europe de l'Ouest
+Vienne;93;Europe centrale
+Berne;92;voisin, piège Genève
+Ottawa;92;piège Toronto connu
+Dublin;92;Europe
+Varsovie;92;Europe
+Le Caire;92;Méditerranée
+Alger;92;Maghreb
+Tunis;91;Maghreb
+Rabat;91;Maghreb, piège Casablanca
+Oslo;91;Scandinavie
+Stockholm;91;Scandinavie
+Copenhague;91;Scandinavie
+Budapest;91;Europe centrale
+Prague;91;Europe centrale
+Buenos Aires;91;Amérique du Sud
+Mexico;90;Amérique
+Brasilia;90;piège Rio connu
+Canberra;90;piège Sydney connu
+New Delhi;90;Asie
+Ankara;90;piège Istanbul connu
+Kiev;90;actualité
+Helsinki;89;Scandinavie
+Séoul;88;Asie
+Bangkok;87;Asie
+Dakar;86;Afrique francophone
+Bucarest;85;Europe de l'Est
+Bagdad;85;Moyen-Orient
+Jérusalem;85;Moyen-Orient
+Luxembourg;85;même nom que le pays
+Monaco;85;même nom que le pays
+Reykjavik;84;Islande
+Sofia;84;Europe de l'Est
+Téhéran;84;Moyen-Orient
+Hanoï;84;Asie, lien historique
+Damas;84;Moyen-Orient
+Beyrouth;84;Moyen-Orient
+La Havane;84;Caraïbes
+Belgrade;83;Balkans
+Lima;82;Amérique du Sud
+Santiago;82;Amérique du Sud
+Bogota;82;Amérique du Sud
+Kaboul;82;actualité
+Singapour;82;cité-État
+Caracas;80;Amérique du Sud
+Islamabad;80;Asie
+Riyad;80;Golfe
+Kinshasa;80;Afrique francophone
+Bamako;80;Afrique francophone
+Wellington;80;piège Auckland
+Vatican;80;cité-État
+Pyongyang;79;actualité
+Nairobi;78;Afrique de l'Est
+Abidjan;78;capitale économique
+Montevideo;78;Amérique du Sud
+Saint-Marin;78;même nom que le pays
+Manille;78;Asie
+Jakarta;78;Asie
+Kuala Lumpur;78;Asie
+Tripoli;78;Maghreb
+Ouagadougou;78;nom célèbre
+Zagreb;77;Balkans
+Minsk;77;Europe de l'Est
+Sarajevo;77;Balkans, histoire
+Katmandou;76;Himalaya
+Abou Dabi;76;Golfe
+Doha;76;Golfe
+Yaoundé;76;Afrique francophone
+Brazzaville;76;Afrique francophone
+La Paz;76;Amérique du Sud
+Taipei;76;Asie
+Bratislava;75;Europe centrale
+Addis-Abeba;75;Afrique de l'Est
+Quito;75;Amérique du Sud
+Panama;75;même nom que le pays
+La Haye;75;siège du gouvernement néerlandais
+Libreville;74;Afrique francophone
+Riga;74;pays baltes
+Pretoria;74;Afrique du Sud
+Tirana;72;Balkans
+Vilnius;72;pays baltes
+Tallinn;72;pays baltes
+Ljubljana;72;Balkans
+Oulan-Bator;72;nom célèbre
+Antananarivo;72;Madagascar
+Phnom Penh;72;Asie du Sud-Est
+Tbilissi;70;Caucase
+Kigali;70;Afrique des Grands Lacs
+Andorre-la-Vieille;70;voisin
+Amman;70;Moyen-Orient
+Koweït;70;même nom que le pays
+Port-au-Prince;70;Haïti francophone
+Le Cap;70;ville connue, capitale législative
+Erevan;68;Caucase
+Bakou;68;Caucase
+Nicosie;68;Chypre
+La Valette;68;Malte
+Djibouti;68;même nom que le pays
+Lomé;66;Afrique francophone
+Cotonou;66;siège du gouvernement béninois
+Accra;66;Afrique de l'Ouest
+Niamey;66;Afrique francophone
+Skopje;66;Balkans
+Astana;66;Asie centrale
+Tachkent;64;Asie centrale
+Vientiane;64;Asie du Sud-Est
+Abuja;64;piège Lagos
+Khartoum;64;Afrique
+Dacca;62;Asie du Sud
+Colombo;62;Sri Lanka
+N'Djaména;62;Afrique francophone
+Conakry;62;Afrique francophone
+Nouakchott;62;Afrique francophone
+Vaduz;62;micro-État
+Saint-Domingue;62;Caraïbes
+Asuncion;62;Amérique du Sud
+Podgorica;60;Balkans
+Chișinău;60;Europe de l'Est
+Pristina;60;Balkans
+Yamoussoukro;60;piège Abidjan
+Kingston;60;Caraïbes
+Kampala;60;Afrique de l'Est
+Mogadiscio;60;actualité
+Bangui;58;Afrique francophone
+Luanda;58;Afrique lusophone
+San José;58;Amérique centrale
+Sanaa;55;Moyen-Orient
+Porto-Novo;55;piège Cotonou
+Monrovia;55;Afrique de l'Ouest
+Freetown;55;Afrique de l'Ouest
+Maputo;55;Afrique australe
+Harare;55;Afrique australe
+Port-Louis;55;île Maurice
+Guatemala;55;même nom que le pays
+San Salvador;55;Amérique centrale
+Managua;55;Amérique centrale
+Nassau;52;Caraïbes
+Bichkek;50;Asie centrale
+Manama;50;Golfe
+Mascate;50;Golfe
+Lusaka;50;Afrique australe
+Bujumbura;50;capitale économique du Burundi
+Moroni;50;Comores
+Tegucigalpa;50;nom célèbre
+Douchanbé;48;Asie centrale
+Malé;48;Maldives
+Windhoek;48;Afrique australe
+Achgabat;45;Asie centrale
+Naypyidaw;45;piège Rangoun
+Ramallah;45;siège de l'Autorité palestinienne
+Bissau;45;Afrique de l'Ouest
+Banjul;45;Afrique de l'Ouest
+Gaborone;45;Afrique australe
+Asmara;45;Corne de l'Afrique
+Sucre;45;capitale constitutionnelle bolivienne
+Bandar Seri Begawan;40;Brunei
+Praia;40;Cap-Vert
+Lilongwe;40;Afrique australe
+Bloemfontein;40;capitale judiciaire sud-africaine
+Dodoma;40;piège Dar es Salaam
+Malabo;40;Afrique centrale
+São Tomé;40;Afrique centrale
+Valparaíso;40;capitale législative chilienne
+Georgetown;40;Guyana
+Paramaribo;40;Suriname
+Port Moresby;40;Océanie
+Dili;35;Timor oriental
+Djouba;35;Soudan du Sud
+Port-d'Espagne;35;Caraïbes
+Thimphou;35;Bhoutan
+Putrajaya;30;capitale administrative malaisienne
+Aden;30;capitale provisoire du Yémen
+Maseru;30;Lesotho
+Victoria;30;Seychelles
+Bridgetown;30;Barbade
+Port-Vila;30;Vanuatu
+Suva;30;Fidji
+Sri Jayawardenapura Kotte;25;capitale officielle méconnue
+Mbabane;25;Eswatini
+Gitega;25;capitale récente du Burundi
+Belmopan;25;Belize
+Apia;25;Samoa
+Nusantara;20;capitale indonésienne en construction
+Basseterre;20;Saint-Christophe-et-Niévès
+Saint John's;20;Antigua-et-Barbuda
+Roseau;20;Dominique
+Castries;20;Sainte-Lucie
+Kingstown;20;Saint-Vincent
+Saint-Georges;20;Grenade
+Honiara;20;îles Salomon
+Nuku'alofa;20;Tonga
+Tarawa;20;Kiribati
+Majuro;18;îles Marshall
+Funafuti;15;Tuvalu
+Lobamba;15;capitale royale d'Eswatini
+Cetinje;15;capitale historique du Monténégro
+Palikir;12;Micronésie
+Ngerulmud;12;Palaos
+Yaren;12;Nauru
+Ciudad de la Paz;10;capitale nouvelle de Guinée équatoriale
+Édimbourg;45;ajout admin
+Cardiff;30;ajout admin
+Belfast;35;ajout admin

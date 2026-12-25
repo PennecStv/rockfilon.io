@@ -1,0 +1,299 @@
+# Danses : liste de référence (elle fait foi), écrite à la main. Format : libellé | alias | alias
+# Danses de salon, latines et swing, danses historiques (Renaissance, baroque), traditionnelles et régionales
+# (France, Europe, Amériques, Afrique, Asie, Océanie), danses urbaines, scéniques et danses de fête (madison, macarena…).
+# Wikidata n'apporte que des alias : ses classes de danse mêlent formes musicales (sonate, fugue…) et sports.
+# Les variantes trop proches d'une danse générique en sont des alias et ne valent pas plus qu'elle
+# (valse viennoise -> valse, tango argentin -> tango, rock acrobatique -> rock).
+# Refusés : catégories génériques (danse de salon, danse folklorique, danse africaine…), pas et figures
+# (moonwalk, entrechat, pas de deux), chansons (Gangnam Style, La Bamba), sports (cheerleading, gymnastique).
+adumu | danse des Maasaï | danse des Masaïs
+ahidous
+allemande
+an dro
+apsara | danse apsara
+attan
+aurresku
+avant-deux
+axé
+azonto
+bachata
+balboa
+barynia
+basse danse
+bèlè
+bhangra
+bharatanatyam
+biguine | béguine
+bikutsi
+black bottom
+boléro
+bomba
+bon odori
+boogaloo
+boogie-woogie | boogie
+bourrée | bourrée auvergnate
+branle
+breakdance | b-boying | break | break dance | breaking
+buchaechum | danse des éventails
+butō | butoh
+C-walk | Crip Walk
+cake-walk | cakewalk
+canarie
+candombe
+capoeira
+caporales
+carmagnole
+cercle circassien
+cha-cha-cha | cha-cha | chachacha
+chacarera
+chaconne
+cham
+chapelloise
+charleston
+chenille
+claquettes | tap dance
+clogging | clog | clog dancing
+conga
+contact improvisation
+contredanse
+cotillon
+coupé-décalé
+courante
+cueca
+cumbia
+czardas | csardas
+dabké | dabka | dabkeh
+dancehall
+dandiya
+danse baroque
+danse bollywood | bollywood
+danse classique | ballet | ballet classique | danse académique
+danse contemporaine
+danse de la pluie
+danse des canards | chicken dance | danse des petits canards
+danse des ciseaux
+danse des épées
+danse des esprits | Ghost Dance
+danse des sabres | danse du sabre
+danse des sept voiles
+danse des voladores | voladores
+danse du dragon
+danse du lion
+danse du mât | danse autour du mât | maypole
+danse du robot | robot | robotique
+danse du serpent
+danse du soleil
+danse irlandaise | gigue irlandaise | Riverdance | step irlandais
+danse K-pop | K-pop dance
+danse libre
+danse moderne
+danse orientale | baladi | danse du ventre | raqs sharqi
+danse serpentine
+danse sur glace
+danse-théâtre
+danse verticale
+danzón
+derviches tourneurs | danse des derviches
+diablada
+disco
+discofox | disco fox
+dougie
+écossaise
+eisa
+eskista
+fandango
+farandole
+flamenco
+footwork
+forlane | furlana
+forró
+fox-trot | foxtrot | slow-fox | slowfox
+french cancan | cancan
+frevo
+gaillarde
+galop
+garba
+gavotte
+gigue
+go-go dance | go-go dancing | gogo dance
+guedra
+gumboot
+gwoka
+habanera
+haka | kapa haka
+halay
+hanter dro
+hasapiko | hassapiko
+Highland fling
+hip-hop | danse hip-hop
+hoop dance
+hopak | gopak
+hora
+hornpipe
+horo
+house dance | house
+huapango
+huayno
+hula | hula hoop dance
+hully gully
+hustle
+hype
+jabadao
+jaipongan
+jarabe tapatío | danse du chapeau mexicain
+java
+jerk
+jitterbug
+jive
+joropo
+jota
+jumpstyle
+kalamatianos
+kalenda | calenda
+kathak
+kathakali
+kazatchok | kasatchok | prisiadka
+kecak
+kizomba
+kochari
+kolo
+kompa | compas
+kost ar c'hoad
+krakowiak | cracovienne
+krump
+kuchipudi
+kuduro
+kwassa kwassa
+lakalaka
+lambada
+lambeth walk
+ländler
+lap dance
+laridé
+legong
+lezginka
+limbo | danse du limbo
+lindy hop | lindy
+line dance | country | danse country | danse en ligne
+locking
+macarena
+madison
+makossa
+malambo
+maloya
+mambo
+manipuri
+mapouka
+maracatu
+marinera
+mashed potato
+maxixe
+mazurka | mazur | mazurka créole
+mbalax
+menuet
+merengue | méringué
+milonga
+modern jazz | danse jazz | jazz
+mohiniyattam
+morenada
+moresque | mauresque
+Morris dance | morris
+moutya
+muiñeira
+mutxiko
+ndombolo
+nihon buyō
+oberek
+odissi
+one-step
+otea | ote'a | tamouré | tamure
+pachanga
+pantsula
+paso doble | paso | pasodoble
+passacaille
+passepied
+pavane
+pericón
+pizzica
+plena
+plinn
+pogo
+poi
+pole dance
+polka
+polonaise
+popping
+punta
+quadrille | quadrille créole
+quickstep
+reel
+reggada
+reggaeton | perreo
+ridée
+rigaudon | rigodon
+rock | be-bop | bebop | rock 4 temps | rock acrobatique | rock and roll | rock'n'roll | rock sauté
+romvong | ramvong
+rond de Saint-Vincent
+ronde
+rondeau
+rumba
+sabar
+salpuri
+salsa | rueda de casino | salsa cubaine | salsa portoricaine
+saltarelle | saltarello
+saman
+samba | samba brésilienne
+sarabande
+sardane | sardana
+saut basque
+schuhplattler
+scottish | schottische
+séga
+séguedille | seguidilla
+semba
+sévillane | sevillanas
+shag
+shimmy
+shuffle | cutting shapes | melbourne shuffle
+sicilienne
+sirtaki | syrtaki
+slow | collé-serré
+smurf
+soukous
+square dance
+stepping
+strathspey
+stroll
+swing
+syrtos
+tammurriata
+tango | tango argentin | tango de salon
+tarentelle | tarantella
+tecktonik | danse électro | electro | electro dance | tektonik
+tinikling | danse des bambous
+tinku
+tourdion
+trepak
+tsifteteli
+turfing
+turkey trot
+tutting
+twerk | twerking
+twist
+two-step
+valse | boston | valse à trois temps | valse anglaise | valse lente | valse musette | valse viennoise
+varsovienne
+verbunkos
+voguing
+volte | volta
+waacking | whacking
+west coast swing
+yangge
+yosakoi
+zaouli
+zapateado
+zeibekiko
+zouglou
+zouk | zouk love
+zumba
+zwiefacher

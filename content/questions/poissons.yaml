@@ -1,0 +1,9 @@
+id: poissons
+prompt: "Cite un poisson"
+categorie: animaux
+sources:
+  - type: liste_manuelle  # mer et eau douce, noms usuels et de marché ; « poisson + qualificatif » = alias
+    fichier: extras/poissons.txt
+rarete: llm  # aucune source automatique ne mesure ce qu'on cite spontanément
+pepite: "cœlacanthe"  # à valider : « fossile vivant » qu'on croyait disparu avec les dinosaures, repêché en 1938
+exclure: [poisson, poisson de mer, poisson d'eau douce, baleine, dauphin, orque, poulpe, calmar, crevette]

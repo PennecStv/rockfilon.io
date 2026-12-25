@@ -1,0 +1,5805 @@
+{
+ "id": "metiers",
+ "prompt": "Cite un métier",
+ "categorie": "société",
+ "built_at": "2026-12-24T21:23:46+00:00",
+ "answers": [
+  {
+   "display": "accordeur de piano",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "accordeur",
+    "accordeur de piano"
+   ],
+   "exact": [
+    "accordeur"
+   ]
+  },
+  {
+   "display": "acheteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "acheteur",
+    "acheteuse"
+   ],
+   "exact": [
+    "acheteur",
+    "acheteuse"
+   ]
+  },
+  {
+   "display": "acrobate",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "acrobate"
+   ],
+   "exact": [
+    "acrobate"
+   ]
+  },
+  {
+   "display": "acteur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "acteur",
+    "actrice",
+    "comedien",
+    "comedienne"
+   ],
+   "exact": [
+    "acteur",
+    "actrice",
+    "comedien"
+   ]
+  },
+  {
+   "display": "actuaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "actuaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "acupuncteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "acupuncteur",
+    "acupunctrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "administrateur système",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "administrateur reseau",
+    "administrateur systeme",
+    "administratrice systeme",
+    "sysadmin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "AESH",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "accompagnant d eleve en situation de handicap",
+    "aesh",
+    "avs"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agent d'escale",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "agent d escale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agent de sécurité",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "agent de securite",
+    "agent de surete",
+    "vigile"
+   ],
+   "exact": [
+    "vigile"
+   ]
+  },
+  {
+   "display": "agent de surveillance de la voie publique",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent de surveillance de la voie publique",
+    "asvp",
+    "contractuel",
+    "contractuelle",
+    "pervenche"
+   ],
+   "exact": [
+    "contractuel"
+   ]
+  },
+  {
+   "display": "agent de voyage",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "agent de voyage",
+    "agente de voyage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agent immobilier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "agent immobilier",
+    "agente immobiliere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "agriculteur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "agriculteur",
+    "agricultrice",
+    "cultivateur",
+    "cultivatrice",
+    "exploitant agricole",
+    "fermier",
+    "fermiere",
+    "paysan",
+    "paysanne"
+   ],
+   "exact": [
+    "agriculteur",
+    "agricultrice",
+    "fermier"
+   ]
+  },
+  {
+   "display": "aide-soignant",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "aide soignant",
+    "aide soignante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ajusteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ajusteur",
+    "ajusteuse"
+   ],
+   "exact": [
+    "ajusteur",
+    "ajusteuse"
+   ]
+  },
+  {
+   "display": "alchimiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "alchimiste"
+   ],
+   "exact": [
+    "alchimiste"
+   ]
+  },
+  {
+   "display": "allumeur de réverbères",
+   "tier": 6,
+   "score": 0.35,
+   "forms": [
+    "allumeur de reverbere",
+    "allumeuse de reverbere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ambulancier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ambulancier",
+    "ambulanciere"
+   ],
+   "exact": [
+    "ambulancier"
+   ]
+  },
+  {
+   "display": "analyste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "analyste",
+    "analyste financier",
+    "analyste financiere"
+   ],
+   "exact": [
+    "analyste"
+   ]
+  },
+  {
+   "display": "anatomopathologiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "anatomopathologiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anesthésiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "anesthesiste",
+    "medecin anesthesiste"
+   ],
+   "exact": [
+    "anesthesiste"
+   ]
+  },
+  {
+   "display": "animateur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "animateur",
+    "animateur de colonie",
+    "animatrice",
+    "animatrice de colonie",
+    "mono"
+   ],
+   "exact": [
+    "animateur",
+    "animatrice"
+   ]
+  },
+  {
+   "display": "anthropologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "anthropologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "antiquaire",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "antiquaire"
+   ],
+   "exact": [
+    "antiquaire"
+   ]
+  },
+  {
+   "display": "apiculteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "apiculteur",
+    "apicultrice"
+   ],
+   "exact": [
+    "apiculteur",
+    "apicultrice"
+   ]
+  },
+  {
+   "display": "apothicaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "apothicaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arbitre",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "arbitre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "arboriculteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "arboriculteur",
+    "arboricultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "archéologue",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "archeologue"
+   ],
+   "exact": [
+    "archeologue"
+   ]
+  },
+  {
+   "display": "architecte",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "architecte"
+   ],
+   "exact": [
+    "architecte"
+   ]
+  },
+  {
+   "display": "architecte d'intérieur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "architecte d interieur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "archiviste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "archiviste"
+   ],
+   "exact": [
+    "archiviste"
+   ]
+  },
+  {
+   "display": "assistant social",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "assistant social",
+    "assistante sociale",
+    "travailleur social",
+    "travailleuse sociale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "assureur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent d assurance",
+    "assureur",
+    "assureuse"
+   ],
+   "exact": [
+    "assureur",
+    "assureuse"
+   ]
+  },
+  {
+   "display": "astrologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "astrologue",
+    "cartomancien",
+    "cartomancienne",
+    "voyant",
+    "voyante"
+   ],
+   "exact": [
+    "voyant",
+    "voyante"
+   ]
+  },
+  {
+   "display": "astronaute",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "astronaute",
+    "cosmonaute",
+    "spationaute",
+    "taikonaute"
+   ],
+   "exact": [
+    "cosmonaute"
+   ]
+  },
+  {
+   "display": "astronome",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "astronome"
+   ],
+   "exact": [
+    "astronome"
+   ]
+  },
+  {
+   "display": "astrophysicien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "astrophysicien",
+    "astrophysicienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ATSEM",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent territorial specialise des ecole maternelle",
+    "atsem"
+   ],
+   "exact": []
+  },
+  {
+   "display": "attaché de presse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "attache de presse",
+    "attachee de presse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "audioprothésiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "audioprothesiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "auditeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "auditeur",
+    "auditrice"
+   ],
+   "exact": [
+    "auditrice"
+   ]
+  },
+  {
+   "display": "aumônier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "aumonier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "auxiliaire de vie",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aide a domicile",
+    "auxiliaire de vie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "avocat",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "avocat",
+    "avocate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baby-sitter",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "baby sitter",
+    "babysitteur",
+    "babysitteuse",
+    "garde d enfant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bagagiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bagagiste"
+   ],
+   "exact": [
+    "bagagiste"
+   ]
+  },
+  {
+   "display": "banquier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "banquier",
+    "banquiere",
+    "conseiller bancaire",
+    "conseillere bancaire"
+   ],
+   "exact": [
+    "banquiere"
+   ]
+  },
+  {
+   "display": "barbier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "barbier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "barman",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "barmaid",
+    "barman",
+    "bartender"
+   ],
+   "exact": []
+  },
+  {
+   "display": "batelier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "batelier",
+    "bateliere"
+   ],
+   "exact": [
+    "batelier",
+    "bateliere"
+   ]
+  },
+  {
+   "display": "bedeau",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bedeau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "berger",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "berger",
+    "bergere",
+    "patre"
+   ],
+   "exact": [
+    "berger",
+    "bergere",
+    "patre"
+   ]
+  },
+  {
+   "display": "bibliothécaire",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "bibliothecaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bijoutier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "bijoutier",
+    "bijoutiere"
+   ],
+   "exact": [
+    "bijoutiere"
+   ]
+  },
+  {
+   "display": "biologiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "biologiste"
+   ],
+   "exact": [
+    "biologiste"
+   ]
+  },
+  {
+   "display": "botaniste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "botaniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boucher",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "boucher",
+    "bouchere"
+   ],
+   "exact": [
+    "boucher",
+    "bouchere"
+   ]
+  },
+  {
+   "display": "bouffon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bouffon",
+    "fou du roi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boulanger",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "boulanger",
+    "boulanger patissier",
+    "boulangere",
+    "boulangere patissiere"
+   ],
+   "exact": [
+    "boulanger",
+    "boulangere"
+   ]
+  },
+  {
+   "display": "bourreau",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bourreau"
+   ],
+   "exact": [
+    "bourreau"
+   ]
+  },
+  {
+   "display": "bourrelier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bourrelier",
+    "sellier"
+   ],
+   "exact": [
+    "bourrelier",
+    "sellier"
+   ]
+  },
+  {
+   "display": "brancardier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "brancardier",
+    "brancardiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brasseur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "brasseur",
+    "brasseuse"
+   ],
+   "exact": [
+    "brasseuse"
+   ]
+  },
+  {
+   "display": "brocanteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "brocanteur",
+    "brocanteuse"
+   ],
+   "exact": [
+    "brocanteur"
+   ]
+  },
+  {
+   "display": "bruiteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bruiteur",
+    "bruiteuse"
+   ],
+   "exact": [
+    "bruiteuse"
+   ]
+  },
+  {
+   "display": "bûcheron",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "bucheron",
+    "bucheronne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "buraliste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "buraliste",
+    "debitant de tabac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cafetier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cafetier",
+    "cafetiere",
+    "patron de bar",
+    "tenancier"
+   ],
+   "exact": [
+    "cafetiere",
+    "tenancier"
+   ]
+  },
+  {
+   "display": "caissier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "caissier",
+    "caissiere",
+    "hote de caisse",
+    "hotesse de caisse"
+   ],
+   "exact": [
+    "caissier",
+    "caissiere"
+   ]
+  },
+  {
+   "display": "camelot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "camelot"
+   ],
+   "exact": [
+    "camelot"
+   ]
+  },
+  {
+   "display": "caméraman",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cadreur",
+    "cadreuse",
+    "cameraman",
+    "camerawoman"
+   ],
+   "exact": [
+    "cadreur",
+    "cadreuse"
+   ]
+  },
+  {
+   "display": "cantonnier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent de voirie",
+    "cantonnier",
+    "cantonniere"
+   ],
+   "exact": [
+    "cantonnier"
+   ]
+  },
+  {
+   "display": "capitaine",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "capitaine",
+    "capitaine de navire",
+    "commandant de navire"
+   ],
+   "exact": [
+    "capitaine"
+   ]
+  },
+  {
+   "display": "cardiologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cardiologue"
+   ],
+   "exact": [
+    "cardiologue"
+   ]
+  },
+  {
+   "display": "cariste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cariste"
+   ],
+   "exact": [
+    "cariste"
+   ]
+  },
+  {
+   "display": "carreleur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "carreleur",
+    "carreleuse"
+   ],
+   "exact": [
+    "carreleur"
+   ]
+  },
+  {
+   "display": "carrossier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "carrossier",
+    "carrossiere"
+   ],
+   "exact": [
+    "carrossier",
+    "carrossiere"
+   ]
+  },
+  {
+   "display": "cartographe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cartographe"
+   ],
+   "exact": [
+    "cartographe"
+   ]
+  },
+  {
+   "display": "cascadeur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cascadeur",
+    "cascadeuse"
+   ],
+   "exact": [
+    "cascadeur"
+   ]
+  },
+  {
+   "display": "caviste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "caviste"
+   ],
+   "exact": [
+    "caviste"
+   ]
+  },
+  {
+   "display": "chanteur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chanteur",
+    "chanteuse"
+   ],
+   "exact": [
+    "chanteur",
+    "chanteuse"
+   ]
+  },
+  {
+   "display": "charbonnier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "charbonnier"
+   ],
+   "exact": [
+    "charbonnier"
+   ]
+  },
+  {
+   "display": "charcutier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "charcutier",
+    "charcutiere"
+   ],
+   "exact": [
+    "charcutier",
+    "charcutiere"
+   ]
+  },
+  {
+   "display": "chargé de communication",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "charge de communication",
+    "chargee de communication",
+    "communicant"
+   ],
+   "exact": [
+    "communicant"
+   ]
+  },
+  {
+   "display": "charpentier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "charpentier",
+    "charpentiere"
+   ],
+   "exact": [
+    "charpentier"
+   ]
+  },
+  {
+   "display": "charron",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "charron"
+   ],
+   "exact": [
+    "charron"
+   ]
+  },
+  {
+   "display": "chaudronnier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chaudronnier",
+    "chaudronniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chauffagiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chauffagiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chauffeur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chauffeur",
+    "chauffeur de bus",
+    "chauffeur de car",
+    "chauffeur prive",
+    "chauffeuse",
+    "conducteur de bus",
+    "conductrice de bus"
+   ],
+   "exact": [
+    "chauffeur",
+    "chauffeuse"
+   ]
+  },
+  {
+   "display": "chauffeur de taxi",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chauffeur de taxi",
+    "chauffeur vtc",
+    "taxi",
+    "taxiteur",
+    "vtc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chauffeur routier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "camionneur",
+    "camionneuse",
+    "chauffeur poid lourd",
+    "chauffeur routier",
+    "routier",
+    "routiere"
+   ],
+   "exact": [
+    "camionneuse",
+    "routiere"
+   ]
+  },
+  {
+   "display": "chef d'entreprise",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chef d entreprise",
+    "directeur",
+    "directeur general",
+    "directrice",
+    "directrice generale",
+    "entrepreneur",
+    "entrepreneuse",
+    "patron",
+    "patronne",
+    "pdg"
+   ],
+   "exact": [
+    "directeur",
+    "directrice",
+    "patron"
+   ]
+  },
+  {
+   "display": "chef d'orchestre",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chef d orchestre",
+    "cheffe d orchestre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chef de gare",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chef de gare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chef de projet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chef de projet",
+    "cheffe de projet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cheminot",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "cheminot",
+    "cheminote"
+   ],
+   "exact": [
+    "cheminote"
+   ]
+  },
+  {
+   "display": "chercheur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chercheur",
+    "chercheuse",
+    "scientifique"
+   ],
+   "exact": [
+    "chercheur",
+    "chercheuse"
+   ]
+  },
+  {
+   "display": "chiffonnier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chiffonnier",
+    "chiffonniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chimiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chimiste"
+   ],
+   "exact": [
+    "chimiste"
+   ]
+  },
+  {
+   "display": "chirurgien",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chirurgien",
+    "chirurgienne"
+   ],
+   "exact": [
+    "chirurgien"
+   ]
+  },
+  {
+   "display": "chocolatier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chocolatier",
+    "chocolatiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cireur de chaussures",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cireur de chaussure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "clerc de notaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "clerc de notaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "clown",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "clown"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cocher",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cocher"
+   ],
+   "exact": [
+    "cocher"
+   ]
+  },
+  {
+   "display": "coiffeur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "coiffeur",
+    "coiffeuse"
+   ],
+   "exact": [
+    "coiffeur",
+    "coiffeuse"
+   ]
+  },
+  {
+   "display": "colporteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "colporteur",
+    "colporteuse"
+   ],
+   "exact": [
+    "colporteur"
+   ]
+  },
+  {
+   "display": "commerçant",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "commercant",
+    "commercante",
+    "marchand",
+    "marchande"
+   ],
+   "exact": [
+    "commercant",
+    "commercante",
+    "marchand",
+    "marchande"
+   ]
+  },
+  {
+   "display": "commercial",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "commercial",
+    "commerciale",
+    "representant de commerce",
+    "vrp"
+   ],
+   "exact": []
+  },
+  {
+   "display": "commis de cuisine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "commi",
+    "commi de cuisine"
+   ],
+   "exact": [
+    "commi"
+   ]
+  },
+  {
+   "display": "commissaire",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "commissaire",
+    "commissaire de police"
+   ],
+   "exact": [
+    "commissaire"
+   ]
+  },
+  {
+   "display": "commissaire-priseur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "commissaire priseur",
+    "commissaire priseuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "community manager",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "community manager"
+   ],
+   "exact": []
+  },
+  {
+   "display": "compositeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "compositeur",
+    "compositrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "comptable",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "comptable"
+   ],
+   "exact": [
+    "comptable"
+   ]
+  },
+  {
+   "display": "concierge",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "concierge",
+    "gardien",
+    "gardien d immeuble",
+    "gardienne",
+    "gardienne d immeuble"
+   ],
+   "exact": [
+    "concierge",
+    "gardienne"
+   ]
+  },
+  {
+   "display": "conducteur d'engins",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "conducteur d engin",
+    "conductrice d engin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "conducteur de train",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "conducteur de train",
+    "conductrice de train",
+    "mecanicien de train"
+   ],
+   "exact": []
+  },
+  {
+   "display": "confiseur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "confiseur",
+    "confiseuse"
+   ],
+   "exact": [
+    "confiseur",
+    "confiseuse"
+   ]
+  },
+  {
+   "display": "conseiller principal d'éducation",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "conseiller principal d education",
+    "conseillere principale d education",
+    "cpe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "conservateur de musée",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "conservateur",
+    "conservateur de musee",
+    "conservatrice de musee"
+   ],
+   "exact": [
+    "conservateur"
+   ]
+  },
+  {
+   "display": "consultant",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "consultant",
+    "consultante"
+   ],
+   "exact": [
+    "consultant",
+    "consultante"
+   ]
+  },
+  {
+   "display": "contrôleur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "controleur",
+    "controleur de train",
+    "controleuse",
+    "controleuse de train"
+   ],
+   "exact": [
+    "controleur",
+    "controleuse"
+   ]
+  },
+  {
+   "display": "contrôleur aérien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aiguilleur du ciel",
+    "controleur aerien",
+    "controleuse aerienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "contrôleur de gestion",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "controleur de gestion",
+    "controleuse de gestion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "convoyeur de fonds",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "convoyeur de fond",
+    "convoyeuse de fond"
+   ],
+   "exact": []
+  },
+  {
+   "display": "copiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "copiste",
+    "moine copiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cordier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cordier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cordiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cordiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cordonnier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "cordonnier",
+    "cordonniere"
+   ],
+   "exact": [
+    "cordonnier"
+   ]
+  },
+  {
+   "display": "correcteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "correcteur",
+    "correctrice"
+   ],
+   "exact": [
+    "correcteur"
+   ]
+  },
+  {
+   "display": "costumier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "costumier",
+    "costumiere"
+   ],
+   "exact": [
+    "costumier",
+    "costumiere"
+   ]
+  },
+  {
+   "display": "courtier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "courtier",
+    "courtiere"
+   ],
+   "exact": [
+    "courtier",
+    "courtiere"
+   ]
+  },
+  {
+   "display": "couturier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "couturier",
+    "couturiere"
+   ],
+   "exact": [
+    "couturier",
+    "couturiere"
+   ]
+  },
+  {
+   "display": "couvreur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "couvreur",
+    "couvreuse"
+   ],
+   "exact": [
+    "couvreur",
+    "couvreuse"
+   ]
+  },
+  {
+   "display": "crêpier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "crepier",
+    "crepiere"
+   ],
+   "exact": [
+    "crepiere"
+   ]
+  },
+  {
+   "display": "crieur de journaux",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "crieur de journal",
+    "kiosquier",
+    "marchand de journal"
+   ],
+   "exact": [
+    "kiosquier"
+   ]
+  },
+  {
+   "display": "crieur public",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "crieur public"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croque-mort",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent funeraire",
+    "croque mort",
+    "employe des pompe funebre",
+    "ordonnateur des pompe funebre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croupier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "croupier",
+    "croupiere"
+   ],
+   "exact": [
+    "croupier",
+    "croupiere"
+   ]
+  },
+  {
+   "display": "cuisinier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chef",
+    "chef cuisinier",
+    "chef de cuisine",
+    "cuisinier",
+    "cuisiniere",
+    "cuistot"
+   ],
+   "exact": [
+    "cuisinier",
+    "cuisiniere"
+   ]
+  },
+  {
+   "display": "dactylo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dactylo",
+    "dactylographe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danseur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ballerine",
+    "danseur",
+    "danseur etoile",
+    "danseuse"
+   ],
+   "exact": [
+    "ballerine",
+    "danseur"
+   ]
+  },
+  {
+   "display": "data scientist",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "data scientist"
+   ],
+   "exact": []
+  },
+  {
+   "display": "décorateur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "decorateur",
+    "decorateur d interieur",
+    "decoratrice",
+    "decoratrice d interieur"
+   ],
+   "exact": [
+    "decorateur"
+   ]
+  },
+  {
+   "display": "déménageur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "demenageur",
+    "demenageuse"
+   ],
+   "exact": [
+    "demenageur"
+   ]
+  },
+  {
+   "display": "démineur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "demineur",
+    "demineuse"
+   ],
+   "exact": [
+    "demineuse"
+   ]
+  },
+  {
+   "display": "dentiste",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chirurgien dentiste",
+    "dentiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dépanneur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "depanneur",
+    "depanneuse"
+   ],
+   "exact": [
+    "depanneur"
+   ]
+  },
+  {
+   "display": "dermatologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dermato",
+    "dermatologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "designer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "designer",
+    "designer graphique",
+    "designeuse"
+   ],
+   "exact": [
+    "designer",
+    "designeuse"
+   ]
+  },
+  {
+   "display": "dessinateur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "auteur de bande dessinee",
+    "bedeiste",
+    "dessinateur",
+    "dessinatrice",
+    "illustrateur",
+    "illustratrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "détective",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "detective",
+    "detective prive",
+    "prive"
+   ],
+   "exact": [
+    "detective",
+    "prive"
+   ]
+  },
+  {
+   "display": "développeur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "codeur",
+    "codeuse",
+    "developpeur",
+    "developpeur web",
+    "developpeuse",
+    "programmeur",
+    "programmeuse"
+   ],
+   "exact": [
+    "codeur",
+    "developpeur",
+    "programmeur"
+   ]
+  },
+  {
+   "display": "diététicien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dieteticien",
+    "dieteticienne",
+    "nutritionniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "diplomate",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ambassadeur",
+    "ambassadrice",
+    "diplomate"
+   ],
+   "exact": [
+    "ambassadeur",
+    "diplomate"
+   ]
+  },
+  {
+   "display": "directeur d'école",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "directeur d ecole",
+    "directrice d ecole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "distillateur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bouilleur de cru",
+    "distillateur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "DJ",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "disc jockey",
+    "dj"
+   ],
+   "exact": []
+  },
+  {
+   "display": "docker",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "debardeur",
+    "docker"
+   ],
+   "exact": [
+    "debardeur",
+    "docker"
+   ]
+  },
+  {
+   "display": "documentaliste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "documentaliste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "domestique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bonne",
+    "domestique",
+    "servante"
+   ],
+   "exact": [
+    "bonne",
+    "servante"
+   ]
+  },
+  {
+   "display": "dompteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dompteur",
+    "dompteuse"
+   ],
+   "exact": [
+    "dompteur",
+    "dompteuse"
+   ]
+  },
+  {
+   "display": "doreur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "doreur",
+    "doreuse"
+   ],
+   "exact": [
+    "doreur"
+   ]
+  },
+  {
+   "display": "douanier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "douanier",
+    "douaniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "doubleur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "comedien de doublage",
+    "comedienne de doublage",
+    "doubleur"
+   ],
+   "exact": [
+    "doubleur"
+   ]
+  },
+  {
+   "display": "dresseur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "dresseur",
+    "dresseuse"
+   ],
+   "exact": [
+    "dresseur",
+    "dresseuse"
+   ]
+  },
+  {
+   "display": "ébéniste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ebeniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éboueur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "agent de proprete",
+    "balayeur",
+    "balayeuse",
+    "eboueur",
+    "eboueuse",
+    "ripeur"
+   ],
+   "exact": [
+    "balayeur",
+    "balayeuse",
+    "eboueuse",
+    "ripeur"
+   ]
+  },
+  {
+   "display": "écailler",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ecailler",
+    "ecaillere"
+   ],
+   "exact": [
+    "ecailler",
+    "ecaillere"
+   ]
+  },
+  {
+   "display": "éclairagiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "eclairagiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éclusier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "eclusier",
+    "eclusiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "économiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "economiste"
+   ],
+   "exact": [
+    "economiste"
+   ]
+  },
+  {
+   "display": "écrivain",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "auteur",
+    "autrice",
+    "ecrivain",
+    "ecrivaine",
+    "romancier",
+    "romanciere"
+   ],
+   "exact": [
+    "auteur",
+    "autrice",
+    "ecrivain",
+    "ecrivaine",
+    "romancier"
+   ]
+  },
+  {
+   "display": "écrivain public",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ecrivain public"
+   ],
+   "exact": []
+  },
+  {
+   "display": "écuyer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ecuyer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éditeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "editeur",
+    "editrice"
+   ],
+   "exact": [
+    "editrice"
+   ]
+  },
+  {
+   "display": "éducateur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "educateur",
+    "educateur specialise",
+    "educatrice",
+    "educatrice specialisee"
+   ],
+   "exact": [
+    "educateur"
+   ]
+  },
+  {
+   "display": "égoutier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "egoutier",
+    "egoutiere"
+   ],
+   "exact": [
+    "egoutiere"
+   ]
+  },
+  {
+   "display": "élagueur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "elagueur",
+    "elagueuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "électricien",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "electricien",
+    "electricienne"
+   ],
+   "exact": [
+    "electricien",
+    "electricienne"
+   ]
+  },
+  {
+   "display": "électronicien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "electronicien",
+    "electronicienne"
+   ],
+   "exact": [
+    "electronicien",
+    "electronicienne"
+   ]
+  },
+  {
+   "display": "éleveur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "eleveur",
+    "eleveuse"
+   ],
+   "exact": [
+    "eleveur"
+   ]
+  },
+  {
+   "display": "encadreur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "encadreur",
+    "encadreuse"
+   ],
+   "exact": [
+    "encadreur",
+    "encadreuse"
+   ]
+  },
+  {
+   "display": "endocrinologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "endocrinologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "enlumineur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "enlumineur",
+    "enlumineuse"
+   ],
+   "exact": [
+    "enlumineuse"
+   ]
+  },
+  {
+   "display": "entomologiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "entomologiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "entraîneur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "coach",
+    "coach sportif",
+    "entraineur",
+    "entraineuse"
+   ],
+   "exact": [
+    "entraineur",
+    "entraineuse"
+   ]
+  },
+  {
+   "display": "épicier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "epicier",
+    "epiciere"
+   ],
+   "exact": [
+    "epiciere"
+   ]
+  },
+  {
+   "display": "ergothérapeute",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ergotherapeute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "espion",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent secret",
+    "espion",
+    "espionne"
+   ],
+   "exact": [
+    "espionne"
+   ]
+  },
+  {
+   "display": "esthéticienne",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "estheticien",
+    "estheticienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "étancheur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "etancheur"
+   ],
+   "exact": [
+    "etancheur"
+   ]
+  },
+  {
+   "display": "ethnologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ethnologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "évêque",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "eveque"
+   ],
+   "exact": [
+    "eveque"
+   ]
+  },
+  {
+   "display": "expert-comptable",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "expert comptable",
+    "experte comptable"
+   ],
+   "exact": []
+  },
+  {
+   "display": "expert en cybersécurité",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "expert en cybersecurite",
+    "experte en cybersecurite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "explorateur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "explorateur",
+    "exploratrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "façadier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "facadier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "facteur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "facteur",
+    "factrice",
+    "postier",
+    "postiere",
+    "prepose"
+   ],
+   "exact": [
+    "facteur",
+    "factrice",
+    "postier",
+    "postiere",
+    "prepose"
+   ]
+  },
+  {
+   "display": "facteur d'orgues",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "facteur d orgue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "femme de chambre",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "femme de chambre",
+    "valet",
+    "valet de chambre"
+   ],
+   "exact": [
+    "valet"
+   ]
+  },
+  {
+   "display": "femme de ménage",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "agent d entretien",
+    "aide menagere",
+    "femme de menage",
+    "homme de menage",
+    "technicien de surface"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ferblantier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ferblantier",
+    "retameur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ferronnier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ferronnier",
+    "ferronniere"
+   ],
+   "exact": [
+    "ferronnier"
+   ]
+  },
+  {
+   "display": "figurant",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "figurant",
+    "figurante"
+   ],
+   "exact": [
+    "figurant",
+    "figurante"
+   ]
+  },
+  {
+   "display": "fleuriste",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "fleuriste"
+   ],
+   "exact": [
+    "fleuriste"
+   ]
+  },
+  {
+   "display": "fonctionnaire",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "fonctionnaire"
+   ],
+   "exact": [
+    "fonctionnaire"
+   ]
+  },
+  {
+   "display": "fondeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fondeur",
+    "fondeuse"
+   ],
+   "exact": [
+    "fondeur",
+    "fondeuse"
+   ]
+  },
+  {
+   "display": "footballeur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "footballeur",
+    "footballeuse",
+    "joueur de foot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "forain",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "forain",
+    "foraine"
+   ],
+   "exact": [
+    "forain"
+   ]
+  },
+  {
+   "display": "forgeron",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "forgeron",
+    "forgeronne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "formateur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "formateur",
+    "formatrice"
+   ],
+   "exact": [
+    "formateur"
+   ]
+  },
+  {
+   "display": "fossoyeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fossoyeur",
+    "fossoyeuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "frigoriste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "frigoriste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fromager",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "fromager",
+    "fromagere"
+   ],
+   "exact": [
+    "fromager",
+    "fromagere"
+   ]
+  },
+  {
+   "display": "game designer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "concepteur de jeu video",
+    "game designer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garde-barrière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "garde barriere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garde champêtre",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "garde champetre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garde-chasse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "garde chasse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garde-côte",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "garde cote"
+   ],
+   "exact": [
+    "garde cote"
+   ]
+  },
+  {
+   "display": "garde du corps",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "garde du corp"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garde forestier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "agent forestier",
+    "forestier",
+    "garde forestier",
+    "garde forestiere"
+   ],
+   "exact": [
+    "forestier"
+   ]
+  },
+  {
+   "display": "garde-pêche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "garde peche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gardien de musée",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gardien de musee",
+    "gardienne de musee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gardien de phare",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gardien de phare",
+    "gardienne de phare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gardien de prison",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gardien de prison",
+    "surveillant penitentiaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gastro-entérologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gastro",
+    "gastro enterologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "geisha",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "geisha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gendarme",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "gendarme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "généticien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "geneticien",
+    "geneticienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "géologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "geologue"
+   ],
+   "exact": [
+    "geologue"
+   ]
+  },
+  {
+   "display": "géomètre",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "geometre",
+    "geometre expert"
+   ],
+   "exact": [
+    "geometre"
+   ]
+  },
+  {
+   "display": "gériatre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "geriatre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gestionnaire de paie",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gestionnaire de paie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "glacier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "glacier",
+    "glaciere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "glaciologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "glaciologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gladiateur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gladiateur"
+   ],
+   "exact": [
+    "gladiateur"
+   ]
+  },
+  {
+   "display": "goémonier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "goemonier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gouvernante",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gouvernante"
+   ],
+   "exact": [
+    "gouvernante"
+   ]
+  },
+  {
+   "display": "graphiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "graphiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "graveur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "graveur",
+    "graveuse"
+   ],
+   "exact": [
+    "graveur"
+   ]
+  },
+  {
+   "display": "greffier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "greffier",
+    "greffiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "groom",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "groom"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grutier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "grutier",
+    "grutiere"
+   ],
+   "exact": [
+    "grutiere"
+   ]
+  },
+  {
+   "display": "guichetier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "guichetier",
+    "guichetiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "guide",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "guide",
+    "guide conferencier",
+    "guide de haute montagne",
+    "guide de montagne",
+    "guide touristique"
+   ],
+   "exact": [
+    "guide"
+   ]
+  },
+  {
+   "display": "gynécologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "gyneco",
+    "gynecologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hacker éthique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hacker ethique",
+    "pentesteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "historien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "historien",
+    "historienne"
+   ],
+   "exact": [
+    "historien"
+   ]
+  },
+  {
+   "display": "horloger",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "horloger",
+    "horlogere"
+   ],
+   "exact": [
+    "horloger",
+    "horlogere"
+   ]
+  },
+  {
+   "display": "horticulteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "horticulteur",
+    "horticultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hôtelier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hotelier",
+    "hoteliere"
+   ],
+   "exact": [
+    "hoteliere"
+   ]
+  },
+  {
+   "display": "hôtesse d'accueil",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "agent d accueil",
+    "agente d accueil",
+    "hote d accueil",
+    "hotesse d accueil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hôtesse de l'air",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "hote de l air",
+    "hotesse de l air",
+    "personnel navigant",
+    "steward"
+   ],
+   "exact": []
+  },
+  {
+   "display": "huissier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "commissaire de justice",
+    "huissier",
+    "huissier de justice",
+    "huissiere"
+   ],
+   "exact": [
+    "huissiere"
+   ]
+  },
+  {
+   "display": "humoriste",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "comique",
+    "humoriste"
+   ],
+   "exact": [
+    "comique"
+   ]
+  },
+  {
+   "display": "hypnothérapeute",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "hypnotherapeute",
+    "hypnotiseur"
+   ],
+   "exact": [
+    "hypnotiseur"
+   ]
+  },
+  {
+   "display": "imam",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "imam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "imprimeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "imprimeur",
+    "imprimeuse"
+   ],
+   "exact": [
+    "imprimeur",
+    "imprimeuse"
+   ]
+  },
+  {
+   "display": "infirmier",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "infirmier",
+    "infirmiere"
+   ],
+   "exact": [
+    "infirmier",
+    "infirmiere"
+   ]
+  },
+  {
+   "display": "influenceur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "influenceur",
+    "influenceuse"
+   ],
+   "exact": [
+    "influenceur"
+   ]
+  },
+  {
+   "display": "informaticien",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "informaticien",
+    "informaticienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ingénieur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "ingenieur",
+    "ingenieure"
+   ],
+   "exact": [
+    "ingenieur",
+    "ingenieure"
+   ]
+  },
+  {
+   "display": "ingénieur du son",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ingenieur du son",
+    "ingenieure du son",
+    "preneur de son"
+   ],
+   "exact": []
+  },
+  {
+   "display": "inspecteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "inspecteur",
+    "inspecteur de police",
+    "inspectrice"
+   ],
+   "exact": [
+    "inspecteur"
+   ]
+  },
+  {
+   "display": "instituteur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "instituteur",
+    "institutrice",
+    "maitre d ecole",
+    "maitresse",
+    "maitresse d ecole",
+    "professeur des ecole"
+   ],
+   "exact": [
+    "maitresse"
+   ]
+  },
+  {
+   "display": "interprète",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "interprete"
+   ],
+   "exact": [
+    "interprete"
+   ]
+  },
+  {
+   "display": "jardinier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "jardinier",
+    "jardiniere"
+   ],
+   "exact": [
+    "jardinier"
+   ]
+  },
+  {
+   "display": "jeune fille au pair",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "au pair",
+    "jeune fille au pair"
+   ],
+   "exact": []
+  },
+  {
+   "display": "joaillier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "joaillier",
+    "joailliere"
+   ],
+   "exact": [
+    "joaillier"
+   ]
+  },
+  {
+   "display": "jockey",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jockey"
+   ],
+   "exact": [
+    "jockey"
+   ]
+  },
+  {
+   "display": "jongleur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "jongleur",
+    "jongleuse"
+   ],
+   "exact": [
+    "jongleur"
+   ]
+  },
+  {
+   "display": "journaliste",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "journaliste",
+    "reporter",
+    "reporteur",
+    "reportrice"
+   ],
+   "exact": [
+    "journaliste",
+    "reporter",
+    "reporteur"
+   ]
+  },
+  {
+   "display": "juge",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "juge",
+    "juge d instruction"
+   ],
+   "exact": []
+  },
+  {
+   "display": "juriste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "juriste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kinésithérapeute",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "kine",
+    "kinesitherapeute",
+    "masseur kinesitherapeute",
+    "masseuse kinesitherapeute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "laborantin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "laborantin",
+    "laborantine",
+    "technicien de laboratoire",
+    "technicienne de laboratoire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lad",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "laitier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "laitier",
+    "laitiere"
+   ],
+   "exact": [
+    "laitiere"
+   ]
+  },
+  {
+   "display": "lavandière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lavandiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "légionnaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "legionnaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "libraire",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "libraire"
+   ],
+   "exact": [
+    "libraire"
+   ]
+  },
+  {
+   "display": "liftier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "liftier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "linguiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "linguiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "livreur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "coursier",
+    "coursiere",
+    "livreur",
+    "livreuse"
+   ],
+   "exact": [
+    "coursier",
+    "coursiere",
+    "livreur"
+   ]
+  },
+  {
+   "display": "logisticien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "logisticien",
+    "logisticienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "luthier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "luthier",
+    "luthiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "machiniste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "machiniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maçon",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "macon",
+    "maconne"
+   ],
+   "exact": [
+    "macon",
+    "maconne"
+   ]
+  },
+  {
+   "display": "magasinier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "magasinier",
+    "magasiniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "magicien",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "illusionniste",
+    "magicien",
+    "magicienne",
+    "prestidigitateur"
+   ],
+   "exact": [
+    "magicienne"
+   ]
+  },
+  {
+   "display": "magistrat",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "magistrat",
+    "magistrate"
+   ],
+   "exact": [
+    "magistrat",
+    "magistrate"
+   ]
+  },
+  {
+   "display": "maître d'hôtel",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "maitre d hotel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maître-nageur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "maitre nageur",
+    "maitre nageur sauveteur",
+    "maitre nageuse",
+    "mns"
+   ],
+   "exact": []
+  },
+  {
+   "display": "majordome",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "majordome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manager",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "manager",
+    "manageur",
+    "manageuse"
+   ],
+   "exact": [
+    "manager",
+    "manageur"
+   ]
+  },
+  {
+   "display": "mannequin",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "mannequin",
+    "top model",
+    "top modele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manucure",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "manucure",
+    "prothesiste ongulaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manutentionnaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "manutentionnaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maquilleur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "maquilleur",
+    "maquilleuse"
+   ],
+   "exact": [
+    "maquilleur",
+    "maquilleuse"
+   ]
+  },
+  {
+   "display": "maraîcher",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "maraicher",
+    "maraichere"
+   ],
+   "exact": [
+    "maraicher"
+   ]
+  },
+  {
+   "display": "maréchal-ferrant",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "marechal ferrant",
+    "marechale ferrante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marin",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "marin",
+    "matelot"
+   ],
+   "exact": [
+    "marin"
+   ]
+  },
+  {
+   "display": "maroquinier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "maroquinier",
+    "maroquiniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "masseur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "masseur",
+    "masseuse"
+   ],
+   "exact": [
+    "masseur",
+    "masseuse"
+   ]
+  },
+  {
+   "display": "mathématicien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mathematicien",
+    "mathematicienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mécanicien",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "garagiste",
+    "mecanicien",
+    "mecanicienne",
+    "mecano"
+   ],
+   "exact": [
+    "garagiste",
+    "mecanicien",
+    "mecanicienne"
+   ]
+  },
+  {
+   "display": "mécanicien aéronautique",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mecanicien aeronautique",
+    "mecanicien avion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "médecin",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "docteur",
+    "doctoresse",
+    "generaliste",
+    "medecin",
+    "medecin de famille",
+    "medecin generaliste",
+    "toubib"
+   ],
+   "exact": [
+    "medecin"
+   ]
+  },
+  {
+   "display": "médecin légiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "legiste",
+    "medecin legiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "menuisier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "menuisier",
+    "menuisiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mercenaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mercenaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "météorologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "meteorologiste",
+    "meteorologue",
+    "monsieur meteo",
+    "presentateur meteo",
+    "presentatrice meteo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "metteur en scène",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "metteur en scene",
+    "metteuse en scene"
+   ],
+   "exact": []
+  },
+  {
+   "display": "meunier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "meunier",
+    "meuniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "militaire",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "militaire",
+    "soldat",
+    "soldate"
+   ],
+   "exact": [
+    "militaire"
+   ]
+  },
+  {
+   "display": "mime",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mime"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mineur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "mineur"
+   ],
+   "exact": [
+    "mineur"
+   ]
+  },
+  {
+   "display": "modiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chapelier",
+    "chapeliere",
+    "modiste"
+   ],
+   "exact": [
+    "chapelier",
+    "modiste"
+   ]
+  },
+  {
+   "display": "moine",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "moine",
+    "moniale"
+   ],
+   "exact": [
+    "moine",
+    "moniale"
+   ]
+  },
+  {
+   "display": "moniteur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "moniteur",
+    "moniteur d auto ecole",
+    "moniteur de ski",
+    "monitrice",
+    "monitrice d auto ecole",
+    "monitrice de ski"
+   ],
+   "exact": [
+    "moniteur"
+   ]
+  },
+  {
+   "display": "monteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chef monteur",
+    "monteur",
+    "monteuse"
+   ],
+   "exact": [
+    "monteur",
+    "monteuse"
+   ]
+  },
+  {
+   "display": "mosaïste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mosaiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mousse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mousse"
+   ],
+   "exact": [
+    "mousse"
+   ]
+  },
+  {
+   "display": "musicien",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "bassiste",
+    "batteur",
+    "batteuse",
+    "guitariste",
+    "harpiste",
+    "musicien",
+    "musicienne",
+    "organiste",
+    "pianiste",
+    "saxophoniste",
+    "trompettiste",
+    "violoncelliste",
+    "violoniste"
+   ],
+   "exact": [
+    "bassiste",
+    "musicienne",
+    "organiste",
+    "violoniste"
+   ]
+  },
+  {
+   "display": "mytiliculteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "mytiliculteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "naturopathe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "naturopathe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "navigateur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "navigateur",
+    "navigatrice"
+   ],
+   "exact": [
+    "navigateur",
+    "navigatrice"
+   ]
+  },
+  {
+   "display": "nettoyeur de vitres",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "laveur de vitre",
+    "nettoyeur de vitre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "neurologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "neurologue"
+   ],
+   "exact": [
+    "neurologue"
+   ]
+  },
+  {
+   "display": "notaire",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "notaire"
+   ],
+   "exact": [
+    "notaire"
+   ]
+  },
+  {
+   "display": "nounou",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "assistant maternel",
+    "assistante maternelle",
+    "nounou",
+    "nourrice"
+   ],
+   "exact": [
+    "nounou",
+    "nourrice"
+   ]
+  },
+  {
+   "display": "océanographe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "oceanographe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œnologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "oenologue"
+   ],
+   "exact": [
+    "oenologue"
+   ]
+  },
+  {
+   "display": "officier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "officier",
+    "officiere"
+   ],
+   "exact": [
+    "officier",
+    "officiere"
+   ]
+  },
+  {
+   "display": "oncologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cancerologue",
+    "oncologue"
+   ],
+   "exact": [
+    "oncologue"
+   ]
+  },
+  {
+   "display": "ophtalmologue",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ophtalmo",
+    "ophtalmologiste",
+    "ophtalmologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "opticien",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "opticien",
+    "opticienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "orfèvre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "orfevre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ornithologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ornithologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "orthodontiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "orthodontiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "orthophoniste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "orthophoniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "orthoptiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "orthoptiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ostéopathe",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "osteo",
+    "osteopathe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ostréiculteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ostreiculteur",
+    "ostreicultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oto-rhino-laryngologiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "orl",
+    "oto rhino",
+    "oto rhino laryngologiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ouvreuse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ouvreur",
+    "ouvreuse"
+   ],
+   "exact": [
+    "ouvreur",
+    "ouvreuse"
+   ]
+  },
+  {
+   "display": "ouvrier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ouvrier",
+    "ouvrier d usine",
+    "ouvriere",
+    "ouvriere d usine"
+   ],
+   "exact": [
+    "ouvrier"
+   ]
+  },
+  {
+   "display": "palefrenier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "palefrenier",
+    "palefreniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paléontologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "paleontologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paludier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "paludier",
+    "paludiere",
+    "saunier"
+   ],
+   "exact": [
+    "paludiere"
+   ]
+  },
+  {
+   "display": "parfumeur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "nez",
+    "parfumeur",
+    "parfumeuse"
+   ],
+   "exact": [
+    "parfumeur",
+    "parfumeuse"
+   ]
+  },
+  {
+   "display": "parqueteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "parqueteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "passeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "passeur"
+   ],
+   "exact": [
+    "passeur"
+   ]
+  },
+  {
+   "display": "pasteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pasteur",
+    "pastoresse"
+   ],
+   "exact": [
+    "pasteur"
+   ]
+  },
+  {
+   "display": "pâtissier",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "patissier",
+    "patissiere"
+   ],
+   "exact": [
+    "patissier",
+    "patissiere"
+   ]
+  },
+  {
+   "display": "paysagiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "paysagiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pêcheur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "marin pecheur",
+    "pecheur",
+    "pecheuse"
+   ],
+   "exact": [
+    "pecheur"
+   ]
+  },
+  {
+   "display": "pédiatre",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "pediatre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "peintre",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "artiste peintre",
+    "peintre",
+    "peintre en batiment"
+   ],
+   "exact": [
+    "peintre"
+   ]
+  },
+  {
+   "display": "pépiniériste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pepinieriste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "perchman",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "perchman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pharmacien",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "pharmacien",
+    "pharmacienne"
+   ],
+   "exact": [
+    "pharmacien"
+   ]
+  },
+  {
+   "display": "philosophe",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "philosophe"
+   ],
+   "exact": [
+    "philosophe"
+   ]
+  },
+  {
+   "display": "photographe",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "photographe"
+   ],
+   "exact": [
+    "photographe"
+   ]
+  },
+  {
+   "display": "physicien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "physicien",
+    "physicienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pilote",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "aviateur",
+    "aviatrice",
+    "commandant de bord",
+    "pilote",
+    "pilote automobile",
+    "pilote d avion",
+    "pilote de chasse",
+    "pilote de course",
+    "pilote de ligne"
+   ],
+   "exact": [
+    "aviateur",
+    "aviatrice",
+    "pilote"
+   ]
+  },
+  {
+   "display": "pisciculteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pisciculteur",
+    "piscicultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pizzaiolo",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "pizzaiolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plâtrier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "plaquiste",
+    "platrier",
+    "platriere"
+   ],
+   "exact": [
+    "plaquiste",
+    "platriere"
+   ]
+  },
+  {
+   "display": "plombier",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "plombier",
+    "plombier chauffagiste",
+    "plombiere"
+   ],
+   "exact": [
+    "plombiere"
+   ]
+  },
+  {
+   "display": "plongeur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "plongeur",
+    "plongeuse"
+   ],
+   "exact": [
+    "plongeur",
+    "plongeuse"
+   ]
+  },
+  {
+   "display": "pneumologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pneumologue"
+   ],
+   "exact": [
+    "pneumologue"
+   ]
+  },
+  {
+   "display": "podologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pedicure",
+    "pedicure podologue",
+    "podologue"
+   ],
+   "exact": [
+    "podologue"
+   ]
+  },
+  {
+   "display": "poète",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "poete",
+    "poetesse"
+   ],
+   "exact": [
+    "poete"
+   ]
+  },
+  {
+   "display": "poinçonneur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "poinconneur",
+    "poinconneuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poissonnier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "poissonnier",
+    "poissonniere"
+   ],
+   "exact": [
+    "poissonnier",
+    "poissonniere"
+   ]
+  },
+  {
+   "display": "policier",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "agent de police",
+    "crs",
+    "flic",
+    "gardien de la paix",
+    "officier de police",
+    "policier",
+    "policier municipal",
+    "policiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "politicien",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "depute",
+    "deputee",
+    "femme politique",
+    "homme politique",
+    "maire",
+    "ministre",
+    "politicien",
+    "politicienne",
+    "senateur",
+    "senatrice"
+   ],
+   "exact": [
+    "depute",
+    "maire",
+    "ministre",
+    "senateur"
+   ]
+  },
+  {
+   "display": "pompier",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "pompier",
+    "pompiere",
+    "sapeur pompier",
+    "soldat du feu"
+   ],
+   "exact": [
+    "pompier",
+    "pompiere"
+   ]
+  },
+  {
+   "display": "pompiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pompiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "porcher",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "porcher",
+    "porchere"
+   ],
+   "exact": [
+    "porcher",
+    "porchere"
+   ]
+  },
+  {
+   "display": "porteur d'eau",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "porteur d eau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "portier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "portier",
+    "portiere"
+   ],
+   "exact": [
+    "portier",
+    "portiere"
+   ]
+  },
+  {
+   "display": "potier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ceramiste",
+    "potier",
+    "potiere"
+   ],
+   "exact": [
+    "ceramiste",
+    "potier",
+    "potiere"
+   ]
+  },
+  {
+   "display": "préparateur de commandes",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "preparateur de commande",
+    "preparatrice de commande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "préparateur en pharmacie",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "preparateur en pharmacie",
+    "preparatrice en pharmacie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "présentateur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "animateur tele",
+    "animatrice tele",
+    "presentateur",
+    "presentateur tele",
+    "presentatrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "prêtre",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "abbe",
+    "cure",
+    "pretre"
+   ],
+   "exact": [
+    "pretre"
+   ]
+  },
+  {
+   "display": "primeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "marchand de fruit et legume",
+    "primeur"
+   ],
+   "exact": [
+    "primeur"
+   ]
+  },
+  {
+   "display": "procureur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "procureur",
+    "procureure"
+   ],
+   "exact": [
+    "procureur",
+    "procureure"
+   ]
+  },
+  {
+   "display": "producteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "producteur",
+    "productrice"
+   ],
+   "exact": [
+    "producteur",
+    "productrice"
+   ]
+  },
+  {
+   "display": "professeur",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "enseignant",
+    "enseignante",
+    "prof",
+    "professeur",
+    "professeur de college",
+    "professeur de lycee",
+    "professeure"
+   ],
+   "exact": [
+    "enseignant",
+    "enseignante"
+   ]
+  },
+  {
+   "display": "projectionniste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "projectionniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "prothésiste dentaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "prothesiste dentaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "proviseur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "proviseur"
+   ],
+   "exact": [
+    "proviseur"
+   ]
+  },
+  {
+   "display": "psychanalyste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "psychanalyste"
+   ],
+   "exact": [
+    "psychanalyste"
+   ]
+  },
+  {
+   "display": "psychiatre",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "psychiatre"
+   ],
+   "exact": [
+    "psychiatre"
+   ]
+  },
+  {
+   "display": "psychologue",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "psy",
+    "psychologue"
+   ],
+   "exact": [
+    "psychologue"
+   ]
+  },
+  {
+   "display": "psychomotricien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "psychomotricien",
+    "psychomotricienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "psychothérapeute",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "psychotherapeute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "publicitaire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "publicitaire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "puéricultrice",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "auxiliaire de puericulture",
+    "puericulteur",
+    "puericultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rabbin",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "rabbin"
+   ],
+   "exact": [
+    "rabbin"
+   ]
+  },
+  {
+   "display": "radiologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "manipulateur radio",
+    "manipulatrice radio",
+    "radiologue"
+   ],
+   "exact": [
+    "radiologue"
+   ]
+  },
+  {
+   "display": "ramoneur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "ramoneur",
+    "ramoneuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "réalisateur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "cineaste",
+    "realisateur",
+    "realisatrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "réceptionniste",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "receptionniste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "recruteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "charge de recrutement",
+    "drh",
+    "recruteur",
+    "recruteuse",
+    "responsable des ressource humaine"
+   ],
+   "exact": [
+    "recruteur"
+   ]
+  },
+  {
+   "display": "rédacteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "redacteur",
+    "redacteur en chef",
+    "redactrice",
+    "redactrice en chef"
+   ],
+   "exact": [
+    "redacteur"
+   ]
+  },
+  {
+   "display": "régisseur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "regisseur",
+    "regisseuse"
+   ],
+   "exact": [
+    "regisseur"
+   ]
+  },
+  {
+   "display": "relieur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "relieur",
+    "relieuse"
+   ],
+   "exact": [
+    "relieur",
+    "relieuse"
+   ]
+  },
+  {
+   "display": "religieuse",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bonne soeur",
+    "nonne",
+    "religieuse"
+   ],
+   "exact": [
+    "nonne",
+    "religieuse"
+   ]
+  },
+  {
+   "display": "rémouleur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "remouleur",
+    "remouleuse"
+   ],
+   "exact": [
+    "remouleur"
+   ]
+  },
+  {
+   "display": "rempailleur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rempailleur",
+    "rempailleuse"
+   ],
+   "exact": [
+    "rempailleur"
+   ]
+  },
+  {
+   "display": "restaurateur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "restaurateur",
+    "restauratrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "restaurateur d'œuvres d'art",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "restaurateur d oeuvre d art",
+    "restaurateur de tableau",
+    "restauratrice d oeuvre d art"
+   ],
+   "exact": []
+  },
+  {
+   "display": "retoucheur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "retoucheur",
+    "retoucheuse"
+   ],
+   "exact": [
+    "retoucheur"
+   ]
+  },
+  {
+   "display": "rhumatologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rhumatologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sabotier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sabotier",
+    "sabotiere"
+   ],
+   "exact": [
+    "sabotier",
+    "sabotiere"
+   ]
+  },
+  {
+   "display": "sacristain",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sacristain"
+   ],
+   "exact": [
+    "sacristain"
+   ]
+  },
+  {
+   "display": "sage-femme",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "homme sage femme",
+    "maieuticien",
+    "sage femme"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saisonnier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ouvrier agricole",
+    "ouvriere agricole",
+    "saisonnier",
+    "saisonniere"
+   ],
+   "exact": [
+    "saisonnier",
+    "saisonniere"
+   ]
+  },
+  {
+   "display": "saltimbanque",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "saltimbanque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sauveteur en mer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sauveteur en mer",
+    "sauveteuse en mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scaphandrier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "scaphandrier",
+    "scaphandriere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scénariste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "scenariste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scribe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "scribe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sculpteur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "sculpteur",
+    "sculptrice"
+   ],
+   "exact": [
+    "sculpteur"
+   ]
+  },
+  {
+   "display": "secouriste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "secouriste"
+   ],
+   "exact": [
+    "secouriste"
+   ]
+  },
+  {
+   "display": "secrétaire",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "assistant de direction",
+    "assistante de direction",
+    "secretaire",
+    "secretaire de direction"
+   ],
+   "exact": []
+  },
+  {
+   "display": "serrurier",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "serrurier",
+    "serruriere"
+   ],
+   "exact": [
+    "serrurier"
+   ]
+  },
+  {
+   "display": "serveur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "garcon de cafe",
+    "serveur",
+    "serveuse"
+   ],
+   "exact": [
+    "serveur",
+    "serveuse"
+   ]
+  },
+  {
+   "display": "sismologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sismologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "skipper",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "skipper"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sociologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sociologue"
+   ],
+   "exact": [
+    "sociologue"
+   ]
+  },
+  {
+   "display": "soigneur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "soigneur",
+    "soigneur animalier",
+    "soigneuse",
+    "soigneuse animaliere"
+   ],
+   "exact": [
+    "soigneur",
+    "soigneuse"
+   ]
+  },
+  {
+   "display": "sommelier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "sommelier",
+    "sommeliere"
+   ],
+   "exact": [
+    "sommelier"
+   ]
+  },
+  {
+   "display": "sonneur de cloches",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sonneur",
+    "sonneur de cloche"
+   ],
+   "exact": [
+    "sonneur"
+   ]
+  },
+  {
+   "display": "sophrologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sophrologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soudeur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "soudeur",
+    "soudeuse"
+   ],
+   "exact": [
+    "soudeur"
+   ]
+  },
+  {
+   "display": "souffleur de théâtre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "souffleur de theatre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "souffleur de verre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "souffleur de verre",
+    "souffleuse de verre",
+    "verrier",
+    "verriere"
+   ],
+   "exact": [
+    "verrier",
+    "verriere"
+   ]
+  },
+  {
+   "display": "sportif",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "athlete",
+    "sportif",
+    "sportif professionnel",
+    "sportive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "staffeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "staffeur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "standardiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "standardiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "statisticien",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "statisticien",
+    "statisticienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "streamer",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "streamer",
+    "streameuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "styliste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "createur de mode",
+    "creatrice de mode",
+    "styliste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "surveillant",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "aed",
+    "assistant d education",
+    "pion",
+    "surveillant",
+    "surveillante"
+   ],
+   "exact": [
+    "surveillant",
+    "surveillante"
+   ]
+  },
+  {
+   "display": "sushiman",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sushiman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sylviculteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sylviculteur",
+    "sylvicultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tailleur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tailleur",
+    "tailleuse"
+   ],
+   "exact": [
+    "tailleur",
+    "tailleuse"
+   ]
+  },
+  {
+   "display": "tailleur de pierre",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tailleur de pierre",
+    "tailleuse de pierre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tanneur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tanneur",
+    "tanneuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tapissier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tapissier",
+    "tapissiere"
+   ],
+   "exact": [
+    "tapissier",
+    "tapissiere"
+   ]
+  },
+  {
+   "display": "tatoueur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "tatoueur",
+    "tatoueuse"
+   ],
+   "exact": [
+    "tatoueur"
+   ]
+  },
+  {
+   "display": "taxidermiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "empailleur",
+    "taxidermiste"
+   ],
+   "exact": [
+    "empailleur"
+   ]
+  },
+  {
+   "display": "technicien",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "technicien",
+    "technicien informatique",
+    "technicienne",
+    "technicienne informatique"
+   ],
+   "exact": [
+    "technicien",
+    "technicienne"
+   ]
+  },
+  {
+   "display": "teinturier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pressing",
+    "teinturier",
+    "teinturiere"
+   ],
+   "exact": [
+    "teinturier"
+   ]
+  },
+  {
+   "display": "téléconseiller",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "teleconseiller",
+    "teleconseillere",
+    "teleoperateur",
+    "teleoperatrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "télégraphiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "telegraphiste"
+   ],
+   "exact": [
+    "telegraphiste"
+   ]
+  },
+  {
+   "display": "terrassier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "terrassier"
+   ],
+   "exact": [
+    "terrassier"
+   ]
+  },
+  {
+   "display": "testeur de jeux vidéo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "testeur de jeu video",
+    "testeuse de jeu video"
+   ],
+   "exact": []
+  },
+  {
+   "display": "thanatopracteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "embaumeur",
+    "thanatopracteur",
+    "thanatopractrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tisserand",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tisserand",
+    "tisserande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "toiletteur",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "toiletteur",
+    "toiletteuse"
+   ],
+   "exact": [
+    "toiletteur"
+   ]
+  },
+  {
+   "display": "tonnelier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tonnelier",
+    "tonneliere"
+   ],
+   "exact": [
+    "tonnelier"
+   ]
+  },
+  {
+   "display": "topographe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "topographe"
+   ],
+   "exact": [
+    "topographe"
+   ]
+  },
+  {
+   "display": "torréfacteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "torrefacteur",
+    "torrefactrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tourneur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fraiseur",
+    "tourneur",
+    "tourneur fraiseur",
+    "tourneuse"
+   ],
+   "exact": [
+    "fraiseur",
+    "tourneur",
+    "tourneuse"
+   ]
+  },
+  {
+   "display": "trader",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "trader",
+    "tradeur",
+    "tradeuse"
+   ],
+   "exact": [
+    "trader"
+   ]
+  },
+  {
+   "display": "traducteur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "traducteur",
+    "traductrice"
+   ],
+   "exact": [
+    "traducteur",
+    "traductrice"
+   ]
+  },
+  {
+   "display": "traiteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "traiteur"
+   ],
+   "exact": [
+    "traiteur"
+   ]
+  },
+  {
+   "display": "trapéziste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "trapeziste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tripier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tripier",
+    "tripiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "troubadour",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "menestrel",
+    "troubadour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trufficulteur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "trufficulteur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "typographe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "typographe"
+   ],
+   "exact": [
+    "typographe"
+   ]
+  },
+  {
+   "display": "urbaniste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "urbaniste"
+   ],
+   "exact": [
+    "urbaniste"
+   ]
+  },
+  {
+   "display": "urgentiste",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "urgentiste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "urologue",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "urologue"
+   ],
+   "exact": [
+    "urologue"
+   ]
+  },
+  {
+   "display": "vacher",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "vacher",
+    "vachere"
+   ],
+   "exact": [
+    "vacher",
+    "vachere"
+   ]
+  },
+  {
+   "display": "vannier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "vannier",
+    "vanniere"
+   ],
+   "exact": [
+    "vanniere"
+   ]
+  },
+  {
+   "display": "vendangeur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "vendangeur",
+    "vendangeuse"
+   ],
+   "exact": [
+    "vendangeur"
+   ]
+  },
+  {
+   "display": "vendeur",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "vendeur",
+    "vendeur ambulant",
+    "vendeuse"
+   ],
+   "exact": [
+    "vendeur"
+   ]
+  },
+  {
+   "display": "vétérinaire",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "veterinaire",
+    "veto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "videur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "videur",
+    "videuse"
+   ],
+   "exact": [
+    "videur",
+    "videuse"
+   ]
+  },
+  {
+   "display": "vigneron",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "vigneron",
+    "vigneronne",
+    "viticulteur",
+    "viticultrice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vitrailliste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "maitre verrier",
+    "vitrailliste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vitrier",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "vitrier",
+    "vitriere"
+   ],
+   "exact": [
+    "vitrier"
+   ]
+  },
+  {
+   "display": "voiturier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "voiturier"
+   ],
+   "exact": [
+    "voiturier"
+   ]
+  },
+  {
+   "display": "volailler",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "volailler",
+    "volaillere"
+   ],
+   "exact": [
+    "volailler",
+    "volaillere"
+   ]
+  },
+  {
+   "display": "volcanologue",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "volcanologue",
+    "vulcanologue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "webdesigner",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "web designer",
+    "webdesigner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "webmaster",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "webmaster"
+   ],
+   "exact": []
+  },
+  {
+   "display": "youtubeur",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "youtuber",
+    "youtubeur",
+    "youtubeuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zingueur",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "zingueur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zoologiste",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "zoologiste",
+    "zoologue"
+   ],
+   "exact": [
+    "zoologiste",
+    "zoologue"
+   ]
+  }
+ ]
+}

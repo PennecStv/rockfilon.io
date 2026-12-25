@@ -1,0 +1,11 @@
+id: vetements
+prompt: "Cite un vêtement"
+categorie: société
+sources:
+  # liste manuelle : les classes Wikidata mélangent vêtements, modèles de marque, uniformes précis et costumes de scène
+  - type: liste_manuelle
+    fichier: extras/vetements.txt
+rarete: llm  # le Lexique mesure le mot (« voile », « cape », « bas » surcotés), pas le vêtement
+pepite: "redingote"  # à valider : l'anglais « riding coat » francisé en redingote, puis réemprunté tel quel par les Anglais
+# Acceptés : couvre-chefs, gants, écharpes, foulards, cravates. Refusés : chaussures, ceinture, bretelles, sacs, bijoux, lunettes.
+exclure: [vêtement, sous-vêtement, lingerie, chaussure, ceinture]

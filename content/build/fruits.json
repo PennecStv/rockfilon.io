@@ -1,0 +1,2047 @@
+{
+ "id": "fruits",
+ "prompt": "Cite un fruit",
+ "categorie": "cuisine",
+ "built_at": "2026-12-24T21:27:02+00:00",
+ "answers": [
+  {
+   "display": "abiu",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "abiu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "abricot",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "abricot",
+    "abricot sec",
+    "bergeron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "açaï",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "acai",
+    "baie d acai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "acérola",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "acerola",
+    "cerise des antille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ackee",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "ackee",
+    "akee",
+    "aki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aguaje",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "aguaje",
+    "buriti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "airelle",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "airelle",
+    "airelle rouge",
+    "lingonberry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "alise",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "alise",
+    "alise blanche",
+    "alisier"
+   ],
+   "exact": [
+    "alise"
+   ]
+  },
+  {
+   "display": "amande",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "amande",
+    "amande douce"
+   ],
+   "exact": [
+    "amande"
+   ]
+  },
+  {
+   "display": "amélanche",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "amelanche",
+    "amelanchier"
+   ],
+   "exact": [
+    "amelanche"
+   ]
+  },
+  {
+   "display": "ananas",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "anana",
+    "anana pain de sucre",
+    "anana victoria"
+   ],
+   "exact": [
+    "anana"
+   ]
+  },
+  {
+   "display": "arbouse",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "arbouse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "argousier",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "argousier",
+    "baie d argousier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aronia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "aronia",
+    "baie d aronia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "asimine",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "asimine",
+    "papaye du nord",
+    "paw paw",
+    "pawpaw"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aubergine",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "aubergine"
+   ],
+   "exact": [
+    "aubergine"
+   ]
+  },
+  {
+   "display": "avocat",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "avocat",
+    "avocat has"
+   ],
+   "exact": [
+    "avocat"
+   ]
+  },
+  {
+   "display": "azerole",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "azerole",
+    "azerolle",
+    "pomme de l azerolier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "babaco",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "babaco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bacuri",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "bacuri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bael",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "bael",
+    "coing du bengale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baie de goji",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "baie de goji",
+    "goji"
+   ],
+   "exact": []
+  },
+  {
+   "display": "banane",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "banane",
+    "banane cavendish",
+    "banane dessert",
+    "banane frecinette",
+    "gro michel",
+    "petite banane"
+   ],
+   "exact": [
+    "banane"
+   ]
+  },
+  {
+   "display": "banane plantain",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "banane a cuire",
+    "banane plantain",
+    "plantain"
+   ],
+   "exact": [
+    "plantain"
+   ]
+  },
+  {
+   "display": "baobab",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baobab",
+    "fruit du baobab",
+    "pain de singe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bergamote",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "bergamote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boysenberry",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "boysenberry",
+    "mure de boysen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cacahuète",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "arachide",
+    "cacahouete",
+    "cacahuete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cacao",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cabosse",
+    "cabosse de cacao",
+    "cacao"
+   ],
+   "exact": [
+    "cacao"
+   ]
+  },
+  {
+   "display": "caïmite",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "caimite",
+    "pomme de lait",
+    "star apple"
+   ],
+   "exact": []
+  },
+  {
+   "display": "calamondin",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "calamansi",
+    "calamondin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "camerise",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "baie de camerise",
+    "camerise",
+    "haskap"
+   ],
+   "exact": []
+  },
+  {
+   "display": "camu camu",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "camu camu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canneberge",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "airelle a gro fruit",
+    "canneberge",
+    "cranberrie",
+    "cranberry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carambole",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "carambole",
+    "fruit etoile"
+   ],
+   "exact": [
+    "carambole"
+   ]
+  },
+  {
+   "display": "carissa",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "carissa",
+    "prune du natal"
+   ],
+   "exact": [
+    "carissa"
+   ]
+  },
+  {
+   "display": "casseille",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "casseille",
+    "groseille cassi",
+    "josta"
+   ],
+   "exact": [
+    "casseille"
+   ]
+  },
+  {
+   "display": "cassis",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "cassi"
+   ],
+   "exact": [
+    "cassi"
+   ]
+  },
+  {
+   "display": "cédrat",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cedrat",
+    "cedrat main de bouddha",
+    "main de bouddha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cerise",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "bigarreau",
+    "burlat",
+    "cerise",
+    "cerise noire",
+    "cerise rouge",
+    "guigne"
+   ],
+   "exact": [
+    "bigarreau",
+    "cerise"
+   ]
+  },
+  {
+   "display": "cerise de Cayenne",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cerise carree",
+    "cerise de cayenne",
+    "pitanga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "châtaigne",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "chataigne",
+    "marron"
+   ],
+   "exact": [
+    "chataigne",
+    "marron"
+   ]
+  },
+  {
+   "display": "chérimole",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cherimole",
+    "cherimoya",
+    "chirimoya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "citron",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "citron",
+    "citron confit",
+    "citron de menton",
+    "citron jaune"
+   ],
+   "exact": [
+    "citron"
+   ]
+  },
+  {
+   "display": "citron caviar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "citron caviar",
+    "finger lime",
+    "lime caviar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "citron vert",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "citron vert",
+    "citron vert de tahiti",
+    "lime",
+    "limette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "clémentine",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "clementine",
+    "clementine de corse",
+    "clemenvilla",
+    "nova"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coing",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "coing"
+   ],
+   "exact": [
+    "coing"
+   ]
+  },
+  {
+   "display": "combava",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "combava"
+   ],
+   "exact": []
+  },
+  {
+   "display": "concombre",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "concombre"
+   ],
+   "exact": [
+    "concombre"
+   ]
+  },
+  {
+   "display": "cornichon",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cornichon"
+   ],
+   "exact": [
+    "cornichon"
+   ]
+  },
+  {
+   "display": "cornouille",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cornouille"
+   ],
+   "exact": [
+    "cornouille"
+   ]
+  },
+  {
+   "display": "corossol",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "anone muriquee",
+    "corossol",
+    "graviola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courgette",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "courgette"
+   ],
+   "exact": [
+    "courgette"
+   ]
+  },
+  {
+   "display": "cupuaçu",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "cupuacu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "datte",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "datte",
+    "datte fraiche",
+    "datte medjool",
+    "deglet nour",
+    "medjool"
+   ],
+   "exact": [
+    "datte"
+   ]
+  },
+  {
+   "display": "dekopon",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "dekopon",
+    "shiranui",
+    "sumo citru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "durian",
+   "tier": 6,
+   "score": 0.64,
+   "forms": [
+    "durian",
+    "durion"
+   ],
+   "exact": [
+    "durion"
+   ]
+  },
+  {
+   "display": "églantine",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "baie d eglantier",
+    "cynorrhodon",
+    "eglantine",
+    "gratte cul"
+   ],
+   "exact": [
+    "eglantine",
+    "gratte cul"
+   ]
+  },
+  {
+   "display": "faîne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "faine"
+   ],
+   "exact": [
+    "faine"
+   ]
+  },
+  {
+   "display": "feijoa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "feijoa",
+    "goyave anana",
+    "goyavier du bresil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "figue",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "figue",
+    "figue fraiche",
+    "figue noire",
+    "figue seche",
+    "figue violette"
+   ],
+   "exact": [
+    "figue"
+   ]
+  },
+  {
+   "display": "figue de Barbarie",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "figue de barbarie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fraise",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "charlotte",
+    "ciflorette",
+    "fraise",
+    "fraise blanche",
+    "fraise de plougastel",
+    "fraise des boi",
+    "gariguette",
+    "mara des boi"
+   ],
+   "exact": [
+    "charlotte",
+    "fraise"
+   ]
+  },
+  {
+   "display": "framboise",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "framboise",
+    "framboise jaune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fruit à pain",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "arbre a pain",
+    "fruit a pain",
+    "fruit de l arbre a pain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fruit de la passion",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "fruit de la passion",
+    "maracuja",
+    "passion"
+   ],
+   "exact": [
+    "passion"
+   ]
+  },
+  {
+   "display": "fruit miracle",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "baie miracle",
+    "fruit miracle",
+    "synsepalum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gombo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gombo",
+    "okra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "goyave",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "goyave"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grenade",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "grenade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "grenadille",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "barbadine",
+    "grenadelle",
+    "grenadille",
+    "maracuja dou"
+   ],
+   "exact": [
+    "barbadine",
+    "grenadille"
+   ]
+  },
+  {
+   "display": "griotte",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "amarelle",
+    "cerise acide",
+    "griotte",
+    "morello"
+   ],
+   "exact": [
+    "amarelle",
+    "griotte"
+   ]
+  },
+  {
+   "display": "groseille",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "groseille",
+    "groseille blanche",
+    "groseille rouge"
+   ],
+   "exact": [
+    "groseille"
+   ]
+  },
+  {
+   "display": "groseille à maquereau",
+   "tier": 4,
+   "score": 0.64,
+   "forms": [
+    "groseille a maquereau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "huckleberry",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "huckleberry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "icaque",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "icaque",
+    "prune coton",
+    "prune de coton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ilama",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "ilama"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jabuticaba",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "jaboticaba",
+    "jabuticaba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jacquier",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "fruit du jacquier",
+    "jackfruit",
+    "jacquier",
+    "jaque"
+   ],
+   "exact": [
+    "jaque"
+   ]
+  },
+  {
+   "display": "jamblon",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "jamblon",
+    "jamelonier",
+    "jamun",
+    "prune de java"
+   ],
+   "exact": [
+    "jamblon"
+   ]
+  },
+  {
+   "display": "jujube",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "datte chinoise",
+    "jujube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kaki",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "figue caque",
+    "kaki",
+    "kaki persimmon",
+    "persimmon",
+    "plaquemine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kiwano",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "concombre cornu",
+    "kiwano",
+    "melon a corne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kiwi",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "actinidia",
+    "kiwai",
+    "kiwi",
+    "kiwi de siberie",
+    "kiwi gold",
+    "kiwi jaune",
+    "mini kiwi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kumquat",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "kumkat",
+    "kumquat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "langsat",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "duku",
+    "langsat",
+    "lanzone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "limequat",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "limequat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "litchi",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "letchi",
+    "litchee",
+    "litchi",
+    "lychee"
+   ],
+   "exact": [
+    "lychee"
+   ]
+  },
+  {
+   "display": "loganberry",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "loganberry",
+    "mure de logan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "longane",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "longan",
+    "longane",
+    "oeil de dragon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lucuma",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "lucuma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mamey",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "mamey",
+    "sapote mamey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mandarine",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "mandarine",
+    "satsuma",
+    "tangerine"
+   ],
+   "exact": [
+    "mandarine"
+   ]
+  },
+  {
+   "display": "mangoustan",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mangostan",
+    "mangoustan",
+    "mangoustanier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mangue",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "mango",
+    "mangue",
+    "mangue alphonso"
+   ],
+   "exact": [
+    "mango",
+    "mangue"
+   ]
+  },
+  {
+   "display": "mangue sauvage",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "irvingia",
+    "mangue africaine",
+    "mangue sauvage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marang",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "marang"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marula",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "marula"
+   ],
+   "exact": []
+  },
+  {
+   "display": "melon",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "charentai",
+    "melon",
+    "melon brode",
+    "melon canari",
+    "melon charentai",
+    "melon d espagne",
+    "melon de cavaillon",
+    "melon galia",
+    "melon jaune",
+    "melon miel",
+    "melon vert"
+   ],
+   "exact": [
+    "charentai",
+    "melon"
+   ]
+  },
+  {
+   "display": "merise",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cerise sauvage",
+    "merise"
+   ],
+   "exact": [
+    "merise"
+   ]
+  },
+  {
+   "display": "mirabelle",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "mirabelle",
+    "mirabelle de lorraine"
+   ],
+   "exact": [
+    "mirabelle"
+   ]
+  },
+  {
+   "display": "mombin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caja",
+    "mombin",
+    "pomme cythere",
+    "prune de cythere",
+    "prune mombin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mûre",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "meuron",
+    "mure",
+    "mure de ronce",
+    "mure sauvage",
+    "muron"
+   ],
+   "exact": [
+    "meuron",
+    "muron"
+   ]
+  },
+  {
+   "display": "mûre arctique",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "chicoute",
+    "mure arctique",
+    "mure des marai",
+    "plaquebiere",
+    "ronce arctique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mûre de mûrier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "mure blanche",
+    "mure de murier",
+    "mure du murier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "myrobolan",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "myrobolan",
+    "prune myrobolan",
+    "prunier cerise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "myrtille",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "airelle myrtille",
+    "bleuet",
+    "brimbelle",
+    "myrtille",
+    "myrtille sauvage"
+   ],
+   "exact": [
+    "bleuet"
+   ]
+  },
+  {
+   "display": "naranjilla",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "lulo",
+    "naranjilla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nashi",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "nashi",
+    "poire asiatique",
+    "poire japonaise",
+    "poire nashi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nectarine",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "brugnon",
+    "nectarine",
+    "nectarine blanche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nèfle",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "bibace",
+    "bibasse",
+    "loquat",
+    "nefle",
+    "nefle du japon"
+   ],
+   "exact": [
+    "loquat",
+    "nefle"
+   ]
+  },
+  {
+   "display": "noisette",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "aveline",
+    "noisette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noix",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "cerneau",
+    "noix",
+    "noix de grenoble",
+    "noix fraiche"
+   ],
+   "exact": [
+    "cerneau"
+   ]
+  },
+  {
+   "display": "noix d'arec",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "arec",
+    "noix d arec"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noix de cajou",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "anacarde",
+    "cajou",
+    "noix de cajou"
+   ],
+   "exact": [
+    "cajou"
+   ]
+  },
+  {
+   "display": "noix de coco",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "coco",
+    "noix de coco",
+    "noix de coco rapee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noix de kola",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kola",
+    "noix de kola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noix de macadamia",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "macadamia",
+    "noix de macadamia"
+   ],
+   "exact": [
+    "macadamia"
+   ]
+  },
+  {
+   "display": "noix de pécan",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "noix de pecan",
+    "pacane",
+    "pecan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noix de pili",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "noix de pili",
+    "pili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noix du Brésil",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "noix d amazonie",
+    "noix du bresil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "noni",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "morinda",
+    "noni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "olive",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "kalamata",
+    "olive",
+    "olive noire",
+    "olive verte"
+   ],
+   "exact": [
+    "olive"
+   ]
+  },
+  {
+   "display": "orange",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "bigarade",
+    "maltaise",
+    "navel",
+    "orange",
+    "orange amere",
+    "orange navel",
+    "orange sanguine",
+    "sanguine"
+   ],
+   "exact": [
+    "maltaise",
+    "navel",
+    "orange",
+    "sanguine"
+   ]
+  },
+  {
+   "display": "oroblanco",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "oroblanco",
+    "sweetie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pamplemousse",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "pamplemousse",
+    "pamplemousse rose"
+   ],
+   "exact": []
+  },
+  {
+   "display": "papaye",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "papaye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pastèque",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "melon d eau",
+    "pasteque",
+    "pasteque carree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pêche",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "peche",
+    "peche blanche",
+    "peche de vigne",
+    "peche jaune",
+    "peche plate",
+    "peche sanguine"
+   ],
+   "exact": [
+    "peche"
+   ]
+  },
+  {
+   "display": "pepino",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "melon poire",
+    "pepino",
+    "poire melon"
+   ],
+   "exact": [
+    "pepino"
+   ]
+  },
+  {
+   "display": "pequi",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "pequi"
+   ],
+   "exact": [
+    "pequi"
+   ]
+  },
+  {
+   "display": "physalis",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "alkekenge",
+    "amour en cage",
+    "coqueret",
+    "groseille du cap",
+    "physali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pignon de pin",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "pignon",
+    "pignon de pin"
+   ],
+   "exact": [
+    "pignon"
+   ]
+  },
+  {
+   "display": "piment",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "piment"
+   ],
+   "exact": [
+    "piment"
+   ]
+  },
+  {
+   "display": "pistache",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "pistache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pitaya",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "fruit du dragon",
+    "fruit du dragon rouge",
+    "pitahaya",
+    "pitaya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poire",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "abbe fetel",
+    "beurre hardy",
+    "bon chretien",
+    "comice",
+    "conference",
+    "doyenne du comice",
+    "guyot",
+    "louise bonne",
+    "passe crassane",
+    "poire",
+    "poire d anjou",
+    "poire guyot",
+    "poire william",
+    "william"
+   ],
+   "exact": [
+    "comice",
+    "conference",
+    "poire"
+   ]
+  },
+  {
+   "display": "poire sauvage",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "poire sauvage",
+    "poirier sauvage"
+   ],
+   "exact": [
+    "poire sauvage",
+    "poirier sauvage"
+   ]
+  },
+  {
+   "display": "poivron",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "poivron"
+   ],
+   "exact": [
+    "poivron"
+   ]
+  },
+  {
+   "display": "pomelo",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "pamplemousse chinoi",
+    "pomelo",
+    "shaddock"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pomme",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "ariane",
+    "belchard",
+    "belle de boskoop",
+    "boskoop",
+    "braeburn",
+    "chantecler",
+    "cox",
+    "elstar",
+    "fuji",
+    "gala",
+    "golden",
+    "golden deliciou",
+    "granny",
+    "granny smith",
+    "honeycrisp",
+    "idared",
+    "jazz",
+    "jonagold",
+    "kanzi",
+    "melrose",
+    "pink lady",
+    "pomme",
+    "pomme a cidre",
+    "pomme a couteau",
+    "pomme d api",
+    "pomme golden",
+    "pomme rouge",
+    "pomme verte",
+    "reine des reinette",
+    "reinette",
+    "reinette grise du canada",
+    "royal gala",
+    "transparente blanche"
+   ],
+   "exact": [
+    "kanzi",
+    "pomme",
+    "pomme rouge"
+   ]
+  },
+  {
+   "display": "pomme cannelle",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "anone",
+    "anone ecailleuse",
+    "attier",
+    "pomme cannelle"
+   ],
+   "exact": [
+    "attier"
+   ]
+  },
+  {
+   "display": "pomme d'eau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jamalac",
+    "jambose",
+    "pomme d eau",
+    "pomme de malaisie",
+    "pomme rose"
+   ],
+   "exact": [
+    "pomme rose"
+   ]
+  },
+  {
+   "display": "pomme de cajou",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "noix de cajou fraiche",
+    "pomme cajou",
+    "pomme de cajou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommier sauvage",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pomme de siberie",
+    "pomme sauvage",
+    "pommette",
+    "pommier sauvage"
+   ],
+   "exact": [
+    "pomme sauvage",
+    "pommier sauvage"
+   ]
+  },
+  {
+   "display": "potiron",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "butternut",
+    "citrouille",
+    "courge",
+    "potimarron",
+    "potiron"
+   ],
+   "exact": [
+    "citrouille",
+    "courge",
+    "potiron"
+   ]
+  },
+  {
+   "display": "prune",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "prune",
+    "prune d ente",
+    "prune japonaise",
+    "prune rouge",
+    "pruneau",
+    "pruneau d agen"
+   ],
+   "exact": [
+    "prune"
+   ]
+  },
+  {
+   "display": "prunelle",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "epine noire",
+    "prunelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quenette",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kenepe",
+    "mamoncillo",
+    "quenepa",
+    "quenette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quetsche",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "quetsche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "raisin",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "chassela",
+    "muscat",
+    "raisin",
+    "raisin blanc",
+    "raisin de corinthe",
+    "raisin de table",
+    "raisin muscat",
+    "raisin noir",
+    "raisin sec",
+    "sultanine"
+   ],
+   "exact": [
+    "chassela",
+    "raisin",
+    "sultanine"
+   ]
+  },
+  {
+   "display": "raisin de mer",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "raisin de mer",
+    "raisinier bord de mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ramboutan",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "litchi chevelu",
+    "ramboutan",
+    "rambutan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "reine-claude",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "reine claude"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rhubarbe",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "rhubarbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rollinia",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "biriba",
+    "rollinia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salak",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "fruit serpent",
+    "salak",
+    "snake fruit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "santol",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "fal mangoustan",
+    "santol"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sapotille",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sapote",
+    "sapotille",
+    "sapotille des antille"
+   ],
+   "exact": [
+    "sapote",
+    "sapotille"
+   ]
+  },
+  {
+   "display": "sorbe",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "corme",
+    "cormier",
+    "sorbe",
+    "sorbe des oiseleur"
+   ],
+   "exact": [
+    "corme",
+    "sorbe"
+   ]
+  },
+  {
+   "display": "sureau",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "baie de sureau",
+    "sureau"
+   ],
+   "exact": [
+    "sureau"
+   ]
+  },
+  {
+   "display": "tamarillo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tamarillo",
+    "tomate en arbre"
+   ],
+   "exact": [
+    "tamarillo"
+   ]
+  },
+  {
+   "display": "tamarin",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tamarin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tangelo",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "minneola",
+    "ortanique",
+    "tangelo",
+    "tangor"
+   ],
+   "exact": [
+    "ortanique",
+    "tangor"
+   ]
+  },
+  {
+   "display": "tayberry",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "tayberry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tomate",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "coeur de boeuf",
+    "tomate",
+    "tomate cerise",
+    "tomate coeur de boeuf",
+    "tomate grappe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tomatillo",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "tomate verte mexicaine",
+    "tomatillo"
+   ],
+   "exact": [
+    "tomatillo"
+   ]
+  },
+  {
+   "display": "ugli",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ugli",
+    "ugli fruit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yuzu",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "yuzu"
+   ],
+   "exact": []
+  }
+ ]
+}

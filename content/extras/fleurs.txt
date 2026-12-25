@@ -1,0 +1,191 @@
+# Fleurs : liste de référence, elle fait foi. Format : libellé | alias | alias
+# Règle genre/espèce : « fleur + qualificatif » (tulipe noire, lys martagon, rose ancienne) est un alias de la fleur :
+# acceptée, mais pas plus payée. Un nom à part entière (églantine, bouton d'or, jonquille) est une réponse distincte,
+# de même qu'un nom composé qui désigne une autre plante (rose trémière, œillet d'Inde, rose de Noël).
+# Plantes acceptées pour leur fleur (lavande, mimosa, lilas, magnolia, glycine…). Refusés : rose des sables (minéral),
+# fleur de sel, cactus (trop générique), fleurs imaginaires.
+
+# Les grandes classiques
+rose | rosier | rose rouge | rose blanche | rose ancienne | rose anglaise | rose sauvage | rose de Damas | rose thé | rose noire
+tulipe | tulipe noire | tulipe perroquet | tulipe sauvage
+marguerite | grande marguerite | leucanthème | marguerite des prés | anthémis
+coquelicot | pavot coquelicot | ponceau
+tournesol | soleil | hélianthe | grand soleil
+orchidée | orchis | orchidée sauvage
+lys | lis | fleur de lys | fleur de lis | lys blanc | lys de la Madone | lys martagon | martagon | lys tigré | lys royal
+pâquerette | petite marguerite
+muguet | muguet de mai | lys des vallées
+jonquille | narcisse jaune | narcisse jonquille
+violette | violette odorante | violette de Toulouse
+iris | iris des marais | iris d'Allemagne | iris germanique | iris jaune
+lavande | lavandin | lavande vraie | lavande papillon | lavande aspic
+pensée | pensée sauvage | violette tricolore
+œillet | œillet de poète | œillet mignardise | mignardise | œillet des fleuristes | œillet rouge
+pivoine | pivoine arbustive | pivoine de Chine
+hortensia | hydrangea | hortensia bleu
+géranium | pélargonium | géranium-lierre | géranium lierre | géranium vivace | géranium zonale
+jacinthe | jacinthe des bois | jacinthe sauvage | endymion | jacinthe d'Orient
+bleuet | bluet | barbeau | centaurée bleuet
+lilas | fleur de lilas | lilas commun
+chrysanthème | chrysanthème des jardins | mum
+narcisse | narcisse des poètes | narcisse trompette | jeannette
+dahlia
+myosotis | ne-m'oubliez-pas | ne m'oubliez pas | oreille de souris
+mimosa | fleur de mimosa | mimosa d'hiver
+pissenlit | dent-de-lion | dent de lion | fleur de pissenlit | taraxacum
+primevère | primevère officinale | coucou | primevère des jardins | primevère acaule | primerose | coucou jaune
+perce-neige | galanthus
+jasmin | jasmin d'hiver | jasmin étoilé | jasmin officinal
+nénuphar | nymphéa | nénuphar blanc | nénuphar jaune | nénuphar géant | nymphaea
+bouton d'or | renoncule âcre
+glaïeul | glaïeuls | gladiolus
+anémone | anémone des bois | anémone sylvie | anémone du Japon | anémone pulsatille | anémone de Caen
+lotus | lotus sacré | fleur de lotus | lotus indien | lotus blanc
+crocus | crocus printanier
+hibiscus | rose de Chine | hibiscus des jardins | althéa
+edelweiss | étoile des glaciers | immortelle des neiges
+magnolia | fleur de magnolia
+pétunia | surfinia
+camélia | camellia
+bégonia
+gerbera
+capucine | grande capucine
+fuchsia | fuchsias
+bruyère | callune | bruyère commune | bruyère d'hiver
+glycine | wisteria
+azalée
+rhododendron
+chèvrefeuille
+genêt | genêt à balais | genêt d'Espagne
+bougainvillier | bougainvillée | bougainvillea
+chardon | chardon des champs | cirse | chardon-Marie | chardon bleu | panicaut
+cyclamen
+amaryllis | hippeastrum
+souci | souci des jardins | calendula
+arum | calla | arum d'Éthiopie | zantedeschia | arum blanc | arum tacheté
+freesia
+digitale | digitale pourpre | gant de Notre-Dame
+lupin
+camomille | matricaire | camomille romaine | camomille sauvage
+rose trémière | passe-rose | alcée | althaea
+gueule-de-loup | muflier | gueule de lion
+pavot | pavot somnifère | pavot de Californie | pavot d'Orient | eschscholzia | pavot bleu
+gentiane | gentiane jaune | gentiane bleue | gentiane acaule
+pervenche | petite pervenche | grande pervenche | pervenche de Madagascar
+laurier-rose | oléandre
+campanule | clochette | campanule des Carpates
+liseron | liseron des champs | liseron des haies | volubilis | ipomée
+trèfle | trèfle des prés | trèfle blanc | trèfle rouge | trèfle incarnat
+clématite
+mauve | mauve sylvestre
+œillet d'Inde | tagète | tagetes | rose d'Inde
+renoncule | renoncule des jardins | ranunculus | renoncule rampante
+rose de Noël | hellébore | ellébore | hellébore noir | rose de Carême
+giroflée | giroflée des murailles | violier
+colchique | safran des prés | colchique d'automne
+safran | crocus à safran | fleur de safran
+cosmos
+passiflore | fleur de la passion | passiflore bleue
+églantine | églantier | rosier sauvage | rose des chiens | rosier des chiens
+ancolie
+pois de senteur | gesse odorante
+zinnia
+aster | aster d'automne | marguerite d'automne
+strelitzia | oiseau de paradis | oiseau-de-paradis | strélitzia
+anthurium | langue de feu
+forsythia
+muscari | muscaris | jacinthe à grappes | ail à toupet
+agapanthe | agapanthus
+ajonc | ajonc d'Europe
+gardénia | gardenia
+delphinium | pied-d'alouette | pied d'alouette | dauphinelle
+belle-de-jour | liseron tricolore
+belle-de-nuit | merveille du Pérou | mirabilis
+impatiens | balsamine | impatiente | impatiens de Nouvelle-Guinée
+tiaré | tiare | fleur de tiaré | gardénia de Tahiti
+échinacée | echinacea | rudbeckie pourpre
+achillée | achillée millefeuille | millefeuille | herbe aux charpentiers
+sabot de Vénus | sabot-de-Vénus | cypripède | paphiopedilum
+fleur d'oranger | fleur d'oranger amer | néroli
+fleur de cerisier | sakura | fleur de cerisier du Japon
+rudbeckia | rudbeckie
+centaurée | centaurée jacée | centaurée scabieuse
+lin | lin bleu | fleur de lin | lin cultivé
+frangipanier | frangipane | plumeria | frangipani
+bourrache | fleur de bourrache
+verveine | verveine de Buenos Aires | verbena
+kalanchoé | kalanchoe
+phalaenopsis | orchidée papillon | phalénopsis
+arnica | arnica des montagnes
+alstroemeria | alstrœmère | lys des Incas | lis des Incas | alstroemère
+jacinthe d'eau | eichhornia | jacinthe aquatique
+valériane | valériane rouge | centranthe | lilas d'Espagne
+aconit | aconit napel | casque de Jupiter
+reine-des-prés | ulmaire | spirée ulmaire
+nigelle | nigelle de Damas | cheveux de Vénus | herbe à capucin
+scabieuse
+millepertuis
+guimauve | guimauve officinale
+gypsophile | gypsophila | brouillard
+immortelle | hélichryse | helichrysum | immortelle d'Italie
+protea | protée | protéa
+buddleia | arbre aux papillons | buddleja
+hémérocalle | lis d'un jour | lys d'un jour | hémérocalle fauve
+fritillaire | couronne impériale | fritillaire pintade | damier
+phlox
+ficaire | ficaire fausse-renoncule | petite chélidoine
+seringat | seringa | philadelphus
+cattleya
+sauge | sauge des prés | sauge officinale | salvia | sauge éclatante
+lantana | lantanier
+chicorée | chicorée sauvage | fleur de chicorée
+statice | limonium | lavande de mer
+souci d'eau | populage | populage des marais
+héliconia | heliconia | bec de perroquet | pince de homard
+nivéole | nivéole de printemps
+ophrys | ophrys abeille | ophrys araignée | ophrys mouche
+gazania
+pourpier | portulaca | pourpier à grandes fleurs
+scille | scilla | scille de Sibérie
+salicaire | lythrum
+épilobe | épilobe en épi | laurier de Saint-Antoine
+clivia | clivie
+gaillarde | gaillardia
+coréopsis | coreopsis
+consoude
+vipérine
+lavatère
+cinéraire
+osteospermum | marguerite du Cap | dimorphotheca
+dipladénia | mandevilla | dipladenia
+plumbago | dentelaire
+stéphanotis | jasmin de Madagascar
+ixia
+cymbidium
+vanda
+dendrobium
+oncidium
+carline | carline acaule | chardon de Bugey
+parnassie | parnassie des marais
+coquelourde | lychnis | coquelourde des jardins
+silène | compagnon blanc | compagnon rouge | silène enflé
+nielle | nielle des blés
+lotier | lotier corniculé
+orpin | sedum
+saxifrage
+jonc fleuri | butome
+trolle | trolle d'Europe | boule d'or
+petite centaurée | érythrée
+hépatique | anémone hépatique
+pulmonaire
+lamier | ortie blanche
+victoria | victoria regia | victoria amazonica | nénuphar d'Amazonie
+arum titan | amorphophallus | fleur-cadavre | fleur cadavre | phallus de titan
+fleur de vanille | vanille | vanillier
+lis de mer | pancrais | lys de mer
+poinsettia | étoile de Noël | euphorbe pulchérrima
+saintpaulia | violette africaine | violette du Cap
+gloxinia
+hoya | fleur de porcelaine | fleur de cire
+allium | ail d'ornement | ail géant
+rafflésie | rafflesia | rafflesia arnoldii | rafflésia

@@ -1,6 +1,6 @@
 import pytest
 
-from rockfilon.text import distance, match, normalize, tolerance
+from rockfilon.text import distance, match, normalize, suggest, tolerance
 
 
 @pytest.mark.parametrize(
@@ -77,3 +77,14 @@ FORMS = {
 )
 def test_match(typed, expected):
     assert match(typed, FORMS) == expected
+
+
+def test_suggest_completes_only_nearly_typed_answers():
+    forms = {normalize(f): (i, f == "Mali") for i, f in enumerate(["Madagascar", "Mali", "Malte", "Malawi", "Lundehund"])}
+    assert suggest("ma", forms) == [] and suggest("mad", forms) == []  # trop court pour révéler quoi que ce soit
+    assert suggest("mal", forms) == []  # trois lettres ne complètent jamais, même les formes courtes
+    assert suggest("madaga", forms) == [0]  # 6 lettres sur 10 : complétion
+    assert suggest("Malt", forms) == [2]
+    assert suggest("mali", forms) == [1]  # saisie exacte, même pour une forme à correspondance exacte
+    assert suggest("lundhund", forms) == [4]  # une faute : autocorrection
+    assert suggest("lundxxxx", forms) == []

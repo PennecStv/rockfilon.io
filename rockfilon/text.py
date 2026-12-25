@@ -54,6 +54,33 @@ def distance(a: str, b: str, limit: int = 2) -> int:
     return min(prev[-1], limit + 1)
 
 
+def suggest(text: str, forms: dict[str, tuple[int, bool]], limit: int = 4) -> list[int]:
+    """Réponses que la saisie désigne déjà presque entièrement : faute de frappe ou début couvrant 60 % de la forme.
+
+    On ne complète jamais à partir de trois lettres ou moins : la liste ne doit pas se lire en tâtonnant.
+    """
+    q = normalize(text)
+    if len(q) < 3:
+        return []
+    ranked: dict[int, tuple[int, int]] = {}
+    for form, (answer_id, exact_only) in forms.items():
+        if form == q:
+            key = (0, 0)
+        elif form.startswith(q) and len(q) >= 4 and len(q) >= 0.6 * len(form):
+            key = (1, len(form) - len(q))
+        else:
+            tol = tolerance(len(form))
+            if exact_only or not tol or abs(len(form) - len(q)) > tol:
+                continue
+            d = distance(q, form, tol)
+            if d > tol:
+                continue
+            key = (2, d)
+        if key < ranked.get(answer_id, (9, 0)):
+            ranked[answer_id] = key
+    return sorted(ranked, key=lambda aid: (ranked[aid], aid))[:limit]
+
+
 def match(text: str, forms: dict[str, tuple[int, bool]]) -> int | None:
     """forms : forme normalisée -> (id de réponse, exact_only). Renvoie l'id trouvé, ou None.
 

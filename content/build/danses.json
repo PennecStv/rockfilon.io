@@ -1,0 +1,2900 @@
+{
+ "id": "danses",
+ "prompt": "Cite une danse",
+ "categorie": "danse",
+ "built_at": "2026-12-24T22:35:35+00:00",
+ "answers": [
+  {
+   "display": "adumu",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adumu",
+    "danse des maasai",
+    "danse des masai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ahidous",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ahidou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "allemande",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "allemande"
+   ],
+   "exact": [
+    "allemande"
+   ]
+  },
+  {
+   "display": "an dro",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "an dro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "apsara",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "apsara",
+    "danse apsara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "attan",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "attan"
+   ],
+   "exact": [
+    "attan"
+   ]
+  },
+  {
+   "display": "aurresku",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aurresku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "avant-deux",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "avant deu"
+   ],
+   "exact": [
+    "avant deu"
+   ]
+  },
+  {
+   "display": "axé",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "axe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "azonto",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "azonto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bachata",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "bachata",
+    "bachata danse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "balboa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "balboa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "barynia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "barynia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "basse danse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "basse danse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bèlè",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bhangra",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "bhangra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bharatanatyam",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bharatanatyam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "biguine",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "beguine",
+    "biguine"
+   ],
+   "exact": [
+    "beguine"
+   ]
+  },
+  {
+   "display": "bikutsi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bikutsi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "black bottom",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "black bottom"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boléro",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "bolero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bomba",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bomba"
+   ],
+   "exact": [
+    "bomba"
+   ]
+  },
+  {
+   "display": "bon odori",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bon odori"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boogaloo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boogaloo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boogie-woogie",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "boogie",
+    "boogie woogie"
+   ],
+   "exact": [
+    "boogie"
+   ]
+  },
+  {
+   "display": "bourrée",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "bourree",
+    "bourree auvergnate"
+   ],
+   "exact": [
+    "bourree"
+   ]
+  },
+  {
+   "display": "branle",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "branle"
+   ],
+   "exact": [
+    "branle"
+   ]
+  },
+  {
+   "display": "breakdance",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "b boying",
+    "break",
+    "break dance",
+    "breakdance",
+    "breaking"
+   ],
+   "exact": []
+  },
+  {
+   "display": "buchaechum",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "buchaechum",
+    "danse des eventail"
+   ],
+   "exact": []
+  },
+  {
+   "display": "butō",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "buto",
+    "butoh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "C-walk",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "c walk",
+    "crip walk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cake-walk",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cake walk",
+    "cakewalk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canarie",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "canarie"
+   ],
+   "exact": [
+    "canarie"
+   ]
+  },
+  {
+   "display": "candombe",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "candombe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "capoeira",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "capoeira"
+   ],
+   "exact": []
+  },
+  {
+   "display": "caporales",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "caporale"
+   ],
+   "exact": [
+    "caporale"
+   ]
+  },
+  {
+   "display": "carmagnole",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "carmagnole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cercle circassien",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "cercle circassien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cha-cha-cha",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "cha cha",
+    "cha cha cha",
+    "chachacha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chacarera",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chacarera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chaconne",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "chaconne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cham",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cham"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chapelloise",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chapelloise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "charleston",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "charleston"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chenille",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "chenille"
+   ],
+   "exact": [
+    "chenille"
+   ]
+  },
+  {
+   "display": "claquettes",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "claquette",
+    "tap dance"
+   ],
+   "exact": [
+    "claquette",
+    "tap dance"
+   ]
+  },
+  {
+   "display": "clogging",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clog",
+    "clog dance",
+    "clog dancing",
+    "clogging"
+   ],
+   "exact": []
+  },
+  {
+   "display": "conga",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "conga"
+   ],
+   "exact": [
+    "conga"
+   ]
+  },
+  {
+   "display": "contact improvisation",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "contact improvisation"
+   ],
+   "exact": []
+  },
+  {
+   "display": "contredanse",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "contredanse"
+   ],
+   "exact": [
+    "contredanse"
+   ]
+  },
+  {
+   "display": "cotillon",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cotillon"
+   ],
+   "exact": [
+    "cotillon"
+   ]
+  },
+  {
+   "display": "coupé-décalé",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "coupe decale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courante",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "courante"
+   ],
+   "exact": [
+    "courante"
+   ]
+  },
+  {
+   "display": "cueca",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cueca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cumbia",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "cumba",
+    "cumbia"
+   ],
+   "exact": [
+    "cumba"
+   ]
+  },
+  {
+   "display": "czardas",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "csarda",
+    "czarda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dabké",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "dabka",
+    "dabke",
+    "dabkeh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dancehall",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "dancehall"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dandiya",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dandiya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse baroque",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "belle danse",
+    "danse baroque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse bollywood",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "bollywood",
+    "danse bollywood"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse classique",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "ballet",
+    "ballet classique",
+    "danse academique",
+    "danse classique",
+    "grand ballet"
+   ],
+   "exact": [
+    "ballet"
+   ]
+  },
+  {
+   "display": "danse contemporaine",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "danse contemporaine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse de la pluie",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "danse de la pluie",
+    "rite pour faire pleuvoir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des canards",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chicken dance",
+    "danse des canard",
+    "danse des petit canard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des ciseaux",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "danse des ciseau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des épées",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse des epee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des esprits",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse des esprit",
+    "ghost dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des sabres",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "danse des sabre",
+    "danse du sabre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des sept voiles",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse des sept voile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse des voladores",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "danse des voladore",
+    "voladore"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse du dragon",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "danse du dragon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse du lion",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "danse du lion"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse du mât",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "danse autour du mat",
+    "danse du mat",
+    "maypole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse du robot",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "danse du robot",
+    "robot",
+    "robotique"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse du serpent",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "danse du serpent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse du soleil",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "danse du soleil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse irlandaise",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "danse irlandaise",
+    "gigue irlandaise",
+    "riverdance",
+    "step irlandai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse K-pop",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "danse k pop",
+    "k pop dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse libre",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "danse libre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse moderne",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "danse moderne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse orientale",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "baladi",
+    "danse du ventre",
+    "danse orientale",
+    "raq sharqi"
+   ],
+   "exact": [
+    "baladi"
+   ]
+  },
+  {
+   "display": "danse serpentine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse serpentine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse sur glace",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "danse sur glace"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse-théâtre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse theatre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danse verticale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "danse aerienne",
+    "danse escalade",
+    "danse verticale",
+    "danse voltige"
+   ],
+   "exact": []
+  },
+  {
+   "display": "danzón",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danzon"
+   ],
+   "exact": [
+    "danzon"
+   ]
+  },
+  {
+   "display": "derviches tourneurs",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "danse des derviche",
+    "derviche tourneur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "diablada",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "diablada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "disco",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "disco"
+   ],
+   "exact": [
+    "disco"
+   ]
+  },
+  {
+   "display": "discofox",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "disco fox",
+    "discofox"
+   ],
+   "exact": []
+  },
+  {
+   "display": "dougie",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "dougie"
+   ],
+   "exact": [
+    "dougie"
+   ]
+  },
+  {
+   "display": "écossaise",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ecossaise"
+   ],
+   "exact": [
+    "ecossaise"
+   ]
+  },
+  {
+   "display": "eisa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "eisa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "eskista",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "eskista"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fandango",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "fandango"
+   ],
+   "exact": []
+  },
+  {
+   "display": "farandole",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "farandole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flamenco",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "flamenco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "footwork",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "footwork"
+   ],
+   "exact": []
+  },
+  {
+   "display": "forlane",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "forlane",
+    "furlana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "forró",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "forro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fox-trot",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "fox trot",
+    "foxtrot",
+    "slow fox",
+    "slowfox"
+   ],
+   "exact": []
+  },
+  {
+   "display": "french cancan",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "cancan",
+    "french cancan"
+   ],
+   "exact": [
+    "cancan"
+   ]
+  },
+  {
+   "display": "frevo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "frevo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gaillarde",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gaillarde"
+   ],
+   "exact": [
+    "gaillarde"
+   ]
+  },
+  {
+   "display": "galop",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "galop",
+    "galopade"
+   ],
+   "exact": [
+    "galop"
+   ]
+  },
+  {
+   "display": "garba",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "garba"
+   ],
+   "exact": [
+    "garba"
+   ]
+  },
+  {
+   "display": "gavotte",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "gavotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gigue",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "gigue"
+   ],
+   "exact": [
+    "gigue"
+   ]
+  },
+  {
+   "display": "go-go dance",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "go go dance",
+    "go go danceuse",
+    "go go dancing",
+    "gogo dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "guedra",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "guedra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gumboot",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gumboot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gwoka",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gwoka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "habanera",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "habanera",
+    "havanaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haka",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "haka",
+    "kapa haka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "halay",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "halay"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hanter dro",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hanter dro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hasapiko",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hasapiko",
+    "hassapiko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Highland fling",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "highland fling"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hip-hop",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "danse hip hop",
+    "hip hop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hoop dance",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "hoop dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hopak",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gopak",
+    "hopak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hora",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "hora"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hornpipe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hornpipe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "horo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "horo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "house dance",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "house",
+    "house dance"
+   ],
+   "exact": [
+    "house"
+   ]
+  },
+  {
+   "display": "huapango",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "huapango"
+   ],
+   "exact": []
+  },
+  {
+   "display": "huayno",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "huayno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hula",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "hula",
+    "hula hoop dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hully gully",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "hully gully"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hustle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hustle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hype",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "hype"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jabadao",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jabadao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jaipongan",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "jaipongan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jarabe tapatío",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "danse du chapeau mexicain",
+    "jarabe tapatio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "java",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "java"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jerk",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "jerk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jitterbug",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "jitterbug"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jive",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "jive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "joropo",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "joropo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jota",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "jota"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jumpstyle",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "jumpstyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kalamatianos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kalamatiano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kalenda",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "calenda",
+    "kalenda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kathak",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "kathak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kathakali",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "kathakali"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kazatchok",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "kasatchok",
+    "kazatchok",
+    "prisiadka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kecak",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "kecak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kizomba",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "kizomba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kochari",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kochari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kolo",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "kolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kompa",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "compa",
+    "kompa"
+   ],
+   "exact": [
+    "compa"
+   ]
+  },
+  {
+   "display": "kost ar c'hoad",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kost ar c hoad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "krakowiak",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cracovienne",
+    "krakowiak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "krump",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "krump"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kuchipudi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kuchipudi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kuduro",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "kuduro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kwassa kwassa",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kwassa kwassa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lakalaka",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lakalaka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lambada",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "lambada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lambeth walk",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "lambeth walk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ländler",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "laendler",
+    "landler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lap dance",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "danse contact",
+    "lap dance"
+   ],
+   "exact": [
+    "lap dance"
+   ]
+  },
+  {
+   "display": "laridé",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "laride"
+   ],
+   "exact": [
+    "laride"
+   ]
+  },
+  {
+   "display": "legong",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "legong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lezginka",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lezginka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "limbo",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "danse du limbo",
+    "limbo"
+   ],
+   "exact": [
+    "limbo"
+   ]
+  },
+  {
+   "display": "lindy hop",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "jitterbug swing",
+    "lindy",
+    "lindy hop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "line dance",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "country",
+    "danse country",
+    "danse en ligne",
+    "line dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "locking",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "locking"
+   ],
+   "exact": []
+  },
+  {
+   "display": "macarena",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "macarena"
+   ],
+   "exact": []
+  },
+  {
+   "display": "madison",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "madison"
+   ],
+   "exact": [
+    "madison"
+   ]
+  },
+  {
+   "display": "makossa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "makossa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "malambo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "malambo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maloya",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "maloya"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mambo",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "mambo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manipuri",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "manipuri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mapouka",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mapouka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maracatu",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "maracatu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marinera",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "marinera"
+   ],
+   "exact": [
+    "marinera"
+   ]
+  },
+  {
+   "display": "mashed potato",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mashed potato"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maxixe",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "maxixe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mazurka",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "mazur",
+    "mazurka",
+    "mazurka creole"
+   ],
+   "exact": [
+    "mazur"
+   ]
+  },
+  {
+   "display": "mbalax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mbalax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "menuet",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "menuet"
+   ],
+   "exact": [
+    "menuet"
+   ]
+  },
+  {
+   "display": "merengue",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "merengue",
+    "meringue"
+   ],
+   "exact": [
+    "meringue"
+   ]
+  },
+  {
+   "display": "milonga",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "milonga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "modern jazz",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "danse jazz",
+    "danse modern jazz",
+    "jazz",
+    "jazz danse",
+    "modern jazz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mohiniyattam",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "mohiniyattam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "morenada",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "morenada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moresque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mauresque",
+    "moresca",
+    "moresque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morris dance",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse morri",
+    "morri",
+    "morri dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moutya",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "montea",
+    "moutya"
+   ],
+   "exact": [
+    "montea"
+   ]
+  },
+  {
+   "display": "muiñeira",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "muineira"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mutxiko",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "mutxiko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ndombolo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ndombolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nihon buyō",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "nihon buyo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oberek",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oberek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "odissi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "odissi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "one-step",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "one step"
+   ],
+   "exact": []
+  },
+  {
+   "display": "otea",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "ote a",
+    "otea",
+    "tamoure",
+    "tamure"
+   ],
+   "exact": [
+    "tamure"
+   ]
+  },
+  {
+   "display": "pachanga",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pachanga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pantsula",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pantsula"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paso doble",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "paso",
+    "paso doble",
+    "pasodoble"
+   ],
+   "exact": []
+  },
+  {
+   "display": "passacaille",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "passacaille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "passepied",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "passepied"
+   ],
+   "exact": [
+    "passepied"
+   ]
+  },
+  {
+   "display": "pavane",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "pavane"
+   ],
+   "exact": [
+    "pavane"
+   ]
+  },
+  {
+   "display": "pericón",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "pericon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pizzica",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pizzica"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plena",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "plena"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plinn",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "plinn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pogo",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "pogo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pole dance",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "dance poteau",
+    "pole dance",
+    "pole dancing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polka",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "polka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "polonaise",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "polonaise"
+   ],
+   "exact": [
+    "polonaise"
+   ]
+  },
+  {
+   "display": "popping",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "popping"
+   ],
+   "exact": []
+  },
+  {
+   "display": "punta",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "punta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quadrille",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "quadrille",
+    "quadrille a la cour",
+    "quadrille creole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "quickstep",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "quickstep"
+   ],
+   "exact": []
+  },
+  {
+   "display": "reel",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "reel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "reggada",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "reggada"
+   ],
+   "exact": []
+  },
+  {
+   "display": "reggaeton",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "el perreo",
+    "perreo",
+    "reggaeton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ridée",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ridee"
+   ],
+   "exact": [
+    "ridee"
+   ]
+  },
+  {
+   "display": "rigaudon",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "rigaudon",
+    "rigodon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rock",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "be bop",
+    "bebop",
+    "rock",
+    "rock 4 temp",
+    "rock acrobatique",
+    "rock and roll",
+    "rock n roll",
+    "rock saute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "romvong",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ramvong",
+    "romvong"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rond de Saint-Vincent",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rond de saint vincent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ronde",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "ronde"
+   ],
+   "exact": [
+    "ronde"
+   ]
+  },
+  {
+   "display": "rondeau",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rondeau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rumba",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "rumba"
+   ],
+   "exact": [
+    "rumba"
+   ]
+  },
+  {
+   "display": "sabar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sabar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salpuri",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "salpuri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salsa",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "rueda de casino",
+    "salsa",
+    "salsa cubaine",
+    "salsa portoricaine"
+   ],
+   "exact": [
+    "salsa"
+   ]
+  },
+  {
+   "display": "saltarelle",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "saltarelle",
+    "saltarello"
+   ],
+   "exact": [
+    "saltarelle"
+   ]
+  },
+  {
+   "display": "saman",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saman"
+   ],
+   "exact": [
+    "saman"
+   ]
+  },
+  {
+   "display": "samba",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "samba",
+    "samba bresilienne"
+   ],
+   "exact": [
+    "samba"
+   ]
+  },
+  {
+   "display": "sarabande",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "sarabande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sardane",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "sardana",
+    "sardane"
+   ],
+   "exact": [
+    "sardane"
+   ]
+  },
+  {
+   "display": "saut basque",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "saut basque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "schuhplattler",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "schuhplattler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scottish",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "schottische",
+    "scottish"
+   ],
+   "exact": []
+  },
+  {
+   "display": "séga",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "sega"
+   ],
+   "exact": []
+  },
+  {
+   "display": "séguedille",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "seguedille",
+    "seguidilla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "semba",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "semba"
+   ],
+   "exact": [
+    "semba"
+   ]
+  },
+  {
+   "display": "sévillane",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "sevillana",
+    "sevillane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shag",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "shag"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shimmy",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "shimmy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shuffle",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cutting shape",
+    "melbourne shuffle",
+    "shuffle"
+   ],
+   "exact": [
+    "shuffle"
+   ]
+  },
+  {
+   "display": "sicilienne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sicilienne"
+   ],
+   "exact": [
+    "sicilienne"
+   ]
+  },
+  {
+   "display": "sirtaki",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "sirtaki",
+    "syrtaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "slow",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "colle serre",
+    "slow"
+   ],
+   "exact": []
+  },
+  {
+   "display": "smurf",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "smurf"
+   ],
+   "exact": [
+    "smurf"
+   ]
+  },
+  {
+   "display": "soukous",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "soukou",
+    "soukous"
+   ],
+   "exact": []
+  },
+  {
+   "display": "square dance",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "square dance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stepping",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stepping"
+   ],
+   "exact": []
+  },
+  {
+   "display": "strathspey",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "strathspey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "stroll",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "stroll"
+   ],
+   "exact": []
+  },
+  {
+   "display": "swing",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "swing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "syrtos",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "syrto"
+   ],
+   "exact": [
+    "syrto"
+   ]
+  },
+  {
+   "display": "tammurriata",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "tammurriata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tango",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "tango",
+    "tango argentin",
+    "tango danse",
+    "tango de salon",
+    "tango musette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarentelle",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "tarantella",
+    "tarentelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tecktonik",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "danse electro",
+    "electro",
+    "electro dance",
+    "tecktonik",
+    "tektonik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tinikling",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danse des bambou",
+    "tinikling"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tinku",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "tinku"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tourdion",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tordion",
+    "tourdion"
+   ],
+   "exact": [
+    "tordion"
+   ]
+  },
+  {
+   "display": "trepak",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "trepak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tsifteteli",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tsifteteli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "turfing",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "turfing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "turkey trot",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "turkey trot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tutting",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tutting"
+   ],
+   "exact": []
+  },
+  {
+   "display": "twerk",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "twerk",
+    "twerking"
+   ],
+   "exact": []
+  },
+  {
+   "display": "twist",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "twist"
+   ],
+   "exact": []
+  },
+  {
+   "display": "two-step",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "two step"
+   ],
+   "exact": []
+  },
+  {
+   "display": "valse",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "boston",
+    "valse",
+    "valse a troi temp",
+    "valse anglaise",
+    "valse lente",
+    "valse musette",
+    "valse viennoise"
+   ],
+   "exact": [
+    "boston",
+    "valse"
+   ]
+  },
+  {
+   "display": "varsovienne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "varsovienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "verbunkos",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "verbunko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "voguing",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "voguing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "volte",
+   "tier": 6,
+   "score": 0.25,
+   "forms": [
+    "volta",
+    "volte"
+   ],
+   "exact": [
+    "volta",
+    "volte"
+   ]
+  },
+  {
+   "display": "waacking",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "waacking",
+    "whacking"
+   ],
+   "exact": []
+  },
+  {
+   "display": "west coast swing",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "west coast swing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yangge",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "yangge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "yosakoi",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "yosakoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zaouli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zaouli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zapateado",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "zapateado"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zeibekiko",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "zeibekiko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zouglou",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "zouglou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zouk",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "zouk",
+    "zouk love"
+   ],
+   "exact": []
+  },
+  {
+   "display": "zumba",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "zumba"
+   ],
+   "exact": [
+    "zumba"
+   ]
+  },
+  {
+   "display": "zwiefacher",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "zwiefacher"
+   ],
+   "exact": []
+  }
+ ]
+}

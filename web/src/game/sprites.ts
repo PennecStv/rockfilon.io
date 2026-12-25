@@ -211,3 +211,54 @@ export const SPEAKER_OFF: SpriteDef = {
   ],
   colors: { s: "currentColor" },
 };
+
+// La foreuse : carter jaune à bandes de chantier, lampe, et une tarière dont la spirale tourne sur deux images.
+const DRILL_BODY = [
+  "...oooooo...",
+  "..oyyyyyyo..",
+  ".oyllyyyyyYo",
+  ".oyllyyyyyYo",
+  ".okyykyykyyo",
+  ".oYYYYYYYYYo",
+  "..oddmmddo..",
+];
+function auger(frame: number): SpriteDef {
+  const widths = [8, 8, 6, 6, 4, 4, 2, 2];
+  const cone = widths.map((w, r) => {
+    const x0 = 6 - w / 2;
+    let row = "";
+    for (let x = 0; x < 12; x++) {
+      if (x < x0 || x >= x0 + w) row += ".";
+      else if (w > 2 && (x === x0 || x === x0 + w - 1)) row += "o";
+      else row += (x + r + frame * 2) % 4 < 2 ? "s" : "d";
+    }
+    return row;
+  });
+  return {
+    rows: [...DRILL_BODY, ...cone, ".....ss.....", "......s....."],
+    colors: { o: "#1b120a", y: "#ffc65c", Y: "#c4842a", l: "#fff3c4", k: "#2a1f17", s: "#d7dde4", m: "#8b93a1", d: "#4a515c" },
+  };
+}
+export const DRILL = [auger(0), auger(1)];
+
+// Décor des couches, dessiné dans la roche et éclairé avec elle.
+export const ROOTS: SpriteDef = {
+  rows: ["..r....r..", "..r...r...", "...r.rr...", "...rr.r...", "..r...r...", ".r.....r..", "r.......r."],
+  colors: { r: "#2a1a10" },
+};
+export const BONE: SpriteDef = {
+  rows: [".oo......oo.", "obbo....obbo", ".obbbbbbbbo.", "obbo....obbo", ".oo......oo."],
+  colors: { o: "#5e4a3a", b: "#d9cbb0" },
+};
+export const AMMONITE: SpriteDef = {
+  rows: ["..ooooo..", ".oaaaaao.", "oaooooaao", "oaoaaoaao", "oaoaoaoao", "oaoaaaoao", "oaoooooao", ".oaaaaao.", "..ooooo.."],
+  colors: { o: "#4a4538", a: "#c9bf9f" },
+};
+export const CRYSTAL: SpriteDef = {
+  rows: ["...c....", "..ccl...", ".cccl.c.", ".ccll.cl", "cccllccl", "occcllco", ".oooooo."],
+  colors: { c: "#5fb8e0", l: "#d9f4ff", o: "#2c3642" },
+};
+export const EMBER: SpriteDef = {
+  rows: [".ff.", "fwwf", "fwwf", ".ff."],
+  colors: { f: "#ff7a26", w: "#ffe08a" },
+};

@@ -1,0 +1,672 @@
+# Rapport — Cite un peintre
+
+- id : `peintres` · rareté : **llm** · généré le 24/12/2026
+- **2053 réponses** valides, 5725 formes acceptées, 510 en correspondance exacte
+- pépite (béryl rouge) : **Séraphine Louis**
+- scores relus (CSV) appliqués : 2053
+
+## Répartition par palier
+
+| Palier | Minerai | Réponses | Part |
+|---|---|---|---|
+| 1 | Charbon | 6 | 0% |
+| 2 | Fer | 26 | 1% |
+| 3 | Or | 63 | 3% |
+| 4 | Émeraude | 154 | 8% |
+| 5 | Diamant | 1803 | 88% |
+| 6 | Béryl rouge | 1 | 0% |
+
+## Sans score (palier par défaut : milieu de tableau) (0)
+
+Rien à signaler.
+
+
+## Pièges à fautes de frappe → correspondance exacte exigée (414)
+
+- a chirico ↔ chirico
+- a chirico ↔ de chirico
+- aman ↔ amman
+- aman ↔ arman
+- amman ↔ arman
+- antoine pesne ↔ antoine pevsner
+- antonio benci ↔ antonio berni
+- appian ↔ appiani
+- auerbach ↔ feuerbach
+- bartholome ↔ bartolomeo
+- bauer ↔ bayer
+- bayer ↔ brayer
+- bayer ↔ mayer
+- beale ↔ peale
+- benson ↔ benton
+- berard ↔ beraud
+- berard ↔ gerard
+- beraud ↔ beroud
+- berni ↔ bernin
+- bernin ↔ bertin
+- bissiere ↔ bussiere
+- boticelli ↔ monticelli
+- botticeli ↔ botticini
+- botticelli ↔ monticelli
+- bramer ↔ brayer
+- brandl ↔ brandt
+- brown ↔ browne
+- brun ↔ bruni
+- c vanloo ↔ m van loo
+- c vanloo ↔ m vanloo
+- callet ↔ callot
+- camoin ↔ campin
+- capek ↔ capet
+- carpaccio ↔ carracci
+- carr ↔ carra
+- castagno ↔ castaigne
+- christo ↔ christu
+- colman ↔ cotman
+- corneille ↔ cornell
+- cossa ↔ costa
+- crepin ↔ repin
+- daddi ↔ gaddi
+- de boullogne ↔ de boulogne
+- de forbin ↔ de forli
+- de rosa ↔ di rosa
+- debre ↔ debret
+- decamp ↔ descamp
+- desjardin ↔ dujardin
+- ettinger ↔ metzinger
+- fader ↔ feder
+- ferrier ↔ perrier
+- filippino lippi ↔ filippo lippi
+- flandin ↔ flandrin
+- forain ↔ forbin
+- francesco del cossa ↔ francesco del rossi
+- francoi boucher ↔ francoi bouchot
+- gerson ↔ merson
+- giovanni bellini ↔ giovanni boldini
+- glaize ↔ gleize
+- gonzale ↔ gonzalez
+- gude ↔ guide
+- guillaumet ↔ guillaumin
+- hoch ↔ hooch
+- huber ↔ zuber
+- ivanovic ↔ jovanovic
+- jan bruegel i ↔ jan brueghel ii
+- jan brueghel i ↔ jan brueghel ii
+- jan i brueghel ↔ jan ii brueghel
+- janssen ↔ jansson
+- john marin ↔ john martin
+- jule dupre ↔ julien dupre
+- kassak ↔ kossak
+- kolar ↔ koler
+- lami ↔ lampi
+- lefebvre ↔ lefevre
+- lemoine ↔ lemoyne
+- lepine ↔ repine
+- liberman ↔ liebermann
+- luca cranach i ↔ luca cranach ii
+- manet ↔ monet
+- matsy ↔ metsy
+- mercie ↔ mercier
+- metsu ↔ metsy
+- meunier ↔ meynier
+- meunier ↔ muenier
+- michael ancher ↔ michael pacher
+- monet ↔ moret
+- moran ↔ morgan
+- nolan ↔ noland
+- paget ↔ puget
+- paul landon ↔ paul ranson
+- peake ↔ peale
+- pedersen ↔ peterssen
+- perov ↔ serov
+- peter blake ↔ peter blume
+- picot ↔ picou
+- pieter bruegel i ↔ pieter brueghel ii
+- pieter brueghel i ↔ pieter brueghel ii
+- pieter i bruegel ↔ pieter ii brueghel
+- pieter i brueghel ↔ pieter ii brueghel
+- raffaelli ↔ raffaello
+- ribera ↔ rivera
+- riley ↔ wiley
+- romano ↔ romany
+- salvati ↔ salviati
+- sand ↔ sandy
+- sandby ↔ sandy
+- segui ↔ seguin
+- steen ↔ stern
+- steen ↔ steven
+- thompson ↔ thomson
+- tichy ↔ zichy
+- van der heyden ↔ van der weyden
+- van dyck ↔ van eyck
+- van ruisdael ↔ van ruysdael
+- villon ↔ vollon
+- wiley ↔ willy
+- willem van de velde i ↔ willem van de velde ii
+- cabat ↔ mot courant « abat » (3.5/M)
+- abbey ↔ mot courant « abbe » (17.7/M)
+- mabuse ↔ mot courant « abuse » (3.6/M)
+- agache ↔ mot courant « agace » (4.6/M)
+- agasse ↔ mot courant « agisse » (3.7/M)
+- baine ↔ mot courant « aine » (8.8/M)
+- balla ↔ mot courant « alla » (36.1/M)
+- adler ↔ mot courant « aller » (592.4/M)
+- alber ↔ mot courant « aller » (592.4/M)
+- amaral ↔ mot courant « amiral » (8.4/M)
+- anige ↔ mot courant « ange » (34.8/M)
+- dantan ↔ mot courant « antan » (3.2/M)
+- apelle ↔ mot courant « appelle » (309.1/M)
+- apele ↔ mot courant « appele » (87.4/M)
+- ancher ↔ mot courant « archer » (1.8/M)
+- sargent ↔ mot courant « argent » (354.7/M)
+- carpentier ↔ mot courant « arpenter » (1.5/M)
+- carrache ↔ mot courant « arrache » (14.2/M)
+- garreta ↔ mot courant « arreta » (47.5/M)
+- atlan ↔ mot courant « atla » (1.5/M)
+- attiret ↔ mot courant « attire » (11.9/M)
+- dupre ↔ mot courant « aupre » (61.7/M)
+- laval ↔ mot courant « aval » (3.0/M)
+- hayez ↔ mot courant « ayez » (22.4/M)
+- bargue ↔ mot courant « bague » (21.1/M)
+- bazille ↔ mot courant « baille » (1.6/M)
+- lajoue ↔ mot courant « bajoue » (1.3/M)
+- bacon ↔ mot courant « balcon » (21.4/M)
+- braque ↔ mot courant « baraque » (17.0/M)
+- barbari ↔ mot courant « barbare » (3.7/M)
+- barye ↔ mot courant « barbe » (35.5/M)
+- caron ↔ mot courant « baron » (16.9/M)
+- bassan ↔ mot courant « bassin » (12.9/M)
+- wateau ↔ mot courant « bateau » (83.9/M)
+- blume ↔ mot courant « baume » (2.4/M)
+- bayard ↔ mot courant « bavard » (3.6/M)
+- belly ↔ mot courant « belle » (253.9/M)
+- bergh ↔ mot courant « berge » (5.3/M)
+- bergeret ↔ mot courant « bergere » (4.0/M)
+- bigot ↔ mot courant « bicot » (1.9/M)
+- millet ↔ mot courant « billet » (36.9/M)
+- gillot ↔ mot courant « billot » (1.4/M)
+- buson ↔ mot courant « bison » (1.6/M)
+- blanchard ↔ mot courant « blanchir » (2.2/M)
+- blake ↔ mot courant « blase » (1.5/M)
+- bloch ↔ mot courant « bloc » (21.3/M)
+- blondel ↔ mot courant « blonde » (19.2/M)
+- bonnat ↔ mot courant « bonnet » (10.6/M)
+- bonnier ↔ mot courant « bonnie » (3.3/M)
+- bodmer ↔ mot courant « boomer » (1.1/M)
+- potter ↔ mot courant « botter » (4.4/M)
+- boucher ↔ mot courant « bouche » (177.7/M)
+- bouchot ↔ mot courant « bouchon » (8.1/M)
+- couder ↔ mot courant « bouder » (1.5/M)
+- boullogne ↔ mot courant « bouillonne » (1.2/M)
+- fouquet ↔ mot courant « bouquet » (17.4/M)
+- baroche ↔ mot courant « broche » (4.1/M)
+- brouwer ↔ mot courant « brouter » (1.4/M)
+- royer ↔ mot courant « broyer » (1.8/M)
+- buren ↔ mot courant « bure » (1.9/M)
+- pillement ↔ mot courant « baillement » (1.8/M)
+- matisse ↔ mot courant « batisse » (4.1/M)
+- batoni ↔ mot courant « baton » (17.3/M)
+- benoi ↔ mot courant « beni » (7.6/M)
+- cabanel ↔ mot courant « cabane » (20.0/M)
+- chaba ↔ mot courant « caba » (2.9/M)
+- pacher ↔ mot courant « cacher » (54.8/M)
+- catena ↔ mot courant « cadena » (2.3/M)
+- claisse ↔ mot courant « caisse » (40.2/M)
+- calder ↔ mot courant « caler » (1.6/M)
+- calame ↔ mot courant « calme » (78.6/M)
+- palmer ↔ mot courant « calmer » (18.8/M)
+- champaigne ↔ mot courant « campagne » (71.7/M)
+- caravage ↔ mot courant « caravane » (7.7/M)
+- chatillon ↔ mot courant « carillon » (3.5/M)
+- carrey ↔ mot courant « carre » (14.3/M)
+- carpeau ↔ mot courant « carreau » (16.0/M)
+- carriera ↔ mot courant « carriere » (34.1/M)
+- corte ↔ mot courant « carte » (78.5/M)
+- chase ↔ mot courant « case » (6.9/M)
+- cassatt ↔ mot courant « cassait » (2.3/M)
+- masson ↔ mot courant « casson » (1.1/M)
+- … et 214 autres
+
+
+## Réponses absorbées par un alias de confiance (0)
+
+Rien à signaler.
+
+
+## Doublons fusionnés (même forme canonique) (939)
+
+- Karel Appel (Q152793) = Karel Appel
+- Johann Friedrich Overbeck (Q169311) = Johann Friedrich Overbeck
+- Joan Miró (Q152384) = Joan Miró
+- Emil Nolde (Q152788) = Emil Nolde
+- Georg Wenzeslaus von Knobelsdorff (Q65901) = Georg Wenzeslaus von Knobelsdorff
+- Joos van Cleve (Q153472) = Joos van Cleve
+- Jean Dubuffet (Q170076) = Jean Dubuffet
+- Niki de Saint Phalle (Q168704) = Niki de Saint Phalle
+- Joseph Beuys (Q153965) = Joseph Beuys
+- Thomas Eakins (Q214905) = Thomas Eakins
+- Mikhaïl Vroubel (Q215100) = Mikhaïl Vroubel
+- Léon Bakst (Q214666) = Léon Bakst
+- Otto Dix (Q153104) = Otto Dix
+- Grandma Moses (Q260683) = Grandma Moses
+- Rosemarie Trockel (Q65990) = Rosemarie Trockel
+- Oskar Fischinger (Q66245) = Oskar Fischinger
+- Giulio Romano (Q215305) = Giulio Romano
+- Felix Nussbaum (Q215572) = Felix Nussbaum
+- Hans von Aachen (Q152835) = Hans von Aachen
+- Pierre Auguste Cot (Q265665) = Pierre Auguste Cot
+- Oskar Kokoschka (Q154260) = Oskar Kokoschka
+- Anselm Kiefer (Q170344) = Anselm Kiefer
+- Kees van Dongen (Q170345) = Kees van Dongen
+- Diego Rivera (Q171128) = Diego Rivera
+- Ferdinand Hodler (Q214564) = Ferdinand Hodler
+- Anton Raphael Mengs (Q76718) = Anton Raphael Mengs
+- Josef Albers (Q170071) = Josef Albers
+- Akseli Gallen-Kallela (Q170068) = Akseli Gallen-Kallela
+- Gunta Stölzl (Q73085) = Gunta Stölzl
+- Joseph Wright of Derby (Q214062) = Joseph Wright of Derby
+- Mary Cassatt (Q173223) = Mary Cassatt
+- Léon Bonnat (Q170259) = Léon Bonnat
+- Antoine-Jean Gros (Q216999) = Antoine-Jean Gros
+- Alfred Sisley (Q175130) = Alfred Sisley
+- Albert Marquet (Q267858) = Albert Marquet
+- Rogier van der Weyden (Q68631) = Rogier van der Weyden
+- Jörg Immendorff (Q75858) = Jörg Immendorff
+- Michael Wolgemut (Q262771) = Michael Wolgemut
+- Josefa de Óbidos (Q269338) = Josefa de Óbidos
+- Frank Auerbach (Q215919) = Frank Auerbach
+- Charles Le Brun (Q271676) = Charles Le Brun
+- Jean Arp (Q153739) = Jean Arp
+- Albrecht Altdorfer (Q153746) = Albrecht Altdorfer
+- Émile Bernard (Q264193) = Émile Bernard
+- Valentin Serov (Q217128) = Valentin Serov
+- Toyen (Q271743) = Toyen
+- Norman Rockwell (Q271884) = Norman Rockwell
+- Pierre Puvis de Chavannes (Q216873) = Pierre Puvis de Chavannes
+- Oda Krohg (Q271470) = Oda Krohg
+- Marguerite Gérard (Q271484) = Marguerite Gérard
+- Yayoi Kusama (Q231121) = Yayoi Kusama
+- Giambattista Tiepolo (Q186202) = Giambattista Tiepolo
+- Louise Catherine Breslau (Q270629) = Louise Catherine Breslau
+- Francesco Hayez (Q223725) = Francesco Hayez
+- Antoine Watteau (Q183221) = Antoine Watteau
+- George Frederic Watts (Q183245) = George Frederic Watts
+- Victor Vasarely (Q154448) = Victor Vasarely
+- Lucian Freud (Q154594) = Lucian Freud
+- Jacob Jordaens (Q270658) = Jacob Jordaens
+- Victorine Meurent (Q271273) = Victorine Meurent
+- Sonia Delaunay (Q232972) = Sonia Delaunay
+- Marie Laurencin (Q233088) = Marie Laurencin
+- Andrea del Verrocchio (Q183458) = Andrea del Verrocchio
+- Matthias Grünewald (Q154338) = Matthias Grünewald
+- Odilon Redon (Q154349) = Odilon Redon
+- Dante Gabriel Rossetti (Q186748) = Dante Gabriel Rossetti
+- Fernando Botero (Q272877) = Fernando Botero
+- Anna Dorothea Therbusch (Q273126) = Anna Dorothea Therbusch
+- Max Ernst (Q154842) = Max Ernst
+- Kurt Schwitters (Q155158) = Kurt Schwitters
+- Canaletto (Q182664) = Canaletto
+- William Morris (Q182589) = William Morris
+- Georges Braque (Q153793) = Georges Braque
+- Carl Larsson (Q187310) = Carl Larsson
+- François Boucher (Q180932) = François Boucher
+- Asger Jorn (Q83578) = Asger Jorn
+- Raoul Hausmann (Q84503) = Raoul Hausmann
+- Charles Rennie Mackintosh (Q220703) = Charles Rennie Mackintosh
+- Simone Memmi de Sienne (Q221043) = Simone Martini
+- Dorothea Tanning (Q234324) = Dorothea Tanning
+- Paula Modersohn-Becker (Q234370) = Paula Modersohn-Becker
+- Marc Chagall (Q93284) = Marc Chagall
+- Sebastiano del Piombo (Q285423) = Sebastiano del Piombo
+- Giovanni Battista Piazzetta (Q282670) = Giovanni Battista Piazzetta
+- Stefan Lochner (Q290812) = Stefan Lochner
+- George Hendrik Breitner (Q289441) = George Hendrik Breitner
+- Henri Harpignies (Q187496) = Henri Harpignies
+- Honoré Daumier (Q187506) = Honoré Daumier
+- Remedios Varo Uranga (Q235275) = Remedios Varo Uranga
+- Georges Rouault (Q156128) = Georges Rouault
+- Domenico Ghirlandaio (Q191423) = Domenico Ghirlandaio
+- Giorgio De Chirico (Q156622) = Giorgio De Chirico
+- Jeanne Hébuterne (Q235605) = Jeanne Hébuterne
+- Adélaïde Labille-Guiard (Q235647) = Adélaïde Labille-Guiard
+- Martin Schongauer (Q155575) = Martin Schongauer
+- Théodore Géricault (Q184212) = Théodore Géricault
+- Franz von Defregger (Q78711) = Franz von Defregger
+- Rachel Ruysch (Q234385) = Rachel Ruysch
+- Marie Krøyer (Q273933) = Marie Krøyer
+- Carolus-Duran (Q274901) = Carolus-Duran
+- André Derain (Q156272) = André Derain
+- Henri Rousseau (Q156386) = Henri Rousseau
+- Henri de Toulouse-Lautrec (Q82445) = Henri de Toulouse-Lautrec
+- Louis Anquetin (Q287524) = Louis Anquetin
+- A. R. Penck (Q279088) = A. R. Penck
+- Piero di Cosimo (Q280851) = Piero di Cosimo
+- Irma Stern (Q281203) = Irma Stern
+- Jean-Michel Basquiat (Q155407) = Jean-Michel Basquiat
+- Jacques-Louis David (Q83155) = Jacques-Louis David
+- Josef Kriehuber (Q93804) = Josef Kriehuber
+- Lucas Cranach l'Ancien (Q191748) = Lucas Cranach l'Ancien
+- Bartolomé Esteban Murillo (Q192062) = Bartolomé Esteban Murillo
+- Paolo Uccello (Q192488) = Paolo Uccello
+- Henryk Siemiradzki (Q192544) = Henryk Siemiradzki
+- Evelyn De Morgan (Q235903) = Evelyn De Morgan
+- Anna Chromý (Q233590) = Anna Chromý
+- Jocelyn Barbara Hepworth (Q234109) = Jocelyn Barbara Hepworth
+- Nathalie Gontcharova (Q232391) = Nathalie Gontcharova
+- Judith Leyster (Q232423) = Judith Leyster
+- Suzanne Valadon (Q156889) = Suzanne Valadon
+- Fernand Léger (Q157183) = Fernand Léger
+- Spinello Aretino (Q287934) = Spinello Aretino
+- Enrique Simonet (Q94851) = Enrique Simonet
+- Ivana Kobilca (Q236878) = Ivana Kobilca
+- Helene Schjerfbeck (Q236985) = Helene Schjerfbeck
+- John Everett Millais (Q159606) = John Everett Millais
+- Damien Hirst (Q294326) = Damien Hirst
+- George Grosz (Q107194) = George Grosz
+- Hiroshige (Q200798) = Hiroshige
+- James Abbott McNeill Whistler (Q203643) = James Abbott McNeill Whistler
+- Max Švabinský (Q159074) = Max Švabinský
+- Viktor Vasnetsov (Q204138) = Viktor Vasnetsov
+- Lovis Corinth (Q157610) = Lovis Corinth
+- Maurice de Vlaminck (Q241098) = Maurice de Vlaminck
+- Le Bernin (Q160538) = Le Bernin
+- Antoni Tàpies (Q158099) = Antoni Tàpies
+- Francis Picabia (Q157321) = Francis Picabia
+- James Ensor (Q158840) = James Ensor
+- Jan Steen (Q205863) = Jan Steen
+- Sophie Gengembre Anderson (Q237758) = Sophie Gengembre Anderson
+- Uemura Shōen (Q275018) = Uemura Shōen
+- Agnes Martin (Q275610) = Agnes Martin
+- Yaacov Agam (Q276030) = Yaacov Agam
+- Joshua Reynolds (Q194402) = Joshua Reynolds
+- Jeff Koons (Q297525) = Jeff Koons
+- Sidney Paget (Q239144) = Sidney Paget
+- Édouard Vuillard (Q239394) = Édouard Vuillard
+- Rosa Bonheur (Q241732) = Rosa Bonheur
+- Karl Schmidt-Rottluff (Q161143) = Karl Schmidt-Rottluff
+- Horace Vernet (Q161145) = Horace Vernet
+- Lawrence Alma-Tadema (Q240526) = Lawrence Alma-Tadema
+- Andrea del Castagno (Q240737) = Andrea del Castagno
+- William Turner (Q159758) = William Turner
+- David Hockney (Q159907) = David Hockney
+- Peter Lely (Q161336) = Peter Lely
+- Frédéric Bazille (Q207298) = Frédéric Bazille
+- Berthe Morisot (Q105320) = Berthe Morisot
+- Max Pechstein (Q162105) = Max Pechstein
+- Marlene Dumas (Q260617) = Marlene Dumas
+- Chaïm Soutine (Q160141) = Chaïm Soutine
+- Nicolas Roerich (Q208993) = Nicolas Roerich
+- Cy Twombly (Q159566) = Cy Twombly
+- William Holman Hunt (Q211763) = William Holman Hunt
+- Fritz von Uhde (Q210201) = Fritz von Uhde
+- Émile Friant (Q207755) = Émile Friant
+- Anna Ancher (Q253446) = Anna Ancher
+- Sophie Taeuber-Arp (Q254395) = Sophie Taeuber-Arp
+- Anders Zorn (Q206820) = Anders Zorn
+- László Moholy-Nagy (Q160448) = László Moholy-Nagy
+- Carel van Mander (Q206173) = Carel van Mander
+- Marie-Guillemine Benoist (Q118810) = Marie-Guillemine Benoist
+- Pietro Lorenzetti (Q309635) = Pietro Lorenzetti
+- Mark Rothko (Q160149) = Mark Rothko
+- Theo van Doesburg (Q160422) = Theo van Doesburg
+- Hans Baldung (Q164696) = Hans Baldung
+- Yves Tanguy (Q164720) = Yves Tanguy
+- Johan Christian Dahl (Q164735) = Johan Christian Dahl
+- Frankétienne (Q162778) = Frankétienne
+- François Gérard (Q163543) = François Gérard
+- Desmond Morris (Q311132) = Desmond Morris
+- Benozzo Gozzoli (Q248615) = Benozzo Gozzoli
+- Louise Bourgeois (Q159409) = Louise Bourgeois
+- Jean Fouquet (Q311398) = Jean Fouquet
+- Stanisław Wyspiański (Q312627) = Stanisław Wyspiański
+- Frederic Leighton (Q160252) = Frederic Leighton
+- Vladimir Tatline (Q310320) = Vladimir Tatline
+- Henri Fantin-Latour (Q310715) = Henri Fantin-Latour
+- Maurice Utrillo (Q108301) = Maurice Utrillo
+- Guido Reni (Q109061) = Guido Reni
+- Théodore Rousseau (Q310025) = Théodore Rousseau
+- Robert Rauschenberg (Q164358) = Robert Rauschenberg
+- Johann Heinrich Füssli (Q122382) = Johann Heinrich Füssli
+- Amedeo Modigliani (Q120993) = Amedeo Modigliani
+- Thomas Lawrence (Q312096) = Thomas Lawrence
+- Alexandra Exter (Q242121) = Alexandra Exter
+- Maria Helena Vieira da Silva (Q242399) = Maria Helena Vieira da Silva
+- Johannes Itten (Q123138) = Johannes Itten
+- Francisco de Zurbarán (Q209615) = Francisco de Zurbarán
+- Vassili Sourikov (Q110228) = Vassili Sourikov
+- Jean-Honoré Fragonard (Q127171) = Jean-Honoré Fragonard
+- … et 739 autres
+
+
+## Alias Wikidata ignorés (déjà pris) (2)
+
+- « peale » (Titian Ramsay Peale) déjà pris par Charles Willson Peale
+- « tiepolo » (Giandomenico Tiepolo) déjà pris par Giambattista Tiepolo
+
+
+## Écartées : source d'enrichissement, absentes de la liste de référence (576)
+
+- ANOHNI
+- Abby Martin
+- Abdülmecit II
+- Adolfo Pérez Esquivel
+- Adrian Smith
+- Adélaïde d'Anhalt-Dessau
+- Agatharchos
+- Ai Qing
+- Ai Weiwei
+- Al Oerter
+- Alan Bean
+- Albert Uderzo
+- Albert de Saxe-Cobourg-Gotha
+- Aleister Crowley
+- Alejandro Jodorowsky
+- Aleksandr Adabachian
+- Alexandre Brioullov
+- Alexandre Ptouchko
+- Alexeï Khomiakov
+- Alexeï Leonov
+- Alf Sjöberg
+- Alfonso Daniel Rodríguez Castelao
+- Alfred Edmund Brehm
+- Alfred Freddy Krupa
+- Alfred Kubin
+- Ali Zafar
+- Alia Shawkat
+- Alice du Royaume-Uni
+- Alix de Hesse-Darmstadt
+- Allan Kaprow
+- Alma Mahler
+- Alphonse Allais
+- Andreï Kolkoutine
+- Andreï Voronikhine
+- Andreï Voznessenski
+- Andrzej Wajda
+- André-Charles Boulle
+- Angela Hitler
+- Anna Maria Sibylla Merian
+- Anne Claude de Caylus
+- Anne Marie de Schurman
+- Anne de Hanovre
+- Anni Albers
+- Anouk Grinberg
+- Anthony Hopkins
+- Antigone de Caryste
+- Antonin Artaud
+- Antony Gormley
+- Apollodore
+- Ara Chiraz
+- Ari Behn
+- Ariana Richards
+- Arif Məlikov
+- Armin Mueller-Stahl
+- Arnold Schönberg
+- Arnolfo di Cambio
+- Arnulf Øverland
+- Arthur Danto
+- August Strindberg
+- Auguste Bartholdi
+- Auguste Rodin
+- Austen Henry Layard
+- Barbara Bodichon
+- Barry Humphries
+- Beatrix Potter
+- Behzad
+- Bei Dao
+- Benjamin Henry Latrobe
+- Bernhard zur Lippe Biesterfeld
+- Bernie Casey
+- Bernie Taupin
+- Bhimrao Ramji Ambedkar
+- Blanka Teleki
+- Bob Dylan
+- Bob Wilson
+- Boris Efimov
+- Boris Vian
+- Branwell Brontë
+- Brassaï
+- Brian Eno
+- Burt Young
+- Cabu
+- Camille Claudel
+- Camilo Sesto
+- Captain Beefheart
+- Carl Andre
+- Carl Gustav Jung
+- Carl Ludwig Engel
+- Carl Skottsberg
+- Carlos Latuff
+- Carlos Moedas
+- Caroline-Louise de Hesse-Darmstadt
+- Catherine de Bologne
+- Cecil Beaton
+- Ceija Stojka
+- Chaim Topol
+- Charb
+- Charles Addams
+- Charles Alexandre Lesueur
+- Charles Bell
+- Charles Ier de Portugal
+- Charles Trenet
+- Charles de Belgique
+- Charlotte Bonaparte
+- Charly García
+- Chiyo-ni
+- Christine de Suède
+- Chögyam Trungpa Rinpoché
+- Cixi
+- Claes Oldenburg
+- Clara Westhoff
+- Clarice Lispector
+- Claude Cahun
+- Clive Dunn
+- Colossus
+- Congo
+- Constance Markievicz
+- Constantin Brâncuși
+- Constantin Rafinesque
+- Consuelo de Saint-Exupéry
+- Cyprian Kamil Norwid
+- Cyril Norman Hinshelwood
+- César Baldaccini
+- D. H. Lawrence
+- Dagmar de Danemark
+- Daniel Johnston
+- Danwon
+- Dany Laferrière
+- Daria Werbowy
+- Dario Fo
+- David Bowie
+- David Lynch
+- David Storey
+- Dennis Hopper
+- Diamanda Galás
+- Dino Buzzati
+- Djuna Barnes
+- Dolly Buster
+- Don S. Davis
+- Donatello
+- Donna Williams
+- Dora Maar
+- Dora d’Istria
+- Duncan Regehr
+- E. E. Cummings
+- Edi Rama
+- Edith Durham
+- Eduardo Chillida
+- Edward Rydz-Śmigły
+- Elena Polenova
+- Elke Sommer
+- Elsa Beskow
+- Elsa von Freytag-Loringhoven
+- Emma Andiyevska
+- Emma Orczy
+- Emmanuel Frémiet
+- Enki Bilal
+- Eoudong
+- Erich Weinert
+- Ernest II de Saxe-Cobourg et Gotha
+- Ernesto Cardenal
+- Ernesto Sábato
+- Ernst Theodor Amadeus Hoffmann
+- Eugen Schüfftan
+- Eugène Boch
+- Evel Knievel
+- Farida d'Égypte
+- Felix Timmermans
+- Ferdinand Bauer
+- Ferdinand II de Portugal
+- Fernando Arrabal
+- Fernando del Paso
+- Francesco Redi
+- Franco Battiato
+- Françoise Gilot
+- Freddie Mercury
+- Frederick Rolfe
+- Frederick William Beechey
+- Friedrich Dürrenmatt
+- Frithjof Schuon
+- Fritz Reuter
+- Frédéric François V de Mecklembourg-Schwerin
+- Frédéric d'York
+- Fyodor Khitruk
+- Félix Mendelssohn Bartholdy
+- Gary Ridgway
+- Genco Gülan
+- Georg Dionysius Ehret
+- George Gershwin
+- George Maciunas
+- George W. Bush
+- George William Russell
+- Georges Courteline
+- Georges Moustaki
+- Georges Wolinski
+- Gertrude Jekyll
+- Giacomo Quarenghi
+- Gianfranco Ferré
+- Giannino Castiglioni
+- Giovanni Battista Piranesi
+- … et 376 autres
+
+
+## Scores CSV sans réponse correspondante (0)
+
+Rien à signaler.
+
+
+## Exclues (0)
+
+Rien à signaler.
+
+
+## Exemples par palier (30 au plus, du plus connu au plus rare)
+
+**1. Charbon** — Pablo Picasso (1.00), Claude Monet (0.99), Léonard de Vinci (0.99), Vincent van Gogh (0.99), Auguste Renoir (0.97), Salvador Dalí (0.97)
+
+**2. Fer** — Michel-Ange (0.96), Paul Cézanne (0.96), Édouard Manet (0.95), Henri Matisse (0.94), Paul Gauguin (0.94), Rembrandt (0.94), Edgar Degas (0.93), Eugène Delacroix (0.93), Andy Warhol (0.92), Frida Kahlo (0.92), Henri de Toulouse-Lautrec (0.92), Raphaël (0.92), René Magritte (0.92), Sandro Botticelli (0.92), Francisco de Goya (0.91), Gustav Klimt (0.91), Johannes Vermeer (0.91), Marc Chagall (0.91), Amedeo Modigliani (0.90), Camille Pissarro (0.90), Le Caravage (0.90), Edvard Munch (0.90), Gustave Courbet (0.90), Joan Miró (0.90), Pierre Paul Rubens (0.90), Vassily Kandinsky (0.90)
+
+**3. Or** — Georges Seurat (0.88), Diego Vélasquez (0.87), Piet Mondrian (0.87), Banksy (0.86), Pieter Brueghel l'Ancien (0.86), Georges Braque (0.85), Jean-Michel Basquiat (0.85), Edward Hopper (0.84), Le Greco (0.84), Jean-François Millet (0.84), Pierre Soulages (0.84), Antoine Watteau (0.82), Camille Corot (0.82), Egon Schiele (0.82), Giotto (0.82), Gustave Caillebotte (0.82), Marcel Duchamp (0.82), William Turner (0.82), Alphonse Mucha (0.80), Francis Bacon (0.80), Hokusai (0.80), Mark Rothko (0.80), Pierre Bonnard (0.80), Roy Lichtenstein (0.80), Élisabeth Vigée Le Brun (0.78), Max Ernst (0.78), Antoine van Dyck (0.76), Gustave Moreau (0.76), Maurice de Vlaminck (0.76), Paul Véronèse (0.76)
+
+**4. Émeraude** — Caspar David Friedrich (0.74), Andrea Mantegna (0.72), Jean Dubuffet (0.72), Francis Picabia (0.70), Piero della Francesca (0.70), William Blake (0.68), Francisco de Zurbarán (0.66), Marie Laurencin (0.66), William Bouguereau (0.66), Franz Marc (0.64), Dante Gabriel Rossetti (0.62), Henri Fantin-Latour (0.62), Maurice Denis (0.62), Albert Marquet (0.60), Damien Hirst (0.60), John Everett Millais (0.60), Rogier van der Weyden (0.60), Friedensreich Hundertwasser (0.58), Alexander Calder (0.55), Le Corrège (0.55), Giorgio Morandi (0.55), Jacob Jordaens (0.55), Louis Le Nain (0.55), Théodore Rousseau (0.55), August Macke (0.50), Félicien Rops (0.50), Jacob van Ruisdael (0.50), Jean-Michel Folon (0.50), Moïse Kisling (0.50), Pontormo (0.50)
+
+**5. Diamant** — Simon Vouet (0.48), Ivan Chichkine (0.40), Agnolo Gaddi (0.30), Alexis Simon Belle (0.30), Anna Ostroumova-Lebedeva (0.30), Auguste-Barthélemy Glaize (0.30), Carel van Mander (0.30), Charles Rennie Mackintosh (0.30), Daniele da Volterra (0.30), Emil Orlík (0.30), Ferdinand Bol (0.30), Frank Auerbach (0.30), Georges Valmier (0.30), Gustave Courtois (0.30), Henri Rouart (0.30), Jacob van Schuppen (0.30), Jean-Baptiste Descamps (0.30), Jean Victor Schnetz (0.30), Joseph Aved (0.30), Julius Schnorr von Carolsfeld (0.30), Léonard Limosin (0.30), Luca Cambiaso (0.30), Marie-Geneviève Bouliard (0.30), Mikhaïl Nesterov (0.30), Oswaldo Guayasamin (0.30), Philipp Otto Runge (0.30), Renato Guttuso (0.30), Sharaku (0.30), Thomas Girtin (0.30), Vladimir Veličković (0.30)
+
+**6. Béryl rouge** — Séraphine Louis (0.60)

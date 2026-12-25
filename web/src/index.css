@@ -133,3 +133,29 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* halo des gemmes à la révélation : anneaux nets plutôt qu'un flou */
+.ore-glow {
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--glow) 50%, transparent) 0 18%,
+    color-mix(in srgb, var(--glow) 28%, transparent) 18% 33%,
+    color-mix(in srgb, var(--glow) 12%, transparent) 33% 50%,
+    transparent 50%
+  );
+  animation: glow-pulse 1.2s steps(3) infinite alternate;
+}
+@keyframes glow-pulse {
+  from { transform: scale(0.9); }
+  to { transform: scale(1.1); }
+}
+
+/* poussière qui tombe dans la lumière de l'accueil */
+@keyframes dust-fall {
+  from { transform: translateY(-20px); opacity: 0; }
+  20% { opacity: 1; }
+  to { transform: translateY(120px); opacity: 0; }
+}
+.dust {
+  animation: dust-fall 4s steps(24) infinite;
+}

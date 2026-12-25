@@ -1,0 +1,11 @@
+id: fromages
+prompt: "Cite un fromage"
+categorie: cuisine
+sources:
+  # Wikidata est pauvre et bruité sur les fromages (« fromage à pâte pressée », libellés en VO) : il a servi
+  # à vérifier l'exhaustivité (fromages dont le pays d'origine est la France, et tous ceux à 6 sitelinks ou plus).
+  - type: liste_manuelle
+    fichier: extras/fromages.txt
+rarete: llm
+pepite: "Casu marzu"  # à valider : fromage sarde affiné par des larves vivantes, interdit à la vente ; autre piste : Vieux-Boulogne, élu fromage le plus odorant du monde
+# Refusées : « fromage », les marques de laiterie (Président, Société, Lactel, Cœur de Lion, Le Rustique…)

@@ -1,0 +1,370 @@
+# Marques automobiles, actuelles et disparues, du monde entier. Format : libellé | alias.
+# Établie à la main en s'aidant de Wikidata (constructeurs Q786820 de plus de 15 sitelinks) comme liste
+# de contrôle : la classe y mêle groupes, filiales, usines, carrossiers et fabricants de bus.
+# Refusés (à relire) : groupes sans marque propre (General Motors, Stellantis, PSA), modèles
+# (2CV, Golf, Corvette, Mustang), marques de camions ou de motos seulement (Scania, Iveco, Ducati, Yamaha),
+# marques obscures au nom de mot courant (Standard, Tank, Noble, Bond) : diamant offert au hasard.
+
+# France
+Renault
+Peugeot
+Citroën
+DS | DS Automobiles
+Alpine | Alpine Renault
+Bugatti
+Simca
+Talbot | Talbot-Lago
+Panhard | Panhard et Levassor
+Matra | Matra Automobile
+Ligier
+Aixam
+Microcar
+Chatenet
+Bellier
+Venturi
+Gordini
+Hispano-Suiza | Hispano
+Delahaye
+Facel Vega | Facel-Vega | Facel
+Delage
+Hotchkiss
+De Dion-Bouton | De Dion
+Salmson
+Amilcar
+Voisin | Avions Voisin
+Berliet
+Rosengart
+Lorraine-Dietrich | De Dietrich
+Chenard-Walcker | Chenard et Walcker
+Clément-Bayard
+Mathis
+Mega
+Darracq
+Mors
+Unic
+Deutsch-Bonnet | DB
+René Bonnet
+Monica
+Hommell
+PGO
+Matford
+JDM | JDM Simpa
+Teilhol
+Bucciali
+Hopium
+Tracta
+
+# Allemagne
+Volkswagen | VW | Volks
+Mercedes-Benz | Mercedes | Benz | Daimler-Benz
+BMW
+Audi
+Porsche
+Opel
+Smart
+Maybach | Mercedes-Maybach
+AMG | Mercedes-AMG
+Trabant
+Wartburg
+NSU
+Borgward
+DKW
+Auto Union
+Brabus
+Alpina
+Messerschmitt
+Horch
+Wanderer
+Ruf
+Adler
+Heinkel
+Amphicar
+Wiesmann
+Glas
+Hanomag
+Gumpert | Apollo
+Lloyd
+Artega
+Bitter
+Goliath
+Hansa
+Isdera
+Melkus
+Veritas
+Gutbrod
+Stoewer
+Fuldamobil
+
+# Italie
+Ferrari
+Fiat
+Lamborghini | Lambo
+Alfa Romeo | Alfa
+Maserati
+Lancia
+Abarth
+Pagani
+Autobianchi
+De Tomaso
+Pininfarina | Automobili Pininfarina
+Innocenti
+Iso | Iso Rivolta
+Isotta Fraschini
+Bianchi
+Bizzarrini
+Cisitalia
+Dallara
+OSCA
+Siata
+Itala
+ATS
+Moretti
+Casalini
+Grecav
+Ceirano
+Diatto
+Ansaldo
+Stanguellini
+Cizeta
+Giannini
+
+# Royaume-Uni
+Rolls-Royce | Rolls
+Jaguar | Jag
+Land Rover
+Aston Martin
+Mini
+Bentley
+Lotus
+McLaren
+Range Rover
+Ineos
+MG | Morris Garages | MG Motor
+Austin
+Triumph
+Rover
+Vauxhall
+Morgan
+Morris
+Austin-Healey | Healey
+TVR
+Caterham
+AC | AC Cars
+Daimler
+Sunbeam
+Jensen
+Hillman
+Riley
+Lagonda
+Reliant
+Humber
+Wolseley
+Ariel
+Bristol
+Singer
+Ginetta
+Marcos
+Alvis
+Vanden Plas
+Lanchester
+Armstrong Siddeley
+Frazer Nash
+Peel
+Napier
+Allard
+Lister
+Jowett
+Invicta
+Radical
+Elva
+Gordon-Keeble
+Lea-Francis
+BAC
+
+# Europe du Nord, Benelux, Suisse
+Volvo
+Saab
+Koenigsegg
+Polestar
+DAF
+Spyker
+Donkervoort
+Minerva
+Sbarro
+Monteverdi
+FN
+Imperia | Impéria
+Rinspeed
+Microlino
+Zenvo
+
+# Europe du Sud et de l'Est, Turquie, Iran
+SEAT
+Škoda
+Dacia
+Cupra
+Lada | VAZ | AvtoVAZ | Jigouli
+Zastava | Yugo
+Moskvitch
+GAZ | Volga
+Tatra
+UAZ
+ZIL | ZIS
+Togg
+Rimac
+FSO | Polonez
+Polski Fiat
+Pegaso
+Praga
+ARO
+ZAZ | Zaporojets
+Aurus
+Laurin & Klement | Laurin et Klement
+Oltcit
+Iran Khodro | Paykan
+Marussia
+Aero
+Velorex
+Izh | IJ
+Anadol
+Saipa
+Biscúter
+Tramontana
+
+# États-Unis
+Ford
+Tesla
+Chevrolet | Chevy
+Jeep
+Cadillac
+Dodge
+Chrysler
+Hummer
+DeLorean
+Pontiac
+Lincoln
+Buick
+GMC
+Ram
+Plymouth
+Oldsmobile
+Studebaker
+Shelby | Shelby American
+Packard
+Mercury
+Willys | Willys-Overland
+Rivian
+AMC | American Motors
+Hudson
+Duesenberg
+Saturn
+Lucid | Lucid Motors
+Fisker
+DeSoto
+Tucker
+Edsel
+Rambler
+Nash
+Cord
+Checker
+Kaiser
+Auburn
+Pierce-Arrow
+Hennessey
+Czinger
+Saleen
+Stutz
+Eagle
+LaSalle
+SSC
+Panoz
+Faraday Future
+REO
+Stanley | Stanley Steamer
+Excalibur
+Geo
+International Harvester
+Mosler
+Hupmobile
+Graham-Paige
+Detroit Electric
+Crosley
+Marmon
+Oakland
+
+# Japon, Corée
+Toyota
+Nissan
+Honda
+Mazda
+Suzuki
+Kia
+Hyundai
+Mitsubishi
+Subaru
+Lexus
+Daewoo
+Daihatsu
+Datsun
+SsangYong | KGM | KG Mobility
+Isuzu
+Infiniti
+Genesis
+Acura
+Samsung | Renault Samsung
+Scion
+Mitsuoka
+
+# Chine
+BYD
+Xiaomi
+Geely
+NIO | Nio
+Leapmotor
+Lynk & Co | Lynk and Co
+Xpeng
+Chery
+Great Wall | Great Wall Motors
+Hongqi
+Zeekr
+Haval
+Dongfeng
+Omoda
+Li Auto
+Aiways
+Ora
+Jaecoo
+FAW
+BAIC
+JAC
+Changan
+Seres
+Wuling
+Wey
+Brilliance
+GAC
+Voyah
+Denza
+Jetour
+Avatr
+Yangwang
+Exeed
+Haima
+Qoros
+Baojun
+
+# Inde, Asie du Sud-Est, Océanie, Afrique, Amérique latine
+Tata | Tata Motors
+Mahindra
+Maruti | Maruti Suzuki
+Holden
+VinFast
+Hindustan | Hindustan Motors
+Proton
+Perodua
+Laraki
+W Motors
+Luxgen
+Gurgel
+Troller
+Mastretta

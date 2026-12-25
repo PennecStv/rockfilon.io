@@ -1,0 +1,124 @@
+# Langues : liste de confiance, complétée par Wikidata (voir langues-du-monde.yaml). Format : libellé | alias.
+# Règle : une variante nationale ou un état ancien d'une langue (« anglais américain », « vieil anglais »,
+# « arabe marocain ») est un alias de la langue, pour ne pas valoir plus qu'elle. Les langues distinctes
+# qui portent leur propre nom (catalan, ourdou, flamand, dari) restent des réponses à part.
+# Refusés : « patois », « argot », « verlan », gentilés sans langue propre (« belge », « suisse », « américain »).
+
+# Grandes langues et leurs variantes
+anglais | anglais américain | anglais britannique | anglais australien | anglais canadien | vieil anglais | moyen anglais | anglo-saxon
+français | ancien français | moyen français | vieux français | langue d'oïl
+espagnol | castillan
+allemand | haut allemand | vieux haut-allemand | allemand de Pennsylvanie
+italien
+chinois | mandarin | mandarin standard | chinois mandarin | chinois classique | putonghua
+cantonais | dialecte cantonais | chinois cantonais
+wu | shanghaïen
+minnan | hokkien
+arabe | arabe littéraire | arabe dialectal | darija | arabe égyptien | arabe marocain | arabe algérien | arabe tunisien | arabe libanais | arabe syrien | arabe levantin | arabe du Golfe | arabe mésopotamien | hassanya
+portugais | portugais brésilien | portugais du Brésil | brésilien
+russe | vieux russe
+japonais | ancien japonais
+grec | grec moderne | grec pontique
+grec ancien | koinè | mycénien | grec mycénien
+latin | latin vulgaire | latin classique | bas latin
+hébreu | hébreu biblique | hébreu moderne | ivrit
+néerlandais | hollandais
+flamand | néerlandais flamand | flamand occidental | flamand de France
+norvégien | bokmål | nynorsk
+turc | turc ottoman | ottoman | vieux-turc
+persan | farsi | vieux-perse | moyen-perse | pehlevi
+sanskrit | sanscrit | sanskrit védique | védique
+hindi | hindi des Fidji
+roumain | moldave
+tatar | tatar de Crimée
+mari | mari des montagnes
+irlandais | vieil irlandais
+arménien | arménien occidental
+malais | malaisien
+albanais | guègue | tosque
+asturien | astur-léonais
+gotique | gotique de Crimée
+māori | maori des îles Cook
+alémanique | suisse allemand | schwytzertütsch | schwyzerdütsch
+catalan | valencien
+vieux-slave | slavon | slavon d'église
+vieux norrois | norrois | norois
+tagalog | filipino | pilipino
+bosnien | bosniaque
+same | sami | lapon | same du Nord | same du Sud | same de Lule | same d'Inari | same de Kildin | same skolt | same de Ter | same de Pite | same d'Akkala | same d'Ume
+frison | frison occidental | frison septentrional | frison saterlandais
+sorabe | haut-sorabe | bas-sorabe | wende
+langue des signes | LSF | langue des signes française | langue des signes américaine | ASL | langue des signes britannique | langue des signes italienne | langue des signes néo-zélandaise | langue des signes nicaraguayenne | langage des signes
+créole | créole haïtien | créole réunionnais | créole martiniquais | créole guadeloupéen | créole guyanais | créole antillais | créole mauricien | créole seychellois | créole jamaïcain | kreyòl
+berbère | amazighe | tamazight | tamazight du Maroc central | langues berbères
+touareg | tamasheq | tamacheq | tamajaq | langues touarègues
+tokharien | langues tokhariennes
+illyrien | langues illyriennes
+bicol | langues bicol
+maya | maya yucatèque | yucatèque
+rohingya | langue rohingya
+limbourgeois | langue limbourgeoise
+interlingue | occidental
+égyptien ancien | égyptien | ancien égyptien
+akkadien | babylonien
+inuktitut | inuit | esquimau
+nahuatl | aztèque
+swahili | kiswahili
+judéo-espagnol | ladino | djudezmo
+
+# Langues régionales de France (métropole et outre-mer)
+breton
+basque | euskara
+corse
+occitan | langue d'oc
+provençal
+gascon
+béarnais
+languedocien
+auvergnat
+limousin
+niçois | nissart
+vivaro-alpin
+alsacien
+francique lorrain | francique | platt | platt lorrain
+lorrain | roman lorrain
+champenois
+picard | ch'ti | chti | ch'timi | rouchi
+normand | cauchois
+gallo
+poitevin-saintongeais | poitevin | saintongeais
+bourguignon | morvandiau
+franc-comtois
+savoyard
+tahitien
+marquisien
+wallisien
+futunien
+drehu
+nengone
+paicî
+ajië
+shimaoré | mahorais
+kibushi
+
+# Langues amérindiennes et autres, absentes de la sélection Wikidata ou sous un libellé peu usuel
+hmong
+lakota | sioux
+apache
+comanche
+mohawk
+quenya | elfique  # langue construite de Tolkien
+dothraki  # langue construite de Game of Thrones
+
+# Langues d'Afrique francophone et de Guyane connues en France, sous la sélection Wikidata
+malinké
+baoulé
+fang
+ewondo
+douala
+sérère
+diola
+soussou
+zarma | djerma
+sénoufo
+kali'na | galibi

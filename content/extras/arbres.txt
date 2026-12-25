@@ -1,0 +1,191 @@
+# Arbres : liste de référence, elle fait foi. Format : libellé | alias | alias
+# Règle genre/espèce : « genre + qualificatif » (chêne vert, pin parasol, cèdre du Liban, érable du Japon) est un
+# alias du genre : accepté, mais pas plus payé que le genre (pas de diamant gratuit en précisant).
+# Un nom à part entière (épicéa, merisier, tremble, arolle, cormier) est une réponse distincte.
+# Arbustes acceptés quand ils prennent couramment un port d'arbre (houx, buis, lilas, sureau, laurier…).
+# Refusés : rosier, bambou (graminée), bonsaï (technique), vigne et liane, figuier de Barbarie (cactus), yucca.
+
+# Feuillus d'Europe
+chêne | chêne pédonculé | chêne sessile | chêne rouvre | rouvre | chêne pubescent | chêne blanc | chêne rouge | chêne rouge d'Amérique | chêne des marais | chêne tauzin | tauzin | chêne chevelu | chêne kermès | chêne vert | yeuse | chêne-liège | chêne truffier | chêne zéen
+hêtre | fayard | foyard | hêtre commun | hêtre pourpre | hêtre pleureur
+charme | charme commun | charmille
+châtaignier | châtaigner | châtaignier commun
+bouleau | bouleau verruqueux | bouleau blanc | bouleau pubescent | bouleau pleureur | bouleau à papier
+aulne | aune | verne | vergne | aulne glutineux | aulne blanc
+noisetier | coudrier | coudre | noisetier de Byzance | noisetier tortueux
+frêne | frêne élevé | frêne commun | frêne à fleurs | frêne oxyphylle
+érable | érable sycomore | érable plane | érable champêtre | érable du Japon | érable japonais | érable à sucre | érable rouge | érable argenté | érable de Montpellier | érable negundo | negundo
+sycomore | figuier sycomore
+orme | orme champêtre | ormeau | orme de montagne | orme lisse | orme de Sibérie
+tilleul | tilleuil | tilleul à grandes feuilles | tilleul à petites feuilles | tilleul argenté | tilleul commun
+peuplier | peuplier noir | peuplier blanc | peuplier d'Italie | peuplier grisard | grisard | peuplier euraméricain | peuplier baumier | ypréau | peuplier du Canada
+tremble | peuplier tremble
+saule | saule pleureur | saule blanc | saule marsault | marsault | osier | saule osier | saule des vanniers | saule tortueux | saule crevette | saule têtard | saule cassant
+platane | platane commun | platane d'Orient | platane d'Occident | platane à feuilles d'érable
+marronnier | marronnier d'Inde | marronnier commun | marronnier rouge | marronnier à fleurs rouges | marronnier blanc
+merisier
+cormier
+sorbier | sorbier des oiseleurs | sorbier des oiseaux | sorbier domestique | sorbier blanc
+alisier | alisier blanc | alisier torminal | alouchier
+robinier | faux acacia | robinier faux-acacia
+acacia | acacia du Sénégal | acacia gommier | acacia faux-gommier
+ailante | ailanthe | faux vernis du Japon | vernis du Japon | arbre du ciel | arbre des dieux
+noyer | noyer commun | noyer royal | noyer noir | noyer d'Amérique | noyer de Californie | noyer cendré | noyer de pécan | noyer pécan
+micocoulier | micocoulier de Provence | falabreguier
+cornouiller | cornouiller mâle | cornouiller sanguin | cornouiller du Japon | cornouiller à fleurs
+sureau | sureau noir | sureau rouge
+aubépine | épine blanche | aubépine monogyne | aubépin
+prunellier | épine noire | prunelier
+houx | houx commun | houx d'Europe
+buis | buis commun
+if | if commun | if à baies
+genévrier | genièvre | genévrier commun | genévrier de Phénicie | genévrier thurifère | cade | genévrier cade
+troène | troène commun
+fusain | fusain d'Europe | bonnet d'évêque
+cytise | cytise faux-ébénier | aubour | pluie d'or
+arbousier | arbre aux fraises
+laurier | laurier-sauce | laurier noble | laurier d'Apollon | laurier-cerise | laurier palme | laurier du Portugal | laurier-tin | laurier tin
+laurier-rose | oléandre | nérion
+lilas | lilas commun | lilas des Indes
+tamaris | tamarix
+sumac | sumac de Virginie | vinaigrier | sumac des corroyeurs
+chalef | olivier de Bohême | arbre d'argent
+argousier
+nerprun | bourdaine
+
+# Conifères
+sapin | sapin blanc | sapin pectiné | sapin de Noël | arbre de Noël | sapin Nordmann | sapin de Nordmann | Nordmann | sapin baumier | sapin de Vancouver | sapin noble | sapin de Fraser | sapin du Colorado | sapin bleu | sapin de Céphalonie | sapin d'Espagne | pinsapo | sapin de Corée | sapin géant
+épicéa | épicéa commun | épinette | sapin rouge | épicéa de Sitka | épicéa du Colorado | épicéa de Serbie | picea
+pin | pin sylvestre | pin maritime | pin des Landes | pin parasol | pin pignon | pin pinier | pin noir | pin noir d'Autriche | pin laricio | pin de Corse | pin d'Alep | pin à crochets | pin mugo | pin de montagne | pin cembro | pin Weymouth | pin de Monterey | pin des Canaries | pin de Salzmann | pin Bristlecone | pin de Bristlecone | pin à encens | pin blanc
+arolle | arole
+mélèze | mélèze d'Europe | mélèze du Japon | mélèze hybride
+cèdre | cèdre du Liban | cèdre de l'Atlas | cèdre de l'Himalaya | cèdre bleu | cèdre bleu de l'Atlas | cèdre déodar | déodar | cèdre de Chypre
+cyprès | cyprès de Provence | cyprès d'Italie | cyprès toujours vert | cyprès de Lambert | cyprès de Leyland | cyprès de l'Arizona | cyprès bleu | cyprès de Lawson | faux-cyprès | chamaecyparis
+cyprès chauve | taxodium | cyprès de Louisiane | cyprès des marais
+thuya | thuja | thuya géant | thuya occidental | cèdre rouge | cèdre de l'Ouest
+douglas | sapin de Douglas | pin de Douglas | pin Douglas | douglas vert | pseudotsuga
+séquoia | séquoia géant | sequoiadendron | wellingtonia | séquoia sempervirens | séquoia toujours vert | séquoia à feuilles d'if | redwood | arbre mammouth
+métaséquoia | sequoia de Chine | séquoia de l'aube
+araucaria | désespoir des singes | désespoir du singe | désespoir-des-singes | pin du Chili | pin de Norfolk | araucaria du Chili | pin de Paraná
+ginkgo | ginkgo biloba | arbre aux quarante écus | arbre aux 40 écus | gingko | ginko | noyer du Japon
+tsuga | pruche | tsuga du Canada
+cryptoméria | cryptomeria | cèdre du Japon | sugi
+wollemia | pin de Wollemi | pin Wollemi
+kauri | agathis | kaori
+calocèdre | cèdre à encens | libocèdre
+
+# Fruitiers et arbres à noix
+pommier | pommier sauvage | pommier d'ornement | pommier à fleurs | pommier du Japon | pommier commun
+poirier | poirier sauvage | poirier commun | poirier à fleurs | poirier de Chine | poirier Nashi
+cerisier | cerisier du Japon | cerisier japonais | cerisier à fleurs | cerisier sauvage | cerisier acide | cerisier de Sainte-Lucie | sakura | griottier | bigarreautier | guignier
+prunier | mirabellier | quetschier | prunier d'ente | prunier myrobolan | myrobolan | prunier à fleurs | prunier pourpre | reine-claudier
+abricotier
+pêcher | nectarinier | brugnonier | pêcher de vigne
+amandier
+figuier | figuier commun | ficus | figuier pleureur | ficus benjamina | figuier étrangleur | figuier de Smyrne
+olivier | olivier sauvage | oléastre | olivier commun
+cognassier
+néflier | néflier du Japon | bibacier | nèflier commun
+mûrier | mûrier blanc | mûrier noir | mûrier platane | mûrier-platane | mûrier à papier
+grenadier
+kaki | plaqueminier | plaqueminier du Japon | kakier | arbre à kakis | plaqueminier kaki
+jujubier
+caroubier | caroube
+oranger | oranger amer | bigaradier | oranger doux | oranger de Séville
+citronnier | citronnier Meyer | citronnier commun
+mandarinier
+clémentinier
+pamplemoussier | pomelo | pomelier | pomélo | pomélier
+limettier | lime | citron vert | citronnier vert | limettier de Tahiti
+cédratier | cédrat
+bergamotier | bergamote
+combava | combawa | kaffir
+kumquat | kumquatier
+avocatier
+manguier
+papayer
+goyavier
+bananier
+cocotier
+dattier | palmier dattier
+palmier | palmier à huile | palmier nain | palmier de Chine | palmier des Canaries | palmier royal | palmier éventail | palmier bleu | palmier à sucre | palmier à chanvre | chamaerops | trachycarpus | washingtonia | rônier
+litchi | litchier | letchi | lychee | litchi de Chine
+longanier | longane | longan
+ramboutan | ramboutanier
+durian | durio
+jacquier | jaquier | arbre à jacques
+arbre à pain | artocarpe | arbre-à-pain | uru | fruit à pain | arbre à pain du Pacifique
+corossolier | corossol | annone | anone | chérimolier
+anacardier | noix de cajou | pommier-cajou | pomme de cajou | cajou | acajou à pommes
+pistachier | pistachier lentisque | lentisque | pistachier térébinthe | térébinthe
+macadamia | noyer du Queensland | macadamier
+pacanier | pécanier | pecan
+cacaoyer | cacaotier | cacao
+caféier | cafier | arbre à café | café
+théier | arbre à thé de Chine
+muscadier | noix de muscade | muscade
+giroflier | clou de girofle | girofle
+cannelier | cannellier | cannelle
+arganier | argan | arbre à argan
+karité | arbre à beurre | karité du Burkina
+carambolier | carambole
+sapotillier | sapotier | sapote
+azerolier | azérolier
+
+# Arbres d'ornement, exotiques et bois précieux
+baobab | baobab africain | adansonia | pain de singe
+kapokier | fromager | ceiba | kapok | arbre à kapok
+hévéa | arbre à caoutchouc | hévéa du Brésil | caoutchouc | caoutchoutier
+eucalyptus | gommier | gommier bleu | eucalyptus globulus
+acajou | mahogany | swietenia
+teck | teak
+ébénier | ébène | bois d'ébène
+palissandre | jacaranda du Brésil
+santal | bois de santal | santalier | santal blanc
+iroko
+wengé | wenge
+sapelli
+okoumé
+balsa | bois de balsa
+padouk
+bois de rose | aniba
+quinquina | arbre à quinine | cinchona
+arbre à thé | melaleuca | niaouli | tea tree
+ylang-ylang | cananga
+frangipanier | plumeria | frangipani
+jacaranda
+flamboyant | flamboyant royal | arbre de feu
+banian | figuier des banians | banyan
+palétuvier | manglier | palétuvier rouge | rhizophora
+dragonnier | dragonnier des Canaries | sang-dragon | dracaena
+arbre du voyageur | ravenala
+magnolia | magnolier | magnolia grandiflora | magnolia de Soulange
+mimosa | mimosa d'hiver | acacia dealbata | mimosa des fleuristes
+catalpa | arbre aux haricots | catalpa commun
+paulownia | arbre impérial | paulownia impérial
+tulipier | tulipier de Virginie | liriodendron
+savonnier | koelreuteria | arbre aux lanternes
+arbre de Judée | gainier | gainier de Judée | arbre de Judas
+albizia | arbre à soie | acacia de Constantinople
+tamarinier | tamarin
+liquidambar | copalme | copalme d'Amérique
+févier | févier d'Amérique | gleditsia
+sophora | sophora du Japon | arbre des pagodes
+camphrier | arbre à camphre | camphre
+laquier | arbre à laque | vernis de Chine
+moringa | ben ailé
+margousier | neem | nim
+arbre de Josué | Joshua tree | yucca brevifolia
+saucissonnier | arbre à saucisses | kigelia
+brachychiton | arbre bouteille
+gaïac | gaïacier | bois de gaïac
+hamamélis | noisetier de sorcière | hamamélis de Virginie
+zelkova | orme du Caucase
+charme-houblon | ostrya
+badianier | anis étoilé | badiane
+kolatier | noix de kola | kola | cola
+mangoustanier | mangoustan | mangoustier
+mancenillier | arbre de la mort | pomme de la mort
+badamier | amandier des Indes
+filao | casuarina | pin australien
+boswellia | arbre à encens | oliban

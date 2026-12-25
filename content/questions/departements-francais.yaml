@@ -1,0 +1,8 @@
+id: departements-francais
+prompt: "Cite un département français"
+categorie: géographie
+sources:
+  - type: liste_manuelle  # ensemble fermé : 101 départements + 3 collectivités à statut particulier
+    fichier: extras/departements-francais.txt
+rarete: llm  # les vues Wikipédia suivent la population, pas ce qu'on cite spontanément
+pepite: "Territoire de Belfort"  # à valider : seul « territoire » de la liste, né du morceau d'Alsace resté français en 1871

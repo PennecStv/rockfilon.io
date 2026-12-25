@@ -1,0 +1,2942 @@
+{
+ "id": "plats-de-la-cuisine-francaise",
+ "prompt": "Cite un plat de la cuisine française",
+ "categorie": "cuisine",
+ "built_at": "2026-12-24T21:26:58+00:00",
+ "answers": [
+  {
+   "display": "accras de morue",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "accra",
+    "accra de morue",
+    "acra"
+   ],
+   "exact": [
+    "accra"
+   ]
+  },
+  {
+   "display": "aïoli",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "aioli",
+    "aioli garni",
+    "aioli provencal",
+    "grand aioli"
+   ],
+   "exact": [
+    "aioli"
+   ]
+  },
+  {
+   "display": "alicot",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "alicot",
+    "alicuit"
+   ],
+   "exact": [
+    "alicot"
+   ]
+  },
+  {
+   "display": "aligot",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "aligot",
+    "aligot de l aubrac"
+   ],
+   "exact": [
+    "aligot"
+   ]
+  },
+  {
+   "display": "alouettes sans tête",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "alouette san tete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "anchoïade",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "anchoiade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "andouille",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "andouille",
+    "andouille de guemene",
+    "andouille de vire"
+   ],
+   "exact": [
+    "andouille"
+   ]
+  },
+  {
+   "display": "andouillette",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "andouillette",
+    "andouillette aaaaa",
+    "andouillette de troye",
+    "andouillette lyonnaise"
+   ],
+   "exact": [
+    "andouillette"
+   ]
+  },
+  {
+   "display": "artichauts à la barigoule",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "artichaut a la barigoule",
+    "barigoule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "artichaut vinaigrette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "artichaut vinaigrette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aspic",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aspic"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aubergines à la bonifacienne",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aubergine a la bonifacienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "axoa",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "axoa",
+    "axoa d espelette",
+    "axoa de veau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aziminu",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "aziminu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "baeckeoffe",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "backeoffe",
+    "baeckeofe",
+    "baeckeoffe",
+    "baekenofe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ballottine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ballotine",
+    "ballottine"
+   ],
+   "exact": [
+    "ballotine"
+   ]
+  },
+  {
+   "display": "barbajuans",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "barbajuan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bavette à l'échalote",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "bavette",
+    "bavette a l echalote",
+    "onglet",
+    "onglet a l echalote"
+   ],
+   "exact": [
+    "bavette",
+    "onglet"
+   ]
+  },
+  {
+   "display": "beignets de fleurs de courgette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "beignet de fleur de courgette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "berthoud",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "berthoud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bisque de homard",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "bisque",
+    "bisque de crustace",
+    "bisque de homard"
+   ],
+   "exact": [
+    "bisque"
+   ]
+  },
+  {
+   "display": "blaff",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "blaff",
+    "blaff de poisson"
+   ],
+   "exact": [
+    "blaff"
+   ]
+  },
+  {
+   "display": "blanquette de veau",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "blanquette",
+    "blanquette a l ancienne",
+    "blanquette de veau"
+   ],
+   "exact": [
+    "blanquette"
+   ]
+  },
+  {
+   "display": "bœuf bourguignon",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "boeuf a la bourguignonne",
+    "boeuf bourguignon",
+    "bourguignon"
+   ],
+   "exact": [
+    "boeuf a la bourguignonne"
+   ]
+  },
+  {
+   "display": "bœuf carottes",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "boeuf aux carotte",
+    "boeuf carotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bœuf mode",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "boeuf a la mode",
+    "boeuf mode"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bokit",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bokit"
+   ],
+   "exact": [
+    "bokit"
+   ]
+  },
+  {
+   "display": "boudin blanc",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "boudin blanc",
+    "boudin blanc de rethel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boudin créole",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "boudin creole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "boudin noir",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "boudin",
+    "boudin aux pomme",
+    "boudin noir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bouillabaisse",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "bouillabaisse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bouillon d'awara",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bouillon d awara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bourride",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "bourride",
+    "bourride setoise"
+   ],
+   "exact": [
+    "bourride"
+   ]
+  },
+  {
+   "display": "brandade de morue",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "brandade",
+    "brandade de morue",
+    "brandade de nime",
+    "brandade parmentiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "brissaouda",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brissaouda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bulots mayonnaise",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bulot",
+    "bulot mayonnaise"
+   ],
+   "exact": [
+    "bulot"
+   ]
+  },
+  {
+   "display": "cagouilles",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cagouille",
+    "cagouille a la charentaise",
+    "escargot a la charentaise"
+   ],
+   "exact": [
+    "cagouille"
+   ]
+  },
+  {
+   "display": "caille aux raisins",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "caille aux raisin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "canard à l'orange",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "canard a l orange"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carbonade flamande",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "carbonade",
+    "carbonade flamande",
+    "carbonnade",
+    "carbonnade flamande"
+   ],
+   "exact": [
+    "carbonade",
+    "carbonnade"
+   ]
+  },
+  {
+   "display": "cardons à la moelle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cardon a la moelle",
+    "gratin de cardon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cari",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cari",
+    "cari poulet",
+    "cari reunionnai",
+    "carry"
+   ],
+   "exact": [
+    "carry"
+   ]
+  },
+  {
+   "display": "carottes râpées",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "carotte rapee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "carré d'agneau",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "carre d agneau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cassoulet",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "cassoulet",
+    "cassoulet de castelnaudary",
+    "cassoulet toulousain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "céleri rémoulade",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "celeri rave remoulade",
+    "celeri remoulade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cèpes à la bordelaise",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cepe a la bordelaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cervelle de canut",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cervelle de canut",
+    "claqueret"
+   ],
+   "exact": [
+    "claqueret"
+   ]
+  },
+  {
+   "display": "chapon",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "chapon",
+    "chapon de noel",
+    "chapon roti"
+   ],
+   "exact": [
+    "chapon"
+   ]
+  },
+  {
+   "display": "chateaubriand",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "chateaubriand",
+    "chateaubriant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chaud-froid",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "chaud froid"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chipirons",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "chipiron",
+    "chipiron a l encre",
+    "chipiron a la plancha"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chou farci",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "chou farci",
+    "chou farci auvergnat",
+    "sou fassum"
+   ],
+   "exact": [
+    "chou farci"
+   ]
+  },
+  {
+   "display": "choucroute",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "choucroute",
+    "choucroute alsacienne",
+    "choucroute garnie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "choucroute de la mer",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "choucroute de la mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "civet de lièvre",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "civet",
+    "civet de chevreuil",
+    "civet de lapin",
+    "civet de lievre",
+    "civet de sanglier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "colombo",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "colombo",
+    "colombo de porc",
+    "colombo de poulet"
+   ],
+   "exact": [
+    "colombo"
+   ]
+  },
+  {
+   "display": "confit de canard",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "confit",
+    "confit de canard",
+    "cuisse de canard confite"
+   ],
+   "exact": [
+    "confit"
+   ]
+  },
+  {
+   "display": "consommé",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "consomme",
+    "consomme de boeuf"
+   ],
+   "exact": [
+    "consomme"
+   ]
+  },
+  {
+   "display": "coq au riesling",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "coq au riesling"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coq au vin",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "coq au vin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coq au vin jaune",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "coq au vin jaune",
+    "poulet au vin jaune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coquilles Saint-Jacques",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "coquille saint jacque",
+    "coquille saint jacque a la bretonne",
+    "noix de saint jacque",
+    "saint jacque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "coquillettes au jambon",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "coquillette au jambon",
+    "coquillette jambon",
+    "coquillette jambon truffe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "côte de bœuf",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "cote de boeuf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cotriade",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cotriade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cou farci",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cou d oie farci",
+    "cou farci"
+   ],
+   "exact": [
+    "cou farci"
+   ]
+  },
+  {
+   "display": "crêpe",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "crepe"
+   ],
+   "exact": [
+    "crepe"
+   ]
+  },
+  {
+   "display": "cromesquis",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "cromesqui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croque-madame",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "croque madame"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croque-monsieur",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "croque",
+    "croque monsieur"
+   ],
+   "exact": [
+    "croque"
+   ]
+  },
+  {
+   "display": "croûte au fromage",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "croute au fromage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croûte aux morilles",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "croute aux morille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crozets",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "crozet",
+    "gratin de crozet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "croziflette",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "croziflette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "crudités",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "crudite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cuisses de grenouille",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "cuisse de grenouille",
+    "grenouille",
+    "grenouille a la provencale"
+   ],
+   "exact": [
+    "grenouille"
+   ]
+  },
+  {
+   "display": "daube",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "boeuf en daube",
+    "daube",
+    "daube de boeuf",
+    "daube provencale"
+   ],
+   "exact": [
+    "daube"
+   ]
+  },
+  {
+   "display": "dinde aux marrons",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "dinde aux marron",
+    "dinde de noel",
+    "dinde farcie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "diots au vin blanc",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "diot",
+    "diot au vin blanc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "éclade",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "eclade",
+    "eglade"
+   ],
+   "exact": [
+    "eclade"
+   ]
+  },
+  {
+   "display": "encornets farcis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "calamar farci",
+    "encornet farci"
+   ],
+   "exact": []
+  },
+  {
+   "display": "endives au jambon",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "chicon au gratin",
+    "endive au jambon",
+    "endive braisee au jambon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "entrecôte",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "entrecote",
+    "entrecote a la bordelaise",
+    "entrecote bordelaise",
+    "entrecote frite"
+   ],
+   "exact": [
+    "entrecote"
+   ]
+  },
+  {
+   "display": "escalope normande",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "escalope a la creme",
+    "escalope de veau a la creme",
+    "escalope normande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "escargots",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "escargot",
+    "escargot a la bourguignonne",
+    "escargot de bourgogne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "estofinade",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "estocafic",
+    "estocaficada",
+    "estofinade",
+    "stockfisch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "estouffade",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "estouffade",
+    "estouffade de boeuf"
+   ],
+   "exact": [
+    "estouffade"
+   ]
+  },
+  {
+   "display": "estouffat",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "estouffat"
+   ],
+   "exact": [
+    "estouffat"
+   ]
+  },
+  {
+   "display": "falette",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "falette"
+   ],
+   "exact": [
+    "falette"
+   ]
+  },
+  {
+   "display": "farci poitevin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "farci poitevin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "farçon",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "farcement",
+    "farcement savoyard",
+    "farcon"
+   ],
+   "exact": [
+    "farcement",
+    "farcon"
+   ]
+  },
+  {
+   "display": "farçous",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "farcou"
+   ],
+   "exact": [
+    "farcou"
+   ]
+  },
+  {
+   "display": "féroce d'avocat",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "feroce",
+    "feroce d avocat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ficelle picarde",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "ficelle picarde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "figatellu",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "figatelli",
+    "figatellu",
+    "figatellu grille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "filet de sandre au beurre blanc",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "brochet au beurre blanc",
+    "filet de sandre au beurre blanc",
+    "sandre au beurre blanc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flamiche",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "flamiche",
+    "flamiche aux poireau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flammekueche",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "flammekuche",
+    "flammekueche",
+    "flammenkueche",
+    "tarte flambee"
+   ],
+   "exact": [
+    "flammekuche"
+   ]
+  },
+  {
+   "display": "fleischnacka",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fleischnacka",
+    "fleischschnacka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "foie de veau",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "foie de veau",
+    "foie de veau a la venitienne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "foie gras",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "foie gra",
+    "foie gra d oie",
+    "foie gra de canard",
+    "foie gra poele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fondue bourguignonne",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "fondue bourguignonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fondue savoyarde",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "fondue",
+    "fondue au fromage",
+    "fondue comtoise",
+    "fondue savoyarde"
+   ],
+   "exact": [
+    "fondue"
+   ]
+  },
+  {
+   "display": "fouées",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fouee"
+   ],
+   "exact": [
+    "fouee"
+   ]
+  },
+  {
+   "display": "fricassée de poulet",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "fricassee",
+    "fricassee de poulet",
+    "poulet a la creme"
+   ],
+   "exact": [
+    "fricassee",
+    "poulet a la creme"
+   ]
+  },
+  {
+   "display": "frites",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "frite",
+    "pomme frite"
+   ],
+   "exact": [
+    "frite"
+   ]
+  },
+  {
+   "display": "fromage de tête",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fromage de tete",
+    "tete pressee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "galantine",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "galantine"
+   ],
+   "exact": [
+    "galantine"
+   ]
+  },
+  {
+   "display": "galette bretonne",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "crepe salee",
+    "galette",
+    "galette bretonne",
+    "galette complete",
+    "galette de ble noir",
+    "galette de sarrasin"
+   ],
+   "exact": [
+    "galette"
+   ]
+  },
+  {
+   "display": "galette-saucisse",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "galette saucisse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "garbure",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "garbure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gardiane de taureau",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "gardiane",
+    "gardiane de taureau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gâteau de foies de volaille",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "gateau de foie de volaille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gaudes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gaude"
+   ],
+   "exact": [
+    "gaude"
+   ]
+  },
+  {
+   "display": "gigot d'agneau",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "agneau de sept heure",
+    "gigot",
+    "gigot d agneau",
+    "gigot de sept heure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gougères",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "gougere"
+   ],
+   "exact": [
+    "gougere"
+   ]
+  },
+  {
+   "display": "gras-double",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gra double"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gratin dauphinois",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "gratin",
+    "gratin dauphinoi",
+    "gratin de pomme de terre"
+   ],
+   "exact": [
+    "gratin"
+   ]
+  },
+  {
+   "display": "gratin savoyard",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gratin savoyard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hachis parmentier",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "hachi",
+    "hachi parmentier",
+    "parmentier",
+    "parmentier de canard"
+   ],
+   "exact": [
+    "hachi"
+   ]
+  },
+  {
+   "display": "harengs pommes à l'huile",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "hareng a l huile",
+    "hareng fume",
+    "hareng pomme a l huile"
+   ],
+   "exact": []
+  },
+  {
+   "display": "hochepot",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hochepot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "homard à l'armoricaine",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "homard a l americaine",
+    "homard a l armoricaine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "homard Thermidor",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "homard thermidor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "huîtres",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "huitre",
+    "huitre chaude"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jambon-beurre",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "jambon beurre",
+    "parisien",
+    "sandwich jambon beurre"
+   ],
+   "exact": [
+    "parisien"
+   ]
+  },
+  {
+   "display": "jambon de Bayonne",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "jambon de bayonne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jambon persillé",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "jambon persille",
+    "jambon persille de bourgogne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kig ha farz",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "kig ha far",
+    "kig ha farz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "knepfle",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "knepfle",
+    "knoepfle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lamproie à la bordelaise",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "lamproie a la bordelaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "langue de bœuf",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "langue de boeuf",
+    "langue de veau",
+    "langue sauce piquante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lapin à la moutarde",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "lapin",
+    "lapin a la moutarde"
+   ],
+   "exact": [
+    "lapin"
+   ]
+  },
+  {
+   "display": "lapin aux pruneaux",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "lapin aux pruneau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lièvre à la royale",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lievre a la royale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lotte à l'armoricaine",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "lotte a l americaine",
+    "lotte a l armoricaine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "loup au fenouil",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "loup au fenouil",
+    "loup grille au fenouil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "macaronade",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "macaronade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "magret de canard",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "magret",
+    "magret de canard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maquereaux au vin blanc",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "maquereau au vin blanc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marmite dieppoise",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "marmite dieppoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "matelote",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "matelote",
+    "matelote d anguille"
+   ],
+   "exact": [
+    "matelote"
+   ]
+  },
+  {
+   "display": "merlu koskera",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "merlu a la koskera",
+    "merlu koskera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "millas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "milha",
+    "milla"
+   ],
+   "exact": [
+    "milla"
+   ]
+  },
+  {
+   "display": "Mont d'Or chaud",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "boite chaude",
+    "mont d or au four",
+    "mont d or chaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mouclade",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "mouclade",
+    "mouclade charentaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moules farcies à la sétoise",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "moule farcie",
+    "moule farcie a la setoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moules-frites",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "moule frite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "moules marinières",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "moule a la creme",
+    "moule a la mariniere",
+    "moule mariniere"
+   ],
+   "exact": [
+    "moule a la creme"
+   ]
+  },
+  {
+   "display": "mounjetado",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "mongetada",
+    "mounjetado"
+   ],
+   "exact": []
+  },
+  {
+   "display": "navarin d'agneau",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "navarin",
+    "navarin d agneau",
+    "navarin printanier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œufs cocotte",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "oeuf cocotte",
+    "oeuf en cocotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œufs en gelée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oeuf en gelee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œufs en meurette",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "oeuf a la bourguignonne",
+    "oeuf en meurette"
+   ],
+   "exact": [
+    "oeuf a la bourguignonne"
+   ]
+  },
+  {
+   "display": "œuf mayonnaise",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "oeuf mayo",
+    "oeuf mayonnaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "œufs mimosa",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "oeuf mimosa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "omelette",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "omelette",
+    "omelette aux cepe",
+    "omelette aux fine herbe",
+    "omelette de la mere poulard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ortolan",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "ortolan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pan bagnat",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "pan bagnat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "panisse",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "panisse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâté créole",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "pate creole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâté de campagne",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "pate",
+    "pate breton",
+    "pate de campagne",
+    "pate de campagne breton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâté de Pâques",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pate berrichon",
+    "pate de paque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâté de pommes de terre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pate aux pomme de terre",
+    "pate de pomme de terre",
+    "tourte aux pomme de terre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâté en croûte",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "pate en croute"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâté lorrain",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "pate lorrain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "paupiettes",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "paupiette",
+    "paupiette de veau"
+   ],
+   "exact": [
+    "paupiette"
+   ]
+  },
+  {
+   "display": "pela",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pela"
+   ],
+   "exact": []
+  },
+  {
+   "display": "perdrix aux choux",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "perdreau aux chou",
+    "perdrix aux chou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petatou",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "petatou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petits farcis",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "courgette farcie",
+    "legume farci",
+    "petit farci",
+    "petit farci nicoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petit salé aux lentilles",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "petit sale",
+    "petit sale aux lentille",
+    "saucisse aux lentille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pieds de porc",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pied de cochon",
+    "pied de porc",
+    "pied de porc pane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pieds paquets",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pied et paquet",
+    "pied paquet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "piperade",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "piperade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pissaladière",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "pissaladiere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "plateau de fruits de mer",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "fruit de mer",
+    "plateau de fruit de mer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pochouse",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pauchouse",
+    "pochouse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poireaux vinaigrette",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "poireau vinaigrette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poisson cru à la tahitienne",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "poisson cru a la tahitienne",
+    "poisson cru au lait de coco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommes Anna",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pomme anna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommes boulangère",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pomme boulangere",
+    "pomme de terre boulangere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommes dauphine",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "pomme dauphine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommes duchesse",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "pomme duchesse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommes noisette",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pomme noisette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pommes sarladaises",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "pomme de terre sarladaise",
+    "pomme sarladaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pot-au-feu",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "boeuf gro sel",
+    "pot au feu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "potage Parmentier",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "potage parmentier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "potage Saint-Germain",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "potage saint germain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "potée",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "potee",
+    "potee auvergnate",
+    "potee berrichonne",
+    "potee champenoise",
+    "potee comtoise",
+    "potee limousine",
+    "potee lorraine",
+    "potee savoyarde"
+   ],
+   "exact": [
+    "potee"
+   ]
+  },
+  {
+   "display": "potjevleesch",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "pot je vleesch",
+    "potjevleesch",
+    "potjevlesch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poularde aux morilles",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "poularde aux morille",
+    "poulet a la creme et aux morille",
+    "poulet aux morille",
+    "poulet de bresse aux morille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poularde demi-deuil",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "poularde demi deuil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poule au pot",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "poule au pot",
+    "poule au riz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet à l'estragon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poulet a l estragon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet au vinaigre",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "poulet au vinaigre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet aux écrevisses",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "poulet aux ecrevisse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet basquaise",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "basquaise",
+    "poulet basquaise"
+   ],
+   "exact": [
+    "basquaise"
+   ]
+  },
+  {
+   "display": "poulet boucané",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "poulet boucane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet chasseur",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "escalope chasseur",
+    "lapin chasseur",
+    "poulet chasseur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet rôti",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "poulet du dimanche",
+    "poulet roti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poulet vallée d'Auge",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "poulet vallee d auge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pounti",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "pountari",
+    "pounti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "presskopf",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "presskopf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "purée",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ecrase de pomme de terre",
+    "pomme puree",
+    "puree",
+    "puree de pomme de terre"
+   ],
+   "exact": [
+    "puree"
+   ]
+  },
+  {
+   "display": "quenelles",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "quenelle",
+    "quenelle de brochet",
+    "quenelle lyonnaise",
+    "quenelle sauce nantua"
+   ],
+   "exact": [
+    "quenelle"
+   ]
+  },
+  {
+   "display": "quiche lorraine",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "quiche",
+    "quiche aux lardon",
+    "quiche lorraine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "raclette",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "raclette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "raie au beurre noir",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "raie au beurre noir",
+    "raie aux capre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ratatouille",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "ratatouille",
+    "ratatouille nicoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ravioles du Dauphiné",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "raviole",
+    "raviole de roman",
+    "raviole du dauphine"
+   ],
+   "exact": [
+    "raviole"
+   ]
+  },
+  {
+   "display": "rillettes",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "rillette",
+    "rillette de porc",
+    "rillette de tour",
+    "rillette du man"
+   ],
+   "exact": [
+    "rillette"
+   ]
+  },
+  {
+   "display": "rillons",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "rillon"
+   ],
+   "exact": [
+    "rillon"
+   ]
+  },
+  {
+   "display": "ris de veau",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "ris de veau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rognons",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "rognon",
+    "rognon a la moutarde",
+    "rognon de veau"
+   ],
+   "exact": [
+    "rognon"
+   ]
+  },
+  {
+   "display": "rougail saucisse",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "rougail",
+    "rougail saucisse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salade de chèvre chaud",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "chevre chaud",
+    "salade de chevre chaud",
+    "toast de chevre chaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salade de museau",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "museau",
+    "museau vinaigrette",
+    "salade de museau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salade landaise",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gesier",
+    "salade de gesier",
+    "salade landaise"
+   ],
+   "exact": [
+    "gesier"
+   ]
+  },
+  {
+   "display": "salade lyonnaise",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "salade lyonnaise",
+    "salade lyonnaise aux lardon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salade niçoise",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "nicoise",
+    "salade nicoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salade piémontaise",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "piemontaise",
+    "salade piemontaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "salmis de palombe",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "palombe",
+    "salmi",
+    "salmi de palombe"
+   ],
+   "exact": [
+    "palombe",
+    "salmi"
+   ]
+  },
+  {
+   "display": "sardines grillées",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "sardinade",
+    "sardine grillee"
+   ],
+   "exact": [
+    "sardinade"
+   ]
+  },
+  {
+   "display": "saucisse de Morteau",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "morteau",
+    "saucisse de morteau"
+   ],
+   "exact": [
+    "morteau"
+   ]
+  },
+  {
+   "display": "saucisse de Toulouse",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "saucisse de toulouse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saucisse-purée",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "saucisse puree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saucisson brioché",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "saucisson brioche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saucisson chaud",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "saucisson chaud",
+    "saucisson pistache"
+   ],
+   "exact": []
+  },
+  {
+   "display": "saumon à l'oseille",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "escalope de saumon a l oseille",
+    "saumon a l oseille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "seiche à la rouille",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rouille de seiche",
+    "seiche a la rouille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "socca",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "socca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sole meunière",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "sole",
+    "sole meuniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "sole normande",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "sole normande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soufflé au fromage",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "souffle",
+    "souffle au fromage"
+   ],
+   "exact": [
+    "souffle"
+   ]
+  },
+  {
+   "display": "soupe à l'oignon",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "gratinee",
+    "gratinee a l oignon",
+    "soupe a l oignon",
+    "soupe a l oignon gratinee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soupe au pistou",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "pistou",
+    "soupe au pistou"
+   ],
+   "exact": [
+    "pistou"
+   ]
+  },
+  {
+   "display": "soupe aux choux",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "soupe au chou",
+    "soupe aux chou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soupe de poissons",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "soupe de poisson",
+    "soupe de poisson de roche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "spaetzle",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "spaetzle",
+    "spatzle"
+   ],
+   "exact": [
+    "spatzle"
+   ]
+  },
+  {
+   "display": "steak au poivre",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "filet au poivre",
+    "pave au poivre",
+    "steak au poivre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "steak frites",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "bifteck frite",
+    "steak",
+    "steak frite"
+   ],
+   "exact": []
+  },
+  {
+   "display": "steak tartare",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "steak tartare",
+    "tartare",
+    "tartare de boeuf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tablier de sapeur",
+   "tier": 6,
+   "score": 0.45,
+   "forms": [
+    "tablier de sapeur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tacos français",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "french taco",
+    "taco francai",
+    "taco lyonnai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tapenade",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tapenade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte à la tomate",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tarte a la tomate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tarte au maroilles",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "flamiche au maroille",
+    "goyere",
+    "tarte au maroille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tartiflette",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "tartiflette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tellines",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "telline",
+    "telline en persillade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "terrine",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "terrine",
+    "terrine de campagne",
+    "terrine de canard"
+   ],
+   "exact": [
+    "terrine"
+   ]
+  },
+  {
+   "display": "tête de veau",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "tete de veau",
+    "tete de veau ravigote",
+    "tete de veau sauce gribiche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tian",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "tian",
+    "tian de legume",
+    "tian provencal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tielle sétoise",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "tielle",
+    "tielle setoise"
+   ],
+   "exact": [
+    "tielle"
+   ]
+  },
+  {
+   "display": "tomates à la provençale",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tomate a la provencale",
+    "tomate provencale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tomates farcies",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tomate farcie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tourin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "soupe a l ail",
+    "tourain",
+    "tourin"
+   ],
+   "exact": [
+    "tourin"
+   ]
+  },
+  {
+   "display": "tournedos Rossini",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "tournedo",
+    "tournedo rossini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tourte de blettes",
+   "tier": 5,
+   "score": 0.32,
+   "forms": [
+    "tourte aux blette",
+    "tourte de blette"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tourte lorraine",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tourte lorraine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tripes à la mode de Caen",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "tripe",
+    "tripe a la caennaise",
+    "tripe a la mode de caen"
+   ],
+   "exact": [
+    "tripe"
+   ]
+  },
+  {
+   "display": "tripes à la niçoise",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "tripe a la nicoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tripoux",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tripou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trouchia",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "trouchia",
+    "trouchia nicoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "truffade",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "truffade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "truite au bleu",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "truite au bleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "truite aux amandes",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "truite aux amande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "truite meunière",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "truite meuniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ttoro",
+   "tier": 5,
+   "score": 0.38,
+   "forms": [
+    "ttoro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "veau aux olives",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "veau aux olive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "veau Marengo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "poulet marengo",
+    "saute de veau",
+    "saute de veau marengo",
+    "veau marengo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "veau Orloff",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "roti de veau orloff",
+    "roti orloff",
+    "veau orloff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vichyssoise",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "vichyssoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "vol-au-vent",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "bouchee a la reine",
+    "vol au vent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "waterzoï",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "waterzoi",
+    "waterzooi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "welsh",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "welsh",
+    "welsh rarebit",
+    "welsh rarebit ch ti"
+   ],
+   "exact": []
+  }
+ ]
+}

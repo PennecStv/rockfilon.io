@@ -1,0 +1,42 @@
+id: danses
+prompt: "Cite une danse"
+categorie: danse
+sources:
+  - type: liste_manuelle
+    fichier: extras/danses.txt
+  - type: wikidata_sparql
+    enrichir_seulement: true
+    query: |
+      # alias FR des danses (instances ou sous-classes de « danse ») ; la liste manuelle fait foi
+      SELECT DISTINCT ?item ?label ?alias WHERE {
+        { ?item wdt:P31 wd:Q11639 } UNION { ?item wdt:P279 wd:Q11639 } UNION { ?item wdt:P31/wdt:P279 wd:Q11639 }
+        UNION { ?item wdt:P279/wdt:P279 wd:Q11639 }
+        ?item wikibase:sitelinks ?sitelinks .
+        FILTER(?sitelinks >= 4)
+        ?item rdfs:label ?label . FILTER(LANG(?label) = "fr")
+        ?item skos:altLabel ?alias . FILTER(LANG(?alias) = "fr")
+      }
+rarete: llm  # Wikidata mêle danses, formes musicales et sports : la liste et les scores sont faits main
+pepite: "volte"  # à valider : danse de la Renaissance où l'homme soulève sa cavalière par la taille, jugée indécente mais adorée d'Élisabeth Ire d'Angleterre
+# catégories trop générales, pas et figures isolés, chansons
+exclure:
+  - danse
+  - danse de salon
+  - danse folklorique
+  - danse traditionnelle
+  - danse populaire
+  - danse latine
+  - danse sportive
+  - danse africaine
+  - danse de société
+  - danse en couple
+  - danse de groupe
+  - danse urbaine
+  - street dance
+  - chorégraphie
+  - moonwalk
+  - entrechat
+  - pas de deux
+  - Gangnam Style
+  - La Bamba
+  - cheerleading

@@ -1,0 +1,12 @@
+id: sports
+prompt: "Cite un sport"
+categorie: sport
+sources:
+  # liste manuelle : Wikidata mélange sports, disciplines, épreuves et compétitions (« 100 m nage libre messieurs »)
+  - type: liste_manuelle
+    fichier: extras/sports.txt
+rarete: llm  # le Lexique mesure le mot (« course », « voile », « tir » surcotés), pas le sport
+pepite: "joute nautique"  # à valider : tradition languedocienne, on joute sur les canaux de Sète depuis 1666
+# Disciplines olympiques connues acceptées comme réponses distinctes (saut à la perche, décathlon…) ;
+# distances de course regroupées (100 m, 200 m -> sprint), variantes en alias (slalom -> ski, fleuret -> escrime).
+# Refusés : familles de sports (« sports de combat », « arts martiaux »), nages, agrès, chasse, tauromachie.

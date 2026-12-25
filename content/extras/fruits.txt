@@ -1,0 +1,178 @@
+# Fruits : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Choix : fruits comestibles au sens courant, exotiques compris, plus les fruits à coque (noix, amande…) et les
+# « légumes-fruits » que la botanique range parmi les fruits (tomate, avocat, courgette…), acceptés mais pas
+# surpayés. Les variétés (golden, conférence, charentais, bigarreau…) et les formes séchées (pruneau, raisin sec)
+# sont des alias du fruit, pour ne pas offrir de diamant à qui précise une variété. Refusés : céréales et
+# légumes secs (maïs, haricot), épices (poivre, vanille), « fruits rouges » et autres termes collectifs.
+
+# Les évidences
+pomme | pomme golden | golden | granny smith | granny | pink lady | gala | reinette | reine des reinettes | pomme verte | pomme rouge | fuji | jonagold | braeburn | boskoop | belle de Boskoop | elstar | reinette grise du Canada | chantecler | pomme d'api | golden delicious | royal gala | jazz | kanzi | ariane | belchard | melrose | honeycrisp | idared | cox | transparente blanche | pomme à cidre | pomme à couteau | pommes
+banane | bananes | banane-dessert | banane cavendish | gros Michel | banane frécinette | petite banane
+fraise | fraises | fraise blanche | fraise des bois | fraise de Plougastel | gariguette | mara des bois | ciflorette | charlotte
+orange | orange sanguine | sanguine | orange navel | navel | maltaise | orange amère | bigarade
+poire | conférence | williams | poire williams | comice | doyenné du comice | passe-crassane | louise-bonne | beurré Hardy | abbé Fétel | poire guyot | guyot | poire d'Anjou | bon-chrétien
+cerise | cerises | bigarreau | burlat | guigne | cerise noire | cerise rouge
+kiwi | actinidia | kiwi jaune | kiwi gold | kiwai | kiwi de Sibérie | mini-kiwi
+ananas | ananas Victoria | ananas pain de sucre
+raisin | raisins | raisin blanc | raisin noir | raisin muscat | muscat | chasselas | raisin sec | raisins secs | sultanine | raisin de Corinthe | raisin de table
+pêche | pêche blanche | pêche jaune | pêche de vigne | pêche plate | pêche sanguine
+abricot | abricots | abricot sec | bergeron
+citron | citron jaune | citron de Menton | citron confit
+mangue | mangue Alphonso | mango
+melon | melon charentais | charentais | melon de Cavaillon | melon jaune | melon vert | melon miel | melon brodé | melon Galia | melon canari | melon d'Espagne
+pastèque | melon d'eau | pastèque carrée
+framboise | framboises | framboise jaune
+prune | prunes | pruneau | pruneaux | pruneau d'Agen | prune d'Ente | prune rouge | prune japonaise
+clémentine | clémentines | clémentine de Corse | clémenvilla | nova
+mandarine | mandarines | tangerine | satsuma
+myrtille | myrtilles | bleuet | brimbelle | airelle myrtille | myrtille sauvage
+noix de coco | coco | noix de coco râpée
+figue | figues | figue fraîche | figue sèche | figue violette | figue noire
+litchi | lychee | letchi | litchee
+groseille | groseilles | groseille rouge | groseille blanche
+mûre | mûres | mûre sauvage | mûron | mûre de ronce | meuron
+pamplemousse | pamplemousse rose
+fruit de la passion | maracuja | passion
+grenade | grenades
+mirabelle | mirabelles | mirabelle de Lorraine
+nectarine | brugnon | nectarine blanche
+cassis
+tomate | tomates | tomate cerise | cœur de bœuf | tomate cœur de bœuf | tomate grappe
+avocat | avocats | avocat hass
+citron vert | lime | limette | citron vert de Tahiti
+datte | dattes | datte Medjool | Medjool | deglet nour | datte fraîche
+kaki | plaquemine | kaki persimmon | persimmon | figue caque
+papaye | papayes
+goyave | goyaves
+noix | cerneau | noix de Grenoble | noix fraîche
+quetsche | quetsches
+reine-claude | reines-claudes
+noisette | noisettes | aveline
+amande | amandes | amande douce
+châtaigne | marron | châtaignes | marrons
+kumquat | kumquats | kumkat
+coing | coings
+olive | olives | olive verte | olive noire | kalamata
+pitaya | fruit du dragon | pitahaya | fruit du dragon rouge
+carambole | fruit étoile
+physalis | amour en cage | alkékenge | coqueret | groseille du Cap
+pomelo | pomélo | pamplemousse chinois | shaddock
+canneberge | cranberry | cranberries | airelle à gros fruits
+airelle | airelles | airelle rouge | lingonberry
+nèfle | nèfles | nèfle du Japon | bibasse | bibace | loquat
+pistache | pistaches
+noix de cajou | cajou | anacarde
+cacahuète | cacahouète | arachide | cacahuètes
+figue de Barbarie | figues de Barbarie
+griotte | griottes | cerise acide | amarelle | morello
+noix de pécan | pécan | pacane
+noix de macadamia | macadamia
+ramboutan | rambutan | litchi chevelu
+noix du Brésil | noix d'Amazonie
+baie de goji | goji
+groseille à maquereau | groseilles à maquereau
+mangoustan | mangoustanier | mangostan
+durian | durion
+courgette | courgettes
+aubergine | aubergines
+concombre
+poivron | poivrons
+potiron | citrouille | courge | potimarron | butternut
+longane | longan | œil de dragon
+tamarin | tamarins
+jacquier | jaque | fruit du jacquier | jackfruit
+corossol | graviola | anone muriquée
+banane plantain | plantain | banane à cuire
+pomme cannelle | attier | anone | anone écailleuse
+sureau | baie de sureau | baies de sureau
+cédrat | main de Bouddha | cédrat main de Bouddha
+bergamote
+yuzu
+combava
+açaï | baie d'açaï
+arbouse | arbouses
+piment | piments
+cornichon
+pignon de pin | pignon | pignons
+kiwano | concombre cornu | melon à cornes
+chérimole | cherimoya | chirimoya
+fruit à pain | arbre à pain | fruit de l'arbre à pain
+jujube | jujubes | datte chinoise
+prunelle | prunelles | épine noire
+églantine | cynorrhodon | gratte-cul | baie d'églantier
+acérola | acerola | cerise des Antilles
+argousier | baie d'argousier
+sorbe | cormier | corme | sorbe des oiseleurs
+gombo | okra
+nashi | poire asiatique | poire nashi | poire japonaise
+tangelo | minneola | tangor | ortanique
+mûre de mûrier | mûre blanche | mûre du mûrier
+sapotille | sapote | sapotille des Antilles
+aronia | baie d'aronia
+amélanche | amélanchier
+cornouille | cornouilles
+azerole | azerolle | pomme de l'azerolier
+mombin | prune de Cythère | pomme cythère | prune mombin | caja
+tamarillo | tomate en arbre
+feijoa | goyave ananas | goyavier du Brésil
+grenadille | grenadelle | barbadine | maracuja doux
+pomme d'eau | jambose | pomme-rose | pomme de Malaisie | jamalac
+noix de kola | kola
+cacao | cabosse | cabosse de cacao
+salak | fruit serpent | snake fruit
+pepino | poire-melon | melon-poire
+babaco
+camerise | baie de camerise | haskap
+faîne | faînes
+cerise de Cayenne | pitanga | cerise carrée
+quenette | mamoncillo | quenepa | kénèpe
+jabuticaba | jaboticaba
+pomme de cajou | pomme cajou | noix de cajou fraîche
+ugli | ugli fruit
+cupuaçu
+camu camu | camu-camu
+naranjilla | lulo
+langsat | lanzones | duku
+santol | faux mangoustan
+marang
+rollinia | biribá
+jamblon | jamelonier | jamun | prune de Java
+noix d'arec | arec
+caïmite | pomme de lait | star apple
+lucuma
+abiu
+ilama
+icaque | prune de coton | prune-coton
+citron caviar | finger lime | lime caviar
+limequat
+calamondin | calamansi
+dekopon | sumo citrus | shiranui
+mangue sauvage | mangue africaine | irvingia
+fruit miracle | baie miracle | synsepalum
+ackee | akée | aki
+pommier sauvage | pomme sauvage | pommette | pomme de Sibérie
+poire sauvage | poirier sauvage
+merise | merises | cerise sauvage
+myrobolan | prune myrobolan | prunier cerise
+mûre arctique | ronce arctique | plaquebière | chicouté | mûre des marais
+boysenberry | mûre de Boysen
+loganberry | mûre de Logan
+tayberry
+casseille | josta | groseille-cassis
+alise | alisier | alise blanche
+asimine | paw paw | papaye du Nord | pawpaw
+aguaje | buriti
+marula
+baobab | pain de singe | fruit du baobab
+tomatillo | tomate verte mexicaine
+mamey | sapote mamey
+bacuri
+pequi
+bael | coing du Bengale
+noni | morinda
+carissa | prune du Natal
+noix de pili | pili
+raisin de mer | raisinier bord de mer
+rhubarbe
+huckleberry
+oroblanco | sweetie

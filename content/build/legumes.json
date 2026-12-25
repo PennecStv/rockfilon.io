@@ -1,0 +1,2110 @@
+{
+ "id": "legumes",
+ "prompt": "Cite un légume",
+ "categorie": "cuisine",
+ "built_at": "2026-12-24T21:27:04+00:00",
+ "answers": [
+  {
+   "display": "ail",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "ail",
+    "ail blanc",
+    "ail nouveau",
+    "ail rose",
+    "ail rose de lautrec",
+    "ail violet",
+    "aulx",
+    "gousse d ail",
+    "tete d ail"
+   ],
+   "exact": []
+  },
+  {
+   "display": "ail des ours",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ail des our",
+    "ail sauvage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "amarante",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "amarante",
+    "amarante legume",
+    "brede de malabar"
+   ],
+   "exact": [
+    "amarante"
+   ]
+  },
+  {
+   "display": "arracacha",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "arracacha",
+    "pomme de terre celeri"
+   ],
+   "exact": [
+    "arracacha"
+   ]
+  },
+  {
+   "display": "arroche",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arroche",
+    "arroche des jardin",
+    "belle dame"
+   ],
+   "exact": [
+    "arroche"
+   ]
+  },
+  {
+   "display": "artichaut",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "artichaut",
+    "artichaut camu",
+    "artichaut violet",
+    "camu de bretagne",
+    "poivrade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "asperge",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "asperge",
+    "asperge blanche",
+    "asperge sauvage",
+    "asperge verte",
+    "asperge violette"
+   ],
+   "exact": [
+    "asperge"
+   ]
+  },
+  {
+   "display": "asperge des bois",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "asperge des boi",
+    "ornithogale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "aubergine",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "aubergine"
+   ],
+   "exact": [
+    "aubergine"
+   ]
+  },
+  {
+   "display": "aubergine thaïe",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "aubergine amere",
+    "aubergine poi",
+    "aubergine thaie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "avocat",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "avocat"
+   ],
+   "exact": [
+    "avocat"
+   ]
+  },
+  {
+   "display": "azuki",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "adzuki",
+    "azuki",
+    "haricot azuki",
+    "haricot rouge du japon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "banane plantain",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "banane legume",
+    "banane plantain",
+    "plantain"
+   ],
+   "exact": [
+    "plantain"
+   ]
+  },
+  {
+   "display": "bardane",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bardane",
+    "gobo",
+    "racine de bardane"
+   ],
+   "exact": [
+    "gobo"
+   ]
+  },
+  {
+   "display": "baselle",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "baselle",
+    "epinard de malabar",
+    "epinard indien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "betterave",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "betterave",
+    "betterave chioggia",
+    "betterave jaune",
+    "betterave rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "blette",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "bette",
+    "bette a carde",
+    "blette",
+    "blette a carde",
+    "cote de bette",
+    "poiree"
+   ],
+   "exact": [
+    "bette",
+    "blette",
+    "poiree"
+   ]
+  },
+  {
+   "display": "brède",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brede",
+    "brede chouchou",
+    "brede mafane"
+   ],
+   "exact": [
+    "brede"
+   ]
+  },
+  {
+   "display": "broccolini",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bricoli",
+    "broccolini",
+    "brocoli tige"
+   ],
+   "exact": [
+    "bricoli",
+    "broccolini"
+   ]
+  },
+  {
+   "display": "brocoli",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "broccoli",
+    "brocoli"
+   ],
+   "exact": [
+    "broccoli",
+    "brocoli"
+   ]
+  },
+  {
+   "display": "brocoli romanesco",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "brocoli romanesco",
+    "chou romanesco",
+    "romanesco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "butternut",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "butternut",
+    "courge butternut",
+    "courge doubeurre",
+    "doubeurre"
+   ],
+   "exact": [
+    "doubeurre"
+   ]
+  },
+  {
+   "display": "calçot",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "calcot"
+   ],
+   "exact": [
+    "calcot"
+   ]
+  },
+  {
+   "display": "calebasse",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "calebasse",
+    "courge bouteille",
+    "courge calebasse",
+    "gourde"
+   ],
+   "exact": [
+    "gourde"
+   ]
+  },
+  {
+   "display": "capucine tubéreuse",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "capucine tubereuse",
+    "mashua"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cardon",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "carde",
+    "cardon"
+   ],
+   "exact": [
+    "carde",
+    "cardon"
+   ]
+  },
+  {
+   "display": "carotte",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "carotte",
+    "carotte des sable",
+    "carotte jaune",
+    "carotte nouvelle",
+    "carotte violette"
+   ],
+   "exact": [
+    "carotte"
+   ]
+  },
+  {
+   "display": "céleri",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "celeri",
+    "celeri branche",
+    "celeri en branche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "céleri-rave",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "celeri boule",
+    "celeri rave"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cèpe",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "bolet",
+    "bolet comestible",
+    "cepe",
+    "cepe de bordeau"
+   ],
+   "exact": [
+    "bolet"
+   ]
+  },
+  {
+   "display": "cerfeuil tubéreux",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cerfeuil tubereu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "champignon",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "champignon",
+    "champignon blanc",
+    "champignon brun",
+    "champignon de couche",
+    "champignon de pari",
+    "rose des pre"
+   ],
+   "exact": [
+    "champignon"
+   ]
+  },
+  {
+   "display": "champignon noir",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "auricularia",
+    "champignon noir",
+    "oreille de juda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chénopode bon-Henri",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bon henri",
+    "chenopode bon henri",
+    "epinard sauvage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chervis",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "berle",
+    "chervi",
+    "chirivia"
+   ],
+   "exact": [
+    "berle",
+    "chervi"
+   ]
+  },
+  {
+   "display": "chicorée",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "chicoree",
+    "chicoree pain de sucre",
+    "pain de sucre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chou",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "chou",
+    "chou blanc",
+    "chou coeur de boeuf",
+    "chou pointu",
+    "chou pomme",
+    "chou vert"
+   ],
+   "exact": [
+    "chou pomme",
+    "chou vert"
+   ]
+  },
+  {
+   "display": "chou chinois",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "chou chinoi",
+    "chou de pekin",
+    "chou napa",
+    "pe tsai",
+    "petsai"
+   ],
+   "exact": [
+    "petsai"
+   ]
+  },
+  {
+   "display": "chou de Bruxelles",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chou de bruxelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chou-fleur",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "chou fleur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chou frisé",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "chou cabu",
+    "chou de milan",
+    "chou frise",
+    "chou frise de milan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chou-rave",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "chou rave"
+   ],
+   "exact": [
+    "chou rave"
+   ]
+  },
+  {
+   "display": "chou rouge",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "chou rouge"
+   ],
+   "exact": [
+    "chou rouge"
+   ]
+  },
+  {
+   "display": "christophine",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "brionne",
+    "chayote",
+    "chouchou",
+    "chouchoute",
+    "christophine"
+   ],
+   "exact": [
+    "chouchoute"
+   ]
+  },
+  {
+   "display": "ciboule",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "cebette",
+    "ciboule",
+    "ciboule de chine",
+    "cive",
+    "oignon vert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "citrouille",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "citrouille"
+   ],
+   "exact": [
+    "citrouille"
+   ]
+  },
+  {
+   "display": "claytone de Cuba",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "claytone de cuba",
+    "claytonia",
+    "pourpier d hiver"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cœur de palmier",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "chou palmiste",
+    "coeur de palmier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "concombre",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "concombre"
+   ],
+   "exact": [
+    "concombre"
+   ]
+  },
+  {
+   "display": "cornichon",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "cornichon"
+   ],
+   "exact": [
+    "cornichon"
+   ]
+  },
+  {
+   "display": "cornille",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "cornille",
+    "dolique a oeil noir",
+    "haricot a oeil noir",
+    "niebe"
+   ],
+   "exact": [
+    "cornille",
+    "niebe"
+   ]
+  },
+  {
+   "display": "coulemelle",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coulemelle",
+    "lepiote elevee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courge",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "courge",
+    "courge de nice",
+    "courge longue",
+    "courge musquee"
+   ],
+   "exact": [
+    "courge"
+   ]
+  },
+  {
+   "display": "courge cireuse",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "courge cireuse",
+    "courge de la cire",
+    "melon d hiver"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courge de Siam",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "courge a feuille de figuier",
+    "courge de siam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courge spaghetti",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "courge spaghetti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courge sucrine du Berry",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "courge sucrine du berry",
+    "sucrine du berry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "courgette",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "courgette",
+    "courgette jaune",
+    "courgette ronde"
+   ],
+   "exact": [
+    "courgette"
+   ]
+  },
+  {
+   "display": "courgette trompette",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "courge trompette",
+    "courgette trompette",
+    "trompette d albenga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cresson",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cresson",
+    "cresson alenoi",
+    "cresson de fontaine"
+   ],
+   "exact": [
+    "cresson"
+   ]
+  },
+  {
+   "display": "cresson de terre",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "barbaree",
+    "cresson de jardin",
+    "cresson de terre"
+   ],
+   "exact": [
+    "barbaree"
+   ]
+  },
+  {
+   "display": "crosne",
+   "tier": 6,
+   "score": 0.45,
+   "forms": [
+    "crosne",
+    "crosne du japon"
+   ],
+   "exact": [
+    "crosne"
+   ]
+  },
+  {
+   "display": "dolique asperge",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "dolique asperge",
+    "haricot kilometre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "échalote",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "echalion",
+    "echalote",
+    "echalote cuisse de poulet",
+    "echalote grise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "endive",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "chicon",
+    "endive",
+    "witloof"
+   ],
+   "exact": [
+    "chicon"
+   ]
+  },
+  {
+   "display": "enoki",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "collybie a pied veloute",
+    "enoki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "épinard",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "epinard",
+    "pousse d epinard"
+   ],
+   "exact": [
+    "epinard"
+   ]
+  },
+  {
+   "display": "fenouil",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "bulbe de fenouil",
+    "fenouil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "feuille de manioc",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "feuille de manioc",
+    "pondu",
+    "ravitoto",
+    "saka saka"
+   ],
+   "exact": [
+    "pondu"
+   ]
+  },
+  {
+   "display": "feuille de vigne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "feuille de vigne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fève",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "feve",
+    "feverole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "flageolet",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "flageolet",
+    "flageolet vert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fougère",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "crosse de fougere",
+    "fougere",
+    "tete de violon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "frisée",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "chicoree frisee",
+    "frisee",
+    "salade frisee"
+   ],
+   "exact": [
+    "frisee"
+   ]
+  },
+  {
+   "display": "fruit à pain",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "arbre a pain",
+    "fruit a pain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "germes de soja",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "germe de haricot mungo",
+    "germe de soja",
+    "pousse de soja",
+    "soja germe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "gesse",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "gesse",
+    "gesse cultivee"
+   ],
+   "exact": [
+    "gesse"
+   ]
+  },
+  {
+   "display": "giraumon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bonnet turc",
+    "giraumon",
+    "giraumon turban",
+    "turban turc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "girolle",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "chanterelle",
+    "girolle"
+   ],
+   "exact": [
+    "chanterelle"
+   ]
+  },
+  {
+   "display": "gombo",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gombo",
+    "okra"
+   ],
+   "exact": [
+    "gombo"
+   ]
+  },
+  {
+   "display": "graines germées",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "graine germee",
+    "micro pousse",
+    "micropousse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "haricot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot beurre",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "haricot beurre",
+    "haricot jaune"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot blanc",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "coco",
+    "coco de paimpol",
+    "haricot blanc",
+    "haricot coco",
+    "haricot de soisson",
+    "haricot lingot",
+    "haricot sec",
+    "haricot tarbai",
+    "lingot",
+    "mogette"
+   ],
+   "exact": [
+    "mogette"
+   ]
+  },
+  {
+   "display": "haricot de Lima",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "haricot de java",
+    "haricot de lima",
+    "poi du cap"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot mungo",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "haricot mung",
+    "haricot mungo",
+    "mungo",
+    "soja vert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot noir",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "haricot noir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot plat",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "haricot a rame",
+    "haricot coco plat",
+    "haricot d espagne",
+    "haricot plat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot rouge",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "haricot rouge",
+    "haricot rouge kidney",
+    "kidney"
+   ],
+   "exact": []
+  },
+  {
+   "display": "haricot vert",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "haricot filet",
+    "haricot mange tout",
+    "haricot vert"
+   ],
+   "exact": [
+    "haricot filet"
+   ]
+  },
+  {
+   "display": "houblon",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "asperge de houblon",
+    "houblon",
+    "jet de houblon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "igname",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "igname"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jeunes pousses",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "jeune pousse",
+    "mesclun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "jicama",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "jicama",
+    "navet mexicain",
+    "poi patate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kabocha",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "courge kabocha",
+    "kabocha",
+    "potiron japonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "kale",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "chou frise non pomme",
+    "chou kale",
+    "chou plume",
+    "kale"
+   ],
+   "exact": [
+    "chou kale",
+    "chou plume"
+   ]
+  },
+  {
+   "display": "lablab",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "dolique",
+    "haricot dolique",
+    "lablab",
+    "poi cajan",
+    "poi d angole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lactaire délicieux",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lactaire",
+    "lactaire delicieu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "laitue asperge",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "celtuce",
+    "laitue asperge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lentille",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "lentille",
+    "lentille beluga",
+    "lentille blonde",
+    "lentille corail",
+    "lentille du puy",
+    "lentille verte",
+    "lentillon"
+   ],
+   "exact": [
+    "lentille"
+   ]
+  },
+  {
+   "display": "lotus",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "lotu",
+    "racine de lotu",
+    "rhizome de lotu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "luffa",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "courge eponge",
+    "luffa",
+    "papengaye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "lupin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "graine de lupin",
+    "lupin",
+    "lupin blanc"
+   ],
+   "exact": [
+    "lupin"
+   ]
+  },
+  {
+   "display": "maceron",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "maceron",
+    "maceron potager",
+    "persil de macedoine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mâche",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "doucette",
+    "mache",
+    "mache nantaise",
+    "salade de mache"
+   ],
+   "exact": [
+    "mache"
+   ]
+  },
+  {
+   "display": "maïs",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "epi de mai",
+    "mai",
+    "mai dou",
+    "mai grille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "maitake",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "maitake",
+    "poule des boi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "manioc",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "cassave",
+    "manioc",
+    "yuca"
+   ],
+   "exact": []
+  },
+  {
+   "display": "marante",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "arrow root",
+    "dictame",
+    "marante"
+   ],
+   "exact": [
+    "marante"
+   ]
+  },
+  {
+   "display": "margose",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carela",
+    "concombre amer",
+    "margose",
+    "melon amer",
+    "paroka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "matsutake",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "matsutake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mizuna",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "mizuna",
+    "moutarde japonaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "morille",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "morille"
+   ],
+   "exact": [
+    "morille"
+   ]
+  },
+  {
+   "display": "moringa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "feuille de moringa",
+    "moringa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "mousseron",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fal mousseron",
+    "mousseron"
+   ],
+   "exact": [
+    "mousseron"
+   ]
+  },
+  {
+   "display": "nameko",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "nameko",
+    "pholiote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "navet",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "navet",
+    "navet boule d or",
+    "navet nouveau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "nopal",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "nopal",
+    "nopale",
+    "raquette de cactu"
+   ],
+   "exact": [
+    "nopal"
+   ]
+  },
+  {
+   "display": "oca",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "oca",
+    "oca du perou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oignon",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "oignon",
+    "oignon blanc",
+    "oignon botte",
+    "oignon de roscoff",
+    "oignon dou des cevenne",
+    "oignon grelot",
+    "oignon jaune",
+    "oignon nouveau",
+    "oignon rouge",
+    "petit oignon"
+   ],
+   "exact": [
+    "oignon"
+   ]
+  },
+  {
+   "display": "oignon rocambole",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ail rocambole",
+    "oignon rocambole",
+    "rocambole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "oronge",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "amanite des cesar",
+    "oronge"
+   ],
+   "exact": [
+    "oronge"
+   ]
+  },
+  {
+   "display": "ortie",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "ortie"
+   ],
+   "exact": [
+    "ortie"
+   ]
+  },
+  {
+   "display": "oseille",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "oseille"
+   ],
+   "exact": [
+    "oseille"
+   ]
+  },
+  {
+   "display": "pak-choï",
+   "tier": 4,
+   "score": 0.66,
+   "forms": [
+    "bok choi",
+    "bok choy",
+    "chou pak choi",
+    "pak choi",
+    "pakchoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "panais",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "panai"
+   ],
+   "exact": [
+    "panai"
+   ]
+  },
+  {
+   "display": "patate douce",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "patate douce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pâtisson",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "patisson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "persil tubéreux",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "persil racine",
+    "persil tubereu",
+    "racine de persil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petit pois",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "petit poi",
+    "petit poi frai",
+    "poi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pied-de-mouton",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hydne",
+    "pied de mouton"
+   ],
+   "exact": [
+    "hydne"
+   ]
+  },
+  {
+   "display": "piment",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "jalapeno",
+    "piment",
+    "piment d espelette",
+    "piment oiseau",
+    "piment rouge",
+    "piment vert"
+   ],
+   "exact": [
+    "piment"
+   ]
+  },
+  {
+   "display": "piment doux",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "friggitello",
+    "padron",
+    "piment basque",
+    "piment de padron",
+    "piment des lande",
+    "piment dou"
+   ],
+   "exact": [
+    "padron"
+   ]
+  },
+  {
+   "display": "pissenlit",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "dent de lion",
+    "pissenlit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pleurote",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "pleurote"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pois ailé",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "haricot aile",
+    "poi aile",
+    "poi carre"
+   ],
+   "exact": [
+    "haricot aile",
+    "poi carre"
+   ]
+  },
+  {
+   "display": "pois cassé",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "poi casse"
+   ],
+   "exact": [
+    "poi casse"
+   ]
+  },
+  {
+   "display": "pois chiche",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "poi chiche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pois gourmand",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "mange tout",
+    "poi gourmand",
+    "poi mange tout"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poireau",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "poireau",
+    "poireau primeur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "poivron",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "poivron",
+    "poivron jaune",
+    "poivron rouge",
+    "poivron vert"
+   ],
+   "exact": [
+    "poivron"
+   ]
+  },
+  {
+   "display": "pomme de terre",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "agata",
+    "amandine",
+    "belle de fontenay",
+    "bintje",
+    "charlotte",
+    "grenaille",
+    "monalisa",
+    "patate",
+    "pomme de terre",
+    "pomme de terre nouvelle",
+    "ratte",
+    "roseval",
+    "vitelotte"
+   ],
+   "exact": [
+    "agata",
+    "charlotte",
+    "grenaille",
+    "patate",
+    "pomme de terre",
+    "ratte"
+   ]
+  },
+  {
+   "display": "potimarron",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "potimarron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "potiron",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "potiron"
+   ],
+   "exact": [
+    "potiron"
+   ]
+  },
+  {
+   "display": "pourpier",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "pourpier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "pousse de bambou",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "pousse de bambou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "puntarelle",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "puntarelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "radis",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "radi",
+    "radi de dix huit jour",
+    "radi rond",
+    "radi rose",
+    "radi rouge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "radis blanc",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "daikon",
+    "radi blanc",
+    "radi chinoi",
+    "radi glacon",
+    "radi japonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "radis noir",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "radi d hiver",
+    "radi noir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "raiponce",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "raiponce",
+    "raiponce potagere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "rhubarbe",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "rhubarbe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "roquette",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "roquette",
+    "roquette sauvage"
+   ],
+   "exact": [
+    "roquette"
+   ]
+  },
+  {
+   "display": "rutabaga",
+   "tier": 4,
+   "score": 0.74,
+   "forms": [
+    "chou navet",
+    "rutabaga"
+   ],
+   "exact": [
+    "chou navet"
+   ]
+  },
+  {
+   "display": "salade",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "batavia",
+    "feuille de chene",
+    "grosse blonde",
+    "iceberg",
+    "laitue",
+    "laitue iceberg",
+    "laitue pommee",
+    "laitue romaine",
+    "lollo rossa",
+    "romaine",
+    "salade",
+    "salade verte",
+    "sucrine"
+   ],
+   "exact": [
+    "laitue",
+    "romaine",
+    "salade"
+   ]
+  },
+  {
+   "display": "salicorne",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "haricot de mer",
+    "passe pierre",
+    "salicorne"
+   ],
+   "exact": [
+    "salicorne"
+   ]
+  },
+  {
+   "display": "salsifis",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "salsifi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scarole",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "chicoree scarole",
+    "escarole",
+    "scarole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "scorsonère",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "salsifi noir",
+    "scorsonere",
+    "scorsonere d espagne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shiitake",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "champignon parfume",
+    "lentin du chene",
+    "shiitake"
+   ],
+   "exact": []
+  },
+  {
+   "display": "shimeji",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "shimeji"
+   ],
+   "exact": []
+  },
+  {
+   "display": "soja",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "edamame",
+    "feve de soja",
+    "haricot de soja",
+    "soja"
+   ],
+   "exact": []
+  },
+  {
+   "display": "souchet",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "amande de terre",
+    "chufa",
+    "souchet",
+    "souchet comestible"
+   ],
+   "exact": [
+    "souchet"
+   ]
+  },
+  {
+   "display": "tannia",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "chou caraibe",
+    "malanga",
+    "tannia"
+   ],
+   "exact": [
+    "malanga"
+   ]
+  },
+  {
+   "display": "taro",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "dachine",
+    "taro"
+   ],
+   "exact": [
+    "dachine"
+   ]
+  },
+  {
+   "display": "tatsoï",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "rosette chinoise",
+    "tatsoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tétragone",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "epinard de nouvelle zelande",
+    "tetragone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tomate",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "coeur de boeuf",
+    "olivette",
+    "roma",
+    "tomate",
+    "tomate allongee",
+    "tomate ancienne",
+    "tomate cerise",
+    "tomate coeur de boeuf",
+    "tomate grappe",
+    "tomate noire de crimee",
+    "tomate roma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tomatillo",
+   "tier": 5,
+   "score": 0.18,
+   "forms": [
+    "tomate verte du mexique",
+    "tomatille",
+    "tomatillo"
+   ],
+   "exact": [
+    "tomatille"
+   ]
+  },
+  {
+   "display": "topinambour",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "topinambour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trévise",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "chicoree de trevise",
+    "chicoree rouge",
+    "radicchio",
+    "trevise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "trompette-de-la-mort",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "craterelle",
+    "trompette de la mort",
+    "trompette des mort"
+   ],
+   "exact": [
+    "craterelle"
+   ]
+  },
+  {
+   "display": "truffe",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "truffe",
+    "truffe blanche",
+    "truffe du perigord",
+    "truffe noire"
+   ],
+   "exact": [
+    "truffe"
+   ]
+  },
+  {
+   "display": "ulluco",
+   "tier": 5,
+   "score": 0.1,
+   "forms": [
+    "olluco",
+    "ulluco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "voandzou",
+   "tier": 5,
+   "score": 0.12,
+   "forms": [
+    "poi bambara",
+    "poi de terre",
+    "voandzou"
+   ],
+   "exact": [
+    "poi de terre"
+   ]
+  },
+  {
+   "display": "yacon",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "poire de terre",
+    "yacon"
+   ],
+   "exact": [
+    "poire de terre",
+    "yacon"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+reponse;score;justification
+Renault;100;réflexe
+Peugeot;99;réflexe
+Citroën;98;réflexe
+Ferrari;98;réflexe
+Volkswagen;97;réflexe
+Mercedes-Benz;97;réflexe
+BMW;97;réflexe
+Toyota;97;réflexe
+Audi;96;très courante
+Porsche;96;très courante
+Fiat;95;très courante
+Ford;95;très courante
+Tesla;95;très courante
+Lamborghini;94;supercar célèbre
+Dacia;94;très courante
+Opel;93;très courante
+Nissan;93;très courante
+Bugatti;92;supercar célèbre
+Rolls-Royce;92;luxe célèbre
+Jaguar;92;très courante
+Volvo;92;très courante
+Honda;92;très courante
+Kia;92;très courante
+Hyundai;92;très courante
+Alfa Romeo;91;très courante
+Maserati;91;très courante
+Mini;91;très courante
+SEAT;91;très courante
+Škoda;91;très courante
+DS;90;marque premium de Stellantis
+Smart;90;citadine courante
+Land Rover;90;très courante
+Aston Martin;90;James Bond
+Chevrolet;90;très courante
+Jeep;90;très courante
+Mazda;90;très courante
+Suzuki;90;très courante
+Bentley;89;luxe
+Lancia;88;connue de tous
+Mitsubishi;88;connue de tous
+Subaru;87;connue de tous
+Alpine;86;sportive française, F1
+Cadillac;86;luxe américain
+Lexus;86;luxe Toyota
+Simca;85;nostalgie populaire
+Lotus;84;sportive
+McLaren;84;supercar, F1
+Range Rover;84;marque de Jaguar Land Rover depuis 2023
+Dodge;84;américaine
+Chrysler;84;américaine
+Trabant;82;symbole de la RDA
+MG;82;renaissance chinoise
+Saab;82;marque disparue connue
+Cupra;82;sportive SEAT
+Lada;82;russe connue
+BYD;82;électrique en vogue
+Talbot;80;marque disparue connue
+Maybach;80;luxe
+Abarth;80;sportive Fiat
+Hummer;80;4x4 militaire
+DeLorean;80;Retour vers le futur
+Daewoo;80;coréenne disparue
+Panhard;78;pionnière française
+Matra;78;Espace, Bagheera
+AMG;78;sportive Mercedes
+Pagani;78;supercar
+Austin;78;marque disparue connue
+Triumph;78;sportive disparue
+Rover;78;marque disparue connue
+Koenigsegg;78;supercar
+Aixam;76;voiturette sans permis
+Pontiac;76;américaine disparue
+Lincoln;76;luxe américain
+Daihatsu;76;japonaise
+Datsun;76;ancien nom de Nissan
+SsangYong;76;coréenne
+Ligier;75;voiturette sans permis
+Vauxhall;75;Opel britannique
+Buick;75;américaine
+Isuzu;75;japonaise
+Infiniti;75;luxe Nissan
+Hispano-Suiza;72;luxe d'avant-guerre
+Delahaye;72;luxe d'avant-guerre
+Morgan;72;roadster artisanal
+Tata;72;Nano
+Venturi;70;sportive monégasque
+Gordini;70;sportive, Renault
+Polestar;70;électrique
+Zastava;70;Yugo
+GMC;70;pick-up
+Ram;70;pick-up
+Plymouth;70;américaine disparue
+Oldsmobile;70;américaine disparue
+Proton;70;malaisienne
+Microcar;65;voiturette sans permis
+Wartburg;65;RDA
+Moskvitch;65;soviétique
+Studebaker;65;américaine disparue
+Shelby;65;Cobra, Mustang
+Xiaomi;65;électrique
+Geely;65;chinoise
+Mahindra;65;indienne
+Packard;62;luxe disparu
+NSU;60;marque disparue
+Morris;60;marque disparue
+Austin-Healey;60;roadster
+TVR;60;sportive
+Caterham;60;Seven
+DAF;60;voitures jusqu'en 1975
+GAZ;60;Volga
+Mercury;60;américaine disparue
+Genesis;60;luxe Hyundai
+NIO;60;électrique
+Leapmotor;60;électrique, Stellantis
+Lynk & Co;60;chinoise
+Delage;55;luxe d'avant-guerre
+Hotchkiss;55;marque disparue
+De Dion-Bouton;55;pionnière
+Borgward;55;marque disparue
+DKW;55;marque disparue
+Auto Union;55;ancêtre d'Audi
+Brabus;55;préparateur constructeur
+Autobianchi;55;marque disparue
+De Tomaso;55;sportive disparue
+Pininfarina;55;carrossier devenu constructeur
+Spyker;55;sportive néerlandaise
+Tatra;55;tchèque
+UAZ;55;4x4 russe
+Rimac;55;hypercar croate
+Willys;55;Jeep d'origine
+Acura;55;luxe Honda
+Xpeng;55;électrique
+Chery;55;chinoise
+Great Wall;55;chinoise
+Maruti;55;indienne
+Holden;55;australienne disparue
+Chatenet;50;voiturette sans permis
+Salmson;50;marque disparue
+Amilcar;50;marque disparue
+Voisin;50;marque disparue
+Berliet;50;surtout camions, voitures avant 1939
+Alpina;50;préparateur constructeur
+Messerschmitt;50;voiture-bulle
+AC;50;Cobra
+ZIL;50;limousines soviétiques
+Togg;50;turque électrique
+Rivian;50;électrique
+AMC;50;américaine disparue
+Hudson;50;américaine disparue
+Duesenberg;50;luxe d'avant-guerre
+Saturn;50;américaine disparue
+Hongqi;50;limousine officielle chinoise
+Zeekr;50;électrique
+VinFast;50;vietnamienne
+Bellier;45;voiturette sans permis
+Rosengart;45;marque disparue
+Lorraine-Dietrich;45;marque disparue
+Horch;45;luxe disparu
+Innocenti;45;marque disparue
+Daimler;45;luxe britannique
+Sunbeam;45;marque disparue
+FSO;45;polonaise
+Polski Fiat;45;polonaise
+Lucid;45;électrique
+Fisker;45;électrique
+DeSoto;45;américaine disparue
+Tucker;45;Tucker Torpedo
+Haval;45;SUV chinois
+Chenard-Walcker;40;marque disparue
+Clément-Bayard;40;marque disparue
+Mathis;40;marque disparue strasbourgeoise
+Mega;40;voiturette disparue
+Wanderer;40;marque disparue
+Ruf;40;Porsche transformées
+Iso;40;Isetta
+Isotta Fraschini;40;luxe disparu
+Bianchi;40;voitures avant 1955
+Ineos;40;4x4 Grenadier
+Jensen;40;Interceptor
+Hillman;40;marque disparue
+Riley;40;marque disparue
+Lagonda;40;luxe
+Reliant;40;Robin à trois roues
+Donkervoort;40;sportive néerlandaise
+Minerva;40;luxe belge disparu
+Sbarro;40;carrossier constructeur
+Pegaso;40;espagnole disparue
+Praga;40;tchèque
+ARO;40;4x4 roumain
+ZAZ;40;soviétique
+Edsel;40;échec célèbre
+Rambler;40;américaine disparue
+Nash;40;américaine disparue
+Cord;40;luxe d'avant-guerre
+Checker;40;taxi new-yorkais
+Samsung;40;coréenne
+Dongfeng;40;chinoise
+Omoda;40;chinoise
+Darracq;35;pionnière
+Mors;35;pionnière
+Unic;35;marque disparue
+Deutsch-Bonnet;35;sportive disparue
+René Bonnet;35;sportive disparue
+Bizzarrini;35;sportive confidentielle
+Humber;35;marque disparue
+Wolseley;35;marque disparue
+Ariel;35;Atom
+Bristol;35;marque confidentielle
+Aurus;35;limousine russe
+Laurin & Klement;35;ancêtre de Škoda
+Oltcit;35;Citroën roumaine
+Kaiser;35;américaine disparue
+Auburn;35;luxe d'avant-guerre
+Pierce-Arrow;35;luxe d'avant-guerre
+Hennessey;35;supercar
+Saleen;35;supercar
+Scion;35;Toyota américaine
+Mitsuoka;35;néo-rétro japonaise
+Li Auto;35;électrique
+Hindustan;35;Ambassador
+Facel Vega;30;luxe des années 1950
+Adler;30;marque disparue
+Heinkel;30;voiture-bulle
+Amphicar;30;voiture amphibie
+Wiesmann;30;sportive confidentielle
+Cisitalia;30;marque disparue
+Dallara;30;constructeur de course
+Singer;30;marque disparue
+Ginetta;30;sportive confidentielle
+Marcos;30;sportive disparue
+Alvis;30;marque disparue
+Vanden Plas;30;luxe disparu
+Monteverdi;30;luxe suisse
+FN;30;Fabrique nationale, voitures avant 1935
+Microlino;30;voiture-bulle électrique suisse
+Iran Khodro;30;iranienne
+Stutz;30;américaine disparue
+Eagle;30;américaine disparue
+LaSalle;30;Cadillac d'entrée de gamme
+Aiways;30;électrique
+Ora;30;électrique Great Wall
+Jaecoo;30;SUV chinois
+FAW;30;chinoise
+BAIC;30;chinoise
+JAC;30;chinoise
+Changan;30;chinoise
+Seres;30;électrique
+Wuling;30;chinoise
+Perodua;30;malaisienne
+Monica;25;luxe des années 1970
+Hommell;25;sportive confidentielle
+PGO;25;sportive confidentielle
+Matford;25;Ford-Mathis
+JDM;25;voiturette sans permis
+Glas;25;marque disparue
+Hanomag;25;marque disparue
+Gumpert;25;supercar confidentielle
+OSCA;25;sportive disparue
+Siata;25;marque disparue
+Itala;25;pionnière
+Lanchester;25;marque disparue
+Armstrong Siddeley;25;marque disparue
+Frazer Nash;25;sportive disparue
+Peel;25;plus petite voiture du monde
+Imperia;25;marque belge disparue
+Rinspeed;25;concepts suisses
+Marussia;25;sportive russe
+SSC;25;hypercar
+Panoz;25;sportive
+Faraday Future;25;électrique
+REO;25;pionnière
+Stanley;25;voiture à vapeur
+Excalibur;25;néo-rétro
+Geo;25;américaine disparue
+International Harvester;25;Scout, Travelall
+Wey;25;chinoise
+Brilliance;25;chinoise
+GAC;25;chinoise
+Voyah;25;électrique
+Denza;25;électrique BYD
+Laraki;25;supercar marocaine
+Teilhol;20;marque confidentielle
+Bucciali;20;marque confidentielle
+Lloyd;20;marque disparue
+Artega;20;sportive confidentielle
+Bitter;20;marque confidentielle
+ATS;20;sportive disparue
+Moretti;20;marque disparue
+Napier;20;pionnière
+Allard;20;sportive disparue
+Lister;20;sportive confidentielle
+Jowett;20;marque disparue
+Invicta;20;marque disparue
+Radical;20;sportive de piste
+Zenvo;20;hypercar danoise
+Aero;20;tchèque disparue
+Velorex;20;tchèque
+Izh;20;soviétique
+Anadol;20;turque
+Saipa;20;iranienne
+Czinger;20;hypercar imprimée en 3D
+Mosler;20;supercar
+Hupmobile;20;américaine disparue
+Graham-Paige;20;américaine disparue
+Crosley;20;américaine disparue
+Marmon;20;américaine disparue
+Oakland;20;ancêtre de Pontiac
+Jetour;20;chinoise
+Avatr;20;électrique
+Yangwang;20;luxe BYD
+W Motors;20;hypercar libanaise
+Luxgen;20;taïwanaise
+Hopium;15;hydrogène, confidentielle
+Tracta;15;traction avant pionnière
+Goliath;15;marque disparue
+Hansa;15;marque disparue
+Isdera;15;supercar confidentielle
+Melkus;15;sportive de RDA
+Veritas;15;marque disparue
+Gutbrod;15;marque disparue
+Stoewer;15;marque disparue
+Fuldamobil;15;voiture-bulle
+Casalini;15;voiturette sans permis
+Grecav;15;voiturette sans permis
+Ceirano;15;pionnière
+Diatto;15;pionnière
+Ansaldo;15;marque disparue
+Stanguellini;15;sportive disparue
+Cizeta;15;supercar V16 des années 1990
+Giannini;15;préparateur Fiat
+Elva;15;sportive disparue
+Gordon-Keeble;15;marque disparue
+Lea-Francis;15;marque disparue
+BAC;15;Mono
+Biscúter;15;voiturette espagnole
+Tramontana;15;supercar espagnole
+Detroit Electric;15;électrique du début du XXe siècle
+Exeed;15;chinoise
+Haima;15;chinoise
+Qoros;15;chinoise
+Baojun;15;chinoise
+Gurgel;15;brésilienne
+Troller;15;brésilienne
+Mastretta;15;mexicaine

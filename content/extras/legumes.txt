@@ -1,0 +1,187 @@
+# Légumes : liste de référence (elle fait foi). Format : libellé | alias | alias
+# Choix : légumes au sens culinaire (ce qu'on achète au rayon légumes et qu'on cuisine salé). Acceptés :
+# légumes-fruits (tomate, courgette, avocat…), légumineuses et légumes secs (lentille, pois chiche…), tubercules
+# (pomme de terre, manioc…), bulbes aromatiques (ail, oignon, échalote), maïs doux, rhubarbe (botaniquement un
+# légume), champignons comestibles courants (vendus et cuisinés comme légumes). Refusés : herbes aromatiques
+# (persil, basilic, ciboulette), épices (gingembre, curcuma), céréales (riz, blé), algues, fruits sucrés.
+# Les variétés (batavia, romaine, charlotte, coco de Paimpol…) sont des alias du légume.
+
+# Les évidences
+carotte | carottes | carotte nouvelle | carotte des sables | carotte jaune | carotte violette
+haricot vert | haricots verts | haricot filet | haricot mange-tout
+pomme de terre | patate | pommes de terre | patates | pomme de terre nouvelle | charlotte | bintje | ratte | amandine | grenaille | vitelotte | roseval | belle de Fontenay | agata | monalisa
+poireau | poireaux | poireau primeur
+courgette | courgettes | courgette ronde | courgette jaune
+tomate | tomates | tomate cerise | tomate grappe | cœur de bœuf | tomate cœur de bœuf | tomate ancienne | tomate allongée | olivette | roma | tomate roma | tomate noire de Crimée
+petit pois | petits pois | pois | petit pois frais
+chou-fleur | chou fleur | choux-fleurs
+brocoli | brocolis | broccoli
+épinard | épinards | pousses d'épinards
+aubergine | aubergines
+salade | laitue | salade verte | batavia | romaine | laitue romaine | feuille de chêne | sucrine | laitue iceberg | iceberg | lollo rossa | laitue pommée | grosse blonde
+navet | navets | navet boule d'or | navet nouveau
+poivron | poivrons | poivron rouge | poivron vert | poivron jaune
+chou | choux | chou vert | chou pommé | chou blanc | chou pointu | chou cœur de bœuf
+radis | radis rose | radis rouge | radis de dix-huit jours | radis rond
+concombre | concombres
+oignon | oignons | oignon jaune | oignon rouge | oignon blanc | oignon de Roscoff | oignon doux des Cévennes | petits oignons | oignon grelot | oignon nouveau | oignon botte
+betterave | betteraves | betterave rouge | betterave chioggia | betterave jaune
+citrouille
+potiron | potirons
+artichaut | artichauts | artichaut violet | poivrade | camus de Bretagne | artichaut camus
+céleri | céleri branche | céleri en branche | céleris
+asperge | asperges | asperge blanche | asperge verte | asperge violette | asperge sauvage
+chou de Bruxelles | choux de Bruxelles
+endive | endives | chicon | chicons | witloof
+lentille | lentilles | lentille verte | lentille du Puy | lentille corail | lentille blonde | lentille beluga | lentillon
+ail | gousse d'ail | tête d'ail | ail rose | ail blanc | ail violet | ail rose de Lautrec | ail nouveau | aulx
+maïs | maïs doux | épi de maïs | maïs grillé
+champignon | champignons | champignon de Paris | champignon de couche | champignon blanc | champignon brun | rosé des prés
+haricot | haricots
+céleri-rave | céleri rave | céleri boule
+échalote | échalotes | échalote grise | échalion | échalote cuisse de poulet
+fenouil | fenouils | bulbe de fenouil
+courge | courges | courge musquée | courge de Nice | courge longue
+patate douce | patates douces
+chou rouge
+avocat | avocats
+pois chiche | pois chiches
+haricot blanc | haricots blancs | haricot coco | coco de Paimpol | mogette | lingot | haricot tarbais | haricot de Soissons | haricot lingot | haricot sec | cocos
+potimarron | potimarrons
+haricot rouge | haricots rouges | haricot rouge kidney | kidney
+panais
+butternut | courge butternut | doubeurre | courge doubeurre
+fève | fèves | féverole
+topinambour | topinambours
+cornichon | cornichons
+mâche | doucette | salade de mâche | mâche nantaise
+roquette | roquette sauvage
+cresson | cresson de fontaine | cresson alénois
+blette | blettes | bette | bettes | poirée | côte de bette | bette à carde | blette à carde
+flageolet | flageolets | flageolet vert
+chou-rave | chou rave | chou-raves
+salsifis
+rutabaga | rutabagas | chou-navet
+haricot beurre | haricots beurre | haricot jaune
+piment | piments | piment rouge | piment vert | piment d'Espelette | jalapeño | piment oiseau
+pois gourmand | pois mange-tout | mange-tout | pois gourmands
+rhubarbe
+chou frisé | chou de Milan | chou frisé de Milan | chou cabus
+brocoli romanesco | romanesco | chou romanesco
+chou chinois | pé-tsaï | petsaï | chou de Pékin | chou napa
+pak-choï | pak choi | bok choy | bok choï | chou pak-choï | pakchoï
+kale | chou kale | chou plume | chou frisé non pommé
+frisée | chicorée frisée | salade frisée
+scarole | chicorée scarole | escarole
+radis noir | radis d'hiver
+cèpe | cèpes | bolet | cèpe de Bordeaux | bolet comestible
+girolle | girolles | chanterelle | chanterelles
+morille | morilles
+truffe | truffes | truffe noire | truffe blanche | truffe du Périgord
+pleurote | pleurotes
+shiitake | shiitakés | lentin du chêne | champignon parfumé
+pissenlit | pissenlits | dent-de-lion
+trévise | radicchio | chicorée rouge | chicorée de Trévise
+chicorée | pain de sucre | chicorée pain de sucre
+courge spaghetti | courge spaghettis
+pâtisson | pâtissons
+haricot mungo | soja vert | mungo | haricot mung
+germes de soja | pousses de soja | soja germé | germe de haricot mungo
+soja | edamame | fève de soja | haricot de soja | edamames
+cœur de palmier | cœurs de palmier | chou palmiste
+pousse de bambou | pousses de bambou
+gombo | okra | gombos
+christophine | chayote | chouchou | chouchoute | brionne
+igname | ignames
+manioc | cassave | yuca
+pois cassé | pois cassés
+haricot noir | haricots noirs
+oseille
+ciboule | cébette | cive | oignon vert | ciboule de Chine
+jeunes pousses | mesclun
+taro | dachine
+banane plantain | plantain | banane légume
+salicorne | salicornes | passe-pierre | haricot de mer
+pourpier
+crosne | crosnes | crosne du Japon
+trompette-de-la-mort | trompettes-de-la-mort | trompette des morts | craterelle
+cerfeuil tubéreux
+persil tubéreux | racine de persil | persil racine
+radis blanc | daikon | radis japonais | radis chinois | radis glaçon
+ail des ours | ail sauvage
+pied-de-mouton | pieds-de-mouton | hydne
+mousseron | mousserons | faux mousseron
+lactaire délicieux | lactaire
+enoki | énoki | collybie à pied velouté
+cardon | cardons | carde
+bardane | gobo | racine de bardane
+lotus | racine de lotus | rhizome de lotus
+asperge des bois | ornithogale
+azuki | haricot azuki | adzuki | haricot rouge du Japon
+haricot plat | haricot d'Espagne | haricot coco plat | haricot à rames
+ortie | orties
+tétragone | épinard de Nouvelle-Zélande
+arroche | arroche des jardins | belle-dame
+chénopode bon-Henri | bon-Henri | épinard sauvage
+margose | melon amer | concombre amer | carela | paroka
+jicama | pois patate | navet mexicain
+mizuna | moutarde japonaise
+tatsoï | tatsoi | rosette chinoise
+oca | oca du Pérou
+yacon | poire de terre
+capucine tubéreuse | mashua
+fruit à pain | arbre à pain
+lupin | graine de lupin | lupin blanc
+gesse | gesse cultivée
+lablab | dolique | haricot-dolique | pois d'Angole | pois cajan
+cornille | dolique à œil noir | haricot à œil noir | niébé
+haricot de Lima | haricot de Java | pois du Cap
+courge de Siam | courge à feuilles de figuier
+courge cireuse | courge de la cire | melon d'hiver
+calebasse | gourde | courge calebasse | courge bouteille
+luffa | courge éponge | papengaye
+giraumon | giraumon turban | turban turc | bonnet turc
+courge sucrine du Berry | sucrine du Berry
+courgette trompette | trompette d'Albenga | courge trompette
+kabocha | potiron japonais | courge kabocha
+baselle | épinard de Malabar | épinard indien
+brède | brèdes | brède mafane | brède chouchou
+amarante | amarante légume | brède de Malabar
+moringa | feuille de moringa
+feuille de manioc | feuilles de manioc | pondu | saka-saka | ravitoto
+feuille de vigne | feuilles de vigne
+cresson de terre | barbarée | cresson de jardin
+claytone de Cuba | claytonia | pourpier d'hiver
+laitue asperge | celtuce | laitue-asperge
+raiponce | raiponce potagère
+scorsonère | salsifis noir | scorsonère d'Espagne
+houblon | jets de houblon | asperge de houblon
+fougère | crosse de fougère | tête de violon
+nopal | nopales | raquette de cactus
+oignon rocambole | rocambole | ail rocambole
+souchet | souchet comestible | amande de terre | chufa
+chervis | berle | chirivia
+maceron | maceron potager | persil de Macédoine
+aubergine thaïe | aubergine pois | aubergine amère
+tomatillo | tomate verte du Mexique | tomatille
+piment doux | piment de Padrón | padrón | piment des Landes | piment basque | friggitello
+coulemelle | lépiote élevée | coulemelles
+nameko | pholiote
+maitake | poule des bois
+champignon noir | oreille de Judas | auricularia
+shimeji
+oronge | amanite des Césars | amanite des césars
+matsutake
+pois ailé | pois carré | haricot ailé
+voandzou | pois bambara | pois de terre
+ulluco | olluco
+arracacha | pomme de terre céleri
+tannia | malanga | chou caraïbe
+marante | arrow-root | dictame
+
+# Ajouts après comparaison avec Wikidata
+puntarelle | puntarelles
+broccolini | bricoli | brocoli tige
+calçot | calçots
+graines germées | graine germée | micropousses | micro-pousses
+dolique asperge | haricot kilomètre

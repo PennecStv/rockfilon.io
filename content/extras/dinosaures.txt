@@ -1,0 +1,208 @@
+# Dinosaures : genres connus avec leurs formes françaises (Wikidata apporte la longue traîne des genres latins).
+# Format : libellé | alias | alias. Le nom latin du genre est un alias : il fusionne avec l'élément Wikidata.
+# Les espèces (Tyrannosaurus rex) et synonymes (Seismosaurus) sont des alias de leur genre.
+# Oiseaux actuels refusés (scientifiquement des dinosaures, mais la question perdrait son sens) ; les oiseaux du
+# Mésozoïque (Archaeopteryx, Hesperornis…) sont acceptés. Créatures de fiction refusées (Indominus rex, Indoraptor).
+
+# Les incontournables
+tyrannosaure | Tyrannosaurus | Tyrannosaurus rex | tyrannosaure rex | T-rex | T. rex | trex | tirex | tyranosaure
+tricératops | Triceratops | tricératopse | triceratop
+vélociraptor | Velociraptor | raptor | velociraptor mongoliensis
+diplodocus | diplodocus carnegii | diplodocus hallorum | Seismosaurus | sismosaure | seismosaure
+brachiosaure | Brachiosaurus | brachiosore | brachiosaurus altithorax
+stégosaure | Stegosaurus | stégosore | stégosaurus
+spinosaure | Spinosaurus | spinosore | spinosaurus aegyptiacus
+brontosaure | Brontosaurus | brontosore | brontosaurus excelsus
+ankylosaure | Ankylosaurus | ankylosaurus magniventris
+iguanodon | iguanodon bernissartensis | iguanodonte
+parasaurolophus | parasaurolophe | parasaurolophus walkeri
+allosaure | Allosaurus | alosaure | allosore | alosaurus | allosaurus fragilis
+archéoptéryx | Archaeopteryx | archéoptérix | archéopteryx
+pachycéphalosaure | Pachycephalosaurus | pachycéphalosaurus
+apatosaure | Apatosaurus | apatosore | apatosaurus ajax
+
+# Connus de tous, pas réflexes
+carnotaure | Carnotaurus | carnotaurus sastrei
+giganotosaure | Giganotosaurus | gigantosaure | giganotosore | giganotosaurus carolinii | giganotosorus
+dilophosaure | Dilophosaurus | dilophosaurus wetherilli
+compsognathus | compsognathe | compsognatus
+argentinosaure | Argentinosaurus | argentinosaurus huinculensis
+gallimimus | gallimime | gallimimus bullatus
+oviraptor | oviraptor philoceratops
+mégalosaure | Megalosaurus | megalosaurus bucklandii
+deinonychus | deinonyque | deinonychus antirrhopus | déinonychus
+baryonyx | baryonix | baryonyx walkeri
+hadrosaure | Hadrosaurus | hadrosaurus foulkii
+titanosaure | Titanosaurus
+styracosaure | Styracosaurus
+protocératops | Protoceratops | protoceratops andrewsi
+edmontosaure | Edmontosaurus | édmontosaure | anatosaure | anatosaurus | trachodon
+maiasaura | maïasaura | maiasaure | maïasaure
+microraptor | microraptor gui
+albertosaure | Albertosaurus
+troodon | troodonte
+cératosaure | Ceratosaurus
+carcharodontosaure | Carcharodontosaurus
+ornithomimus | ornithomime
+plateosaure | Plateosaurus | platéosaurus
+corythosaure | Corythosaurus
+stygimoloch | Pachycephalosaurus spinifer
+utahraptor | utahraptor ostrommaysi
+acrocanthosaure | Acrocanthosaurus
+mamenchisaure | Mamenchisaurus
+camarasaure | Camarasaurus
+cœlophysis | Coelophysis | célophysis
+kentrosaure | Kentrosaurus
+Giraffatitan | giraffatitan brancai
+suchomimus | suchomime
+dromaeosaure | Dromaeosaurus
+barosaure | Barosaurus
+herrerasaure | Herrerasaurus
+eoraptor | éoraptor
+lambéosaure | Lambeosaurus
+psittacosaure | Psittacosaurus
+hypsilophodon | hypsilophodonte
+tarbosaure | Tarbosaurus
+euoplocéphale | Euoplocephalus
+deinocheirus | déinocheirus
+centrosaure | Centrosaurus
+torosaure | Torosaurus
+pachyrhinosaure | Pachyrhinosaurus
+amargasaure | Amargasaurus
+gorgosaure | Gorgosaurus
+Dracorex | dracorex hogwartsia
+chasmosaure | Chasmosaurus
+pentacératops | Pentaceratops
+nodosaure | Nodosaurus
+Edmontonia
+ouranosaure | Ouranosaurus
+camptosaure | Camptosaurus
+Majungasaurus | majungasaure | Majungatholus
+abélisaure | Abelisaurus
+daspletosaure | Daspletosaurus | dasplétosaure
+torvosaure | Torvosaurus
+cryolophosaure | Cryolophosaurus
+Megaraptor
+Nigersaurus | nigersaure
+Dreadnoughtus
+Patagotitan | patagotitan mayorum
+Supersaurus | supersaure
+stégocéras | Stegoceras
+struthiomimus | struthiomime
+Saltasaurus | saltasaure
+Alamosaurus | alamosaure
+Ampelosaurus | ampélosaure
+Sauroposeidon | sauroposéidon
+Sinosauropteryx
+Gigantoraptor
+Kosmoceratops
+Concavenator
+Monolophosaurus | monolophosaure
+Yutyrannus
+mapusaure | Mapusaurus
+tenontosaure | Tenontosaurus
+hétérodontosaure | Heterodontosaurus
+Massospondylus
+Borealopelta
+Saurolophus | saurolophe
+Shantungosaurus | shantungosaure
+Leptoceratops | leptocératops
+Caudipteryx
+Bambiraptor
+Ornitholestes
+Sinraptor
+Yangchuanosaurus | yangchuanosaure
+Alioramus
+Nanotyrannus
+Tyrannotitan
+Irritator
+Pyroraptor
+Scelidosaurus | scélidosaure
+Polacanthus
+Sauropelta
+Hylaeosaurus | hyléosaure
+Minmi
+Tuojiangosaurus | tuojiangosaure
+Brachylophosaurus | brachylophosaure
+Anatotitan
+Leaellynasaura
+Cetiosaurus | cétiosaure
+Amphicoelias
+Thescelosaurus | thescélosaure
+Guanlong
+Dilong
+Raptorex
+Qianzhousaurus | Pinocchio rex
+Lythronax
+Teratophoneus
+Rugops
+Aucasaurus
+Skorpiovenator
+Ichthyovenator
+Afrovenator
+Neovenator
+Citipati
+Anchiornis
+Sinornithosaurus
+Achillobator
+Austroraptor
+Halszkaraptor
+Variraptor
+Mononykus
+Segnosaurus
+Coelurus
+Scipionyx
+Kulindadromeus
+Einiosaurus | einiosaure
+Diabloceratops
+Nasutoceratops
+Zuniceratops
+Regaliceratops
+Gastonia
+Scutellosaurus
+Huayangosaurus
+Dacentrurus
+Miragaia
+Lexovisaurus
+Muttaburrasaurus
+Dryosaurus | dryosaure
+Olorotitan
+Tsintaosaurus
+Gryposaurus | Gryposaurus monumentensis
+Hypacrosaurus
+Homalocephale | homalocéphale
+Lesothosaurus
+Mussaurus
+Lufengosaurus
+Shunosaurus
+Omeisaurus
+Europasaurus
+Dicraeosaurus
+Jobaria
+Turiasaurus
+Staurikosaurus
+Hesperornis
+Ichthyornis
+Confuciusornis
+Rhabdodon
+Struthiosaurus
+Tarascosaurus
+Atsinganosaurus
+Matheronodon
+
+# Pas des dinosaures, mais cités par tout le monde : acceptés, au mieux payés en or (35 pts)
+# (un abus de langage populaire ne doit pas rapporter plus qu'un vrai dinosaure rare)
+ptérodactyle | Pterodactylus | ptérodactyl | pterodactylus antiquus
+ptéranodon | Pteranodon
+plésiosaure | Plesiosaurus
+mosasaure | Mosasaurus | mosasore | mososaure
+ichtyosaure | Ichthyosaurus | ichthyosaure
+quetzalcoatlus | quetzalcoatl
+dimorphodon
+rhamphorhynchus | ramphorhynque
+élasmosaure | Elasmosaurus
+liopleurodon
+kronosaure | Kronosaurus
+dimétrodon | Dimetrodon
+
+therizinosaure | Therizinosaurus | thérizinosaure | therizinosaurus cheloniformis

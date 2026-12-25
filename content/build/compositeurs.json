@@ -1,0 +1,9020 @@
+{
+ "id": "compositeurs",
+ "prompt": "Cite un compositeur de musique classique",
+ "categorie": "musique",
+ "built_at": "2026-12-24T22:35:29+00:00",
+ "answers": [
+  {
+   "display": "Aaron Copland",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "aaron copland",
+    "copland"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adalbert Gyrowetz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adalbert gyrowetz",
+    "gyrowetz",
+    "vojtech jirovec"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adam de la Halle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "adam de la hale",
+    "adam de la halle",
+    "adam le bossu",
+    "bossu d arra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adolphe Adam",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "adam adolphe charle",
+    "adolphe adam",
+    "adolphe charle adam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Adrien Willaert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adriaan willaert",
+    "adrian willaert",
+    "adrien willaert",
+    "willaert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agathe Backer Grøndahl",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agathe backer gr ndahl",
+    "agathe backer grondahl",
+    "backer gr ndahl",
+    "gr ndahl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Agostino Steffani",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agostino steffani",
+    "steffani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ahmet Adnan Saygun",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adnan saygun",
+    "ahmet adnan saygun",
+    "saygun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Airat Ichmouratov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "airat ichmouratov",
+    "airat rafailovich ichmouratov",
+    "ichmouratov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Akira Ifukube",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "akira ifukube"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alan Hovhaness",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alan hovhanes",
+    "hovhanes"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alan Menken",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "alan irwin menken",
+    "alan menken",
+    "menken"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alban Berg",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "alban berg",
+    "alban maria johanne berg",
+    "berg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albéric Magnard",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alberic magnard",
+    "magnard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albert Ketèlbey",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "albert ketelbey",
+    "albert w ketelbey",
+    "albert william ketelbey",
+    "ketelbey",
+    "ketelby"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albert Lortzing",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "albert lortzing",
+    "gustav albert lortzing",
+    "lortzing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Albert Roussel",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "albert charle paul marie roussel",
+    "albert roussel",
+    "roussel"
+   ],
+   "exact": [
+    "roussel"
+   ]
+  },
+  {
+   "display": "Alberto Ginastera",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alberto ginastera",
+    "ginastera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alberto Savinio",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "a chirico",
+    "alberto savinio",
+    "andrea de chirico",
+    "savinio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alessandro Marcello",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alessandro ignazio marcello",
+    "alessandro marcello"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alessandro Scarlatti",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "alessandro scarlati",
+    "alessandro scarlatti",
+    "alexandre scarlatti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alessandro Stradella",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alessandro stradella",
+    "antonio alessandro boncompagno stradella",
+    "stradella"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexander Glazounov",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "alexander glazounov",
+    "alexandre konstantinovitch glazounov",
+    "glazounov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexander von Zemlinsky",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexander von zemlinsky",
+    "alexander zemlinsky",
+    "alexandre von zemlinsky",
+    "von zemlinsky",
+    "zemlinsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Agricola",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agricola",
+    "alexander ackerman",
+    "alexander agricola",
+    "alexandre agricola"
+   ],
+   "exact": [
+    "agricola"
+   ]
+  },
+  {
+   "display": "Alexandre Aliabiev",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexander alexandrovitch alabiev",
+    "alexandre alexandrovitch aliabiev",
+    "alexandre aliabiev",
+    "aliabiev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Aroutiounian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexander aroutiounian",
+    "alexander arutiunian",
+    "alexander arutunian",
+    "alexandre aroutiounian",
+    "alexandre aroutounian",
+    "alexandre haroutunian",
+    "aroutiounian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Borodine",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "aleksander borodin",
+    "aleksandr borodin",
+    "alexandre borodine",
+    "alexandre porfirievitch borodine",
+    "borodin",
+    "borodine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Dargomyjski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aleksandr dargomyzhsky",
+    "alexandre dargomyjski",
+    "alexandre sergueievitch dargomyzsky",
+    "dargomyjski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Desplat",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "alexandre desplat",
+    "alexandre michel gerard desplat",
+    "desplat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Gretchaninov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexandre gretchaninov",
+    "gretchaninov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Guilmant",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alex guilmant",
+    "alexandre guilmant",
+    "felix alexandre guilmant",
+    "guilmant"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Scriabine",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "alexander scriabin",
+    "alexander scriabine",
+    "alexandre scriabine",
+    "scriabin",
+    "scriabine",
+    "skriabine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Serov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexandre serov",
+    "serov"
+   ],
+   "exact": [
+    "serov"
+   ]
+  },
+  {
+   "display": "Alexandre Spendarian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexander spendiarov",
+    "alexandr spendarian",
+    "alexandre spendarian",
+    "alexandre spendiarian",
+    "spendarian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Tansman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexander tansman",
+    "alexandre tansman",
+    "tansman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alexandre Tcherepnine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexandre tcherepnine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alfred Bruneau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alfred bruneau",
+    "bruneau",
+    "loui charle bonaventure alfred brunea",
+    "loui charle bonaventure alfred bruneau"
+   ],
+   "exact": [
+    "bruneau"
+   ]
+  },
+  {
+   "display": "Alfred Newman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alfred newman",
+    "newman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alfred Schnittke",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "alfred schnitke",
+    "alfred schnittke",
+    "alfred shnitke",
+    "schnittke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alfredo Casella",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alfredo casella",
+    "casella"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alfredo Catalani",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alfredo catalani",
+    "catalani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alla Zahaïkevytch",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alla zahaikevytch",
+    "alla zahaykevych",
+    "zahaikevytch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Allan Pettersson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "allan pettersson",
+    "pettersson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Alois Hába",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aloi haba",
+    "haba"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ambroise Thomas",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ambroise thoma",
+    "charle loui ambroise thoma"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amilcare Ponchielli",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "amilcare ponchielli",
+    "ponchielli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amy Beach",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amy beach",
+    "amy marcy cheney",
+    "beach"
+   ],
+   "exact": [
+    "beach"
+   ]
+  },
+  {
+   "display": "Anatoli Liadov",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "anatol liadov",
+    "anatoli liadov",
+    "anatoly lyadov",
+    "liadov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "André Campra",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "andre campra",
+    "campra"
+   ],
+   "exact": [
+    "campra"
+   ]
+  },
+  {
+   "display": "André Caplet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andre caplet",
+    "caplet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "André Grétry",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "andre ernest modeste gretry",
+    "andre gretry",
+    "andre modeste gretry",
+    "gretry",
+    "gretry andre ernest modeste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "André Jolivet",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "andre jolivet",
+    "jolivet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "André Messager",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "andre charle prosper messager",
+    "andre messager"
+   ],
+   "exact": []
+  },
+  {
+   "display": "André Previn",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andre previn",
+    "andrea ludwig priwin",
+    "previn"
+   ],
+   "exact": [
+    "previn"
+   ]
+  },
+  {
+   "display": "Andrea Gabrieli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andrea gabrieli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Andrei Eshpai",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andrei eshpai",
+    "eshpai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Andreï Petrov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andrei petrov",
+    "petrov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Andrzej Panufnik",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andrzej panufnik",
+    "panufnik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Angelo Badalamenti",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "andy badale",
+    "angelo badalamenti",
+    "angelo daniel badalamenti",
+    "badalamenti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anne Dudley",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anne dudley",
+    "anne jennifer beckingham",
+    "dudley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antoine Busnois",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anthoine de busne",
+    "antoine busnoi",
+    "antoine busnoy",
+    "antoine de busne",
+    "busnoi"
+   ],
+   "exact": [
+    "busnoi"
+   ]
+  },
+  {
+   "display": "Antoine Reicha",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antoine joseph reicha",
+    "antoine reicha",
+    "anton reicha",
+    "antonin rejcha",
+    "reicha"
+   ],
+   "exact": [
+    "reicha"
+   ]
+  },
+  {
+   "display": "Anton Arenski",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "anton arenski",
+    "anton arensky",
+    "arenski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anton Bruckner",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "anton bruckner",
+    "bruckner",
+    "josef anton bruckner",
+    "joseph anton bruckner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anton Diabelli",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "anton diabelli",
+    "diabelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anton Rubinstein",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "anton gregorovich rubinstein",
+    "anton rubinstein",
+    "rubinstein"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anton Webern",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "anton von webern",
+    "anton webern",
+    "webern"
+   ],
+   "exact": [
+    "webern"
+   ]
+  },
+  {
+   "display": "Antonín Dvořák",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "antonin dvorak",
+    "antonin leopold dvorak",
+    "dvorak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antonio Caldara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio caldara",
+    "caldara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antônio Carlos Gomes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio carlo gome",
+    "carlo gome",
+    "gome",
+    "nho tonico"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antonio Cesti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio cesti",
+    "cesti",
+    "pietro antonio cesti",
+    "pietro cesti"
+   ],
+   "exact": [
+    "antonio cesti"
+   ]
+  },
+  {
+   "display": "Antonio Lotti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio lotti",
+    "lotti"
+   ],
+   "exact": [
+    "lotti"
+   ]
+  },
+  {
+   "display": "Antonio Sacchini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio sacchini",
+    "sacchini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antonio Salieri",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "antonio salieri",
+    "don tarar di palmira",
+    "salieri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Antonio Vivaldi",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "antonio lucio vivaldi",
+    "antonio vivaldi",
+    "prete rosso",
+    "vivaldi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aram Khatchatourian",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "aram khachaturian",
+    "aram khatchatourian",
+    "aram khatchaturian",
+    "khachaturian",
+    "khatchatourian",
+    "khatchaturian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arcangelo Corelli",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "arcangelo corelli",
+    "corelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aribert Reimann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aribert reimann",
+    "reimann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arif Məlikov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arif m likov",
+    "arif melikov",
+    "m likov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Armando Trovajoli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "armando trovaioli",
+    "armando trovajoli",
+    "trovajoli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arno Babadjanian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arno babadjanian",
+    "arno babadjanyan",
+    "arno babajanian",
+    "babadjanian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arnold Bax",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arnold bax",
+    "bax"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arnold Schönberg",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "arnold franz walter schonberg",
+    "arnold schoenberg",
+    "arnold schonberg",
+    "schoenberg",
+    "schonberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arrigo Boito",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "arrigo boito",
+    "boito",
+    "tobia gorrio"
+   ],
+   "exact": [
+    "boito"
+   ]
+  },
+  {
+   "display": "Arthur Benjamin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arthur benjamin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arthur Bliss",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arthur blis",
+    "blis"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arthur Honegger",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "arthur honegger",
+    "arthur honneger",
+    "honegger",
+    "oscar arthur honegger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arthur Sullivan",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "arthur seymour sullivan",
+    "arthur sullivan",
+    "sullivan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arvo Pärt",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "arvo part",
+    "part"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Astor Piazzolla",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "astor pantaleon piazzolla",
+    "astor piazolla",
+    "astor piazzola",
+    "astor piazzolla",
+    "piazolla",
+    "piazzolla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Augusta Holmès",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "augusta holme",
+    "augusta mary anne holme",
+    "hermann zenta",
+    "holme"
+   ],
+   "exact": [
+    "holme"
+   ]
+  },
+  {
+   "display": "Baldassare Galuppi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "baldassare galuppi",
+    "baldassarre detto il buranello galuppi",
+    "baldassarre galuppi",
+    "galuppi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Barbara Strozzi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "barbara strozzi",
+    "strozzi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bear McCreary",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bear mccreary",
+    "mccreary"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bedřich Smetana",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "bedrich smetana",
+    "bredrich smetana",
+    "friedrich smetana",
+    "smetana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Béla Bartók",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "bartok",
+    "bartok bela",
+    "bela bartok",
+    "bela viktor jano bartok"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Benedetto Giacomo Marcello",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "benedetto giacomo marcello",
+    "benedetto marcello",
+    "giacomo marcello",
+    "marcello"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Benjamin Britten",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "benjamin britten",
+    "britten",
+    "edward benjamin britten",
+    "edward benjamin britten baron britten of aldeburgh"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Benjamin Godard",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "benjamin godard",
+    "benjamin loui paul godard",
+    "benjamin lui paul godard",
+    "godard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bernard de Ventadour",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bernard de ventadorn",
+    "bernard de ventadour",
+    "bernart de ventadorn",
+    "de ventadour",
+    "ventadour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bernard Herrmann",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bernard herrmann",
+    "herrmann",
+    "max herman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bernd Alois Zimmermann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aloi zimmermann",
+    "bernd aloi zimmermann",
+    "brnd aloi zimmermann",
+    "zimmermann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bernhard Henrik Crusell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bernard henrik crusell",
+    "bernhard henrik crusell",
+    "crusell",
+    "henrik crusell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Betsy Jolas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "betsy jola",
+    "jola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bill Conti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bill conti",
+    "conti",
+    "william conti"
+   ],
+   "exact": [
+    "conti"
+   ]
+  },
+  {
+   "display": "Bohuslav Martinů",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bohuslav martinu",
+    "martinu"
+   ],
+   "exact": [
+    "martinu"
+   ]
+  },
+  {
+   "display": "Boris Assafiev",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "assafiev",
+    "bori assafiev",
+    "bori vladimirovic asaf ev",
+    "bori w assafjew glebow",
+    "glebow bori w assafjew",
+    "igor glebov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boris Blacher",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "blacher",
+    "bori blacher"
+   ],
+   "exact": [
+    "blacher"
+   ]
+  },
+  {
+   "display": "Boris Liatochinski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bori liatochinski",
+    "bory lyatoshynsky",
+    "bory nikolayevich lyatoshynsky",
+    "liatochinski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brian Ferneyhough",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brian ferneyhough",
+    "ferneyhough"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brian Tyler",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brian tyler",
+    "tyler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bruno Coulais",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bruno coulai",
+    "coulai"
+   ],
+   "exact": [
+    "coulai"
+   ]
+  },
+  {
+   "display": "Bruno Maderna",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bruno maderna",
+    "maderna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bruno Mantovani",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bruno mantovani",
+    "mantovani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Camille Saint-Saëns",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "camille saint saen",
+    "charle camille saint saen",
+    "saint saen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Czerny",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "carl czerny",
+    "czerny",
+    "karl czerny"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Friedrich Zelter",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl friedrich zelter",
+    "friedrich zelter",
+    "zelter"
+   ],
+   "exact": [
+    "zelter"
+   ]
+  },
+  {
+   "display": "Carl Heinrich Graun",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl heinrich graun",
+    "graun",
+    "heinrich graun",
+    "karl heinrich graun"
+   ],
+   "exact": [
+    "graun"
+   ]
+  },
+  {
+   "display": "Carl Loewe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl loewe",
+    "johann carl gottfried loewe",
+    "loewe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Maria von Weber",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "carl maria friedrich ernst von weber",
+    "carl maria von weber",
+    "karl maria von weber",
+    "maria von weber",
+    "von weber",
+    "weber"
+   ],
+   "exact": [
+    "weber"
+   ]
+  },
+  {
+   "display": "Carl Michael Ziehrer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl michael ziehrer",
+    "karl michael ziehrer",
+    "michael ziehrer",
+    "ziehrer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Millöcker",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl joseph millocker",
+    "carl millocker",
+    "karl millocker",
+    "millocker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Nielsen",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "carl august nielsen",
+    "carl nielsen",
+    "nielsen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Orff",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "carl orff",
+    "karl orff",
+    "orff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Philipp Emanuel Bach",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "c p e bach",
+    "carl philipp emanuel bach",
+    "carl philipp emmanuel bach",
+    "carl philippe emanuel bach",
+    "carl philippe emmanuel bach",
+    "cpe bach",
+    "philipp emanuel bach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Reinecke",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl reinecke",
+    "heinrich carsten",
+    "reinecke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Stamitz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl stamitz",
+    "charle stamitz",
+    "karel stamitz",
+    "karl stamitz",
+    "stamitz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carl Zeller",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl adam johann nepomuk zeller",
+    "carl zeller",
+    "zeller"
+   ],
+   "exact": [
+    "zeller"
+   ]
+  },
+  {
+   "display": "Carlos Chávez",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carlo antonio de padua chavez y ramirez",
+    "carlo chavez",
+    "chavez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carlo Gesualdo",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "carlo gesualdo",
+    "don carlo gesualdo",
+    "gesualdo",
+    "gioseppe pilonij"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carmine Coppola",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carmine coppola",
+    "coppola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cécile Chaminade",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cecile chaminade",
+    "cecile louise stephanie carbonel",
+    "cecile louise stephanie chaminade",
+    "chaminade"
+   ],
+   "exact": [
+    "chaminade"
+   ]
+  },
+  {
+   "display": "César Cui",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cesar antonovitch cui",
+    "cesar cui",
+    "cezar antonovic cui",
+    "cui",
+    "zesar kjui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "César Franck",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "cesar auguste jean guillaume hubert franck",
+    "cesar franck",
+    "franck"
+   ],
+   "exact": [
+    "franck"
+   ]
+  },
+  {
+   "display": "Charles Gounod",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "charle francoi gounod",
+    "charle gounod",
+    "gounod"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles Ives",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "charle edward ive",
+    "charle ive",
+    "ive"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles Koechlin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "charle koechlin",
+    "charle loui eugene koechlin",
+    "koechlin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles Lecocq",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "alexander charle lecocq",
+    "alexandre charle lecocq",
+    "charle lecocq",
+    "lecocq"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles-Marie Widor",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "charle marie widor",
+    "widor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles Tournemire",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charle arnaud tournemire",
+    "charle arnold tournemire",
+    "charle arnould tournemire",
+    "charle tournemire",
+    "tournemire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles-Valentin Alkan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alkan",
+    "charle valentin alkan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles Villiers Stanford",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charle stanford",
+    "charle villier stanford",
+    "sir charle villier stanford",
+    "stanford",
+    "villier stanford"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charles Wuorinen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charle peter wuorinen",
+    "charle wuorinen",
+    "wuorinen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Christian Sinding",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "christian august sinding",
+    "christian sinding",
+    "sinding"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Christoph Graupner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "christoph graupner",
+    "graupner",
+    "johann christoph graupner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Christoph Willibald Gluck",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "christoph willibald gluck",
+    "christoph willibald ritter von gluck",
+    "gluck",
+    "willibald gluck"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Christopher Tin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "christopher tin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Christopher Young",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "christopher young",
+    "young"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ciprian Porumbescu",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ciprian porumbescu",
+    "porumbescu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clara Schumann",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "clara josephine wieck",
+    "clara schumann",
+    "clara wieck"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Claude Debussy",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "achille claude debussy",
+    "c debussy",
+    "claude achille debussy",
+    "claude debussy",
+    "debussy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Claudio Monteverdi",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "claudio giovanni antonio monteverdi",
+    "claudio monteverdi",
+    "monteverdi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clément Janequin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clement janequin",
+    "janequin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Clint Mansell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clint mansell",
+    "mansell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Conlon Nancarrow",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "conlon nancarrow",
+    "nancarrow"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Conradin Kreutzer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "conradin kreutzer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Constant Lambert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "constant lambert",
+    "leonard constant lambert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cyprien de Rore",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cipriano de rore",
+    "cyprien de rore",
+    "de rore",
+    "rore"
+   ],
+   "exact": [
+    "rore"
+   ]
+  },
+  {
+   "display": "Cyril Scott",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cyril scott",
+    "scott"
+   ],
+   "exact": [
+    "scott"
+   ]
+  },
+  {
+   "display": "Daniel François Esprit Auber",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "auber",
+    "d f e auber",
+    "daniel auber",
+    "daniel francoi esprit auber",
+    "esprit auber",
+    "francoi esprit auber",
+    "normand daniel francoi esprit auber"
+   ],
+   "exact": [
+    "auber"
+   ]
+  },
+  {
+   "display": "Danny Elfman",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "daniel elfman",
+    "daniel robert elfman",
+    "danny elfman",
+    "elfman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Darius Milhaud",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "dariu milhaud",
+    "milhaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "David Diamond",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "david diamond",
+    "diamond"
+   ],
+   "exact": []
+  },
+  {
+   "display": "David Popper",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "david popper",
+    "popper"
+   ],
+   "exact": [
+    "popper"
+   ]
+  },
+  {
+   "display": "Déodat de Séverac",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "de severac",
+    "deodat de severac",
+    "severac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dietrich Buxtehude",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "buxtehude",
+    "diderik buxtehude",
+    "dieterich buxtehude",
+    "dietrich buxtehude"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dikran Tchouhadjian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dikran tchouhadjian",
+    "tchouhadjian"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dimitri Tiomkin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dimitri tiomkin",
+    "tiomkin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dmitri Chostakovitch",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "chostakovitch",
+    "dimitri chostakovitch",
+    "dmitri chostakovitch",
+    "dmitri dmitrievitch chostakovitch",
+    "dmitri shostakovich",
+    "shostakovich",
+    "shostakovitch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dmitri Kabalevski",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "dimitri kabalevski",
+    "dmitri borisovich kabalievski",
+    "dmitri kabalevski",
+    "dmitri kabalevsky",
+    "kabalevski",
+    "kabalevsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dmitro Bortnianski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bortnianski",
+    "dmitro bortnianski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Domenico Cimarosa",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cimarosa",
+    "domenico cimarosa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Domenico Scarlatti",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "domenico scarlatti",
+    "giuseppe domenico scarlatti",
+    "scarlatti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edgard Varèse",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "edgar varese",
+    "edgard varese",
+    "varese"
+   ],
+   "exact": [
+    "varese"
+   ]
+  },
+  {
+   "display": "Edison Denisov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "denisov",
+    "edison denisov",
+    "edison denissov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edmond Audran",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "achille edmond audran",
+    "audran",
+    "edmond audran"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edmund Rubbra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edmund duncan rubbra",
+    "edmund rubbra",
+    "rubbra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edouard Artemiev",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "artemiev",
+    "edouard artemiev",
+    "eduard artemyev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Édouard Lalo",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "edouard lalo",
+    "edouard victoire antoine lalo",
+    "edouard victor antoine lalo",
+    "lalo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eduard Künneke",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eduard kunneke",
+    "kunneke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eduard Nápravník",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edouard napravnik",
+    "eduard napravnik",
+    "napravnik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eduard Strauss",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edouard straus",
+    "eduard straus"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eduard Tubin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eduard tubin",
+    "tubin"
+   ],
+   "exact": [
+    "tubin"
+   ]
+  },
+  {
+   "display": "Edvard Grieg",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "edvard grieg",
+    "edvard hagerup grieg",
+    "edward grieg",
+    "grieg"
+   ],
+   "exact": [
+    "grieg"
+   ]
+  },
+  {
+   "display": "Edward Elgar",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "edward elgar",
+    "elgar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edward MacDowell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edward alexander macdowell",
+    "edward mac dowell",
+    "edward macdowell",
+    "macdowell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Egon Wellesz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egon joseph wellesz",
+    "egon wellesz",
+    "wellesz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eino Tamberg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eino tamberg",
+    "tamberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Einojuhani Rautavaara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eino juhani rautavaara",
+    "einojuhani rautavaara",
+    "rautavaara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eléni Karaḯndrou",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eleni karaindrou",
+    "helene karaindrou",
+    "karaindrou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elfrida Andrée",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andree",
+    "elfrida andree"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Élisabeth Jacquet de La Guerre",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "elisabeth claude jacquet",
+    "elisabeth jacquet",
+    "elisabeth jacquet de la guerre",
+    "jacquet de la guerre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elliot Goldenthal",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "elliot goldenthal",
+    "goldenthal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Elliott Carter",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carter",
+    "eliot carter",
+    "eliott carter",
+    "elliot carter",
+    "elliott carter",
+    "quatuor a corde no 1"
+   ],
+   "exact": [
+    "carter"
+   ]
+  },
+  {
+   "display": "Elmer Bernstein",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "elmer bernstein"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Emil František Burian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "burian",
+    "emil frantisek burian",
+    "frantisek burian"
+   ],
+   "exact": [
+    "burian"
+   ]
+  },
+  {
+   "display": "Emil von Řezníček",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "emil nikolau von reznicek",
+    "emil von reznicek",
+    "reznicek",
+    "von reznicek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Emil von Sauer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "emil sauer",
+    "emil von sauer",
+    "sauer",
+    "von sauer"
+   ],
+   "exact": [
+    "sauer"
+   ]
+  },
+  {
+   "display": "Émile Waldteufel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "charle emile levy",
+    "emile waldteufel",
+    "waldteufel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Emilio de' Cavalieri",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cavalieri",
+    "de cavalieri",
+    "emilio de cavalieri"
+   ],
+   "exact": [
+    "cavalieri"
+   ]
+  },
+  {
+   "display": "Emmanuel Chabrier",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "alexi emmanuel chabrier",
+    "chabrier",
+    "emmanuel chabrier",
+    "emmanuel claude alexi chabrier"
+   ],
+   "exact": [
+    "chabrier"
+   ]
+  },
+  {
+   "display": "Emmerich Kálmán",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "emmerich kalman",
+    "imre kalman",
+    "kalman",
+    "kalman imre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Engelbert Humperdinck",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "engelbert humperdinck",
+    "humperdinck"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ennio Morricone",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "ennio morricone",
+    "morricone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Enrique Granados",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "enrique granado",
+    "granado",
+    "pantaleon enrique joaquin granado campina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Éric Serra",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "eric serra",
+    "juliu magicalui",
+    "rxra",
+    "serra"
+   ],
+   "exact": [
+    "serra"
+   ]
+  },
+  {
+   "display": "Erich Wolfgang Korngold",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erich korngold",
+    "erich wolfgang korngold",
+    "korngold",
+    "wolfgang korngold"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erik Gustaf Geijer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erik gustaf geijer",
+    "geijer",
+    "gustaf geijer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erik Satie",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "eric alfred leslie satie",
+    "eric satie",
+    "erik satie",
+    "satie"
+   ],
+   "exact": [
+    "satie"
+   ]
+  },
+  {
+   "display": "Erkki Melartin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erik gustaf oskarsson melartin",
+    "erkki melartin",
+    "melartin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erkki-Sven Tüür",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erki sven tuur",
+    "erkki sven tuur",
+    "tuur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ermanno Wolf-Ferrari",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ermanno wolf ferrari",
+    "ermmano wolf ferrari",
+    "wolf ferrari"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernest Bloch",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bloch",
+    "ernest bloch"
+   ],
+   "exact": [
+    "bloch"
+   ]
+  },
+  {
+   "display": "Ernest Chausson",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "amedee ernest chausson",
+    "ernest chausson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernest Guiraud",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ernest guiraud",
+    "guiraud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernesto Lecuona",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ernesto lecuona",
+    "ernesto sixto de la asuncion lecuona casado",
+    "lecuona"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernő Dohnányi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dohnanyi",
+    "erno dohnany",
+    "erno dohnanyi",
+    "ernst von dohnanyi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernst Křenek",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ernst krenek",
+    "krenek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernst Theodor Amadeus Hoffmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "e t a hoffmann",
+    "ernst theodor amadeu hoffman",
+    "ernst theodor amadeu hoffmann",
+    "ernst theodor wilhelm",
+    "ernst theodor wilhelm hoffmann",
+    "ersnt theodor amadeu hoffman",
+    "eta hoffmann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ernst Toch",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ernst toch",
+    "toch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Erwin Schulhoff",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erwin schulhoff",
+    "george hannel",
+    "hanu petr",
+    "john longfield",
+    "lu gaspar",
+    "schulhoff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Esa-Pekka Salonen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "esa pekka salonen",
+    "salonen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ethel Smyth",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dame ethel mary smyth",
+    "dame ethel smyth",
+    "ethel mary smyth",
+    "ethel smyth",
+    "smyth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Étienne-Nicolas Méhul",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "etienne mehul",
+    "etienne nicola mehul",
+    "mehul"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eugen d'Albert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "d albert",
+    "eugen d albert",
+    "eugene d albert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eugen Doga",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "doga",
+    "eugen doga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eugen Suchoň",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eugen suchon",
+    "suchon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Eugène Ysaÿe",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "eugene auguste ysaye",
+    "eugene ysaye",
+    "ysaye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fanny Mendelssohn",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fanny hensel",
+    "fanny mendelssohn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fartein Valen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fartein valen",
+    "valen"
+   ],
+   "exact": [
+    "valen"
+   ]
+  },
+  {
+   "display": "Federico Mompou",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "federico mompou",
+    "frederic mompou",
+    "mompou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Felip Pedrell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "felip pedrell",
+    "pedrell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Félix Mendelssohn Bartholdy",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "bartholdy",
+    "felix mendelssohn",
+    "felix mendelssohn bartholdy",
+    "mendelssohn",
+    "mendelssohn bartholdy",
+    "mendelssohn bartholdy felix"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Felix von Weingartner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "felix von weingartner",
+    "von weingartner",
+    "weingartner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferdinand Hérold",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "ferdinand herold",
+    "herold",
+    "loui joseph ferdinand herold"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferdinand Hiller",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ferdinand hiller",
+    "ferdinand von hiller",
+    "hiller"
+   ],
+   "exact": [
+    "hiller"
+   ]
+  },
+  {
+   "display": "Ferdinand Ries",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ferdinand rie",
+    "rie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferdinando Paër",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ferdinando paer",
+    "fernando paer",
+    "paer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferenc Erkel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "erkel",
+    "ferenc erkel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fernando Sor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fernando sor",
+    "ferran sor i muntade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ferruccio Busoni",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "busoni",
+    "ferruccio busoni",
+    "ferruccio dante michelangiolo benvenuto busoni",
+    "ferrucio busoni"
+   ],
+   "exact": [
+    "busoni"
+   ]
+  },
+  {
+   "display": "Fikret Amirov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amirov",
+    "fikret amirov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Florence Price",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "florence bea price",
+    "florence beatrice price",
+    "florence price",
+    "price"
+   ],
+   "exact": [
+    "price"
+   ]
+  },
+  {
+   "display": "Florent Schmitt",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "florent schmitt",
+    "schmitt"
+   ],
+   "exact": [
+    "schmitt"
+   ]
+  },
+  {
+   "display": "Francesca Caccini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cecchina",
+    "francesca caccini",
+    "francesca detta la cecchina caccini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francesco Cavalli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cavalli",
+    "francesco cavalli",
+    "pier francesco caletti bruni",
+    "pier francesco cavalli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francesco Cilea",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cilea",
+    "francesco cilea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francesco Durante",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "durante",
+    "francesco durante",
+    "francoi durante"
+   ],
+   "exact": [
+    "durante"
+   ]
+  },
+  {
+   "display": "Francesco Feo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "feo",
+    "francesco antonio feo",
+    "francesco feo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francesco Gasparini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "francesco gasparini",
+    "gasparini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francesco Landini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "francesco degli organi",
+    "francesco il cieco",
+    "francesco landini",
+    "francesco landino",
+    "landini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francesco Paolo Tosti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "francesco paolo tosti",
+    "paolo tosti",
+    "tosti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francis Lai",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "franci albert lai",
+    "franci lai",
+    "lai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francis Poulenc",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "franci jean marcel poulenc",
+    "franci poulenc",
+    "poulenc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Francisco Tárrega",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "francisco tarrega",
+    "tarrega"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franco Alfano",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alfano",
+    "franco alfano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "François-Adrien Boieldieu",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "boieldieu",
+    "francoi adrien boielder",
+    "francoi adrien boieldieu",
+    "francoi boieldieu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "François-André Danican Philidor",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danican philidor",
+    "francoi andre danican",
+    "francoi andre danican philidor",
+    "philidor"
+   ],
+   "exact": []
+  },
+  {
+   "display": "François Couperin",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "couperin",
+    "francoi couperin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "François-Joseph Gossec",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "francoi joseph gossec",
+    "gossec",
+    "gossec francoi joseph"
+   ],
+   "exact": [
+    "gossec"
+   ]
+  },
+  {
+   "display": "Frank Bridge",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "franci bridge",
+    "franck bridge",
+    "frank bridge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Frank Martin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "franck theodore martin",
+    "frank martin",
+    "frank theodore martin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "František Brixi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brixi",
+    "frantisek brixi",
+    "franz xaver brixi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Abt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abt",
+    "franz abt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Berwald",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "berwald",
+    "franz berwald"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Danzi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "danzi",
+    "franz danzi"
+   ],
+   "exact": [
+    "danzi"
+   ]
+  },
+  {
+   "display": "Franz Lehár",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "ferenc lehar",
+    "franz lehar",
+    "lehar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Liszt",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "ferenc liszt",
+    "fran liszt",
+    "francoi liszt",
+    "franz liszt",
+    "liszt",
+    "liszt ferenc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Schmidt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "franz schmidt",
+    "schmidt"
+   ],
+   "exact": [
+    "schmidt"
+   ]
+  },
+  {
+   "display": "Franz Schreker",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "franz schrecker",
+    "franz schreker",
+    "schreker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Schubert",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "franz peter schubert",
+    "franz schubert",
+    "schubert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz von Suppé",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "francesco ezechiele ermenegildo cavaliere suppe demelli",
+    "francoi de suppe",
+    "franz von suppe",
+    "suppe",
+    "von suppe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Waxman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "franz waxman",
+    "waxman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Xaver Gruber",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "conrad franz xaver gruber",
+    "conrad xavier gruber",
+    "franz gruber",
+    "franz xaver gruber",
+    "franz xaver huber",
+    "gruber",
+    "xaver gruber"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Franz Xaver Süßmayr",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "franz xaver su mayr",
+    "franz xaver sussmayr",
+    "franz xavier su mayr",
+    "franz xavier sussmayer",
+    "franz xavier sussmayr",
+    "su mayr",
+    "sussmayr",
+    "xaver su mayr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Frédéric Chopin",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "chopin",
+    "fr chopin",
+    "frederic chopin",
+    "frederic francoi chopin",
+    "fryderyk chopin",
+    "fryderyk franciszek chopin"
+   ],
+   "exact": [
+    "chopin"
+   ]
+  },
+  {
+   "display": "Frederic Rzewski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "frederic anthony rzewski",
+    "frederic rzewski",
+    "frederick rzewski",
+    "rzewski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Frederick Delius",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "deliu",
+    "frederick deliu",
+    "frederick theodore albert deliu",
+    "fritz theodore albert deliu"
+   ],
+   "exact": [
+    "deliu"
+   ]
+  },
+  {
+   "display": "Frederik Magle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "frederik magle",
+    "magle"
+   ],
+   "exact": [
+    "magle"
+   ]
+  },
+  {
+   "display": "Fredrik Pacius",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "frederik paciu",
+    "fredrik paciu",
+    "friedrich paciu",
+    "paciu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Friedrich Burgmüller",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "burgmuller",
+    "frederic burgmuller",
+    "friedrich burgmuller"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Friedrich Kuhlau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "friedrich kuhlau",
+    "kuhlau"
+   ],
+   "exact": [
+    "kuhlau"
+   ]
+  },
+  {
+   "display": "Friedrich Silcher",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "friedrich silcher",
+    "philipp friedrich silcher",
+    "silcher"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Friedrich von Flotow",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "flotow",
+    "friedrich von flotow",
+    "von flotow"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fritz Kreisler",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fritz kreisler",
+    "kreisler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fromental Halévy",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fromental halevy",
+    "halevy",
+    "jacque fromental halevy",
+    "jacque halevy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gabriel Fauré",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "faure",
+    "gabriel faure",
+    "gabriel urbain faure"
+   ],
+   "exact": [
+    "faure"
+   ]
+  },
+  {
+   "display": "Gabriel Pierné",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gabriel pierne",
+    "henri constant gabriel pierne",
+    "pierne"
+   ],
+   "exact": [
+    "pierne"
+   ]
+  },
+  {
+   "display": "Gabriel Yared",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gabriel yared",
+    "yared"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gaetano Donizetti",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "donizetti",
+    "gaetano donizetti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Galina Oustvolskaïa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "galina oustvolskaia",
+    "galina ustvolskaya",
+    "oustvolskaia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gaspare Spontini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gaspare luigi pacifico spontini",
+    "gaspare spontini",
+    "gasparo spontini",
+    "spontini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georg Böhm",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bohm",
+    "georg boehm",
+    "georg bohm"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georg Friedrich Haendel",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "friedrich haendel",
+    "g f handel",
+    "georg friedrich haendel",
+    "georg friedrich handel",
+    "george frideric handel",
+    "haendel",
+    "handel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georg Joseph Vogler",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abbe vogler",
+    "g j vogler",
+    "georg joseph vogler",
+    "joseph vogler",
+    "vogler"
+   ],
+   "exact": [
+    "vogler"
+   ]
+  },
+  {
+   "display": "Georg Muffat",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "georg muffat",
+    "muffat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georg Philipp Telemann",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "georg philipp telemann",
+    "melante",
+    "philipp telemann",
+    "telemann"
+   ],
+   "exact": [
+    "melante"
+   ]
+  },
+  {
+   "display": "George Alexander Macfarren",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alexander macfarren",
+    "george alexander macfarren",
+    "macfarren"
+   ],
+   "exact": []
+  },
+  {
+   "display": "George Antheil",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antheil",
+    "george antheil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georges Auric",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "auric",
+    "george abel loui auric",
+    "george auric"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georges Bizet",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "alexandre cesar leopold bizet",
+    "bizet",
+    "gaston de betzi",
+    "george bizet",
+    "george bizet franz waxman"
+   ],
+   "exact": [
+    "bizet"
+   ]
+  },
+  {
+   "display": "George Crumb",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "crumb",
+    "george crumb",
+    "george henry crumb",
+    "george henry crumb jr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Georges Delerue",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "delerue",
+    "george delerue"
+   ],
+   "exact": [
+    "delerue"
+   ]
+  },
+  {
+   "display": "Georges Enesco",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "enesco",
+    "george enesco",
+    "george enescou",
+    "george enescu",
+    "gheorghe enescu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "George Gershwin",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "george gerschwin",
+    "george gershwin",
+    "gerschwin",
+    "gershwin",
+    "jacob gershowitz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "George Onslow",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andre george loui onslow",
+    "george onslow",
+    "onslow"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gérard Grisey",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gerard grisey",
+    "grisey"
+   ],
+   "exact": [
+    "grisey"
+   ]
+  },
+  {
+   "display": "Germaine Tailleferre",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "germaine tailleferre",
+    "marcelle taillefesse",
+    "tailleferre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giacomo Antonio Perti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio perti",
+    "giacomo antonio perti",
+    "perti"
+   ],
+   "exact": [
+    "antonio perti",
+    "perti"
+   ]
+  },
+  {
+   "display": "Giacomo Carissimi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carissimi",
+    "giacomo carissimi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giacomo Meyerbeer",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "giacomo meyerbeer",
+    "jacob liebmann beer",
+    "jakob liebmann beer",
+    "jakob meyer beer",
+    "meyer beer",
+    "meyerbeer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giacomo Puccini",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "giacomo antonio domenico michele secondo maria puccini",
+    "giacomo puccini",
+    "puccini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gian Carlo Menotti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carlo menotti",
+    "gian carlo menotti",
+    "giancarlo menotti",
+    "menotti"
+   ],
+   "exact": [
+    "menotti"
+   ]
+  },
+  {
+   "display": "Gian Francesco Malipiero",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "francesco malipiero",
+    "gian francesco malipiero",
+    "malipiero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gilles Binchois",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "binchoi",
+    "gille binchoi",
+    "gille de bin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gioachino Rossini",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "gioacchino rossini",
+    "gioachino antonio rossini",
+    "gioachino rossini",
+    "giovacchino antonio rossini",
+    "rossini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Battista Pergolesi",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "battista pergolesi",
+    "g b pergolesi",
+    "giovanni battista pergolese",
+    "giovanni battista pergolesi",
+    "giovanni pergolesi",
+    "jean baptiste pergolese",
+    "pergolese",
+    "pergolesi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Battista Sammartini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "battista sammartini",
+    "giovanni battista sammartini",
+    "sammartini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Battista Viotti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "battista viotti",
+    "g b viotti",
+    "gian battista viotti",
+    "giovan battista viotti",
+    "giovanni battista viotti",
+    "giovanni viotti",
+    "jean baptiste viotti",
+    "viotti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Bononcini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bononcini",
+    "giovanni bononcini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Bottesini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bottesini",
+    "giovanni bottesini",
+    "juan bottesini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Gabrieli",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gabrieli",
+    "giovanni gabrieli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Legrenzi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giovanni legrenzi",
+    "legrenzi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Pacini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giovanni pacini",
+    "pacini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Paisiello",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "giovanni paesiello",
+    "giovanni paisiello",
+    "paisiello"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Pierluigi da Palestrina",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "da palestrina",
+    "giovanni pierluigi da palestrina",
+    "palestrina",
+    "pierluigi da palestrina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giovanni Sgambati",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giovanni sgambati",
+    "sgambati"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Girolamo Frescobaldi",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "frescobaldi",
+    "gerolamo frescobaldi",
+    "girolamo frescobaldi",
+    "hieronymu frescobaldu",
+    "jerome frescobaldi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giulio Caccini",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caccini",
+    "giulio caccini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giuseppe Sarti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giuseppe sarti",
+    "sarti"
+   ],
+   "exact": [
+    "sarti"
+   ]
+  },
+  {
+   "display": "Giuseppe Tartini",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "giuseppe tartini",
+    "tartini"
+   ],
+   "exact": [
+    "tartini"
+   ]
+  },
+  {
+   "display": "Giuseppe Torelli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giuseppe torelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Giuseppe Verdi",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "giuseppe fortunino francesco verdi",
+    "giuseppe verdi",
+    "verdi"
+   ],
+   "exact": [
+    "verdi"
+   ]
+  },
+  {
+   "display": "Goffredo Petrassi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "goffredo petrassi",
+    "petrassi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gottfried von Einem",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "einem",
+    "gottfried von einem",
+    "von einem"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Granville Bantock",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bantock",
+    "granville bantock"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Grażyna Bacewicz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bacewicz",
+    "grazyna bacewicz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gregorio Allegri",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "allegri",
+    "gregorio allegri"
+   ],
+   "exact": [
+    "allegri"
+   ]
+  },
+  {
+   "display": "Gueorgui Sviridov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "georgi sviridov",
+    "gueorgui sviridov",
+    "sviridov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guia Kantcheli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "guia kantcheli",
+    "kantcheli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guillaume Connesson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "connesson",
+    "guillaume connesson"
+   ],
+   "exact": [
+    "connesson"
+   ]
+  },
+  {
+   "display": "Guillaume de Machaut",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "de machaut",
+    "guillaume de machault",
+    "guillaume de machaut",
+    "machaut"
+   ],
+   "exact": [
+    "machaut"
+   ]
+  },
+  {
+   "display": "Guillaume Dufay",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "dufay",
+    "guillaume du fay",
+    "guillaume dufay"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guillaume Lekeu",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "guillaume lekeu",
+    "lekeu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gustav Holst",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "gustav holst",
+    "gustavu theodore von holst",
+    "holst"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gustav Mahler",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "gustav mahler",
+    "mahler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gustave Charpentier",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "gustave charpentier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Guy Ropartz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "guy ropartz",
+    "ropartz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "György Kurtág",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gyorgi kurtag",
+    "gyorgy kurtag",
+    "kurtag",
+    "kurtag gyorgy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "György Ligeti",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gyorgi ligeti",
+    "gyorgy ligeti",
+    "gyorgy sandor ligeti",
+    "ligeti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hans Christian Lumbye",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "christian lumbye",
+    "han christian lumbye",
+    "lumbye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hans Krása",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "han krasa",
+    "krasa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hans Leo Hassler",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "han leo hassler",
+    "han leo von hassler",
+    "hassler",
+    "leo hassler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hans Pfitzner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "han pfitzner",
+    "pfitzner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hans Werner Henze",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "han werner henze",
+    "henze",
+    "werner henze"
+   ],
+   "exact": [
+    "henze"
+   ]
+  },
+  {
+   "display": "Hans Zimmer",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "han florian zimmer",
+    "han zimmer",
+    "zimmer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hanns Eisler",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "eisler",
+    "han eisler",
+    "hann eisler",
+    "hans eisler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Harald Sæverud",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "harald saeverud",
+    "saeverud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Harrison Birtwistle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "birtwistle",
+    "harrison birtwhistle",
+    "harrison birtwistle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Havergal Brian",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brian",
+    "havergal brian"
+   ],
+   "exact": [
+    "brian"
+   ]
+  },
+  {
+   "display": "Hector Berlioz",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "berlioz",
+    "ettore berlioz",
+    "hector berlioz",
+    "hector loui berlioz",
+    "hektor berlioz",
+    "loui hector berlioz",
+    "ludovicu hector berlioz",
+    "ludoviko hektoro berlioz",
+    "lui ektor berlioz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heinrich August Marschner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "august marschner",
+    "heinrich august marschner",
+    "marschner"
+   ],
+   "exact": [
+    "marschner"
+   ]
+  },
+  {
+   "display": "Heinrich Biber",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "biber",
+    "heinrich biber",
+    "heinrich ignaz biber",
+    "heinrich ignaz franz biber"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heinrich Isaac",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heinrich isaac",
+    "heinrich isaak",
+    "isaac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heinrich Schütz",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "heinrich schutz",
+    "henricu sagittariu",
+    "schutz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heinrich Sutermeister",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heinrich sutermeister",
+    "sutermeister"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heinz Holliger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heinz holliger",
+    "holliger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Heitor Villa-Lobos",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "hector villa lobo",
+    "hector villalobo",
+    "heitor villa lobo",
+    "villa lobo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Helmut Lachenmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "helmut friedrich lachenmann",
+    "helmut lachenmann",
+    "lachenmann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Duparc",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "duparc",
+    "eugene marie henri fouque duparc",
+    "henri duparc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Dutilleux",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "dutilleu",
+    "henri dutilleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Rabaud",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "henri rabaud",
+    "rabaud"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Sauguet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "henri sauguet",
+    "sauguet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Tomasi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "henri tomasi",
+    "tomasi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Vieuxtemps",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "henri francoi joseph vieuxtemp",
+    "henri vieuxtemp",
+    "vieuxtemp"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henri Wieniawski",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "henri wieniawski",
+    "wieniawski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henry Cowell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cowell",
+    "henry cowell"
+   ],
+   "exact": [
+    "cowell"
+   ]
+  },
+  {
+   "display": "Henry Jackman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "henry jackman",
+    "henry pryce jackman",
+    "jackman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henry Mancini",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "enrico nicola mancini",
+    "henry mancini",
+    "mancini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henry Purcell",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "henry purcell",
+    "purcell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Henryk Mikolaj Górecki",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "gorecki",
+    "henryk gorecki",
+    "henryk miko aj gorecki",
+    "henryk mikolaj gorecki",
+    "mikolaj gorecki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hervé",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "florimond ronger",
+    "herve",
+    "loui auguste florimond ronger"
+   ],
+   "exact": [
+    "herve"
+   ]
+  },
+  {
+   "display": "Hildegarde de Bingen",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "hildegard von bingen",
+    "hildegarde de bingen",
+    "hildegarde de ruppertsberg",
+    "hildegarde von bingen",
+    "sainte hildegarde"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Howard Hanson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hanson",
+    "howard hanson",
+    "howard harold hanson"
+   ],
+   "exact": [
+    "hanson"
+   ]
+  },
+  {
+   "display": "Howard Shore",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "howard leslie shore",
+    "howard shore",
+    "shore"
+   ],
+   "exact": [
+    "shore"
+   ]
+  },
+  {
+   "display": "Hubert Parry",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "c hubert h parry",
+    "charle hubert hasting parry",
+    "charle hubert parry",
+    "hubert parry",
+    "parry"
+   ],
+   "exact": [
+    "parry"
+   ]
+  },
+  {
+   "display": "Hugo Alfvén",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "alfven",
+    "hugo alfven",
+    "hugo emil alfven"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Hugo Wolf",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "hugo philipp jacob wolf",
+    "hugo wolf",
+    "wolf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iannis Xenakis",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ianni xenaki",
+    "xenaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ignace Joseph Pleyel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ignace joseph pleyel",
+    "ignace pleyel",
+    "ignaz josef pleyel",
+    "ignaz pleyel",
+    "joseph pleyel",
+    "pleyel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ignacy Paderewski",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "ignace paderewski",
+    "ignacy jan paderewski",
+    "ignacy paderewski",
+    "paderewski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ignaz Moscheles",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ignaz moschele",
+    "moschele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Igor Stravinsky",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "igor stravinsky",
+    "igor strawinsky",
+    "stravinski",
+    "stravinsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ildebrando Pizzetti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ildebrando pizzetti",
+    "pizzetti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iosif Ivanovici",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "iosif ivanovici",
+    "ivanovici"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Iouri Chaporine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chaporine",
+    "iouri chaporine",
+    "yuri shaporin"
+   ],
+   "exact": [
+    "chaporine"
+   ]
+  },
+  {
+   "display": "Isaac Albéniz",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "albeniz",
+    "isaac albeniz",
+    "isaac manuel francisco albeniz y pascual"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Isaac Dounaïevski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dounaievski",
+    "isaac dounaievski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Italo Montemezzi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "italo montemezzi",
+    "montemezzi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ivan Zajc",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giovanni di zayitz",
+    "giovanni zajitz",
+    "ivan zajc",
+    "zajc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacob Clemens non Papa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clemen non papa",
+    "jacob clemen non papa",
+    "jacob clement",
+    "jacobu clemen non papa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacob Obrecht",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jacob obrecht",
+    "jakob obrecht",
+    "obrecht"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacopo Peri",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "jacopo peri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacques Arcadelt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arcadelt",
+    "jacque arcadelt",
+    "jakob o jacque arcadelt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacques Ibert",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "ibert",
+    "jacque francoi antoine ibert",
+    "jacque francoi antoine marie ibert",
+    "jacque ibert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jacques Offenbach",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "jacque offenbach",
+    "jakob eberst",
+    "offenbach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "James Horner",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "horner",
+    "jame horner",
+    "jame roy horner"
+   ],
+   "exact": [
+    "horner"
+   ]
+  },
+  {
+   "display": "James MacMillan",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jame loy macmillan",
+    "jame macmillan",
+    "macmillan",
+    "sir jame loy macmillan",
+    "sir jame macmillan"
+   ],
+   "exact": []
+  },
+  {
+   "display": "James Newton Howard",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "howard",
+    "j newton howard",
+    "jame newton howard",
+    "newton howard"
+   ],
+   "exact": [
+    "howard"
+   ]
+  },
+  {
+   "display": "Ján Cikker",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cikker",
+    "jan cikker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jan Dismas Zelenka",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "disma zelenka",
+    "jan disma zelenka",
+    "zelenka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jan Ladislav Dussek",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dussek",
+    "jan dussek",
+    "jan ladislav dussek",
+    "johann ladislau dussek",
+    "ladislav dussek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jan Pieterszoon Sweelinck",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jan pieterszoon sweelinck",
+    "pieterszoon sweelinck",
+    "sweelinck"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jaromír Weinberger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jaromir weinberger",
+    "weinberger"
+   ],
+   "exact": [
+    "weinberger"
+   ]
+  },
+  {
+   "display": "Jean Absil",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "absil",
+    "jean absil",
+    "jean nicola joseph absil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jean-Baptiste Lœillet",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jean baptiste loeillet",
+    "loeillet"
+   ],
+   "exact": [
+    "loeillet"
+   ]
+  },
+  {
+   "display": "Jean-Baptiste Lully",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "giovanni battista lulli",
+    "jean baptiste lully",
+    "lulli",
+    "lully"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jean-Baptiste Vanhal",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jan baptist vanhal",
+    "jean baptiste vanhal",
+    "johann baptist vanhal",
+    "vanhal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jean-Féry Rebel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jean fery rebel",
+    "rebel"
+   ],
+   "exact": [
+    "rebel"
+   ]
+  },
+  {
+   "display": "Jean Françaix",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "francaix",
+    "jean francaix",
+    "jean rene desire francaix"
+   ],
+   "exact": [
+    "francaix"
+   ]
+  },
+  {
+   "display": "Jean-François Le Sueur",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jean francoi le sueur",
+    "jean francoi lesueur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jean-Jacques Rousseau",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "j j rousseau",
+    "jean jacque rousseau",
+    "jj rousseau",
+    "monsieur renou",
+    "rousseau",
+    "rousseau jean jacque"
+   ],
+   "exact": [
+    "rousseau"
+   ]
+  },
+  {
+   "display": "Jean-Joseph Cassanéa de Mondonville",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cassanea de mondonville",
+    "de mondonville",
+    "jean joseph cassanea de mondonville",
+    "joseph cassanea de mondonville",
+    "mondonville"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jean-Marie Leclair",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "jean marie l aine leclair",
+    "jean marie leclair",
+    "leclair",
+    "leclair l aine"
+   ],
+   "exact": [
+    "leclair"
+   ]
+  },
+  {
+   "display": "Jean Martinon",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jean martinon",
+    "martinon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jean-Philippe Rameau",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "jean philippe rameau",
+    "rameau",
+    "rameau jean philippe"
+   ],
+   "exact": [
+    "rameau"
+   ]
+  },
+  {
+   "display": "Jean-Sébastien Bach",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "bach",
+    "j s bach",
+    "jean sebastien bach",
+    "johann sebastian bach",
+    "js bach"
+   ],
+   "exact": [
+    "bach"
+   ]
+  },
+  {
+   "display": "Jean Sibelius",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "jan sibeliu",
+    "jean sibeliu",
+    "johan juliu christian sibeliu",
+    "sibeliu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jehan Alain",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "alain",
+    "jehan alain",
+    "jehan ariste alain",
+    "jehan aristide paul alain"
+   ],
+   "exact": [
+    "alain"
+   ]
+  },
+  {
+   "display": "Jeremiah Clarke",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clarke",
+    "jeremiah clark",
+    "jeremiah clarke"
+   ],
+   "exact": [
+    "clarke"
+   ]
+  },
+  {
+   "display": "Jerry Goldsmith",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "goldsmith",
+    "jerrald king goldsmith",
+    "jerry goldsmith"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jiří Antonín Benda",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonin benda",
+    "benda",
+    "georg anton benda",
+    "jiri antonin benda",
+    "jiri benda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joachim Raff",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "joachim raff",
+    "joseph joachim raff",
+    "raff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joaquín Rodrigo",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "joaquin rodrigo",
+    "rodrigo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joaquin Turina",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "joaquin turina",
+    "turina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joe Hisaishi",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "hisaishi",
+    "joe hisaishi",
+    "mamoru fujisawa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johan Agrell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "agrell",
+    "johan agrell",
+    "johan joachim agrell",
+    "johann joachim agrell"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johan Halvorsen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "halvorsen",
+    "johan august halvorsen",
+    "johan halvorsen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johan Helmich Roman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "helmich roman",
+    "johan helmich roman",
+    "johann helmich roman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johan Svendsen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johan svendsen",
+    "svendsen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Adam Hiller",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adam hiller",
+    "johann adam hiller"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Adolf Hasse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "adolf hasse",
+    "hasse",
+    "johann adolf hasse"
+   ],
+   "exact": [
+    "hasse"
+   ]
+  },
+  {
+   "display": "Johann Christian Bach",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "christian bach",
+    "jean chretien bach",
+    "johann christian bach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Christoph Friedrich Bach",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "christoph friedrich bach",
+    "j c f bach",
+    "johann christoph friedrich bach",
+    "johann friedrich bach"
+   ],
+   "exact": [
+    "johann friedrich bach"
+   ]
+  },
+  {
+   "display": "Johann Crüger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cruger",
+    "johann cruger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Friedrich Agricola",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "friedrich agricola",
+    "johann friedrich agricola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Friedrich Fasch",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fasch",
+    "friedrich fasch",
+    "johann friedrich fasch"
+   ],
+   "exact": [
+    "fasch",
+    "johann friedrich fasch"
+   ]
+  },
+  {
+   "display": "Johann Friedrich Reichardt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "friedrich reichardt",
+    "heinrich wilhelm gulden",
+    "johann friedrich reichardt",
+    "reichardt"
+   ],
+   "exact": [
+    "reichardt"
+   ]
+  },
+  {
+   "display": "Johann Gottfried Walther",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gottfried walther",
+    "johann gottfried walther",
+    "walther"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Gottlieb Naumann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gottlieb naumann",
+    "johann gottlieb naumann",
+    "naumann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Jakob Froberger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "froberger",
+    "jakob froberger",
+    "johan jacob froberger",
+    "johann jakob froberger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Joachim Quantz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "joachim quantz",
+    "johann joachim quantz",
+    "quantz"
+   ],
+   "exact": [
+    "quantz"
+   ]
+  },
+  {
+   "display": "Jóhann Jóhannsson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann gunnar johannsson",
+    "johann johannsson",
+    "johannsson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Joseph Fux",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fux",
+    "johan joseph fux",
+    "johann fux",
+    "johann joseph fux",
+    "joseph fux"
+   ],
+   "exact": [
+    "joseph fux"
+   ]
+  },
+  {
+   "display": "Johann Kuhnau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann kuhnau",
+    "kuhnau"
+   ],
+   "exact": [
+    "kuhnau"
+   ]
+  },
+  {
+   "display": "Johann Ludwig Bach",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann ludwig bach",
+    "ludwig bach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Ludwig Krebs",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann ludwig kreb",
+    "kreb",
+    "ludwig kreb"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Mattheson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann mattheson",
+    "mattheson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Nepomuk Hummel",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "hummel",
+    "johann hummel",
+    "johann nepomuk hummel",
+    "nepomuk hummel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Pachelbel",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "johann pachelbel",
+    "pacheblel",
+    "pachelbel",
+    "pachelbel johann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Peter Emilius Hartmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann peter emiliu hartmann",
+    "peter emiliu hartmann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Philipp Kirnberger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann philipp kirnberger",
+    "kirnberger",
+    "philipp kirnberger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Schobert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann schobert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Simon Mayr",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giovanni simone mayr",
+    "johann simon mayr",
+    "mayr",
+    "simon mayr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Stamitz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johann stamitz",
+    "johann wenzel anton stamitz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johann Strauss II",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "johann baptist straus",
+    "johann strau",
+    "johann straus",
+    "johann straus fil",
+    "johann straus ii",
+    "johann straus jr",
+    "straus"
+   ],
+   "exact": [
+    "johann straus",
+    "johann straus fil",
+    "johann straus ii",
+    "johann straus jr",
+    "straus"
+   ]
+  },
+  {
+   "display": "Johann Strauss père",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "johann straus i",
+    "johann straus pere"
+   ],
+   "exact": [
+    "johann straus i"
+   ]
+  },
+  {
+   "display": "Johannes Brahms",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "brahm",
+    "johanne brahm"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johannes de Okeghem",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "de okeghem",
+    "jean de ockeghem",
+    "jean ockeghem",
+    "johanne de okeghem",
+    "ockeghem",
+    "okeghem"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Johannes Tinctoris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "johanne tinctori",
+    "tinctori"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Adams",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "john adam",
+    "john coolidge adam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Barry",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "barry",
+    "john barry",
+    "john barry prendergast"
+   ],
+   "exact": [
+    "barry"
+   ]
+  },
+  {
+   "display": "John Blow",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "blow",
+    "john blow"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Cage",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "john cage",
+    "john milton cage",
+    "john milton cage jr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Corigliano",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "00006789268 ipi",
+    "corigliano",
+    "corigliano ioanne",
+    "corigliano ioanni",
+    "corigliano john paul",
+    "i corigliano",
+    "ioanne corigliano",
+    "ioanni corigliano",
+    "j p corigliano",
+    "john corigliano",
+    "john p corigliano",
+    "john paul corigliano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Dowland",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "dowland",
+    "john dowland"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Dunstaple",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dunstable",
+    "dunstaple",
+    "john dunstable",
+    "john dunstaple"
+   ],
+   "exact": [
+    "dunstable"
+   ]
+  },
+  {
+   "display": "John Field",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "field",
+    "john field"
+   ],
+   "exact": [
+    "field"
+   ]
+  },
+  {
+   "display": "John Ireland",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ireland",
+    "john ireland"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Philip Sousa",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "john philip sousa",
+    "philip sousa",
+    "sousa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "John Powell",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "john powell",
+    "powell"
+   ],
+   "exact": [
+    "powell"
+   ]
+  },
+  {
+   "display": "John Tavener",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "john kenneth tavener",
+    "john tavener",
+    "sir john tavener",
+    "tavener"
+   ],
+   "exact": [
+    "john tavener",
+    "tavener"
+   ]
+  },
+  {
+   "display": "John Taverner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "john taverner",
+    "taverner"
+   ],
+   "exact": [
+    "john taverner",
+    "taverner"
+   ]
+  },
+  {
+   "display": "John Williams",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "j c william",
+    "j ch william",
+    "j william",
+    "john c william",
+    "john ch william",
+    "john christopher william",
+    "john t william",
+    "john towner william",
+    "john william",
+    "johnny william",
+    "william",
+    "william john christopher"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Josef Bohuslav Foerster",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bohuslav foerster",
+    "foerster",
+    "josef bohuslav foerster"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Josef Mysliveček",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "il boemo",
+    "il divino boemo",
+    "josef myslivecek",
+    "josef myslivecekt",
+    "joseph myslivecek",
+    "joseph mysliveczek",
+    "myslivecek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Josef Rheinberger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "josef rheinberger",
+    "joseph rheinberger",
+    "rheinberger"
+   ],
+   "exact": [
+    "rheinberger"
+   ]
+  },
+  {
+   "display": "Josef Suk",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "josef suk",
+    "joseph suk",
+    "suk"
+   ],
+   "exact": [
+    "joseph suk"
+   ]
+  },
+  {
+   "display": "Joseph Bodin de Boismortier",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bodin de boismortier",
+    "boismortier",
+    "de boismortier",
+    "joseph bodin de boismortier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Bologne de Saint-George",
+   "tier": 6,
+   "score": 0.45,
+   "forms": [
+    "bologne de saint george",
+    "chevalier de saint george",
+    "chevalier saint george joseph bologne",
+    "citoyen saint george",
+    "de saint george",
+    "dieu des arme",
+    "joseph bologne de saint george",
+    "joseph chevalier de saint george",
+    "joseph de bologne de saint george",
+    "joseph ritoudaine",
+    "joseph saint george",
+    "m le chevalier de saint george",
+    "monsieur de saint george",
+    "saint george",
+    "saint george joseph boulogne",
+    "saint george soldat citoyen de la ville de"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Canteloube",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "canteloube",
+    "joseph canteloube",
+    "marie joseph canteloube de malaret"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Haydn",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "franz joseph haydn",
+    "haydn",
+    "haydn joseph",
+    "joseph haydn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Jongen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jongen",
+    "joseph jongen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Lanner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "josef lanner",
+    "joseph lanner",
+    "lanner"
+   ],
+   "exact": [
+    "lanner"
+   ]
+  },
+  {
+   "display": "Joseph Martin Kraus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "joseph martin krau",
+    "krau",
+    "martin krau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Strauss",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "joseph straus"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Joseph Weigl",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "joseph weigl",
+    "joseph weigl der altere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Josquin des Prés",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "josquin des pre",
+    "josquin des prez",
+    "josquin desprez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Juan Crisóstomo de Arriaga",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arriaga",
+    "crisostomo de arriaga",
+    "de arriaga",
+    "juan crisostomo de arriaga"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jules Massenet",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "jule emile frederic massenet",
+    "jule massenet",
+    "massenet"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Julius Fucik",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fucik",
+    "juliu arnost vilem fucik",
+    "juliu ernest wilhelm fucik",
+    "juliu fucik"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaija Saariaho",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kaija anneli laakkonen",
+    "kaija saariaho",
+    "saariaho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kaikhosru Shapurji Sorabji",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kaikhosru shapurji sorabji",
+    "kaikhosru sorabji",
+    "leon dudley sorabji",
+    "shapurji sorabji",
+    "sorabji"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kara Karaïev",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kara karaiev",
+    "karaiev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karl Amadeus Hartmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "amadeu hartmann",
+    "hartmann",
+    "karl amadeu hartmann"
+   ],
+   "exact": [
+    "hartmann"
+   ]
+  },
+  {
+   "display": "Karl-Birger Blomdahl",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "blomdahl",
+    "karl birger blomdahl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karl Ditters von Dittersdorf",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl ditter von dittersdorf",
+    "ditter von dittersdorf",
+    "dittersdorf",
+    "karl ditter von dittersdorf",
+    "von dittersdorf"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karl Friedrich Abel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abel",
+    "carl friedrich abel",
+    "friedrich abel",
+    "karl friedrich abel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karl Jenkins",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jenkin",
+    "karl jenkin",
+    "karl william jenkin",
+    "karl william pamp jenkin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karlheinz Stockhausen",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "karlheinz stockhausen",
+    "stockhausen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karol Beffa",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "beffa",
+    "karol beffa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karol Kurpiński",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "karol kurpinski",
+    "kurpinski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Karol Szymanowski",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "karol maciej szymanowski",
+    "karol szymanovski",
+    "karol szymanowski",
+    "szymanowski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Károly Goldmark",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "goldmark",
+    "karoly goldmark"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Komitas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gomida",
+    "komita",
+    "komita vardapet",
+    "soghomon soghomonian",
+    "soghomon soghomonyan",
+    "vardapet komita",
+    "vertapet komita"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Krzysztof Penderecki",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "krzysztof eugeniusz penderecki",
+    "krzysztof penderecki",
+    "penderecki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kurt Atterberg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "atterberg",
+    "kurt atterberg",
+    "kurt magnu atterberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kurt Weill",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "kurt julian weill",
+    "kurt weill",
+    "weill"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lalo Schifrin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bori claudio schifrin",
+    "lalo schifrin",
+    "schifrin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lars-Erik Larsson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lar erik larsson",
+    "larsson"
+   ],
+   "exact": [
+    "larsson"
+   ]
+  },
+  {
+   "display": "Leif Segerstam",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leif segerstam",
+    "segerstam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leo Brouwer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brouwer",
+    "leo brouwer"
+   ],
+   "exact": [
+    "brouwer"
+   ]
+  },
+  {
+   "display": "Léo Delibes",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "clement philibert leo delibe",
+    "delibe",
+    "leo delibe"
+   ],
+   "exact": [
+    "delibe"
+   ]
+  },
+  {
+   "display": "Leo Fall",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leo fall"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leoš Janáček",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "janacek",
+    "leo janacek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leonard Bernstein",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "bernstein",
+    "leonard bernstein",
+    "loui bernstein"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leonardo Leo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leonardo leo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leonardo Vinci",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "leonardo vinci",
+    "vinci"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Léonin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "leonin",
+    "leoninu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leopold Godowsky",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "godowsky",
+    "leopold godovsky",
+    "leopold godowski",
+    "leopold godowsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leopold Mozart",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "joanne georgiu leopoldu mozarth",
+    "johann georg leopold mozart",
+    "leopold mozart",
+    "leopoldu mozarth"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lera Auerbach",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "auerbach",
+    "lera auerbach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lili Boulanger",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "lili boulanger",
+    "marie juliette olga boulanger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louis Andriessen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "andriessen",
+    "j andriessen",
+    "loui andriessen",
+    "loui joseph andriessen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louis-Claude Daquin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "claude daquin",
+    "daquin",
+    "loui claude d aquin",
+    "loui claude daquin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louis Couperin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "loui couperin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louis Durey",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "durey",
+    "loui durey",
+    "loui edmond durey"
+   ],
+   "exact": [
+    "durey"
+   ]
+  },
+  {
+   "display": "Louis Moreau Gottschalk",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gottschalk",
+    "loui moreau gottschalk",
+    "moreau gottschalk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louis Spohr",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "loui spohr",
+    "ludwig spohr",
+    "spohr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louis Vierne",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "loui victor jule vierne",
+    "loui vierne",
+    "vierne"
+   ],
+   "exact": [
+    "vierne"
+   ]
+  },
+  {
+   "display": "Louise Bertin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bertin",
+    "louise angelique bertin",
+    "louise bertin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Louise Farrenc",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "farrenc",
+    "jeanne louise dumont",
+    "louise farrenc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luca Marenzio",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "luca marenzi",
+    "luca marenzio",
+    "marenzio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luciano Berio",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "berio",
+    "luciano berio"
+   ],
+   "exact": [
+    "berio"
+   ]
+  },
+  {
+   "display": "Ludovico Einaudi",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "einaudi",
+    "ludovico einaudi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ludwig Minkus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "aloi ludwig minku",
+    "leon minku",
+    "ludwig aloi minku",
+    "ludwig minku",
+    "minku"
+   ],
+   "exact": [
+    "minku"
+   ]
+  },
+  {
+   "display": "Ludwig Thuille",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ludwig thuille",
+    "thuille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ludwig van Beethoven",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "beethoven",
+    "ludwig van beethoven",
+    "van beethoven"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luis Bacalov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bacalov",
+    "lui bacalov",
+    "lui enriquez bacalov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luis de Pablo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "de pablo",
+    "lui de pablo",
+    "lui de pablo costale",
+    "pablo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luigi Boccherini",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "boccherini",
+    "bocherini",
+    "luigi boccherini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luigi Cherubini",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "cherubini",
+    "luigi cherubini",
+    "maria luigi carlo zenobio salvatore cherubini",
+    "marie loui charle zenobi salvador cherubini"
+   ],
+   "exact": [
+    "cherubini"
+   ]
+  },
+  {
+   "display": "Luigi Dallapiccola",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dallapiccola",
+    "luigi dallapiccola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Luigi Nono",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "luigi nono",
+    "nono"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lukas Foss",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fos",
+    "luka fos",
+    "luka fuch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Magnus Lindberg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lindberg",
+    "magnu gustaf adolf lindberg",
+    "magnu lindberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Malcolm Arnold",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arnold",
+    "malcolm arnold",
+    "malcolm henry arnold"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mános Hadjidákis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hadjidaki",
+    "mano hadjidaki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manólis Kalomíris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kalomiri",
+    "manoli calomiri",
+    "manoli kalomiri",
+    "manoli kalomoiri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manuel de Falla",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "de falla",
+    "falla",
+    "manuel de falla"
+   ],
+   "exact": [
+    "falla"
+   ]
+  },
+  {
+   "display": "Manuel Garcia",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "garcia",
+    "manuel del populo vicente garcia",
+    "manuel garcia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manuel María Ponce",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "manuel maria ponce",
+    "manuel maria ponce cuellar",
+    "manuel ponce",
+    "maria ponce",
+    "ponce"
+   ],
+   "exact": [
+    "ponce"
+   ]
+  },
+  {
+   "display": "Marc-Antoine Charpentier",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "charpentier",
+    "marc antoine charpentier"
+   ],
+   "exact": [
+    "charpentier"
+   ]
+  },
+  {
+   "display": "Marcel Dupré",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dupre",
+    "marcel dupre"
+   ],
+   "exact": [
+    "dupre"
+   ]
+  },
+  {
+   "display": "Marcel Landowski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "landowski",
+    "marcel landowski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Marin Marais",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "marin marai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mark Mancina",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "marc mancina",
+    "mark allan mancina",
+    "mark mancina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maurice Duruflé",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "durufle",
+    "maurice durufle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maurice Emmanuel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "emmanuel",
+    "marie francoi maurice emmanuel",
+    "maurice emmanuel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maurice Jarre",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "maurice antoine alexi jarre",
+    "maurice jarre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maurice Ohana",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "maurice ohana",
+    "ohana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maurice Ravel",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "joseph maurice ravel",
+    "maurice ravel",
+    "ravel"
+   ],
+   "exact": [
+    "ravel"
+   ]
+  },
+  {
+   "display": "Mauricio Kagel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kagel",
+    "mauricio kagel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mauro Giuliani",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giuliani",
+    "mauro giuliani",
+    "mauro giuseppe sergio pantaleo giuliani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Max Bruch",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bruch",
+    "max bruch"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Max Reger",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "max reger",
+    "reger"
+   ],
+   "exact": [
+    "reger"
+   ]
+  },
+  {
+   "display": "Max Richter",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "max richter",
+    "richter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Max Steiner",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "max steiner",
+    "steiner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mel Bonis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "boni",
+    "mel boni",
+    "melanie helene boni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Meliton Balantchivadze",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "balantchivadze",
+    "meliton balantchivadze"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Meredith Monk",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "meredith jane monk",
+    "meredith monk",
+    "monk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michał Kleofas Ogiński",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kleofa oginski",
+    "micha kleofa oginski",
+    "michat kleofa oginski",
+    "oginski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael Giacchino",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "giacchino",
+    "michael giacchino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael Glinka",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "glinka",
+    "michael glinka",
+    "mihail ivanovic glinka",
+    "mikhail glinka",
+    "mikhail ivanovitch glinka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael Haydn",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "michael haydn"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael Kamen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kamen",
+    "michael arnold kamen",
+    "michael kamen"
+   ],
+   "exact": [
+    "kamen"
+   ]
+  },
+  {
+   "display": "Michael Nyman",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "michael laurence nyman",
+    "michael nyman",
+    "nyman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael Praetorius",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "michael praetoriu",
+    "praetoriu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael Tippett",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "michael kemp tippett",
+    "michael tippett",
+    "tippett"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michael William Balfe",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "balfe",
+    "michael william balfe",
+    "william balfe"
+   ],
+   "exact": [
+    "balfe"
+   ]
+  },
+  {
+   "display": "Michel Legrand",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "legrand",
+    "michel legrand",
+    "mig bike"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Michel-Richard de Lalande",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "de lalande",
+    "delalande",
+    "lalande",
+    "michel richard de lalande",
+    "michel richard delalande"
+   ],
+   "exact": [
+    "lalande"
+   ]
+  },
+  {
+   "display": "Mieczysław Karłowicz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kar owicz",
+    "mieczy aw kar owicz",
+    "mieczyslaw karlowicz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mieczyslaw Weinberg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mieczyslaw weinberg",
+    "weinberg"
+   ],
+   "exact": [
+    "weinberg"
+   ]
+  },
+  {
+   "display": "Mikaël Tariverdiev",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mikael tariverdiev",
+    "tariverdiev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mikalojus Konstantinas Čiurlionis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ciurlioni",
+    "konstantina ciurlioni",
+    "mikaloju konstantina ciurlioni",
+    "miko aj konstanty czurlani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mikhaïl Ippolitov-Ivanov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ippolitov ivanov",
+    "mikhail ippolitov ivanov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Míkis Theodorákis",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "michael theodoraki",
+    "miki michel theodoraki",
+    "miki theodoraki",
+    "theodoraki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Miklós Rózsa",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "miklo rozsa",
+    "rozsa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Milton Babbitt",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "babbitt",
+    "milton babbitt",
+    "milton byron babbitt"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mily Alexeyevich Balakirev",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "alexeyevich balakirev",
+    "balakirev",
+    "mily alexeyevich balakirev",
+    "mily balakirev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Modeste Moussorgski",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "modest moussorgski",
+    "modest mussorgsky",
+    "modest petrovitsj moesorgski",
+    "modeste moussorgski",
+    "modeste moussorgsky",
+    "modeste petrovitch moussorgski",
+    "moussorgski",
+    "moussorgsky",
+    "mussorgsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Moritz Hauptmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hauptmann",
+    "moritz hauptmann"
+   ],
+   "exact": [
+    "hauptmann"
+   ]
+  },
+  {
+   "display": "Moritz Moszkowski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "moritz moszkowski",
+    "moszkowski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morton Feldman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "feldman",
+    "morton feldman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morton Gould",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gould",
+    "morton gould"
+   ],
+   "exact": [
+    "gould"
+   ]
+  },
+  {
+   "display": "Muzio Clementi",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "clementi",
+    "muzio clementi"
+   ],
+   "exact": [
+    "clementi"
+   ]
+  },
+  {
+   "display": "Mykola Lyssenko",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "lyssenko",
+    "mykola lyssenko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Myroslav Skoryk",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "myroslav skoryk",
+    "skoryk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Näcip Cihanov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "cihanov",
+    "nacip cihanov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nadia Boulanger",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "juliette nadia boulanger",
+    "nadia boulanger",
+    "nadia juliette boulanger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ned Rorem",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ned rorem",
+    "rorem"
+   ],
+   "exact": [
+    "rorem"
+   ]
+  },
+  {
+   "display": "Niccolò Antonio Zingarelli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "antonio zingarelli",
+    "niccolo antonio zingarelli",
+    "niccolo zingarelli",
+    "nicola antonio zingarelli",
+    "zingarelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niccolò Jommelli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "jommelli",
+    "niccolo jommelli",
+    "nicola jacomelli",
+    "nicolo jommelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niccolò Paganini",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "niccolo paganini",
+    "nicola paganini",
+    "nicolo paganini",
+    "paganini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niccolò Vito Piccinni",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "niccolo piccini",
+    "niccolo piccinni",
+    "niccolo vito piccinni",
+    "piccinni",
+    "vito piccinni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicolas Isouard",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "isouard",
+    "nicola isouard",
+    "nicolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicola Piovani",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicola piovani",
+    "piovani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicola Porpora",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicola porpora",
+    "porpora"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nicolas Tcherepnine",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nicola tcherepnine",
+    "tcherepnine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niels Wilhelm Gade",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gade",
+    "niel gade",
+    "niel w gade",
+    "niel wilhelm gade",
+    "wilhelm gade"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nikolaï Medtner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "medtner",
+    "nicola medtner",
+    "nikolai medtner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nikolaï Miaskovski",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "miaskovski",
+    "nikolai miaskovski",
+    "nikolai miaskovsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nikolaï Rimski-Korsakov",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "nicolai rimski korsakov",
+    "nikolai andreyevich rimsky korsakov",
+    "nikolai rimski korsakov",
+    "nikolai rimsky korsakoff",
+    "nikolai rimsky korsakov",
+    "nikolay rimsky korsakov",
+    "rimshy korsakof",
+    "rimski korsakov",
+    "rimskij korsakov",
+    "rimsky korsakov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nino Rota",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "giovanni rota",
+    "giovanni rota rinaldi",
+    "nino rota",
+    "rota"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oliver Knussen",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "knussen",
+    "oliver knussen",
+    "olivier knussen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Olivier Messiaen",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "messiaen",
+    "messiaen olivier eugene charle prosper",
+    "olivier eugene charle prosper messiaen",
+    "olivier eugene prosper charle messiaen",
+    "olivier messiaen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orlando Gibbons",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gibbon",
+    "orlando gibbon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oscar Straus",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oscar strau",
+    "strau"
+   ],
+   "exact": [
+    "strau"
+   ]
+  },
+  {
+   "display": "Oskar Merikanto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "merikanto",
+    "oskar merikanto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oskar Nedbal",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nedbal",
+    "oskar nedbal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Otto Nicolai",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl otto ehrenfried nicolai",
+    "nicolai",
+    "otto nicolai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ottorino Respighi",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "ottorino respighi",
+    "respighi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pablo de Sarasate",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "de sarasate",
+    "pablo de sarasate",
+    "pablo martin meliton de sarasate y navascue",
+    "sarasate"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pascal Dusapin",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "dusapin",
+    "pascal dusapin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pasquale Anfossi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "anfossi",
+    "pasquale anfossi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Patrick Doyle",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "doyle",
+    "patrick alan doyle",
+    "patrick arthur doyle",
+    "patrick doyle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pau Casals",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "casal",
+    "casal pablo",
+    "casal pau",
+    "el pesebre",
+    "pablo casal defillo",
+    "pablo casal y defillo",
+    "pau carle salvador casal",
+    "pau carle salvador casal i defillo",
+    "pau carlo salvador defillo",
+    "pau casal",
+    "pau casal defillo",
+    "pau casal i defillo"
+   ],
+   "exact": [
+    "casal"
+   ]
+  },
+  {
+   "display": "Paul Abraham",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "abraham",
+    "pal abraham",
+    "paul abraham"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paul Ben-Haim",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ben haim",
+    "paul ben haim"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paul Dessau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dessau",
+    "paul dessau"
+   ],
+   "exact": [
+    "dessau"
+   ]
+  },
+  {
+   "display": "Paul Dukas",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "duka",
+    "paul abraham duka",
+    "paul duka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paul Hindemith",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "hindemith",
+    "paul hindemith"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paul Lincke",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "carl emil paul lincke",
+    "lincke",
+    "paul lincke"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pauline Viardot",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "michelle ferdinande pauline garcia",
+    "michelle pauline viardot garcia",
+    "paulina garcia sitche",
+    "pauline garcia",
+    "pauline viardot",
+    "pauline viardot garcia",
+    "viardot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pavel Haas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "haa",
+    "pavel haa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Per Nørgård",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "n rgard",
+    "per n rgard",
+    "per norgaard",
+    "per norgard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Percy Grainger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "grainger",
+    "percy grainger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pérotin",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "perotin",
+    "perotin le grand",
+    "perotinu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Peter Benoit",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peter benoit",
+    "peter leonard leopold benoit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Peter Cornelius",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "corneliu",
+    "peter corneliu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Péter Eötvös",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eotvo",
+    "peter eotvo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Peter Maxwell Davies",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "davie",
+    "maxwell davie",
+    "peter maxwell davie"
+   ],
+   "exact": [
+    "davie"
+   ]
+  },
+  {
+   "display": "Peter Schickele",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peter schickele",
+    "schickele"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Peteris Vasks",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "peteri vask",
+    "vask"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Petr Eben",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "eben",
+    "petr eben"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philip Glass",
+   "tier": 3,
+   "score": 0.76,
+   "forms": [
+    "glas",
+    "phil glas",
+    "philip glas",
+    "philip morri glas"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philipp Nicolai",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "philipp nicolai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Philippe de Vitry",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "de vitry",
+    "philippe de vitry",
+    "vitry"
+   ],
+   "exact": [
+    "vitry"
+   ]
+  },
+  {
+   "display": "Philippe Hersant",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "hersant",
+    "philippe hersant"
+   ],
+   "exact": [
+    "hersant"
+   ]
+  },
+  {
+   "display": "Philippe Sarde",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "philippe saada",
+    "philippe sarde",
+    "sarde"
+   ],
+   "exact": [
+    "sarde"
+   ]
+  },
+  {
+   "display": "Pierre Boulez",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "boulez",
+    "lierdeman",
+    "pierre boulez",
+    "pierre loui joseph boulez"
+   ],
+   "exact": [
+    "boulez"
+   ]
+  },
+  {
+   "display": "Pierre de La Rue",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pierchon",
+    "pierre de la rue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierre Degeyter",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "degeyter",
+    "pierre de geyter",
+    "pierre degeyter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierre Gaveaux",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gaveau",
+    "pierre gaveau"
+   ],
+   "exact": [
+    "gaveau"
+   ]
+  },
+  {
+   "display": "Pierre Henry",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pierre george henry",
+    "pierre henry"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierre Schaeffer",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "pierre schaeffer",
+    "schaeffer"
+   ],
+   "exact": [
+    "schaeffer"
+   ]
+  },
+  {
+   "display": "Pietro Filippo Scarlatti",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "filippo scarlatti",
+    "pietro filippo scarlatti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pietro Locatelli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "locatelli",
+    "pietro locatelli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pietro Mascagni",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "mascagni",
+    "pietro mascagni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Piotr Ilitch Tchaïkovski",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "ilitch tchaikovski",
+    "piotr ilitch tchaikovski",
+    "piotr ilitch tchaikovsky",
+    "piotr tchaikovski",
+    "piotr tchaikovsky",
+    "tchaikovski",
+    "tchaikovsky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ralph Vaughan Williams",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "ralph vaughan william",
+    "vaughan william"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ramin Djawadi",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "djawadi",
+    "ramin djawadi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Randy Edelman",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "edelman",
+    "randy edelman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Reinhard Keiser",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "keiser",
+    "reinhard keiser"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Reinhold Glière",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "gliere",
+    "reinhold ernst glier",
+    "reinhold gliere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Remo Giazotto",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giazotto",
+    "remo giazotto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Reynaldo Hahn",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "hahn",
+    "reynaldo hahn",
+    "reynaldo hahn de echenagucia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riccardo Broschi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "broschi",
+    "riccardo brosca",
+    "riccardo broschi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riccardo Drigo",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "drigo",
+    "riccardo drigo"
+   ],
+   "exact": [
+    "drigo"
+   ]
+  },
+  {
+   "display": "Riccardo Zandonai",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "riccardo antonio francesco zandonai",
+    "riccardo zandonai",
+    "zandonai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Richard Rodney Bennett",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bennett",
+    "richard rodney bennett",
+    "rodney bennett"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Richard Strauss",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "richard georg straus",
+    "richard straus"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Richard Wagner",
+   "tier": 2,
+   "score": 0.94,
+   "forms": [
+    "richard wagner",
+    "wagner",
+    "wilhelm richard wagner"
+   ],
+   "exact": [
+    "wagner"
+   ]
+  },
+  {
+   "display": "Rikard Nordraak",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "nordraak",
+    "rikard nordraak"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Riz Ortolani",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ortolani",
+    "riz ortolani"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Robert Planquette",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "jean robert julien planquette",
+    "planquette",
+    "robert planquette"
+   ],
+   "exact": [
+    "planquette"
+   ]
+  },
+  {
+   "display": "Robert Russell Bennett",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "robert russell bennett",
+    "russell bennett"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Robert Schumann",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "robert alexander schumann",
+    "robert kurt schumann",
+    "robert schumann",
+    "schumann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Robert Stolz",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "robert elisabeth stolz",
+    "robert stolz",
+    "stolz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rodion Shchedrin",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chedrine",
+    "chtchedrine",
+    "rodion chedrine",
+    "rodion shchedrin",
+    "shchedrin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rodolphe Kreutzer",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kreutzer",
+    "rodolphe kreutzer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Roger Sessions",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "roger session"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Roland de Lassus",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "de lassu",
+    "lassu",
+    "orlande de lassu",
+    "orlando de lassu",
+    "orlando lasso",
+    "orlando lassu",
+    "orlandu lassu",
+    "roland de lassu",
+    "roland de lattre"
+   ],
+   "exact": [
+    "lassu"
+   ]
+  },
+  {
+   "display": "Roman Vlad",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "roman vlad",
+    "vlad"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rouget de Lisle",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "claude joseph rouget",
+    "claude joseph rouget de lisle",
+    "de lisle",
+    "lisle",
+    "rouget de l isle",
+    "rouget de lisle"
+   ],
+   "exact": [
+    "lisle"
+   ]
+  },
+  {
+   "display": "Roy Harris",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "harri",
+    "roy harri"
+   ],
+   "exact": [
+    "harri"
+   ]
+  },
+  {
+   "display": "Rued Langgaard",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "langgaard",
+    "rued langgaard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ruggero Leoncavallo",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "leoncavallo",
+    "ruggero leoncavallo",
+    "ruggiero leoncavallo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ruperto Chapí",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chapi",
+    "ruperto chapi",
+    "ruperto chapi lorente"
+   ],
+   "exact": [
+    "chapi"
+   ]
+  },
+  {
+   "display": "Salvatore Sciarrino",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "salvatore sciarrino",
+    "sciarrino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Samuel Arnold",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "samuel arnold"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Samuel Barber",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "barber",
+    "samuel barber",
+    "samuel osborne barber ii"
+   ],
+   "exact": [
+    "barber"
+   ]
+  },
+  {
+   "display": "Saverio Mercadante",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "giuseppe saverio raffaele mercadante",
+    "mercadante",
+    "saverio mercadante"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scott Joplin",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "joplin",
+    "scott joplin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Selim Palmgren",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "palmgren",
+    "selim palmgren"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Serge Koussevitzky",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "koussevitsky",
+    "koussevitzky",
+    "serge koussevitsky",
+    "serge koussevitzki",
+    "serge koussevitzky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Serge Prokofiev",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "prokofiev",
+    "serge prokofieff",
+    "serge prokofiev",
+    "serguei prokofiev",
+    "serguei sergueievitch prokofiev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sergueï Liapounov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "liapounov",
+    "serguei liapounov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sergueï Rachmaninov",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "rachmaninoff",
+    "rachmaninov",
+    "rakhmaninov",
+    "rakmaninov",
+    "serge rachmaninoff",
+    "serge rachmaninov",
+    "serge vassilievitch rachmaninov",
+    "sergei rachmaninoff",
+    "sergei rachmaninov",
+    "sergei rakhmaninov",
+    "sergei vasilievich rachmaninoff",
+    "sergey rachmaninov",
+    "serguei rachmaninoff",
+    "serguei rachmaninov",
+    "serguei vassilievitch rachmaninoff",
+    "serguei vassilievitch rachmaninov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sergueï Taneïev",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "serge taneiev",
+    "sergei taneiev",
+    "sergei taneyev",
+    "serguei taneiev",
+    "serguei taneyev",
+    "taneiev",
+    "taneyev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sergueï Vassilenko",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "serguei vassilenko",
+    "vassilenko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shirley Walker",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "shirley walker",
+    "walker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Siegfried Wagner",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "siegfried helferich richard wagner",
+    "siegfried wagner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sigfrid Karg-Elert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "karg elert",
+    "siegfried karg elert",
+    "sigfrid karg elert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sigismund Thalberg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sigismond thalberg",
+    "sigismund thalberg",
+    "thalberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sigmund Romberg",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "romberg",
+    "siegmund rosenberg",
+    "sigmund romberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Silvestre Revueltas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "revuelta",
+    "silvestre revuelta",
+    "silvestre revuelta sanchez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sofia Goubaïdoulina",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "goubaidoulina",
+    "sofia gobaydullina",
+    "sofia goubaidoulina",
+    "sofia gubaidulina",
+    "sofiya asgatovna gubaydulina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Spiro Samara",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "samara",
+    "spiro samara",
+    "spyridon filisko samara",
+    "spyro samara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stanisław Moniuszko",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "moniuszko",
+    "stani aw moniuszko",
+    "stanislaw moniuszko"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stefano Landi",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "landi",
+    "stefano landi"
+   ],
+   "exact": [
+    "landi"
+   ]
+  },
+  {
+   "display": "Stephen Heller",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "heller",
+    "stephen heller"
+   ],
+   "exact": [
+    "heller"
+   ]
+  },
+  {
+   "display": "Steve Reich",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "stephen michael reich",
+    "steve reich"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tadeusz Baird",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "baird",
+    "tadeusz baird"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tan Dun",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tan dun"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Terry Riley",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "riley",
+    "terry riley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Théodore Dubois",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "clement francoi theodore duboi",
+    "duboi",
+    "theodore duboi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thierry Escaich",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "escaich",
+    "thierry escaich"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thoinot Arbeau",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arbeau",
+    "jehan tabourot",
+    "thoinot arbeau"
+   ],
+   "exact": [
+    "arbeau"
+   ]
+  },
+  {
+   "display": "Thomas Adès",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ade",
+    "thoma ade"
+   ],
+   "exact": [
+    "thoma ade"
+   ]
+  },
+  {
+   "display": "Thomas Augustine Arne",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "arne",
+    "augustine arne",
+    "thoma arne",
+    "thoma augustine arne",
+    "thoma augustu arne"
+   ],
+   "exact": [
+    "thoma arne"
+   ]
+  },
+  {
+   "display": "Thomas Morley",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "morley",
+    "thoma morley"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thomas Tallis",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "talli",
+    "thoma talli"
+   ],
+   "exact": [
+    "talli"
+   ]
+  },
+  {
+   "display": "Tikhon Khrennikov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "khrennikov",
+    "tikhon khrennikov",
+    "tikhon nikolayevich khrennikov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tofik Kouliyev",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kouliyev",
+    "tofik kouliyev"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Toivo Kuula",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kuula",
+    "toivo kuula",
+    "toivo timoteu kuula"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomás Bretón",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "toma breton",
+    "toma breton y hernandez"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomás Luis de Victoria",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "de victoria",
+    "lui de victoria",
+    "toma lui de victoria",
+    "toma lui victoria",
+    "victoria"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomaso Albinoni",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "albinoni",
+    "tomaso albinoni",
+    "tomaso giovanni albinon",
+    "tomaso giovanni albinoni",
+    "tommaso albinoni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tommaso Traetta",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tommaso traetta",
+    "traetta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tōru Takemitsu",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "takemitsu",
+    "toru takemitsu",
+    "touru takemitsu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tristan Murail",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "murail",
+    "tristan murail"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Umberto Giordano",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "giordano",
+    "umberto giordano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Uzeir Hadjibeyov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "gadjibekoff ouzeir bek",
+    "hadjibekoff ouzeir",
+    "hadjibeyov",
+    "hadjibeyov uzeir",
+    "ouzeir bek gadjibekoff",
+    "ouzeir bek hadjibekoff",
+    "ouzeir hadjibekoff",
+    "uzeir hadjibeyov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Valentin Silvestrov",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "silvestrov",
+    "valentin silvestrov"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vangelis",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "evangelo odyssea papathanassiou",
+    "vangeli",
+    "vangeli o papathanassiou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vano Muradeli",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "muradeli",
+    "vano ilitx muradov",
+    "vano muradeli"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Veljo Tormis",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tormi",
+    "veljo tormi"
+   ],
+   "exact": [
+    "tormi"
+   ]
+  },
+  {
+   "display": "Vicente Martín y Soler",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "martin y soler",
+    "soler",
+    "vicente martin y soler",
+    "y soler"
+   ],
+   "exact": [
+    "soler"
+   ]
+  },
+  {
+   "display": "Victor Herbert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "herbert",
+    "victor herbert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Viktor Ullmann",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "ullmann",
+    "viktor ullmann"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vincent d'Indy",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "d indy",
+    "paul marie theodore vincent d indy",
+    "vincent d indy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vincenzo Bellini",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "bellini",
+    "vincent bellini",
+    "vincenzo bellini",
+    "vincenzo salvatore carmelo francesco bellini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Virgil Thomson",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "thomson",
+    "virgil thomson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vissarion Chebaline",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "chebaline",
+    "vissarion chebaline",
+    "vissarion shebalin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vítězslav Novák",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "novak",
+    "vitezslav novak"
+   ],
+   "exact": [
+    "novak"
+   ]
+  },
+  {
+   "display": "Vítězslava Kaprálová",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kapralova",
+    "vitezslava kapralova"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vittorio Monti",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "monti",
+    "vittorio monti"
+   ],
+   "exact": [
+    "monti"
+   ]
+  },
+  {
+   "display": "Vladimir Cosma",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "cosma",
+    "vladimir cosma"
+   ],
+   "exact": [
+    "cosma"
+   ]
+  },
+  {
+   "display": "Władysław Szpilman",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "szpilman",
+    "w ady aw szpilman",
+    "wladyslaw szpilman"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Walter Piston",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "walter piston"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Werner Egk",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "egk",
+    "werner egk"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wilhelm Friedemann Bach",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "friedemann bach",
+    "wilhelm friedemann bach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wilhelm Friedrich Ernst Bach",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "friedrich ernst bach",
+    "wilhelm bach",
+    "wilhelm friedrich ernst bach"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wilhelm Kienzl",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kienzl",
+    "wilhelm kienzl"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wilhelm Peterson-Berger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "olof wilhelm peterson berger",
+    "peterson berger",
+    "wilhelm peterson berger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wilhelm Stenhammar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stenhammar",
+    "wilhelm stenhammar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "William Bolcom",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bolcom",
+    "william bolcom",
+    "william elden bolcom"
+   ],
+   "exact": []
+  },
+  {
+   "display": "William Boyce",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boyce",
+    "william boyce"
+   ],
+   "exact": []
+  },
+  {
+   "display": "William Byrd",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "byrd",
+    "william byrd"
+   ],
+   "exact": []
+  },
+  {
+   "display": "William Walton",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sir william turner walton",
+    "walton",
+    "william turner walton",
+    "william walton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Witold Lutosławski",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "luto awski",
+    "lutoslawski",
+    "witold luto awski",
+    "witold lutoslawski"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wojciech Kilar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "kilar",
+    "wojciech artur kilar",
+    "wojciech kilar",
+    "wojtek kilar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wolfgang Amadeus Mozart",
+   "tier": 1,
+   "score": 1.0,
+   "forms": [
+    "amadeu",
+    "amadeu mozart",
+    "joanne chrysostomu wolfgangu theophilu amadeu mozart",
+    "joanne chrysostomu wolfgangu theophilu mozart",
+    "johann chrysostom wolfgang amadeu mozart",
+    "johanne chrisostomu wolfgangu theophilu mozart",
+    "mozart",
+    "w a mozart",
+    "wolfgang amadeu mozart",
+    "wolfgang gottlieb mozart"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wolfgang Rihm",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "rihm",
+    "wolfgang rihm"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Yann Tiersen",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tiersen",
+    "yann pierre tiersen",
+    "yann tiercen",
+    "yann tiersen"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zakaria Paliashvili",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "paliashvili",
+    "zakaria paliashvili"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zbigniew Preisner",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "preisner",
+    "zbigniew preisner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zdeněk Fibich",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "fibich",
+    "zdenek fibich"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zoltán Kodály",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "kodaly",
+    "zoltan kodaly"
+   ],
+   "exact": []
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+id: plats-de-la-cuisine-francaise
+prompt: "Cite un plat de la cuisine française"
+categorie: cuisine
+sources:
+  # Wikidata (plats d'origine française) mélange sauces, vins, fromages et marques : il a seulement servi
+  # à vérifier l'exhaustivité de la liste manuelle.
+  - type: liste_manuelle
+    fichier: extras/plats-de-la-cuisine-francaise.txt
+rarete: llm
+pepite: "tablier de sapeur"  # à valider : gras-double pané des bouchons lyonnais, nommé d'après le tablier de cuir des sapeurs du génie
+# Refusés : desserts (question à part), pains et viennoiseries, sauces seules, fromages seuls, couscous, pizza

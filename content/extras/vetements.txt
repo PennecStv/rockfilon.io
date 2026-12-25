@@ -1,0 +1,236 @@
+# Vêtements et sous-vêtements, d'ici et d'ailleurs, d'aujourd'hui et d'autrefois. Format : libellé | alias
+# Choix éditoriaux :
+# - acceptés : couvre-chefs, gants, écharpes, foulards, cravates (textiles portés, couramment rangés avec les vêtements) ;
+# - refusés : chaussures et chaussons, ceinture, bretelles, sacs, bijoux, lunettes, perruque, casque (accessoires) ;
+# - « vêtement + précision » reste en alias du vêtement (robe de mariée -> robe, pantalon cargo -> pantalon)
+#   pour ne pas offrir un palier supérieur gratuit ; un nom propre au vêtement est une réponse (perfecto, chino, caban).
+# `#@ <score> <justification>` : score de familiarité repris dans scores/vetements.csv
+
+#@ 98 réflexe, cité par tout le monde
+pantalon | pantalon cargo | cargo | pantalon à pinces | pantalon de costume | pantalon de ski | pattes d'éléphant | pantalon pattes d'eph | froc | futal | fute | falzar
+t-shirt | tee-shirt | tshirt | teeshirt | tee | tee shirt | t-shirt à manches longues
+pull | pull-over | pullover | chandail | tricot | pull en laine | sweater
+chemise | chemisette | liquette | chemise à carreaux | chemise hawaïenne
+robe | robe fourreau | fourreau | robe de soirée | robe de mariée | robe longue | robe d'été | petite robe noire | robe de bal | robe de cocktail | robe-chemise
+jupe | jupe portefeuille | minijupe | mini-jupe | jupe plissée | jupe crayon | jupe longue | jupette
+jean | blue-jean | denim | jean slim | slim
+
+#@ 93 très courant
+veste | veston | veste de costume | veste en jean | veste en cuir | veste de cuisine
+manteau | manteau d'hiver | manteau de fourrure | fourrure
+short | short de sport | cycliste | mini-short | shorts
+chaussette | socquette | soquette | chaussettes hautes
+culotte | petite culotte
+slip | slip kangourou
+caleçon | caleçon long
+soutien-gorge | soutif
+blouson | blouson en cuir
+gilet | gilet jaune | gilet de costume | gilet sans manches
+sweat-shirt | sweat | sweatshirt | sweat à capuche | hoodie | sweat capuche
+débardeur | marcel | tank top
+polo
+costume | costard | complet | costume trois-pièces | costume-cravate
+chemisier
+salopette | salopette short
+pyjama
+maillot de bain | maillot une pièce | short de bain | slip de bain | maillot de bain une pièce
+legging
+collant
+survêtement | veste de survêtement | survêt | jogging | training | pantalon de survêtement | bas de jogging
+doudoune | doudoune sans manches
+imperméable | imper | raincoat
+boxer
+string
+tailleur | tailleur-pantalon
+
+#@ 82 connu de tous, moins réflexe
+cravate
+écharpe
+bonnet | bonnet de bain | bonnet de nuit | bonnet de laine | bonnet péruvien
+gants | gant
+chapeau | chapeau de cowboy | chapeau de paille
+casquette | casquette gavroche
+béret
+cagoule | passe-montagne
+foulard
+moufles | moufle
+nœud papillon | nœud pap | papillon
+blouse | blouse blanche | blouse de travail
+tunique
+top | crop top | haut
+body | bodysuit
+brassière
+nuisette | babydoll
+chemise de nuit
+peignoir
+robe de chambre
+kimono | kimono de judo | judogi
+sari
+kilt
+poncho
+cape
+parka
+anorak
+trench-coat | trench
+caban
+blazer
+smoking
+cardigan
+marinière
+col roulé | pull à col roulé
+combinaison | combi | combinaison de ski | combinaison de travail | combinaison de plongée | combinaison-pantalon | combishort
+bermuda
+bikini | deux-pièces
+uniforme
+tablier
+coupe-vent | K-Way | kway
+polaire | veste polaire | laine polaire
+corset
+djellaba | jellaba | djellabah
+toge
+bas
+perfecto
+bombers | blouson aviateur
+pantacourt
+maillot | maillot de foot | maillot de sport
+tutu
+
+#@ 62 connu des amateurs
+sous-pull
+corsaire
+chino | pantalon chino
+fuseau
+sarouel
+jupe-culotte
+jupon
+guêpière
+bustier
+porte-jarretelles | porte-jarretelle
+gaine | culotte gainante
+shorty
+tanga
+kippa
+coiffe | coiffe bretonne
+cache-oreilles
+bandeau
+maillot de corps
+justaucorps
+grenouillère
+barboteuse
+monokini
+burkini
+paréo
+sarong
+pagne
+boubou
+caftan | kaftan | cafetan
+burqa | burka
+voile | hijab | voile islamique
+niqab
+tchador
+abaya
+toque | toque de cuisinier
+sombrero
+haut-de-forme | chapeau haut-de-forme
+chapeau melon | melon
+bob
+turban
+chapka
+képi
+bonnet phrygien
+bandana
+châle | pashmina
+étole
+mitaines | mitaine
+keffieh | keffiyeh
+cache-col | tour de cou | snood
+ciré
+duffle-coat | duffel-coat
+gabardine
+pardessus
+boléro
+soutane
+treillis | tenue de camouflage
+bleu de travail | bleu de chauffe | bleus de travail
+queue-de-pie | frac | habit de soirée
+crinoline
+cuissard
+jambières | jambière
+déshabillé
+yukata
+canotier
+panama
+bicorne
+tricorne
+fez | chéchia
+lederhosen | culotte de peau
+
+#@ 35 rare, connu des initiés
+redingote | riding-coat
+pourpoint | doublet
+haut-de-chausses | chausses
+houppelande
+vertugadin
+fraise | collerette
+jabot
+lavallière
+spencer
+dolman
+vareuse
+saharienne
+paletot
+loden
+pèlerine
+burnous
+gandoura
+qamis | kamis
+dishdasha | thobe
+kurta
+salwar kamiz | shalwar kameez
+qipao | cheongsam
+hanbok
+dirndl
+dashiki
+dhoti
+chiton
+péplos
+chlamyde
+aube
+chasuble
+bure | robe de bure
+casaque
+liseuse
+gigoteuse | turbulette
+twin-set
+tankini
+trikini
+softshell
+knickerbockers | knickers
+jodhpur | jodhpurs
+mi-bas
+guêtres | guêtre
+boa
+fichu
+mantille
+capeline
+faluche
+béguin
+tournure | faux-cul
+robe à paniers | panier
+bliaud
+cotte
+canadienne
+jaquette
+bloomer | bloomers
+calot
+chèche
+mitre
+calotte
+carmagnole
+jarretière | jarretelle
+camisole
+caraco
+haori
+cache-cœur
+cache-poussière
+blouson teddy | teddy

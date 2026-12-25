@@ -53,7 +53,7 @@ def play(c, idx, text):
     return c.post("/api/answer", json={"idx": idx, "text": text})
 
 
-def test_full_game_then_results_and_stats():
+def test_full_game_then_results_and_stats(clock):
     c = player()
     daily = c.get("/api/daily").json()
     assert daily["number"] == (T0.date() - config.LAUNCH_DATE).days + 1 and daily["questions"] == 7
@@ -68,8 +68,19 @@ def test_full_game_then_results_and_stats():
     assert res["questions"][0]["pepite"]["display"] == "os hyoïde"
     assert res["questions"][3]["mine"]["raw"] == "radius"
     assert res["questions"][0]["rare_finds"] == []  # seul joueur : personne d'autre n'a rien trouvé
+    assert res["finished"] and res["others"] == 0 and res["deeper_than"] is None  # personne à qui se comparer
+    other = player()
+    for i in range(7):
+        play(other, i, "zzz")
+    assert c.get("/api/daily/results").json()["deeper_than"] == 100
+    assert other.get("/api/daily/results").json()["deeper_than"] == 0
+    late = player()
+    play(late, 0, "zzz")  # plongée inachevée : pas de classement, mais les autres comptent
     me = c.get("/api/me").json()
     assert me["streak"] == 1 and me["best_meters"] == res["meters"] and me["collection"]["6"] == 1
+    clock["t"] += dt.timedelta(days=1)
+    unfinished = late.get(f"/api/archive/{T0.date()}").json()
+    assert not unfinished["finished"] and unfinished["others"] == 2 and unfinished["deeper_than"] is None
 
 
 def test_answers_never_leak_before_the_end():
@@ -110,10 +121,11 @@ def test_order_is_enforced_and_start_is_idempotent(clock):
 def test_server_clock_with_grace(clock):
     c = player()
     c.post("/api/daily/question/0/start")
-    clock["t"] += dt.timedelta(seconds=26)  # 25 s + 1 s de latence : accepté
+    clock["t"] += dt.timedelta(seconds=3 + 26)  # lecture 3 s + 25 s + 1 s de latence : accepté
     assert c.post("/api/answer", json={"idx": 0, "text": "fémur"}).json()["valid"] is True
-    c.post("/api/daily/question/1/start")
-    clock["t"] += dt.timedelta(seconds=28)  # au-delà de la marge de 2 s
+    started = c.post("/api/daily/question/1/start").json()
+    assert dt.datetime.fromisoformat(started["deadline"]) - dt.datetime.fromisoformat(started["clock"]) == dt.timedelta(seconds=25)
+    clock["t"] += dt.timedelta(seconds=3 + 28)  # au-delà de la marge de 2 s
     late = c.post("/api/answer", json={"idx": 1, "text": "fémur"}).json()
     assert late["late"] is True and late["valid"] is False and late["points"] == 0
 
@@ -145,3 +157,30 @@ def test_archive_only_shows_past_days(clock):
     past = c.get("/api/archive").json()
     assert [d["number"] for d in past] == [(T0.date() - config.LAUNCH_DATE).days + 1]
     assert c.get("/api/archive/2026-12-03").json()["questions"][0]["pepite"]["display"] == "os hyoïde"
+
+
+def test_suggestions_only_for_the_current_question_and_nearly_typed_answers(clock):
+    c = player()
+    assert c.get("/api/daily/question/0/suggest", params={"q": "clavi"}).json() == []  # pas commencée
+    c.post("/api/daily/question/0/start")
+    get = lambda q: c.get("/api/daily/question/0/suggest", params={"q": q}).json()  # noqa: E731
+    assert get("cl") == [] and get("cla") == []  # trois lettres au hasard ne révèlent rien
+    assert get("clavic") == ["clavicule"]  # début couvrant 60 % de la forme
+    assert get("os hyiode") == ["os hyoïde"]  # faute de frappe
+    assert get("radiux") == []  # « radius » exige une saisie exacte : pas d'autocorrection
+    assert get("radi") == ["radius"]  # mais la complétion d'un début presque entier reste permise
+    c.post("/api/answer", json={"idx": 0, "text": "fémur"})
+    assert get("clavic") == []  # question terminée
+
+
+def test_full_answer_list_after_the_dive(clock):
+    c = player()
+    play(c, 0, "clavicule")
+    assert c.get(f"/api/day/{T0.date()}/answers/0").status_code == 403  # rien avant la fin
+    for i in range(1, 7):
+        play(c, i, "zzz")
+    body = c.get(f"/api/day/{T0.date()}/answers/0").json()
+    assert body["players"] == 1
+    assert [a["display"] for a in body["answers"]][-1] == "os hyoïde"  # pépite en dernier (palier 6)
+    assert next(a for a in body["answers"] if a["display"] == "clavicule")["share"] == 100
+    assert c.get(f"/api/day/{T0.date() + dt.timedelta(days=1)}/answers/0").status_code == 403

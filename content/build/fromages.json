@@ -1,0 +1,4080 @@
+{
+ "id": "fromages",
+ "prompt": "Cite un fromage",
+ "categorie": "cuisine",
+ "built_at": "2026-12-24T21:26:56+00:00",
+ "answers": [
+  {
+   "display": "A Filetta",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "a filetta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abbaye de Belloc",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "abbaye de belloc",
+    "belloc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Abondance",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "abondance"
+   ],
+   "exact": [
+    "abondance"
+   ]
+  },
+  {
+   "display": "Affidélice",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "affidelice"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Afuega'l pitu",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "afuega l pitu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Aisy cendré",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "aisy cendre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Akkawi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "akawi",
+    "akkawi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Allgäuer Emmentaler",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "allgauer emmentaler"
+   ],
+   "exact": []
+  },
+  {
+   "display": "American cheese",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "american cheese",
+    "fromage americain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ami du Chambertin",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "ami du chambertin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Amou",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "amou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Anthotyros",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "anthotyro"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Apéricube",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "apericube"
+   ],
+   "exact": [
+    "apericube"
+   ]
+  },
+  {
+   "display": "Appenzeller",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "appenzell",
+    "appenzeller"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ardi-Gasna",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "ardi gasna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Arôme de Lyon",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "arome a la gene",
+    "arome au vin blanc",
+    "arome de lyon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Asiago",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "asiago"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Autun",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "autun"
+   ],
+   "exact": [
+    "autun"
+   ]
+  },
+  {
+   "display": "Azeitão",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "azeitao",
+    "queijo de azeitao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Babybel",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "babybel",
+    "mini babybel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Baguette laonnaise",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "baguette de thierache",
+    "baguette laonnaise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Banon",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "banon",
+    "banon a la feuille"
+   ],
+   "exact": [
+    "banon"
+   ]
+  },
+  {
+   "display": "Bargkass",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bargkas",
+    "barikas"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Barousse",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "barousse"
+   ],
+   "exact": [
+    "barousse"
+   ]
+  },
+  {
+   "display": "Bastelicaccia",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bastelicaccia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Beaufort",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "beaufort",
+    "beaufort chalet d alpage",
+    "beaufort d ete"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Beaumont",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "beaumont"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bel Paese",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bel paese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Belle des Champs",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "belle des champ"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Belval",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "belval",
+    "trappiste de belval"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bergkäse",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bergkase"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bergues",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bergue",
+    "fromage de bergue"
+   ],
+   "exact": [
+    "bergue"
+   ]
+  },
+  {
+   "display": "Bethmale",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bethmale",
+    "tomme de bethmale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Beyaz peynir",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "beyaz peynir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bitto",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bitto"
+   ],
+   "exact": []
+  },
+  {
+   "display": "bleu",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "bleu",
+    "bleu de vache",
+    "fromage a pate persillee",
+    "fromage bleu",
+    "fromage persille",
+    "pate persillee",
+    "persille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu bénédictin",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bleu benedictin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu d'Auvergne",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "bleu d auvergne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu de Bonneval",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bleu de bonneval"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu de Corse",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bleu de corse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu de Gex",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "bleu de gex",
+    "bleu de gex haut jura",
+    "bleu de septmoncel",
+    "bleu du haut jura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu de Laqueuille",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "bleu de laqueuille",
+    "laqueuille"
+   ],
+   "exact": [
+    "laqueuille"
+   ]
+  },
+  {
+   "display": "Bleu de Sainte-Foy",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bleu de sainte foy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu de Séverac",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bleu de severac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu de Termignon",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "bleu de termignon",
+    "termignon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu des Basques",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bleu des basque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu des Causses",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "bleu des causse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu du Quercy",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bleu du quercy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu du Queyras",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "bleu du queyra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleu du Vercors-Sassenage",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "bleu de sassenage",
+    "bleu du vercor",
+    "bleu du vercor sassenage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bleuchâtel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bleuchatel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boerenkaas",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boerenkaa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bonbel",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bonbel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bondard",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "bondard",
+    "bondon",
+    "bondon de neufchatel"
+   ],
+   "exact": [
+    "bondon"
+   ]
+  },
+  {
+   "display": "Bonde de Gâtine",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bonde de gatine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bougon",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "bougon"
+   ],
+   "exact": [
+    "bougon"
+   ]
+  },
+  {
+   "display": "Boulet de Cassel",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "boulet de cassel"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boulette d'Avesnes",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "boulette d avesne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boulette de Cambrai",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "boulette de cambrai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boursault",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "boursault",
+    "delice de saint cyr"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Boursin",
+   "tier": 3,
+   "score": 0.87,
+   "forms": [
+    "boursin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bouton de culotte",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "bouton de culotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bra",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "bra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bresse Bleu",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "bleu de bresse",
+    "bresse bleu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brie",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "brie",
+    "brie fermier",
+    "brie noir"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brie de Meaux",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "brie de meau"
+   ],
+   "exact": [
+    "brie de meau"
+   ]
+  },
+  {
+   "display": "Brie de Melun",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "brie de melun"
+   ],
+   "exact": [
+    "brie de melun"
+   ]
+  },
+  {
+   "display": "Brie de Montereau",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "brie de montereau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brie de Nangis",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "brie de nangi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brillat-Savarin",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "brillat",
+    "brillat savarin"
+   ],
+   "exact": [
+    "brillat"
+   ]
+  },
+  {
+   "display": "Brin d'amour",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "brin d amour",
+    "fleur du maqui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brique du Forez",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "brique",
+    "brique d ardeche",
+    "brique du forez",
+    "brique du livradoi"
+   ],
+   "exact": [
+    "brique"
+   ]
+  },
+  {
+   "display": "Brocciu",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "broccio",
+    "brocciu",
+    "brocciu corse",
+    "brousse corse",
+    "bruccio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brouère",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brouere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brousse",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "brousse",
+    "brousse de brebi",
+    "brousse de chevre"
+   ],
+   "exact": [
+    "brousse"
+   ]
+  },
+  {
+   "display": "Brousse du Rove",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "brousse du rove"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Brunost",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "brunost",
+    "fromage brun",
+    "geitost",
+    "gjetost",
+    "mysost"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bryndza",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "branza",
+    "bryndza",
+    "brynza"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Bundz",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bundz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Burrata",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "burrata"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Butterkäse",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "butterkase"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Byaslag",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "byaslag"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cabécou",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "cabecou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cabécou de Livernon",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "cabecou de livernon",
+    "livernon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cabrales",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cabrale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cachat",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "cachat"
+   ],
+   "exact": [
+    "cachat"
+   ]
+  },
+  {
+   "display": "Caciocavallo",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "caciocavallo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caciotta",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "caciotta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Caerphilly",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "caerphilly"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Calinzana",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "calinzana"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cambozola",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cambozola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Camembert",
+   "tier": 1,
+   "score": 0.99,
+   "forms": [
+    "camembert",
+    "camembert au lait cru",
+    "camembert de normandie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cancoillotte",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "cancoillote",
+    "cancoillotte",
+    "fromagere"
+   ],
+   "exact": [
+    "fromagere"
+   ]
+  },
+  {
+   "display": "Cantadou",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "cantadou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cantal",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "cantal",
+    "cantal entre deu",
+    "cantal jeune",
+    "cantal vieu",
+    "fourme de cantal"
+   ],
+   "exact": [
+    "cantal"
+   ]
+  },
+  {
+   "display": "Caprice des Dieux",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "caprice des dieu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carré d'Aurillac",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "carre d aurillac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carré de l'Est",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "carre de l est"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Carré frais",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "carre frai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cashel Blue",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "cashel blue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Castello",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "castello"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Castelmagno",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "castelmagno"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Casu marzu",
+   "tier": 6,
+   "score": 0.5,
+   "forms": [
+    "casgiu merzu",
+    "casu martzu",
+    "casu marzu",
+    "casu modde",
+    "fromage aux asticot",
+    "fromage aux ver"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cathare",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cathare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cendré de Champagne",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cendre d argonne",
+    "cendre de champagne",
+    "cendre des ricey"
+   ],
+   "exact": []
+  },
+  {
+   "display": "cervelle de canut",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "cervelle de canut",
+    "claqueret",
+    "claqueret lyonnai"
+   ],
+   "exact": [
+    "claqueret"
+   ]
+  },
+  {
+   "display": "Chabichou du Poitou",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "chabichou",
+    "chabichou du poitou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chaource",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "chaource"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Charolais",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "charolai",
+    "charolai chevre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chaumes",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "chaume"
+   ],
+   "exact": [
+    "chaume"
+   ]
+  },
+  {
+   "display": "Chaussée aux Moines",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "chaussee aux moine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chavroux",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "chavrou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chechil",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "chechil"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cheddar",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "cheddar",
+    "cheddar affine",
+    "cheddar anglai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cheshire",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "cheshire",
+    "chester"
+   ],
+   "exact": []
+  },
+  {
+   "display": "chèvre",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "buche de chevre",
+    "buchette de chevre",
+    "chevre",
+    "chevre cendre",
+    "chevre frai",
+    "fromage de chevre"
+   ],
+   "exact": [
+    "chevre",
+    "fromage de chevre"
+   ]
+  },
+  {
+   "display": "Chevrotin",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "chevrotin",
+    "chevrotin des aravi"
+   ],
+   "exact": [
+    "chevrotin"
+   ]
+  },
+  {
+   "display": "Chhena",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chena",
+    "chhena"
+   ],
+   "exact": [
+    "chena"
+   ]
+  },
+  {
+   "display": "Chhurpi",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "chhurpi",
+    "churpi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Chimay",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "abbaye de chimay",
+    "chimay"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cîteaux",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "abbaye de citeau",
+    "citeau",
+    "trappiste de citeau"
+   ],
+   "exact": [
+    "citeau"
+   ]
+  },
+  {
+   "display": "Claquebitou",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "claquebitou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cœur d'Arras",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "coeur d arra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cœur d'Avesnes",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "coeur d avesne",
+    "rouge du nord"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Colby",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "colby"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Comté",
+   "tier": 1,
+   "score": 0.98,
+   "forms": [
+    "comte",
+    "comte fruite",
+    "comte jeune",
+    "gruyere de comte",
+    "vieu comte"
+   ],
+   "exact": [
+    "comte"
+   ]
+  },
+  {
+   "display": "Comtesse de Vichy",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "comtesse de vichy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cornish Yarg",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "cornish yarg",
+    "yarg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cotija",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "cotija",
+    "queso cotija"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cottage cheese",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "cottage",
+    "cottage cheese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Couhé-Vérac",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "couhe verac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coulommiers",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "brie de coulommier",
+    "coulommier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Coutances",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "coutance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Cream cheese",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "cream cheese",
+    "fromage a la creme",
+    "fromage frai a tartiner",
+    "philadelphia",
+    "philadelphia cream cheese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Crottin de Chavignol",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "crottin",
+    "crottin de chavignol",
+    "crottin de chevre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Curé nantais",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "cure",
+    "cure nantai",
+    "petit cure"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Danablu",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "bleu danoi",
+    "danablu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dauphin",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "dauphin",
+    "dauphin de thierache"
+   ],
+   "exact": [
+    "dauphin"
+   ]
+  },
+  {
+   "display": "Délice de Bourgogne",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "delice de bourgogne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Délice de Pommard",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "delice de pommard"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Double Gloucester",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "double gloucester",
+    "gloucester"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dubliner",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "dubliner"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Dunlop",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "dunlop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edam",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "edam",
+    "edam de hollande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Edel de Cléron",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "edel de cleron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Emmental",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "emmental",
+    "emmental francai",
+    "emmental suisse",
+    "emmenthal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Emmental de Savoie",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "emmental de savoie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Époisses",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "epoisse",
+    "epoisse de bourgogne"
+   ],
+   "exact": [
+    "epoisse"
+   ]
+  },
+  {
+   "display": "Esbareich",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "esbareich"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Esrom",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "esrom"
+   ],
+   "exact": []
+  },
+  {
+   "display": "L'Etivaz",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "etivaz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Etorki",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "etorki"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Explorateur",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "explorateur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "faisselle",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "faisselle",
+    "fromage en faisselle"
+   ],
+   "exact": [
+    "faisselle"
+   ]
+  },
+  {
+   "display": "Fédou",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "fedou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Feta",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "feta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Feuille de Dreux",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "dreu a la feuille",
+    "feuille de dreu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ficello",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "ficello"
+   ],
+   "exact": [
+    "ficello"
+   ]
+  },
+  {
+   "display": "Fiore sardo",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fiore sardo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fium'orbu",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fium orbu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fol Épi",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "fol epi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fontainebleau",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fontainebleau"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fontina",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "fontina",
+    "fontina d aoste"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Formaggini",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "formaggini"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Formaggio di fossa",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "formaggio di fossa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Foudjou",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "foudjou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fougerus",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fougeru"
+   ],
+   "exact": [
+    "fougeru"
+   ]
+  },
+  {
+   "display": "Fourme d'Ambert",
+   "tier": 3,
+   "score": 0.89,
+   "forms": [
+    "fourme",
+    "fourme d ambert"
+   ],
+   "exact": [
+    "fourme"
+   ]
+  },
+  {
+   "display": "Fourme de Montbrison",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "fourme de montbrison"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fourme de Rochefort",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "fourme de rochefort"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Frinault",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "frinault"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fromage blanc",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "caillebotte",
+    "fromage blanc",
+    "fromage blanc battu",
+    "fromage frai",
+    "jonchee",
+    "maquee",
+    "quark"
+   ],
+   "exact": [
+    "jonchee",
+    "maquee",
+    "quark"
+   ]
+  },
+  {
+   "display": "fromage de brebis",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "brebi",
+    "fromage de brebi",
+    "pur brebi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fromage de Bruxelles",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "brusselse kaa",
+    "fromage de bruxelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fromage de Troyes",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "barberey",
+    "fromage de troye"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fromage en grains",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "fromage en crotte",
+    "fromage en grain",
+    "squeaky cheese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "fromage fondu",
+   "tier": 3,
+   "score": 0.84,
+   "forms": [
+    "creme de gruyere",
+    "fromage a tartiner",
+    "fromage fondu"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Fromage fort",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "fort de bethune",
+    "fromage fort",
+    "fromage fort de la croix rousse",
+    "fromage fort lyonnai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gammelost",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "gammelost"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gaperon",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "gaperon",
+    "gapron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Garrotxa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "garrotxa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ġbejna",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "gbejna"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gorgonzola",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "gorgonzola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gouda",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "gouda",
+    "gouda au cumin",
+    "gouda vieu",
+    "vieu hollande"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gournay",
+   "tier": 5,
+   "score": 0.22,
+   "forms": [
+    "gournay",
+    "malakoff"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Grana Padano",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "grana",
+    "grana padano"
+   ],
+   "exact": [
+    "grana"
+   ]
+  },
+  {
+   "display": "Grataron",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "grataron",
+    "grataron d areche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Gratte-Paille",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "gratte paille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Graviera",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "graviera",
+    "graviera de crete"
+   ],
+   "exact": [
+    "graviera"
+   ]
+  },
+  {
+   "display": "Grevé",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "greve"
+   ],
+   "exact": [
+    "greve"
+   ]
+  },
+  {
+   "display": "Gruyère",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "gruyere",
+    "gruyere aop",
+    "gruyere francai",
+    "gruyere igp",
+    "gruyere suisse"
+   ],
+   "exact": [
+    "gruyere"
+   ]
+  },
+  {
+   "display": "Halloumi",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "halloumi",
+    "halloumi grille",
+    "haloumi",
+    "hellim"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Handkäse",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "handkase"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Harzer",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "harzer",
+    "harzer kase"
+   ],
+   "exact": [
+    "harzer"
+   ]
+  },
+  {
+   "display": "Havarti",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "havarti"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Herrgårdsost",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "herrgard",
+    "herrgardsost"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Herve",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "fromage de herve",
+    "herve",
+    "remoudou"
+   ],
+   "exact": [
+    "fromage de herve",
+    "herve"
+   ]
+  },
+  {
+   "display": "Idiazabal",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "idiazabal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Istara",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "istara"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jameed",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "jameed"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Jarlsberg",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "jarlsberg"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kashkaval",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "cascaval",
+    "caskaval",
+    "kachkaval",
+    "kashkaval"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kasseri",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kasseri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kefalograviera",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kefalograviera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kefalotyri",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "kefalotiri",
+    "kefalotyri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Kiri",
+   "tier": 3,
+   "score": 0.88,
+   "forms": [
+    "kiri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Labneh",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "labne",
+    "labneh"
+   ],
+   "exact": [
+    "labne"
+   ]
+  },
+  {
+   "display": "Laguiole",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "laguiole",
+    "tome de laguiole"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lancashire",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "lancashire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Langres",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "langre"
+   ],
+   "exact": [
+    "langre"
+   ]
+  },
+  {
+   "display": "Leerdammer",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "leerdammer"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leipäjuusto",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "fromage qui couine",
+    "juustoleipa",
+    "leipajuusto",
+    "pain fromage"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Leyde",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "fromage de leyde",
+    "leidse kaa",
+    "leyde",
+    "leyden"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Limbourg",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "limbourg",
+    "limbourger",
+    "limburger"
+   ],
+   "exact": [
+    "limburger"
+   ]
+  },
+  {
+   "display": "Liptauer",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "liptauer",
+    "liptoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Livarot",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "colonel",
+    "livarot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Lou Pérac",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "lou perac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maasdam",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "maasdam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mâconnais",
+   "tier": 4,
+   "score": 0.58,
+   "forms": [
+    "chevreton de macon",
+    "maconnai",
+    "maconnai chevre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Madrigal",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "madrigal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mahón",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mahon",
+    "mao"
+   ],
+   "exact": [
+    "mahon"
+   ]
+  },
+  {
+   "display": "Majorero",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "majorero"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mamirolle",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "mamirolle"
+   ],
+   "exact": [
+    "mamirolle"
+   ]
+  },
+  {
+   "display": "Manchego",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "manchego",
+    "queso manchego"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Manouri",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "manouri"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maredsous",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "maredsou"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Maroilles",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "maroille",
+    "marolle"
+   ],
+   "exact": [
+    "marolle"
+   ]
+  },
+  {
+   "display": "Mascarpone",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "mascarpone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mató",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "mato"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Metton",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "metton"
+   ],
+   "exact": [
+    "metton"
+   ]
+  },
+  {
+   "display": "Milbenkäse",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "milbenkase"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mimolette",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "boule de lille",
+    "mimolette",
+    "mimolette extra vieille",
+    "mimolette vieille",
+    "vieille mimolette"
+   ],
+   "exact": [
+    "mimolette"
+   ]
+  },
+  {
+   "display": "Mizithra",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "mizithra",
+    "myzithra"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mont d'Or",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "boite chaude",
+    "mont d or",
+    "vacherin",
+    "vacherin du haut doub",
+    "vacherin mont d or"
+   ],
+   "exact": [
+    "vacherin"
+   ]
+  },
+  {
+   "display": "Mont des Cats",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "abbaye du mont des cat",
+    "mont des cat"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Montasio",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "montasio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Monterey Jack",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "monterey",
+    "monterey jack"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Morbier",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "morbier"
+   ],
+   "exact": [
+    "morbier"
+   ]
+  },
+  {
+   "display": "Mothais sur feuille",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "mothai",
+    "mothai sur feuille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Mottin charentais",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "mottin charentai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Le Moulis",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "mouli"
+   ],
+   "exact": [
+    "mouli"
+   ]
+  },
+  {
+   "display": "Mozzarella",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "bocconcini",
+    "fior di latte",
+    "mozza",
+    "mozzarella",
+    "mozzarella de bufflonne",
+    "mozzarella di bufala",
+    "mozzarella di bufala campana",
+    "mozzarelle"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Munster",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "gerome",
+    "muenster",
+    "munster",
+    "munster gerome"
+   ],
+   "exact": [
+    "gerome"
+   ]
+  },
+  {
+   "display": "Murazzano",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "murazzano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Murol",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "murol",
+    "murolait"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Nabulsi",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "jibneh nabulsieh",
+    "nabulsi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Neufchâtel",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "coeur de bray",
+    "coeur de neufchatel",
+    "neufchatel",
+    "neufchatel en coeur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Niolo",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "niolo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oaxaca",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "oaxaca",
+    "quesillo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Obatzda",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "obatzda",
+    "obatzter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Oka",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "oka"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Old Amsterdam",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "old amsterdam"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Olivet cendré",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "olivet",
+    "olivet au foin",
+    "olivet cendre"
+   ],
+   "exact": [
+    "olivet"
+   ]
+  },
+  {
+   "display": "Olomoucké tvarůžky",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "olomoucke tvaruzky",
+    "tvaruzky"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Orval",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "orval"
+   ],
+   "exact": [
+    "orval"
+   ]
+  },
+  {
+   "display": "Oscypek",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "oscypek",
+    "oszczypek"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ossau-Iraty",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "ossau iraty"
+   ],
+   "exact": []
+  },
+  {
+   "display": "P'tit Basque",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "p tit basque",
+    "petit basque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paneer",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "paneer",
+    "panir"
+   ],
+   "exact": [
+    "paneer",
+    "panir"
+   ]
+  },
+  {
+   "display": "Parmesan",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "parmesan",
+    "parmesan reggiano",
+    "parmigiano",
+    "parmigiano reggiano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Paški sir",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fromage de pag",
+    "paski",
+    "paski sir"
+   ],
+   "exact": [
+    "paski"
+   ]
+  },
+  {
+   "display": "Passendale",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "passendale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pavé blésois",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "pave blesoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pavé d'Affinois",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "affinoi",
+    "fromage d affinoi",
+    "pave d affinoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pavé d'Auge",
+   "tier": 5,
+   "score": 0.42,
+   "forms": [
+    "pave d auge",
+    "pave du plessi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pavin",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "pavin"
+   ],
+   "exact": [
+    "pavin"
+   ]
+  },
+  {
+   "display": "Pecorino",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "pecorino",
+    "pecorino romano",
+    "pecorino sardo",
+    "pecorino siciliano",
+    "pecorino toscano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pélardon",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "pelardon",
+    "pelardon d anduze",
+    "pelardon des cevenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pepper Jack",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pepper jack"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pérail",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "perail"
+   ],
+   "exact": [
+    "perail"
+   ]
+  },
+  {
+   "display": "Persillé des Aravis",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "persille de savoie",
+    "persille de thone",
+    "persille des aravi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pétafine",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "petafine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Petit Billy",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "petit billy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "petit-suisse",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "petit suisse",
+    "suisse"
+   ],
+   "exact": [
+    "suisse"
+   ]
+  },
+  {
+   "display": "Piave",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "piave"
+   ],
+   "exact": [
+    "piave"
+   ]
+  },
+  {
+   "display": "Picodon",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "picodon",
+    "picodon de l ardeche",
+    "picodon de la drome"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pied-de-Vent",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "pied de vent"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierre-qui-Vire",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "abbaye de la pierre qui vire",
+    "pierre qui vire"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pierre-Robert",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "pierre robert"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Plateau de Herve",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "plateau de herve"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pont-l'Évêque",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "angelot",
+    "pont l eveque"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Port-Salut",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "entramme",
+    "port du salut",
+    "port salut"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pouligny-Saint-Pierre",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "pouligny",
+    "pouligny saint pierre",
+    "pyramide"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Prästost",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "prastost"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Primo sale",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "primo sale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Provoleta",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "provoleta"
+   ],
+   "exact": [
+    "provoleta"
+   ]
+  },
+  {
+   "display": "Provolone",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "provola",
+    "provolone"
+   ],
+   "exact": [
+    "provola"
+   ]
+  },
+  {
+   "display": "Ptit Louis",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "p tit loui",
+    "ptit loui"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Pule",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fromage d anesse",
+    "pule"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Puzzone di Moena",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "puzzone di moena"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Quartirolo",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "quartirolo",
+    "quartirolo lombardo"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Queijo coalho",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "coalho",
+    "queijo coalho"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Queijo da Serra da Estrela",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "queijo da serra",
+    "queijo da serra da estrela",
+    "queijo serra da estrela",
+    "serra da estrela"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Queijo minas",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fromage mina",
+    "mina",
+    "queijo mina"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Queijo São Jorge",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "queijo sao jorge",
+    "sao jorge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Queso fresco",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "queso fresco"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Qurut",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "kurut",
+    "qurut"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Raclette",
+   "tier": 2,
+   "score": 0.95,
+   "forms": [
+    "fromage a raclette",
+    "raclette",
+    "raclette de savoie",
+    "raclette du valai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ragusano",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "ragusano"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Raschera",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "raschera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Reblochon",
+   "tier": 2,
+   "score": 0.96,
+   "forms": [
+    "reblochon",
+    "reblochon de savoie",
+    "reblochon fermier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Recuite",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "recuite"
+   ],
+   "exact": [
+    "recuite"
+   ]
+  },
+  {
+   "display": "Red Leicester",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "leicester",
+    "leicester rouge",
+    "red leicester"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Requeijão",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "requeijao"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Ricotta",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "ricotta",
+    "ricotta salata",
+    "ricotte"
+   ],
+   "exact": [
+    "ricotte"
+   ]
+  },
+  {
+   "display": "Rigotte de Condrieu",
+   "tier": 4,
+   "score": 0.6,
+   "forms": [
+    "rigotte",
+    "rigotte de condrieu"
+   ],
+   "exact": [
+    "rigotte"
+   ]
+  },
+  {
+   "display": "Robiola",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "robiola"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rocamadour",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "cabecou de rocamadour",
+    "rocamadour"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rochebaron",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "rochebaron"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rocroi",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "rocroi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rogeret des Cévennes",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "rogeret",
+    "rogeret des cevenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rollot",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "rollot"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Romadur",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "romadur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Roncal",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "fromage de roncal",
+    "roncal"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rondelé",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "rondele"
+   ],
+   "exact": [
+    "rondele"
+   ]
+  },
+  {
+   "display": "Roquefort",
+   "tier": 1,
+   "score": 0.97,
+   "forms": [
+    "roquefort",
+    "roquefort societe"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rouy",
+   "tier": 5,
+   "score": 0.48,
+   "forms": [
+    "rouy"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Rubing",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "rubing"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sage Derby",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "derby",
+    "sage derby"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saingorlon",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "saingorlon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint Agur",
+   "tier": 3,
+   "score": 0.85,
+   "forms": [
+    "saint agur"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint Albray",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "saint albray"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-André",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "saint andre"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Félicien",
+   "tier": 3,
+   "score": 0.75,
+   "forms": [
+    "saint felicien"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Florentin",
+   "tier": 4,
+   "score": 0.52,
+   "forms": [
+    "saint florentin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Marcellin",
+   "tier": 2,
+   "score": 0.9,
+   "forms": [
+    "saint marcellin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint Môret",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "saint moret"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Nectaire",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "saint nectaire",
+    "saint nectaire fermier"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Saint-Paulin",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "saint paulin"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sainte-Maure de Touraine",
+   "tier": 3,
+   "score": 0.86,
+   "forms": [
+    "sainte maure",
+    "sainte maure de touraine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Salers",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "saler",
+    "saler tradition"
+   ],
+   "exact": [
+    "saler"
+   ]
+  },
+  {
+   "display": "Samsø",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sam",
+    "samso"
+   ],
+   "exact": [
+    "samso"
+   ]
+  },
+  {
+   "display": "Samos",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "samo"
+   ],
+   "exact": [
+    "samo"
+   ]
+  },
+  {
+   "display": "San Simón da Costa",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "san simon",
+    "san simon da costa"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sarasson",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "sarasson"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sartenais",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sartenai"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sbrinz",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "sbrinz"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Scamorza",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "scamorza",
+    "scamorza fumee"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Schabziger",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sapsago",
+    "schabziger"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Selles-sur-Cher",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "selle sur cher"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sérac",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "serac",
+    "sere",
+    "serre"
+   ],
+   "exact": [
+    "serac",
+    "serre"
+   ]
+  },
+  {
+   "display": "Shanklish",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "chankliche",
+    "chenklich",
+    "shanklish"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Shropshire Blue",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "shropshire",
+    "shropshire blue"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Sirene",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "sirene",
+    "sirene bulgare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Soumaintrain",
+   "tier": 4,
+   "score": 0.65,
+   "forms": [
+    "soumaintrain"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Squacquerone",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "squacquerone"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stilton",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "blue stilton",
+    "stilton"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stinking Bishop",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "stinking bishop"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stracchino",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "crescenza",
+    "stracchino"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Stracciatella",
+   "tier": 4,
+   "score": 0.72,
+   "forms": [
+    "stracciatella",
+    "stracciatella di bufala"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Suluguni",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "sulguni",
+    "suluguni"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Svecia",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "svecia"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taleggio",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "taleggio"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tamié",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "abbaye de tamie",
+    "tamie",
+    "trappiste de tamie"
+   ],
+   "exact": [
+    "tamie"
+   ]
+  },
+  {
+   "display": "Tartare",
+   "tier": 4,
+   "score": 0.68,
+   "forms": [
+    "tartare"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Taupinière",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "taupinette",
+    "taupiniere"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Telemea",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "telemea"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tête de Moine",
+   "tier": 3,
+   "score": 0.8,
+   "forms": [
+    "tete de moine"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tetilla",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tetilla"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Thollon",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "thollon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tilsit",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "tilsit",
+    "tilsiter"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Toma piemontese",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "toma",
+    "toma piemontese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tome des Bauges",
+   "tier": 4,
+   "score": 0.7,
+   "forms": [
+    "tome des bauge",
+    "tomme des bauge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "tomme",
+   "tier": 2,
+   "score": 0.91,
+   "forms": [
+    "tome",
+    "tomme",
+    "tomme de brebi",
+    "tomme de chevre",
+    "tomme de vache"
+   ],
+   "exact": [
+    "tomme"
+   ]
+  },
+  {
+   "display": "Tomme au marc",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tomme au marc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme blanche",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "tomme blanche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme crayeuse",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "tomme crayeuse"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme d'Arles",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "tomme d arle"
+   ],
+   "exact": [
+    "tomme d arle"
+   ]
+  },
+  {
+   "display": "Tomme d'Aspe",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "tomme d aspe"
+   ],
+   "exact": [
+    "tomme d aspe"
+   ]
+  },
+  {
+   "display": "Tomme de Savoie",
+   "tier": 2,
+   "score": 0.92,
+   "forms": [
+    "tomme de savoie"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme des Pyrénées",
+   "tier": 3,
+   "score": 0.78,
+   "forms": [
+    "tomme des pyrenee",
+    "tomme pyreneenne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme du Jura",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "tomme du jura"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme fraîche",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "tome fraiche",
+    "tomme d aligot",
+    "tomme fraiche"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tomme vaudoise",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tomme vaudoise"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Torta de la Serena",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "torta de la serena"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Torta del Casar",
+   "tier": 5,
+   "score": 0.3,
+   "forms": [
+    "torta del casar"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trappe d'Échourgnac",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "echourgnac",
+    "trappe d echourgnac"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trappe de Timadeuc",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "timadeuc",
+    "trappe de timadeuc"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trappiste de Bricquebec",
+   "tier": 5,
+   "score": 0.28,
+   "forms": [
+    "bricquebec",
+    "trappiste de bricquebec"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tricorne de Marans",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "tricorne de maran"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Trou du Cru",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "trou du cru"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tulum",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "tulum"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Tvorog",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "tvorog",
+    "twarog"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Urdă",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "urda"
+   ],
+   "exact": []
+  },
+  {
+   "display": "La Vache qui rit",
+   "tier": 2,
+   "score": 0.93,
+   "forms": [
+    "vache qui rit"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vacherin d'Abondance",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "vacherin d abondance"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vacherin des Bauges",
+   "tier": 5,
+   "score": 0.45,
+   "forms": [
+    "vacherin des bauge"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vacherin fribourgeois",
+   "tier": 4,
+   "score": 0.62,
+   "forms": [
+    "vacherin fribourgeoi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Valdeón",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "bleu de valdeon",
+    "valdeon"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Valençay",
+   "tier": 3,
+   "score": 0.82,
+   "forms": [
+    "valencay"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Valtellina Casera",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "valtellina casera"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Västerbottensost",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "vasterbottensost"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Velveeta",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "velveeta"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Venachese",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "venachese"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vieux-Boulogne",
+   "tier": 4,
+   "score": 0.5,
+   "forms": [
+    "vieu boulogne"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vieux-Lille",
+   "tier": 4,
+   "score": 0.55,
+   "forms": [
+    "gri de lille",
+    "puant de lille",
+    "puant macere",
+    "vieu lille"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vieux Pané",
+   "tier": 5,
+   "score": 0.4,
+   "forms": [
+    "vieu pane"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Vignotte",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "vignotte"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Void",
+   "tier": 5,
+   "score": 0.15,
+   "forms": [
+    "void"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wagasi",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "wagasi"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Weisslacker",
+   "tier": 5,
+   "score": 0.2,
+   "forms": [
+    "weisslacker"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Wensleydale",
+   "tier": 5,
+   "score": 0.35,
+   "forms": [
+    "wensleydale"
+   ],
+   "exact": []
+  },
+  {
+   "display": "Zamorano",
+   "tier": 5,
+   "score": 0.25,
+   "forms": [
+    "zamorano"
+   ],
+   "exact": []
+  }
+ ]
+}

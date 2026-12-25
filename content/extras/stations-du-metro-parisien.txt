@@ -1,0 +1,332 @@
+# Stations du métro de Paris : lignes 1 à 14, 3 bis et 7 bis, en service (Wikidata : P81 vers une ligne du
+# métro de Paris, état « en service »), relevé de décembre 2026. Les lignes 15 à 18 du Grand Paris Express,
+# en chantier, sont exclues ; les gares RER seules (Luxembourg, Port-Royal) aussi. Stations fantômes
+# (Arsenal, Croix-Rouge…) acceptées. Format : libellé | alias (nom court usuel). Commentaire : lignes.
+Abbesses  # 12
+Aimé Césaire  # 12
+Alexandre Dumas  # 2
+Alma - Marceau | Alma  # 9
+Alésia  # 4
+Anatole France  # 3
+Anvers  # 2
+Argentine  # 1
+Arsenal  # station fantôme (5)
+Arts et Métiers  # 11, 3
+Assemblée nationale  # 12
+Aubervilliers - Pantin - Quatre Chemins | Quatre Chemins  # 7
+Avenue Émile Zola  # 10
+Avron  # 2
+Aéroport d'Orly | Orly | Orly Aéroport  # 14
+Bagneux - Lucie Aubrac  # 4
+Balard  # 8
+Barbara  # 4
+Barbès - Rochechouart | Barbès  # 2, 4
+Basilique de Saint-Denis | Saint-Denis Basilique  # 13
+Bastille | Place de la Bastille  # 1, 5, 8
+Bel-Air  # 6
+Belleville  # 11, 2
+Bercy  # 14, 6
+Bibliothèque François-Mitterrand | Bibliothèque | BnF | Bibliothèque nationale de France | François Mitterrand | Bibliothèque François Mitterrand  # 10, 14
+Billancourt  # 9
+Bir-Hakeim | Bir-Hakeim - Tour Eiffel  # 6
+Blanche  # 2
+Bobigny - Pablo Picasso | Pablo Picasso | Bobigny  # 5
+Bobigny - Pantin - Raymond Queneau | Raymond Queneau  # 5
+Boissière  # 6
+Bolivar  # 7 bis
+Bonne Nouvelle  # 8, 9
+Botzaris  # 7 bis
+Boucicaut  # 8
+Boulogne - Jean Jaurès  # 10
+Boulogne - Pont de Saint-Cloud | Pont de Saint-Cloud  # 10
+Bourse  # 3
+Brochant  # 13
+Bréguet - Sabin  # 5
+Buttes Chaumont  # 7 bis
+Buzenval  # 9
+Bérault  # 1
+Cadet  # 7
+Cambronne  # 6
+Campo-Formio  # 5
+Cardinal Lemoine  # 10
+Carrefour Pleyel  # 13
+Censier - Daubenton | Censier  # 7
+Champ de Mars | Champ-de-Mars  # station fantôme (8)
+Champs-Élysées - Clemenceau | Champs-Élysées | Clemenceau  # 1, 13
+Chardon-Lagache  # 10
+Charenton - Écoles | Charenton  # 8
+Charles Michels  # 10
+Charles de Gaulle - Étoile | Étoile | Charles de Gaulle | Charles de Gaulle Étoile  # 1, 2, 6
+Charonne  # 9
+Chaussée d'Antin - La Fayette | Chaussée d'Antin  # 7, 9
+Chemin Vert  # 8
+Chevaleret  # 6
+Chevilly-Larue  # 14
+Château Rouge  # 4
+Château d'Eau  # 4
+Château de Vincennes | Vincennes  # 1
+Château-Landon  # 7
+Châtelet | Châtelet - Les Halles  # 1, 11, 14, 4, 7
+Châtillon - Montrouge | Châtillon  # 13
+Cité  # 4
+Cluny - La Sorbonne | Cluny | La Sorbonne  # 10
+Colonel Fabien  # 2
+Commerce  # 8
+Concorde | Place de la Concorde  # 1, 12, 8
+Convention  # 12
+Corentin Cariou  # 7
+Corentin Celton  # 12
+Corvisart  # 6
+Coteaux Beauclair  # 11
+Cour Saint-Émilion  # 14
+Courcelles  # 2
+Couronnes  # 2
+Crimée  # 7
+Croix de Chavaux  # 9
+Croix-Rouge  # station fantôme (10)
+Créteil - L'Échat | L'Échat  # 8
+Créteil - Préfecture  # 8
+Créteil - Université  # 8
+Danube  # 7 bis
+Daumesnil  # 6, 8
+Denfert-Rochereau | Denfert  # 4, 6
+Dugommier  # 6
+Dupleix  # 6
+Duroc  # 10, 13
+Edgar Quinet  # 6
+Esplanade de La Défense | Esplanade  # 1
+Europe  # 3
+Exelmans  # 9
+Faidherbe - Chaligny | Faidherbe  # 8
+Falguière  # 12
+Filles du Calvaire  # 8
+Fort d'Aubervilliers  # 7
+Franklin D. Roosevelt | Franklin Roosevelt | Roosevelt | FDR | Franklin Delano Roosevelt  # 1, 9
+Front Populaire  # 12
+Félix Faure  # 8
+Gabriel Péri  # 13
+Gallieni  # 3
+Gambetta  # 3, 3 bis
+Gare d'Austerlitz | Austerlitz  # 10, 5
+Gare de Lyon  # 1, 14
+Gare de l'Est  # 4, 5, 7
+Gare du Nord  # 4, 5
+Garibaldi  # 13
+Gaîté | Gaîté - Joséphine Baker  # 13
+George V  # 1
+Glacière  # 6
+Goncourt  # 11
+Grands Boulevards  # 8, 9
+Guy Môquet  # 13
+Havre - Caumartin | Caumartin  # 3, 9
+Haxo  # station fantôme (3 bis)
+Hoche  # 5
+Hôpital Bicêtre  # 14
+Hôtel de Ville  # 1, 11
+Invalides  # 13, 8
+Iéna  # 9
+Jacques Bonsergent  # 5
+Jasmin  # 9
+Jaurès  # 2, 5, 7 bis
+Javel - André Citroën | Javel | André Citroën  # 10
+Jourdain  # 11
+Jules Joffrin  # 12
+Jussieu  # 10, 7
+Kléber  # 6
+L'Haÿ-les-Roses  # 14
+La Chapelle  # 2
+La Courneuve - 8 Mai 1945 | La Courneuve | 8 Mai 1945  # 7
+La Dhuys  # 11
+La Défense | La Défense - Grande Arche | Grande Arche  # 1
+La Fourche  # 13
+La Motte-Picquet - Grenelle | La Motte-Picquet | Grenelle  # 10, 6, 8
+La Muette  # 9
+La Tour-Maubourg  # 8
+Lamarck - Caulaincourt | Lamarck  # 12
+Laumière  # 5
+Le Kremlin-Bicêtre  # 7
+Le Peletier  # 7
+Ledru-Rollin  # 8
+Les Agnettes  # 13
+Les Courtilles  # 13
+Les Gobelins  # 7
+Les Halles  # 4
+Les Sablons  # 1
+Liberté  # 8
+Liège  # 13
+Louis Blanc  # 7, 7 bis
+Louise Michel  # 3
+Lourmel  # 8
+Louvre - Rivoli | Louvre  # 1
+Mabillon  # 10
+Madeleine  # 12, 14, 8
+Mairie d'Aubervilliers  # 12
+Mairie d'Issy  # 12
+Mairie d'Ivry  # 7
+Mairie de Clichy  # 13
+Mairie de Montreuil | Montreuil  # 9
+Mairie de Montrouge  # 4
+Mairie de Saint-Ouen  # 13, 14
+Mairie des Lilas  # 11
+Maison Blanche  # 14, 7
+Maisons-Alfort - Les Juilliottes  # 8
+Maisons-Alfort - Stade  # 8
+Malakoff - Plateau de Vanves | Plateau de Vanves  # 13
+Malakoff – Rue Étienne-Dolet | Étienne Dolet  # 13
+Malesherbes  # 3
+Maraîchers  # 9
+Marcadet - Poissonniers | Marcadet  # 12, 4
+Marcel Sembat  # 9
+Martin Nadaud  # station fantôme (3)
+Marx Dormoy  # 12
+Maubert - Mutualité | Maubert | Mutualité  # 10
+Michel Bizot  # 8
+Michel-Ange - Auteuil  # 10, 9
+Michel-Ange - Molitor  # 10, 9
+Mirabeau  # 10
+Miromesnil  # 13, 9
+Monceau  # 2
+Montgallet  # 8
+Montparnasse - Bienvenüe | Montparnasse | Gare Montparnasse | Bienvenüe  # 12, 13, 4, 6
+Montreuil - Hôpital  # 11, 9
+Mouton-Duvernet  # 4
+Ménilmontant  # 2
+Nation | Place de la Nation  # 1, 2, 6, 9
+Nationale  # 6
+Notre-Dame-de-Lorette  # 12
+Notre-Dame-des-Champs  # 12
+Oberkampf  # 5, 9
+Odéon  # 10, 4
+Olympiades  # 14
+Opéra | Opéra Garnier  # 3, 7, 8
+Ourcq  # 5
+Palais Royal - Musée du Louvre | Palais Royal | Musée du Louvre  # 1, 7
+Parmentier  # 3
+Passy  # 6
+Pasteur  # 12, 6
+Pelleport  # 3 bis
+Pereire  # 3
+Pernety  # 13
+Philippe Auguste  # 2
+Picpus  # 6
+Pierre et Marie Curie | Pierre Curie | Marie Curie  # 7
+Pigalle  # 12, 2
+Place Monge  # 7
+Place d'Italie  # 5, 6, 7
+Place de Clichy  # 13, 2
+Place des Fêtes  # 11, 7 bis
+Plaisance  # 13
+Pointe du Lac  # 8
+Poissonnière  # 7
+Pont Cardinet  # 14
+Pont Marie  # 7
+Pont de Levallois - Bécon | Pont de Levallois | Levallois  # 3
+Pont de Neuilly  # 1
+Pont de Sèvres  # 9
+Pont-Neuf  # 7
+Porte Dauphine  # 2
+Porte Dorée  # 8
+Porte Maillot  # 1
+Porte Molitor  # station fantôme (10, 9)
+Porte d'Auteuil  # 10
+Porte d'Italie  # 7
+Porte d'Ivry  # 7
+Porte d'Orléans  # 4
+Porte de Bagnolet  # 3
+Porte de Champerret  # 3
+Porte de Charenton  # 8
+Porte de Choisy  # 7
+Porte de Clichy  # 13, 14
+Porte de Clignancourt | Clignancourt  # 4
+Porte de Montreuil  # 9
+Porte de Pantin  # 5
+Porte de Saint-Cloud  # 9
+Porte de Saint-Ouen  # 13
+Porte de Vanves  # 13
+Porte de Versailles  # 12
+Porte de Vincennes  # 1
+Porte de la Chapelle  # 12
+Porte de la Villette  # 7
+Porte des Lilas  # 11, 3 bis
+Pré-Saint-Gervais  # 7 bis
+Pyramides  # 14, 7
+Pyrénées  # 11
+Père Lachaise  # 2, 3
+Quai de la Gare  # 6
+Quai de la Rapée  # 5
+Quatre-Septembre  # 3
+Rambuteau  # 11
+Ranelagh  # 9
+Raspail  # 4, 6
+Rennes  # 12
+Reuilly - Diderot | Reuilly  # 1, 8
+Richard-Lenoir  # 5
+Richelieu - Drouot | Richelieu | Drouot  # 8, 9
+Riquet  # 7
+Robespierre  # 9
+Romainville - Carnot  # 11
+Rome  # 2
+Rosny-Bois-Perrier  # 11
+Rue Saint-Maur  # 3
+Rue de la Pompe  # 9
+Rue des Boulets  # 9
+Rue du Bac  # 12
+Réaumur - Sébastopol | Réaumur | Sébastopol  # 3, 4
+République | Place de la République  # 11, 3, 5, 8, 9
+Saint-Ambroise  # 9
+Saint-Augustin  # 9
+Saint-Denis - Porte de Paris | Porte de Paris  # 13
+Saint-Denis - Université  # 13
+Saint-Denis Pleyel  # 14
+Saint-Fargeau  # 3 bis
+Saint-François-Xavier  # 13
+Saint-Georges  # 12
+Saint-Germain-des-Prés | Saint-Germain  # 4
+Saint-Jacques  # 6
+Saint-Lazare | Gare Saint-Lazare | Haussmann - Saint-Lazare  # 12, 13, 14, 3
+Saint-Mandé  # 1
+Saint-Marcel  # 5
+Saint-Martin  # station fantôme (8, 9)
+Saint-Michel | Saint-Michel - Notre-Dame  # 4
+Saint-Ouen  # 14
+Saint-Paul  # 1
+Saint-Philippe du Roule  # 9
+Saint-Placide  # 4
+Saint-Sulpice  # 4
+Saint-Sébastien - Froissart | Saint-Sébastien | Froissart  # 8
+Sentier  # 3
+Serge Gainsbourg  # 11
+Simplon  # 4
+Solférino  # 12
+Stalingrad  # 2, 5, 7
+Strasbourg - Saint-Denis  # 4, 8, 9
+Sully - Morland | Sully | Morland  # 7
+Sèvres - Babylone | Babylone  # 10, 12
+Sèvres - Lecourbe | Lecourbe  # 6
+Ségur  # 10
+Temple  # 3
+Ternes  # 2
+Thiais - Orly | Pont de Rungis  # 14
+Tolbiac  # 7
+Trinité - d'Estienne d'Orves | Trinité  # 12
+Trocadéro  # 6, 9
+Tuileries  # 1
+Télégraphe  # 11
+Vaneau  # 10
+Varenne  # 13
+Vaugirard  # 12
+Vavin  # 4
+Victor Hugo  # 2
+Villejuif - Gustave Roussy  # 14
+Villejuif - Louis Aragon  # 7
+Villejuif - Léo Lagrange  # 7
+Villejuif - Paul Vaillant-Couturier  # 7
+Villiers  # 2, 3
+Volontaires  # 12
+Voltaire  # 9
+Wagram  # 3
+École Militaire  # 8
+École vétérinaire de Maisons-Alfort  # 8
+Église d'Auteuil  # 10
+Église de Pantin  # 5
+Étienne Marcel  # 4

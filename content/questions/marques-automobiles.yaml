@@ -1,0 +1,8 @@
+id: marques-automobiles
+prompt: "Cite une marque de voiture"
+categorie: société
+sources:
+  - type: liste_manuelle  # Wikidata (Q786820) sert de liste de contrôle : trop d'intrus pour une requête directe
+    fichier: extras/marques-automobiles.txt
+rarete: llm  # les sitelinks surcotent les groupes industriels et ignorent la notoriété en France
+pepite: "Facel Vega"  # à valider : la grand-tourisme française des années 1950, dans laquelle mourut Albert Camus en 1960

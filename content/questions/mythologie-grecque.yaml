@@ -1,0 +1,56 @@
+id: mythologie-grecque
+prompt: "Cite un dieu, un héros ou une créature de la mythologie grecque"
+categorie: mythologie
+sources:
+  - type: liste_manuelle
+    fichier: extras/mythologie-grecque.txt
+  - type: wikidata_sparql
+    enrichir_seulement: true
+    query: |
+      # alias FR des personnages de la mythologie grecque (≥ 10 sitelinks) ; la liste manuelle fait foi
+      SELECT ?item ?label ?alias WHERE {
+        VALUES ?c { wd:Q22988604 wd:Q22989102 wd:Q3346693 wd:Q3059255 wd:Q182406 wd:Q45713 wd:Q182037 wd:Q3027575
+                    wd:Q122966107 wd:Q878099 wd:Q113103481 wd:Q191192 wd:Q83203 wd:Q128430 wd:Q922942 wd:Q476682 }
+        ?item wdt:P31 ?c ; wikibase:sitelinks ?sitelinks .
+        FILTER(?sitelinks >= 10)
+        ?item rdfs:label ?label . FILTER(LANG(?label) = "fr")
+        ?item skos:altLabel ?alias . FILTER(LANG(?alias) = "fr")
+      }
+rarete: llm  # les sitelinks donnent le même poids à Zeus et à un fils obscur de roi ; on note ce qu'un joueur cite
+pepite: "Talos"  # à valider : géant de bronze forgé par Héphaïstos qui faisait trois fois par jour le tour de la Crète, souvent présenté comme le premier robot de la littérature
+# Noms des dieux romains refusés : la question demande la mythologie grecque (voir l'en-tête de la liste)
+exclure:
+  - Jupiter
+  - Junon
+  - Neptune
+  - Pluton
+  - Mars
+  - Vénus
+  - Minerve
+  - Diane
+  - Mercure
+  - Vulcain
+  - Cérès
+  - Vesta
+  - Cupidon
+  - Bacchus
+  - Saturne
+  - Proserpine
+  - Aurore
+  - Latone
+  - Esculape
+  - Faune
+  - Janus
+  - Uranus
+  # alias Wikidata qui ne désignent pas un personnage (descriptions, dérivés, noms romains)
+  - amour charnel
+  - amour sexuel
+  - passion charnelle
+  - prométhéen
+  - prométhéenne
+  - mythe de Prométhée
+  - mythe de Pandore
+  - fil d'Ariane
+  - Jason et la Toison d'or
+  - Mutinus Mutunus
+  - Somnus

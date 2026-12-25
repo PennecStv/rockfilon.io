@@ -1,0 +1,11 @@
+id: legumes
+prompt: "Cite un légume"
+categorie: cuisine
+sources:
+  # Wikidata (sous-classes de « légume ») mêle variétés, conserves et plats (kimchi, pickles) : il a seulement
+  # servi à vérifier l'exhaustivité de la liste manuelle.
+  - type: liste_manuelle
+    fichier: extras/legumes.txt
+rarete: llm
+pepite: "crosne"  # à valider : petit tubercule en forme de chenille, rapporté de Chine en 1882 et cultivé à Crosne (Essonne), d'où son nom
+# Refusés : herbes aromatiques (persil, basilic, ciboulette), épices (gingembre, curcuma), céréales (riz, blé), algues, olive

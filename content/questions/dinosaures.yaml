@@ -1,0 +1,28 @@
+id: dinosaures
+prompt: "Cite un dinosaure"
+categorie: nature
+sources:
+  - type: liste_manuelle  # genres connus et leurs formes françaises (tyrannosaure, stégosaure…), fait foi
+    fichier: extras/dinosaures.txt
+  - type: wikidata_sparql
+    query: |
+      # genres fossiles descendant de Dinosauria (Q430), avec article sur fr.wikipedia ;
+      # libellé fr, sinon « mul » (beaucoup de noms scientifiques n'ont plus que celui-là)
+      SELECT ?item ?label ?alias ?sitelinks WHERE {
+        ?item wdt:P31 wd:Q23038290 ; wdt:P105 wd:Q34740 ; wdt:P171+ wd:Q430 ; wikibase:sitelinks ?sitelinks .
+        ?article schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> .
+        OPTIONAL { ?item rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
+        OPTIONAL { ?item rdfs:label ?mul . FILTER(LANG(?mul) = "mul") }
+        BIND(COALESCE(?fr, ?mul) AS ?label) FILTER(BOUND(?label))
+        OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) IN ("fr", "mul")) }
+      }
+rarete: llm  # scores à la main pour les genres connus ; la longue traîne Wikidata est notée « rare » par défaut
+pepite: "therizinosaure"  # à valider : griffes de près d'un mètre, de la taille d'une faux, pour un dinosaure… herbivore
+# Ptérosaures, reptiles marins et Dimetrodon : pas des dinosaures, mais acceptés (voir extras) et plafonnés à l'or.
+# Oiseaux du Cénozoïque remontés par Wikidata (Dinosauria inclut les oiseaux) : écartés, ce ne sont pas des dinosaures
+# au sens du jeu. Les oiseaux du Mésozoïque (Ichthyornis, Hesperornis, Jeholornis…) restent.
+exclure: [dinosaure, Dromaeosauriformipes rarus, Altispinax dunkeri, Camarasaurus lewisi, Australornis, Mullerornis, Vorombe, Paraphysornis, Brontornis, Amphipelargus, Dinornis, Pachyornis,
+  Tytthostonyx, Aphanapteryx, Dromornis, Gastornis, Diatryma, Janipes, Mancalla, Osteodontornis, Pelagornis, Waimanu,
+  Kairuku, Kumimanu, Mascarenotus, Ornimegalonyx, Apteribis, Anthropornis, Inkayacu, Anatalavis, Garganornis,
+  Allgoviachen, Teratornis, Procariama simplex, Psilopterus, Mesembriornis, Devincenzia pozzi, Patagornis, Andrewsornis,
+  Titanis, Andalgalornis, Physornis, Presbyornis, Eleutherornis, Phorusrhacos, Kelenken, Kischinskinia]

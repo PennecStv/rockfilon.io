@@ -1,0 +1,39 @@
+id: ecrivains-francophones
+prompt: "Cite un écrivain de langue française"
+categorie: littérature
+sources:
+  - type: liste_manuelle
+    fichier: extras/ecrivains-francophones.txt
+  - type: wikidata_sparql
+    enrichir_seulement: true
+    query: |
+      # alias FR des écrivains de langue d'écriture française (≥ 15 sitelinks) ; la liste manuelle fait foi
+      SELECT ?item ?label ?alias WHERE {
+        ?item wdt:P6886 wd:Q150 ; wikibase:sitelinks ?sitelinks .
+        FILTER(?sitelinks >= 15)
+        ?item skos:altLabel ?alias . FILTER(LANG(?alias) IN ("fr", "mul"))
+        OPTIONAL { ?item rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
+        OPTIONAL { ?item rdfs:label ?mul . FILTER(LANG(?mul) = "mul") }
+        BIND(COALESCE(?fr, ?mul) AS ?label)
+        FILTER(BOUND(?label))
+      }
+rarete: llm  # les sitelinks surcotent les philosophes et savants traduits partout ; on note ce qu'un Français cite
+pepite: "Jan Potocki"  # à valider : comte polonais qui écrivit en français le « Manuscrit trouvé à Saragosse » ; il se serait tué avec une balle d'argent tirée du couvercle de son sucrier
+# alias Wikidata parasites (dérivés, titres d'œuvres, mots courants)
+exclure:
+  - Marivaux champion du monde
+  - benedictina
+  - saint-beuvisme
+  - chardinisme
+  - barrésien
+  - Saint-Just
+  - Ma mère
+  - sage
+  - paria
+  - Climbié
+  - moineau
+  - truandaille
+  - vrille
+  - Salomon
+  - Tenorio
+  - Dori

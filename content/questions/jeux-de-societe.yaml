@@ -1,0 +1,40 @@
+id: jeux-de-societe
+prompt: "Cite un jeu de société"
+categorie: société
+sources:
+  # liste manuelle, croisée à la main avec Wikidata : les classes « jeu de plateau » et « jeu de cartes » y ramènent
+  # aussi des inscriptions antiques, des tables de bronze et des variantes de règles, trop d'intrus pour une source directe
+  - type: liste_manuelle
+    fichier: extras/jeux-de-societe.txt
+  - type: wikidata_sparql
+    enrichir_seulement: true  # n'apporte que des alias (Catane, Yam's…) aux jeux de la liste
+    query: |
+      # jeux de plateau, de cartes, de dés et de tuiles ayant un article sur Wikipédia FR
+      SELECT ?item ?label ?alias WHERE {
+        VALUES ?type { wd:Q131436 wd:Q142714 wd:Q1191150 wd:Q839864 wd:Q1272194 wd:Q1515156 }
+        ?item wdt:P31 ?type .
+        ?article schema:about ?item ; schema:isPartOf <https://fr.wikipedia.org/> .
+        # beaucoup de noms propres n'ont plus qu'un libellé « mul » (Monopoly, Uno…)
+        OPTIONAL { ?item rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
+        OPTIONAL { ?item rdfs:label ?mul . FILTER(LANG(?mul) = "mul") }
+        BIND(COALESCE(?fr, ?mul) AS ?label)
+        FILTER(BOUND(?label))
+        OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = "fr") }
+      }
+rarete: llm  # le Lexique mesure le mot (« dames », « bataille », « go » surcotés), pas le jeu
+pepite: "senet"  # à valider : un des plus vieux jeux de plateau connus (Égypte, ~3000 av. J.-C.), retrouvé dans la tombe de Toutânkhamon
+exclure:
+  # termes génériques
+  - jeu de société
+  - jeu de cartes
+  - jeu de plateau
+  - jeu de dés
+  - cartes
+  - dés
+  - jeu de rôle
+  # alias Wikidata trompeurs (autres noms locaux qui désignent surtout autre chose)
+  - golf
+  - pirate
+  - cavalier
+  - marmotte
+  - kabou
