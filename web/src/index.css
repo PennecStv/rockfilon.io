@@ -1,12 +1,11 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource/jersey-10";
-@import "@fontsource-variable/pixelify-sans";
+@import "@fontsource/vt323";
 
 @theme inline {
-  --font-sans: "Pixelify Sans Variable", system-ui, sans-serif;
-  --font-display: "Jersey 10", "Pixelify Sans Variable", sans-serif;
+  --font-sans: "VT323", ui-monospace, monospace;
+  --font-display: "VT323", ui-monospace, monospace;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -19,25 +18,25 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-face: var(--face);
-  --radius-sm: 0;
-  --radius-md: 0;
-  --radius-lg: 0;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
 }
 
-/* Une seule ambiance : la mine. Fond roche, encre craie, accent lampe. */
+/* La mine de nuit : bleu-noir, encre crème, accent lampe frontale. Textes en VT323, façon écran cathodique. */
 :root {
-  --background: #100c0a;
-  --foreground: #ece7df;
+  --background: #0a0910;
+  --foreground: #f4efe6;
   --primary: #ffc65c;
-  --primary-foreground: #1b120a;
-  --muted: #1c1512;
-  --muted-foreground: #bdb3a6;
+  --primary-foreground: #1d1306;
+  --muted: #17141f;
+  --muted-foreground: #a8a0b4;
   --destructive: #ff8a66;
   --ring: #ffc65c;
-  --border: transparent;
-  --input: #1c1512;
-  --face: #0f0b09;
-  --radius: 0;
+  --border: rgb(255 240 220 / 0.09);
+  --input: #17141f;
+  --face: #13111a;
+  --radius: 12px;
   color-scheme: dark;
 }
 
@@ -48,15 +47,27 @@
     height: 100%;
   }
   body {
-    @apply bg-background text-foreground font-sans antialiased;
+    @apply bg-background text-foreground font-sans;
     overflow: hidden;
+    font-size: 21px;
+    line-height: 1.2;
+    font-synthesis: none; /* VT323 n'a qu'une graisse : pas de faux gras */
+  }
+  /* lignes de balayage d'un vieil écran, par-dessus tout */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    background: repeating-linear-gradient(to bottom, rgb(6 4 14 / 0.3) 0 1px, transparent 1px 4px);
   }
   :focus-visible {
-    outline: 3px solid var(--ring);
-    outline-offset: 2px;
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
   }
   * {
-    scrollbar-color: #4a3a2c transparent;
+    scrollbar-color: #3a3346 transparent;
   }
   ::selection {
     background: var(--primary);
@@ -64,64 +75,168 @@
   }
 }
 
-/* --- pixel art : pixels nets, cadres à coins crantés, reliefs sans flou --- */
-/* Pixelify Sans et Jersey 10 sont dessinées sur une grille de 10 : tailles multiples de 10 seulement */
+@layer components {
+  /* titres : la phosphorescence d'un tube cathodique, rouge et cyan qui bavent de part et d'autre */
+  .display {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+    text-shadow:
+      -0.035em 0.015em 0 rgb(255 72 96 / 0.6),
+      0.035em -0.015em 0 rgb(72 205 255 / 0.5),
+      0 0 0.4em rgb(255 214 150 / 0.22);
+  }
+  .lift {
+    text-shadow:
+      0 2px 0 rgb(0 0 0 / 0.45),
+      0 8px 28px rgb(0 0 0 / 0.55);
+  }
+
+  /* verre fumé posé sur la scène */
+  .panel {
+    background: linear-gradient(180deg, rgb(28 24 38 / 0.8), rgb(13 11 19 / 0.88));
+    border: 1px solid rgb(255 240 220 / 0.09);
+    border-radius: 18px;
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.06),
+      0 24px 60px -20px rgb(0 0 0 / 0.75);
+    backdrop-filter: blur(14px) saturate(1.25);
+  }
+  .chip {
+    background: rgb(255 255 255 / 0.06);
+    border: 1px solid rgb(255 240 220 / 0.1);
+    border-radius: 999px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    border-radius: 14px;
+    font-family: var(--font-display);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition:
+      transform 0.12s ease,
+      filter 0.2s ease,
+      background-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(1px) scale(0.99);
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    filter: saturate(0.4) brightness(0.75);
+  }
+  .btn-primary {
+    background: linear-gradient(180deg, #ffd98a 0%, #ffc65c 45%, #f0a13a 100%);
+    color: var(--primary-foreground);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.65),
+      inset 0 -2px 0 rgb(140 70 10 / 0.35),
+      0 10px 30px -8px rgb(255 170 60 / 0.6);
+  }
+  .btn-primary:hover:not(:disabled) {
+    filter: brightness(1.07);
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.65),
+      inset 0 -2px 0 rgb(140 70 10 / 0.35),
+      0 14px 36px -8px rgb(255 170 60 / 0.75);
+  }
+  .btn-ghost {
+    background: rgb(20 17 28 / 0.72);
+    border: 1px solid rgb(255 240 220 / 0.12);
+    color: var(--foreground);
+    backdrop-filter: blur(10px);
+  }
+  .btn-ghost:hover {
+    background: rgb(40 34 54 / 0.85);
+    border-color: rgb(255 198 92 / 0.45);
+  }
+
+  .field {
+    background: rgb(9 8 14 / 0.78);
+    border: 1px solid rgb(255 240 220 / 0.14);
+    border-radius: 16px;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .field:focus-visible,
+  .field:focus {
+    outline: none;
+    border-color: rgb(255 198 92 / 0.8);
+    box-shadow: 0 0 0 4px rgb(255 198 92 / 0.16);
+  }
+
+  /* étiquette posée dans la roche, à côté d'un minerai */
+  .plate {
+    background: rgb(9 8 14 / 0.78);
+    border: 1px solid color-mix(in srgb, var(--tint, #fff) 35%, transparent);
+    border-radius: 8px;
+    backdrop-filter: blur(6px);
+  }
+}
+
+/* sprites : pixels nets */
 .pixelated {
   image-rendering: pixelated;
 }
-.pixel-shadow {
-  text-shadow: var(--px) var(--px) 0 #000;
-}
-.pixel-frame {
-  --frame: #2c211a;
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--frame),
-    0 var(--px) 0 0 var(--frame),
-    calc(var(--px) * -1) 0 0 0 var(--frame),
-    var(--px) 0 0 0 var(--frame);
-}
-.pixel-input:focus-visible {
-  --frame: var(--primary);
-  outline: none;
-}
-.pixel-plate {
-  background: #0e0a08;
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 #0e0a08,
-    0 var(--px) 0 0 #0e0a08;
-}
-.pixel-button {
-  box-shadow:
-    inset var(--px) var(--px) 0 #ffe6ad,
-    inset calc(var(--px) * -1) calc(var(--px) * -1) 0 #c4842a,
-    0 calc(var(--px) * -1) 0 0 #1b120a,
-    0 var(--px) 0 0 #1b120a,
-    calc(var(--px) * -1) 0 0 0 #1b120a,
-    var(--px) 0 0 0 #1b120a;
-}
-.pixel-button:hover {
-  background: #ffd27d;
-}
-.pixel-button:active {
-  transform: translateY(var(--px));
-  box-shadow:
-    inset var(--px) var(--px) 0 #c4842a,
-    0 calc(var(--px) * -1) 0 0 #1b120a,
-    0 var(--px) 0 0 #1b120a,
-    calc(var(--px) * -1) 0 0 0 #1b120a,
-    var(--px) 0 0 0 #1b120a;
-}
-.pixel-button:focus-visible {
-  outline-offset: calc(var(--px) * 2);
-}
 
-/* le béryl rouge scintille par paliers, comme un sprite */
-@keyframes beryl-blink {
-  0%, 70%, 100% { filter: none; }
-  75%, 90% { filter: brightness(1.45); }
+/* le béryl rouge palpite */
+@keyframes beryl-pulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 2px rgb(255 63 118 / 0.5));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgb(255 63 118 / 0.95)) brightness(1.15);
+  }
 }
 .beryl-blink {
-  animation: beryl-blink 1.6s steps(1) infinite;
+  animation: beryl-pulse 1.8s ease-in-out infinite;
+}
+
+/* halo des gemmes à la révélation */
+.ore-glow {
+  background: radial-gradient(circle, color-mix(in srgb, var(--glow) 55%, transparent) 0%, color-mix(in srgb, var(--glow) 18%, transparent) 35%, transparent 65%);
+  animation: glow-pulse 1.6s ease-in-out infinite alternate;
+}
+@keyframes glow-pulse {
+  from {
+    transform: scale(0.92);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+/* la saisie refusée : la pioche rebondit, le champ tremble */
+@keyframes refuse {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(7px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+.refuse {
+  animation: refuse 0.36s ease-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -132,30 +247,4 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-/* halo des gemmes à la révélation : anneaux nets plutôt qu'un flou */
-.ore-glow {
-  background: radial-gradient(
-    circle,
-    color-mix(in srgb, var(--glow) 50%, transparent) 0 18%,
-    color-mix(in srgb, var(--glow) 28%, transparent) 18% 33%,
-    color-mix(in srgb, var(--glow) 12%, transparent) 33% 50%,
-    transparent 50%
-  );
-  animation: glow-pulse 1.2s steps(3) infinite alternate;
-}
-@keyframes glow-pulse {
-  from { transform: scale(0.9); }
-  to { transform: scale(1.1); }
-}
-
-/* poussière qui tombe dans la lumière de l'accueil */
-@keyframes dust-fall {
-  from { transform: translateY(-20px); opacity: 0; }
-  20% { opacity: 1; }
-  to { transform: translateY(120px); opacity: 0; }
-}
-.dust {
-  animation: dust-fall 4s steps(24) infinite;
 }

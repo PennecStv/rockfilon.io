@@ -3,6 +3,7 @@ import { useEffect, useRef, type CSSProperties } from "react";
 import type { AnswerResult } from "@/api";
 import { ORE_NAMES, TIER_COLOR, type Tier } from "./geology";
 import { cap, meters } from "./hud";
+import { ArrowDownIcon } from "./icons";
 import { Sprite } from "./Sprite";
 import { MISS, ORES } from "./sprites";
 
@@ -35,32 +36,34 @@ export function Reveal({ idx, result, sent, last, onNext }: Props) {
     return () => clearTimeout(t);
   }, []);
   const tier = result.valid && result.tier ? (result.tier as Tier) : null;
-  const color = tier ? TIER_COLOR[tier] : "#bdb3a6";
-  const title = tier ? ORE_NAMES[tier] : result.late || !sent ? "Lampe éteinte" : "Filon épuisé";
+  const color = tier ? TIER_COLOR[tier] : "#a8a0b4";
+  const title = tier ? ORE_NAMES[tier] : "Lampe éteinte";
 
   return (
     <motion.section
-      className="pixel-frame relative mx-auto max-w-4xl bg-face/95 px-7 py-5"
+      className="panel relative mx-auto max-w-4xl overflow-hidden px-7 py-5"
+      style={{ boxShadow: tier && tier >= 3 ? `inset 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 60px -20px rgb(0 0 0 / 0.75), 0 0 60px -20px ${color}` : undefined }}
       initial={{ opacity: 0, y: -16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.25, ease: "easeOut" }}
       aria-live="polite"
     >
-      <div className="flex items-center gap-6">
+      <div className="pointer-events-none absolute inset-y-0 left-0 w-72 opacity-40" style={{ background: `radial-gradient(circle at 20% 50%, ${color}, transparent 65%)` }} />
+      <div className="relative flex items-center gap-6">
         <motion.div
-          className="relative grid size-28 shrink-0 place-items-center"
+          className="relative grid size-24 shrink-0 place-items-center"
           initial={{ scale: 0.3, rotate: -14 }}
           animate={{ scale: 1, rotate: 0 }}
           transition={{ type: "spring", stiffness: 380, damping: 14 }}
         >
-          {tier && tier >= 3 && <span className="ore-glow absolute size-48" style={{ "--glow": color } as CSSProperties} />}
-          <Sprite def={tier ? ORES[tier] : MISS} px={8} className={tier === 6 ? "beryl-blink relative" : "relative"} />
+          {tier && tier >= 3 && <span className="ore-glow absolute size-44" style={{ "--glow": color } as CSSProperties} />}
+          <Sprite def={tier ? ORES[tier] : MISS} px={5} className={tier === 6 ? "beryl-blink relative" : "relative"} />
         </motion.div>
         <div className="min-w-0 flex-1">
-          <p className="text-[10px] tracking-[0.3em] text-muted-foreground uppercase">
+          <p className="text-[21px] text-muted-foreground">
             Question {idx + 1} · {tier ? "tu as déterré" : "résultat"}
           </p>
-          <h2 className="mt-1 font-display text-[70px] leading-[0.85] uppercase" style={{ color, textShadow: "var(--px) var(--px) 0 #000" }}>
+          <h2 className="display mt-0.5 text-[64px] leading-[0.95]" style={{ color, textShadow: `0 0 30px ${color}55` }}>
             {[...title].map((ch, i) => (
               <motion.span
                 key={i}
@@ -73,35 +76,24 @@ export function Reveal({ idx, result, sent, last, onNext }: Props) {
               </motion.span>
             ))}
           </h2>
-          <p className="mt-1 font-display text-[30px] leading-none">
+          <p className="mt-1.5 flex flex-wrap items-baseline gap-x-3 text-[26px]">
             <span>{tier ? `« ${cap(result.canonical ?? "")} »` : sent ? `« ${cap(sent)} »` : "Pas de réponse"}</span>
             {tier && (
               <>
-                <span className="text-muted-foreground"> · </span>
                 <span style={{ color }}>+{result.points} pts</span>
-                <span className="text-muted-foreground"> · </span>
-                <span>−{meters(result.meters)} m</span>
+                <span className="text-foreground/70">−{meters(result.meters)} m</span>
               </>
             )}
           </p>
-          <p className="mt-2 text-xl leading-tight text-foreground/80">
-            {tier
-              ? `${FLAVOR[tier][idx % FLAVOR[tier].length]} ${shareLine(result)}`
-              : result.late || !sent
-                ? "Le temps est écoulé : 0 point, tu restes sur place."
-                : "Pas dans le filon : 0 point, tu restes sur place."}
+          <p className="mt-1.5 text-[21px] leading-tight text-foreground/75">
+            {tier ? `${FLAVOR[tier][idx % FLAVOR[tier].length]} ${shareLine(result)}` : "Le temps est écoulé : 0 point, tu restes sur place."}
           </p>
         </div>
         <div className="flex shrink-0 flex-col items-center gap-2 self-end">
-          <button
-            ref={button}
-            type="button"
-            onClick={onNext}
-            className="pixel-button flex h-14 items-center gap-3 bg-primary px-5 font-display text-[30px] leading-none text-primary-foreground"
-          >
-            {last ? "Remonter" : "Creuser"} <span aria-hidden="true">▼</span>
+          <button ref={button} type="button" onClick={onNext} className="btn btn-primary h-14 px-6 text-[28px]">
+            {last ? "Remonter" : "Creuser"} <ArrowDownIcon size={20} className={last ? "rotate-180" : ""} />
           </button>
-          <p className="text-[10px] tracking-[0.3em] text-muted-foreground uppercase">ou Entrée</p>
+          <p className="text-[19px] text-muted-foreground">ou Entrée</p>
         </div>
       </div>
     </motion.section>
