@@ -6,18 +6,18 @@ export type Stratum = {
   name: string;
   from: number; // mètres
   to: number;
-  tones: [string, string, string, string]; // reflet, puis trois tons du haut vers le bas de la couche
+  ramp: string[]; // six tons, du plus sombre au plus clair, teinte décalée (ombres froides, reflets chauds)
   pattern: PatternId;
 };
 
 export const STRATA: Stratum[] = [
-  { name: "Terre végétale", from: 0, to: 60, tones: ["#6b4a30", "#4f3622", "#402b1b", "#322115"], pattern: "humus" },
-  { name: "Argile", from: 60, to: 250, tones: ["#a8603a", "#8a4a2c", "#743d24", "#5e311c"], pattern: "argile" },
-  { name: "Calcaire", from: 250, to: 600, tones: ["#a39a84", "#857d69", "#706958", "#5b5547"], pattern: "calcaire" },
-  { name: "Grès", from: 600, to: 1000, tones: ["#b8844d", "#98693c", "#7e5631", "#644326"], pattern: "gres" },
-  { name: "Schiste", from: 1000, to: 1500, tones: ["#62738a", "#485668", "#3a4655", "#2c3642"], pattern: "schiste" },
-  { name: "Granite", from: 1500, to: 2200, tones: ["#94787f", "#685b60", "#54494d", "#40373b"], pattern: "granite" },
-  { name: "Roche profonde", from: 2200, to: 3400, tones: ["#c2451c", "#4d1c14", "#5a1d10", "#6e1f0c"], pattern: "magma" },
+  { name: "Terre végétale", from: 0, to: 60, pattern: "humus", ramp: ["#140c0a", "#22150e", "#311f14", "#432b1b", "#5a3a24", "#785033"] },
+  { name: "Argile", from: 60, to: 250, pattern: "argile", ramp: ["#2a120d", "#461e14", "#632f1d", "#834128", "#a35636", "#c4744b"] },
+  { name: "Calcaire", from: 250, to: 600, pattern: "calcaire", ramp: ["#29262b", "#433e3e", "#615952", "#81776b", "#a29583", "#c6b89f"] },
+  { name: "Grès", from: 600, to: 1000, pattern: "gres", ramp: ["#311b16", "#55311f", "#7a4829", "#9f6434", "#c08345", "#dca663"] },
+  { name: "Schiste", from: 1000, to: 1500, pattern: "schiste", ramp: ["#0f121c", "#1a202f", "#273143", "#35445a", "#485c75", "#637c96"] },
+  { name: "Granite", from: 1500, to: 2200, pattern: "granite", ramp: ["#1c161c", "#2e252c", "#43373f", "#5b4b52", "#766269", "#937d81"] },
+  { name: "Roche profonde", from: 2200, to: 3400, pattern: "magma", ramp: ["#0d080b", "#190f14", "#25151c", "#331c24", "#44252e", "#5a313b"] },
 ];
 
 export const stratumAt = (m: number) => STRATA.find((s) => m < s.to) ?? STRATA[STRATA.length - 1];
@@ -32,11 +32,6 @@ export const ORE_NAMES: Record<Tier, string> = {
   5: "Diamant",
   6: "Béryl rouge",
 };
-
-/** Ondulation déterministe d'une limite de couche (en px écran) : les strates ne sont jamais plates. */
-export function wave(x: number, seed: number, amplitude: number) {
-  return amplitude * (Math.sin(x / 140 + seed * 1.7) * 0.6 + Math.sin(x / 53 + seed * 3.1) * 0.4);
-}
 
 /** Couleur d'accent de chaque minerai (textes, lignes de palier, éclats). */
 export const TIER_COLOR: Record<Tier, string> = {

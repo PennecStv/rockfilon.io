@@ -30,8 +30,8 @@ export function AnswerList({ date, idx, mine, pepite }: { date: string; idx: num
     return [...out.entries()];
   }, [list, q]);
 
-  if (error) return <p className="mt-3 text-xl text-destructive">{error}</p>;
-  if (!list) return <p className="mt-3 text-xl text-muted-foreground">Remontée des réponses…</p>;
+  if (error) return <p className="mt-3 text-[21px] text-destructive">{error}</p>;
+  if (!list) return <p className="mt-3 text-[21px] text-muted-foreground">Remontée des réponses…</p>;
 
   return (
     <div className="mt-4">
@@ -41,19 +41,19 @@ export function AnswerList({ date, idx, mine, pepite }: { date: string; idx: num
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={`Chercher parmi les ${meters(list.answers.length)} réponses…`}
-          className="pixel-frame pixel-input h-12 w-full bg-background px-4 text-xl placeholder:text-muted-foreground"
+          className="field h-12 w-full px-4 text-[22px] placeholder:text-muted-foreground"
         />
       </label>
-      {groups.length === 0 && <p className="mt-3 text-xl text-muted-foreground">Aucune réponse valide ne contient « {query} ».</p>}
+      {groups.length === 0 && <p className="mt-3 text-[21px] text-muted-foreground">Aucune réponse valide ne contient « {query} ».</p>}
       {groups.map(([tier, answers]) => {
         const all = open[tier] || q;
         const visible = all ? answers : answers.slice(0, CAP);
         return (
           <section key={tier} className="mt-5">
-            <h4 className="flex items-center gap-2 font-display text-[30px] leading-none" style={{ color: TIER_COLOR[tier] }}>
+            <h4 className="display flex items-center gap-2 text-[32px] leading-none" style={{ color: TIER_COLOR[tier] }}>
               <Sprite def={ORES[tier]} px={2} />
               {ORE_NAMES[tier]}
-              <span className="font-sans text-xl text-muted-foreground">
+              <span className="font-sans text-[20px] text-muted-foreground">
                 {answers.length} réponse{answers.length > 1 ? "s" : ""}
               </span>
             </h4>
@@ -64,7 +64,7 @@ export function AnswerList({ date, idx, mine, pepite }: { date: string; idx: num
                 return (
                   <li
                     key={a.display}
-                    className={`px-2 text-xl leading-8 ${isMine ? "bg-primary text-primary-foreground" : "bg-foreground/[0.07]"}`}
+                    className={`rounded-lg px-2.5 text-[21px] leading-8 ${isMine ? "bg-primary text-primary-foreground" : "bg-white/[0.06]"}`}
                     style={isPepite && !isMine ? { color: TIER_COLOR[6] } : undefined}
                     title={a.share ? `${a.share} % des mineurs` : undefined}
                   >
@@ -76,7 +76,7 @@ export function AnswerList({ date, idx, mine, pepite }: { date: string; idx: num
               })}
               {!all && answers.length > CAP && (
                 <li>
-                  <button type="button" onClick={() => setOpen((o) => ({ ...o, [tier]: true }))} className="px-2 text-xl leading-8 text-primary underline-offset-4 hover:underline">
+                  <button type="button" onClick={() => setOpen((o) => ({ ...o, [tier]: true }))} className="px-2 text-[21px] leading-8 text-primary underline-offset-4 hover:underline">
                     + {meters(answers.length - CAP)} autres
                   </button>
                 </li>

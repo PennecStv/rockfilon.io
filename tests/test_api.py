@@ -58,7 +58,7 @@ def test_full_game_then_results_and_stats(clock):
     daily = c.get("/api/daily").json()
     assert daily["number"] == (T0.date() - config.LAUNCH_DATE).days + 1 and daily["questions"] == 7
     assert [p["status"] for p in daily["progress"]] == ["todo"] * 7
-    answers = ["Fémur", "femru", "radis", "radius", "os hyoïde", "n'importe quoi", "clavicule"]
+    answers = ["Fémur", "femru", "", "radius", "os hyoïde", "", "clavicule"]  # "" : temps écoulé
     got = [play(c, i, a).json() for i, a in enumerate(answers)]
     assert [g["valid"] for g in got] == [True, True, False, True, True, False, True]
     assert got[0]["canonical"] == "fémur" and got[0]["points"] == 5 and got[0]["meters"] == 20
@@ -71,11 +71,11 @@ def test_full_game_then_results_and_stats(clock):
     assert res["finished"] and res["others"] == 0 and res["deeper_than"] is None  # personne à qui se comparer
     other = player()
     for i in range(7):
-        play(other, i, "zzz")
+        play(other, i, "")
     assert c.get("/api/daily/results").json()["deeper_than"] == 100
     assert other.get("/api/daily/results").json()["deeper_than"] == 0
     late = player()
-    play(late, 0, "zzz")  # plongée inachevée : pas de classement, mais les autres comptent
+    play(late, 0, "")  # plongée inachevée : pas de classement, mais les autres comptent
     me = c.get("/api/me").json()
     assert me["streak"] == 1 and me["best_meters"] == res["meters"] and me["collection"]["6"] == 1
     clock["t"] += dt.timedelta(days=1)
@@ -89,6 +89,7 @@ def test_answers_never_leak_before_the_end():
     for i in range(3):
         bodies.append(c.post(f"/api/daily/question/{i}/start").text)
         bodies.append(c.post("/api/answer", json={"idx": i, "text": "zzz"}).text)
+        bodies.append(c.post("/api/answer", json={"idx": i, "text": ""}).text)
     bodies.append(c.get("/api/daily").text)
     bodies.append(c.get("/api/daily/results").text)  # refusé tant que la plongée n'est pas finie
     assert not [s for s in SECRET for b in bodies if s in b]
@@ -102,8 +103,11 @@ def test_results_locked_until_finished():
 
 def test_one_answer_per_question():
     c = player()
-    assert play(c, 0, "zzz").json()["valid"] is False
-    assert c.post("/api/answer", json={"idx": 0, "text": "fémur"}).status_code == 409
+    assert play(c, 0, "zzz").json() == {"valid": False, "retry": True}  # inconnue : on peut réécrire
+    assert c.post("/api/answer", json={"idx": 0, "text": "radis"}).json()["retry"] is True
+    ok = c.post("/api/answer", json={"idx": 0, "text": "fémur"}).json()
+    assert ok["valid"] is True and ok["retry"] is False
+    assert c.post("/api/answer", json={"idx": 0, "text": "clavicule"}).status_code == 409
     assert c.post("/api/daily/question/0/start").status_code == 409
 
 
@@ -121,11 +125,12 @@ def test_order_is_enforced_and_start_is_idempotent(clock):
 def test_server_clock_with_grace(clock):
     c = player()
     c.post("/api/daily/question/0/start")
-    clock["t"] += dt.timedelta(seconds=3 + 26)  # lecture 3 s + 25 s + 1 s de latence : accepté
+    limit = config.READ_SECONDS + config.SECONDS_PER_QUESTION
+    clock["t"] += dt.timedelta(seconds=limit + 1)  # 1 s de latence : accepté
     assert c.post("/api/answer", json={"idx": 0, "text": "fémur"}).json()["valid"] is True
     started = c.post("/api/daily/question/1/start").json()
-    assert dt.datetime.fromisoformat(started["deadline"]) - dt.datetime.fromisoformat(started["clock"]) == dt.timedelta(seconds=25)
-    clock["t"] += dt.timedelta(seconds=3 + 28)  # au-delà de la marge de 2 s
+    assert dt.datetime.fromisoformat(started["deadline"]) - dt.datetime.fromisoformat(started["clock"]) == dt.timedelta(seconds=config.SECONDS_PER_QUESTION)
+    clock["t"] += dt.timedelta(seconds=limit + 3)  # au-delà de la marge de 2 s
     late = c.post("/api/answer", json={"idx": 1, "text": "fémur"}).json()
     assert late["late"] is True and late["valid"] is False and late["points"] == 0
 
@@ -178,7 +183,7 @@ def test_full_answer_list_after_the_dive(clock):
     play(c, 0, "clavicule")
     assert c.get(f"/api/day/{T0.date()}/answers/0").status_code == 403  # rien avant la fin
     for i in range(1, 7):
-        play(c, i, "zzz")
+        play(c, i, "")
     body = c.get(f"/api/day/{T0.date()}/answers/0").json()
     assert body["players"] == 1
     assert [a["display"] for a in body["answers"]][-1] == "os hyoïde"  # pépite en dernier (palier 6)
