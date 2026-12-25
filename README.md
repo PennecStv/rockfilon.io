@@ -26,8 +26,9 @@ Le principe s'inspire de krillion.io. Le code, les textes et l'identité visuell
 ## Le jeu
 
 - **7 questions par jour**, les mêmes pour tout le monde, renouvelées à minuit (heure de Paris), tirées dans des thèmes variés (cuisine, nature, géographie, culture, sciences, sport, société…).
-- **3 secondes pour lire**, puis **25 secondes** pour répondre, une seule fois. Le chrono est vérifié par le serveur.
-- **Suggestions pendant la saisie** : dès 3 lettres, le jeu propose les réponses valides proches de ce qui est tapé (fautes de frappe comprises). `Tab` complète, `Entrée` creuse. Les suggestions viennent du serveur, seulement pour la question en cours et seulement quand la réponse est presque tapée : impossible de s'en servir pour lister les réponses.
+- **3 secondes pour lire**, puis **45 secondes** pour répondre, sans compte à rebours affiché : la lampe du mineur ne faiblit que dans les 10 dernières secondes. Le temps est vérifié par le serveur.
+- **Une réponse inconnue ne coûte rien** : elle est refusée, la pioche rebondit et le joueur corrige ou tente autre chose. Seul le temps écoulé vaut 0 point.
+- **Suggestions pendant la saisie** : dès 3 lettres, le jeu propose les réponses valides proches de ce qui est tapé (fautes de frappe comprises). `Entrée` creuse avec la suggestion surlignée (flèches pour en choisir une autre). Les suggestions viennent du serveur, seulement pour la question en cours et seulement quand la réponse est presque tapée : impossible de s'en servir pour lister les réponses.
 - **Pas de comptes** : un joueur est reconnu par un identifiant gardé dans son navigateur. Rien n'empêche donc un tricheur de finir la plongée dans une fenêtre privée pour voir les réponses du jour avant de jouer pour de vrai. Le jeu ne cherche pas à l'empêcher : il faudrait des comptes.
 - Une réponse valide rapporte des points selon sa rareté et fait descendre de `points × 4` mètres :
 
@@ -40,7 +41,7 @@ Le principe s'inspire de krillion.io. Le code, les textes et l'identité visuell
 | Diamant | 85 | très rare |
 | Béryl rouge | 100 | la pépite du jour, une par question, choisie à la main |
 
-- **La foreuse creuse en direct** : la caméra la suit à travers les couches (argile, calcaire, grès, granite…), elle franchit une à une les lignes de palier avec un son qui monte, puis le minerai est révélé (secousse et éclair pour les gemmes). Des repères réels jalonnent le puits : les catacombes à 20 m, la tour Eiffel à l'envers à 330 m, le Burj Khalifa à 828 m…
+- **Le mineur creuse en direct**, à la pioche : la caméra le suit à travers les couches (argile, calcaire, grès, granite…), elle franchit une à une les lignes de palier avec un son qui monte, puis le minerai est révélé (secousse et éclair pour les gemmes). Des repères réels jalonnent le puits : les catacombes à 20 m, la tour Eiffel à l'envers à 330 m, le Burj Khalifa à 828 m…
 - **Le bilan** : profondeur, classement du jour, la pépite de chaque question, les trouvailles rares des autres, et **la liste complète des réponses valides rangées par minerai**, avec la part des joueurs qui les ont données et un champ de recherche. Résultat à partager sans spoiler.
 - **L'accueil** affiche la série de jours joués, le record et la collection de minerais ; **les archives** permettent de consulter les plongées passées et toutes leurs réponses.
 
@@ -49,7 +50,7 @@ Tous ces réglages sont dans `rockfilon/config.py`.
 ## Stack
 
 - **Backend** : Python 3.12, FastAPI, PostgreSQL (SQLAlchemy 2, Alembic), géré avec [uv](https://docs.astral.sh/uv/).
-- **Front** : Vite, React, TypeScript, Tailwind CSS v4, Motion. Le décor est dessiné sur un canvas basse résolution ; polices Jersey 10 et Pixelify Sans.
+- **Front** : Vite, React, TypeScript, Tailwind CSS v4, Motion. Le décor (ciel animé, terrain, mineur) est dessiné en pixel art sur un canvas ; police VT323.
 - **Contenu** : pipeline Python qui construit les listes de réponses depuis Wikidata et des listes manuelles.
 
 ```
@@ -166,5 +167,5 @@ Avant l'ouverture au public, fixe `LAUNCH_DATE` dans `rockfilon/config.py` : c'e
 
 - Réponses : [Wikidata](https://www.wikidata.org) (CC0) et listes manuelles du projet.
 - Rareté : [Lexique 3](http://www.lexique.org), statistiques de consultation de Wikipédia (API Wikimedia), nombre de liens interlangues Wikidata, et scores relus à la main.
-- Polices : Jersey 10 et Pixelify Sans, sous licence SIL Open Font License.
+- Police : VT323, sous licence SIL Open Font License.
 - Code : licence MIT, voir `LICENSE`.
