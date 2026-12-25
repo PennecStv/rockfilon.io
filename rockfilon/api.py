@@ -212,6 +212,10 @@ def post_answer(body: AnswerIn, pid: uuid.UUID = Depends(player), s=Depends(db))
     forms, by_id = answers_of(s, qid)
     late = t > a.started_at + TIME_LIMIT
     answer_id = None if late else match(body.text, forms)
+    if answer_id is None and not late and body.text.strip():
+        # réponse inconnue : refusée sans consommer la question, le joueur corrige et réessaie.
+        # Seul un envoi vide (temps écoulé) ou tardif vaut 0 point.
+        return {"valid": False, "retry": True}
 
     tier, points, share, canonical, n = None, 0, None, None, 0
     if answer_id is not None:
@@ -234,6 +238,7 @@ def post_answer(body: AnswerIn, pid: uuid.UUID = Depends(player), s=Depends(db))
     s.commit()
     return {
         "valid": answer_id is not None,
+        "retry": False,
         "late": late,
         "canonical": canonical,
         "tier": tier,

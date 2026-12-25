@@ -3,8 +3,8 @@
 import datetime as dt
 
 QUESTIONS_PER_DAY = 7
-SECONDS_PER_QUESTION = 25
-READ_SECONDS = 3  # le temps de lire la question avant que le chrono parte
+SECONDS_PER_QUESTION = 45  # pas de compte à rebours affiché : seulement un signal dans les 10 dernières secondes
+READ_SECONDS = 3  # le temps de lire la question avant que le temps parte
 GRACE_SECONDS = 2  # marge réseau tolérée par le serveur
 SUGGEST_MAX_CALLS = 150  # suggestions par question et par joueur : de quoi taper, pas de quoi sonder la liste
 TIMEZONE = "Europe/Paris"

@@ -1,4 +1,4 @@
-// Client de l'API. Le serveur garde les réponses et le chrono : ici, on ne fait que demander.
+// Client de l'API. Le serveur garde les réponses et le temps : ici, on ne fait que demander.
 
 export type TierInfo = { tier: number; name: string; points: number; emoji: string };
 export type Progress =
@@ -19,6 +19,7 @@ export type Daily = {
 export type Started = { idx: number; prompt: string; categorie: string; clock: string; deadline: string; now: string };
 export type AnswerResult = {
   valid: boolean;
+  retry: boolean; // réponse inconnue : refusée sans fermer la question
   late: boolean;
   canonical: string | null;
   tier: number | null;
