@@ -26,7 +26,7 @@ Le principe s'inspire de krillion.io. Le code, les textes et l'identité visuell
 ## Le jeu
 
 - **7 questions par jour**, les mêmes pour tout le monde, renouvelées à minuit (heure de Paris), tirées dans des thèmes variés (cuisine, nature, géographie, culture, sciences, sport, société…).
-- **3 secondes pour lire**, puis **45 secondes** pour répondre, sans compte à rebours affiché : la lampe du mineur ne faiblit que dans les 10 dernières secondes. Le temps est vérifié par le serveur.
+- **45 secondes** pour répondre, dès que la question s'affiche et sans compte à rebours affiché : la lampe du mineur ne faiblit que dans les 10 dernières secondes. Le temps est vérifié par le serveur.
 - **Une réponse inconnue ne coûte rien** : elle est refusée, la pioche rebondit et le joueur corrige ou tente autre chose. Seul le temps écoulé vaut 0 point.
 - **Suggestions pendant la saisie** : dès 3 lettres, le jeu propose les réponses valides proches de ce qui est tapé (fautes de frappe comprises). `Entrée` creuse avec la suggestion surlignée (flèches pour en choisir une autre). Les suggestions viennent du serveur, seulement pour la question en cours et seulement quand la réponse est presque tapée : impossible de s'en servir pour lister les réponses.
 - **Pas de comptes** : un joueur est reconnu par un identifiant gardé dans son navigateur. Rien n'empêche donc un tricheur de finir la plongée dans une fenêtre privée pour voir les réponses du jour avant de jouer pour de vrai. Le jeu ne cherche pas à l'empêcher : il faudrait des comptes.
